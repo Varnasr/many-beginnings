@@ -16,6 +16,10 @@ Edit `essays.json`. Each record contains:
 
 Citations such as `[1]` and `[1, 3]` in the body link to entries 1 and 3 of the source list. Numbering is one-based. Keep the body references in sync if you reorder sources. The generator accepts small amounts of inline HTML from trusted editors for emphasis and links; avoid raw pasted markup. Use HTTPS links and include locators in the citation label when the URL cannot express them.
 
+## Capitalisation
+
+Use Title Case for navigation and headings, with small words such as “a” and “and” in lowercase except at the start or end. Preserve accents, acronyms and proper names. The layout keeps the four primary destinations on one line at normal phone text sizes.
+
 ## Add or expand a piece
 
 1. Read the existing entry and its cited material. For a full essay aim for roughly 1,500 words of body prose, with evidence attached to particular claims.
