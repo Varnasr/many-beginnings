@@ -544,4 +544,25 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
 .a11y-more{margin:.7rem 0 0;font-size:.8rem;color:var(--muted)}
 .head .tools{gap:.5rem}
 @media(max-width:640px){.a11y-panel{right:1rem;left:1rem;width:auto}.a11y summary{width:36px;height:36px}.theme-switch button{width:30px;height:30px}.head .tools .searchOpen{padding-inline:.2rem}}
-@media(max-width:640px){.head nav{flex-wrap:wrap;row-gap:.2rem}}
+
+/* Mobile header: brand and tools on one row, navigation on a single line below */
+.s-ic{display:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media(max-width:640px){
+ .head{display:flex!important;flex-wrap:wrap!important;align-items:center;justify-content:space-between;gap:.35rem .5rem!important;padding:.55rem 0 0!important}
+ .brand{font-size:1.02rem!important;gap:.45rem;flex:0 1 auto;min-width:0}.brand svg,.brand img{width:28px!important;height:28px!important}
+ .head .tools{margin-left:auto;gap:.35rem!important;flex:none}
+ .head .tools .searchOpen{width:36px;height:36px;min-height:0!important;padding:0!important;display:inline-grid;place-items:center;border:1px solid var(--line)!important;border-radius:999px!important;text-decoration:none!important}
+ .head .tools .searchOpen span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .head .tools .searchOpen .s-ic{display:block}
+ .a11y summary{width:36px;height:36px}.theme-switch button{width:28px;height:30px}
+ .head nav{order:3;flex:0 0 100%!important;width:100%!important;display:flex!important;justify-content:space-between;gap:0!important;flex-wrap:nowrap!important;border-top:1px solid var(--line);margin-top:.25rem}
+ .head nav a{flex:1;text-align:center;font-size:.72rem!important;letter-spacing:.06em!important;padding:.7rem .1rem!important;min-height:0!important;white-space:nowrap}
+}
+@media(max-width:350px){.brand span{font-size:.92rem}.theme-switch button{width:25px}}
+@media(max-width:640px){
+ .brand{font-size:.95rem!important}.brand svg,.brand img{width:26px!important;height:26px!important}
+ .head .tools .searchOpen,.a11y summary{width:34px!important;height:34px!important}
+ .theme-switch button{width:26px!important;height:28px!important}
+ .head .tools{flex-wrap:nowrap!important;gap:.3rem!important}
+}
+@media(max-width:350px){.brand span{font-size:.85rem}}
