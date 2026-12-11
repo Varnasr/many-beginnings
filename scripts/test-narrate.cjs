@@ -11,9 +11,9 @@ test('all essays split on sentence boundaries and exclude markup and references'
 });
 
 test('native-script pronunciations do not alter surrounding English or the printed essay',()=>{
- assert.equal(spoken('Karna’s answer in the Mahābhārata. [1]'),'Ka-ra-na’s answer in the महाभारत.');
+ assert.equal(spoken('Karna’s answer in the Mahābhārata. [1]'),'car-nah’s answer in the महाभारत.');
  assert.equal(spoken('Kampaṉ and Kollam.'),'கம்பன் and കൊല്ലം.');
- assert.equal(spoken('Karna challenges Arjuna. Kripa asks his name.'),'Ka-ra-na challenges अर्जुन. कृप asks his name.');
+ assert.equal(spoken('Karna challenges Arjuna. Kripa asks his name.'),'car-nah challenges अर्जुन. कृप asks his name.');
  assert.equal(spoken('An agnificent example.'),'An agnificent example.');
  assert.deepEqual(Object.keys(voices),['male','female']);
  const e=essays.find(e=>e.slug==='karna-debt');
