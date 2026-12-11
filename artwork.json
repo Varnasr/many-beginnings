@@ -46,7 +46,7 @@
     ],
     "ancestry": [
       "art/ancestry.webp",
-      "Sample tubes sit beside layers of excavated soil.",
+      "Two earthen vessels in an excavated burial pit beneath a dry field.",
       560,
       400
     ],
@@ -148,7 +148,7 @@
     ],
     "brahman-and-vedanta": [
       "art/brahman-and-vedanta.webp",
-      "Trees on the far bank are reflected in still water.",
+      "A hand reaches toward a bowl of water with a pinch of salt on the sill.",
       560,
       400
     ],
@@ -178,7 +178,7 @@
     ],
     "indus-signs": [
       "art/indus-signs.webp",
-      "A stone gateway bears weathered, indistinct marks.",
+      "Loose pale fragments of gypsum lie in the dust by a weathered stone gateway.",
       560,
       400
     ],
@@ -208,13 +208,13 @@
     ],
     "sita-two-ordeals": [
       "art/sita-two-ordeals.webp",
-      "Glowing embers and a fissure in the earth appear in two separate scenes.",
+      "Glowing embers on one side of a landscape and a fissure in the earth on the other.",
       560,
       400
     ],
     "ashoka-after-kalinga": [
-      "art/ashoka-after-kalinga.webp",
-      "Light falls on shallow marks on a weathered rock face.",
+      "art/dhauli-edict.webp",
+      "Black-and-white facsimile detail showing lines of the First Separate Rock Edict at Dhauli.",
       560,
       400
     ],
@@ -274,7 +274,7 @@
     ],
     "cochin-copper-plates": [
       "art/cochin-copper-plates.webp",
-      "Three copper plates are tied together beside a view of the Kochi waterfront.",
+      "Two separate rectangular copper plates rest on dark cloth.",
       560,
       400
     ],
@@ -299,6 +299,12 @@
     "when-verse-became-song": [
       "art/when-verse-became-song.webp",
       "A reader keeps time with a hand raised over a palm-leaf manuscript.",
+      560,
+      400
+    ],
+    "what-we-wear": [
+      "art/what-we-wear.webp",
+      "A hand smooths purple silk beside poppy-patterned cotton, a brass bangle and folded white cloth.",
       560,
       400
     ]

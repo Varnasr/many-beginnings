@@ -3,7 +3,6 @@
   'use strict';
   const essay = document.querySelector('[data-essay-reader]');
   if (!essay) return;
-  const rail = essay.parentElement.querySelector('.rail');
   const title = document.querySelector('.essay-hero h1')?.textContent.trim() || 'Many Beginnings';
   const slug = essay.dataset.essayReader;
   const noteKey = 'mb-cornell-v1:' + slug;
@@ -70,13 +69,10 @@
   notebook.className = 'cornell-notes';
   notebook.id = 'cornell-notes';
   notebook.innerHTML = '<summary>Your Notes</summary><div class="cornell-sheet"><p class="cornell-privacy">Notes stay in this browser. They are not sent to the site or synced across devices.</p><label for="cornell-section">Essay Section</label><select id="cornell-section"></select><div class="cornell-columns"><label>Cues and Questions<textarea id="cornell-cues" rows="4" maxlength="8000" placeholder="What should I come back to?"></textarea></label><label>Notes<textarea id="cornell-writing" rows="6" maxlength="16000" placeholder="Arguments, passages or questions in your own words"></textarea></label></div><button type="button" data-cornell-quote hidden>Add Selected Passage</button><label class="cornell-summary">Essay Summary<textarea id="cornell-summary" rows="4" maxlength="8000" placeholder="How would I explain the essay to someone else?"></textarea></label><div class="cornell-actions"><button type="button" data-cornell-save>Save Notes</button><button type="button" data-cornell-download>Download Notes</button></div><p class="cornell-status" role="status"></p></div>';
-  const media = matchMedia('(min-width: 900px)');
-  const positionNotebook = () => {
-    if (media.matches && rail) rail.prepend(notebook);
-    else toolbar.after(notebook);
-  };
-  positionNotebook();
-  media.addEventListener?.('change', positionNotebook);
+  // Keep the editor next to its launch button in normal document flow. A
+  // tall editor in the desktop sticky rail could hide its actions below
+  // short viewports, even while the notes disclosure was visibly open.
+  toolbar.after(notebook);
 
   const reveal = toolbar.querySelector('.reader-open-notes');
   const selector = notebook.querySelector('#cornell-section');

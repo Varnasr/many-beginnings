@@ -4,6 +4,8 @@ const path = require('node:path');
 const root = path.join(__dirname, '..', 'docs');
 const essays = require('../essays.json');
 const extras = require('../essay-extras.json');
+const marginalia = require('../essay-marginalia.json');
+const analytics = require('../web-analytics.json');
 const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
@@ -16,6 +18,9 @@ for (const entry of entries) {
   const html = fs.readFileSync(file, 'utf8');
   const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
   assert.ok(footer, 'Missing footer: ' + entry);
+  const primary=html.match(/<nav aria-label="Primary">([\s\S]*?)<\/nav>/)?.[1]||'';
+  assert.ok(primary.includes('lexicon/'), 'Missing Lexicon in primary navigation: '+entry);
+
   assert.doesNotMatch(footer, /github\.com/i, 'Repository link in reader footer: ' + entry);
   for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility']) {
     const local = path.relative(path.dirname(file), path.join(root, route)).split(path.sep).join('/');
@@ -27,6 +32,9 @@ for (const entry of entries) {
     assert.ok(html.includes('id="' + match[1] + '"'), 'Missing citation target ' + match[1] + ' on ' + entry);
   }
 }
+const ui=fs.readFileSync(path.join(root,'ui.js'),'utf8');
+assert.equal(ui.includes('static.cloudflareinsights.com/beacon.min.js'),Boolean(analytics.cloudflareBeaconToken),'Unexpected analytics state');
+if(analytics.cloudflareBeaconToken)assert.ok(ui.includes('location.hostname!=='+JSON.stringify(analytics.hostname))&&ui.includes('s.type="module"'),'Analytics must be scoped to the configured domain');
 const search = fs.readFileSync(path.join(root, 'search-index.js'), 'utf8');
 for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility']) {
   assert.ok(search.includes('"url":"/' + route + '/"'), 'Missing search entry: ' + route);
@@ -42,7 +50,7 @@ for(const [id,,, ...refs] of lexicon){
 }
 const art = require('../artwork.json');
 const imagesSeen = new Set();
-const artURL = entry => entry[0]+(entry[0].startsWith('art/')?'?v=folio-2':'');
+const artURL = entry => entry[0]+(entry[0].startsWith('art/')?'?v=folio-3':'');
 function checkArtwork(entry, label) {
   assert.ok(entry?.length === 4 && entry[1].trim() && entry[2] > 0 && entry[3] > 0, 'Missing artwork metadata: ' + label);
   assert.ok(!imagesSeen.has(entry[0]), 'Artwork reused: ' + label);
@@ -73,7 +81,11 @@ for(const e of essays){
  const lede=html.indexOf('<p data-read-aloud');
  const highlights=html.indexOf('class="takeaways"');
  assert.ok(lede>=0, 'Missing opening paragraph: '+e.slug);
- if(extras[e.slug])assert.ok(highlights>lede&&html.includes('class="inbrief"'),'The essay should open with the lede, then retain its highlights: '+e.slug);
+ assert.ok(extras[e.slug]&&highlights>lede&&html.includes('class="inbrief"'),'The essay should open with the lede, then retain its highlights: '+e.slug);
+ const marks=e.body.flatMap(p=>[...p.matchAll(/<mark>[\s\S]*?<\/mark>/g)]).length;
+ assert.ok(marks>=2&&marginalia[e.slug]?.length===marks,'Missing annotations: '+e.slug);
+ assert.equal((html.match(/<mark data-mm=/g)||[]).length,marks,'Missing rendered annotation: '+e.slug);
+ assert.ok(html.includes('essay-marginalia.js')&&html.includes('class="essay-diagram '),'Missing essay reader feature: '+e.slug);
  const pdf='notes/'+e.slug+'.pdf';
  const pdfBytes=fs.readFileSync(path.join(root,pdf));
  assert.ok(pdfBytes.subarray(0,5).toString()==='%PDF-'&&pdfBytes.length<150000,'Missing or oversized study PDF: '+e.slug);

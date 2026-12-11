@@ -987,3 +987,25 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
 .lexicon-refs{font-size:.9rem;color:var(--muted)}
 .lexicon-refs a{color:var(--accent);text-underline-offset:.2em}
 @media(max-width:560px){.lexicon-letter{grid-template-columns:1fr}.lexicon-letter h2{padding-bottom:.45rem}}
+.about-reader-tools{margin:1rem 0 1.2rem}
+.about-reader-tools dt{margin:.7rem 0 .1rem;font-weight:700}
+.about-reader-tools dd{margin:0 0 .7rem}
+@media(max-width:760px){
+ .header .head nav[aria-label="Primary"]{grid-template-columns:repeat(5,max-content)!important;justify-content:space-between!important;overflow-x:auto!important;gap:.06rem!important}
+ .header .head nav[aria-label="Primary"] a{white-space:nowrap!important;padding-inline:.09rem!important;font-size:clamp(.70rem,3.15vw,.87rem)!important;letter-spacing:0!important}
+}
+@media(max-width:360px){.header .head nav[aria-label="Primary"] a{padding-inline:0!important}}
+@font-face{font-family:MarginHand;src:url("./fonts/caveat-margin.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+:root{--mm-evidence:#f6deb0;--mm-distinction:#d8e8f2;--mm-implication:#e6e5c8;--mm-note:#fff8e7;--mm-note-ink:#3c2923;--mm-hairline:#a68157}
+:root[data-theme=dark]{--mm-evidence:#554323;--mm-distinction:#253f4a;--mm-implication:#434a31;--mm-note:#342c22;--mm-note-ink:#f9ebce;--mm-hairline:#b99768}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--mm-evidence:#554323;--mm-distinction:#253f4a;--mm-implication:#434a31;--mm-note:#342c22;--mm-note-ink:#f9ebce;--mm-hairline:#b99768}}
+.prose mark[data-mm]{color:inherit;cursor:help;text-decoration:underline dotted;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 46%,transparent);text-underline-offset:.22em;border-radius:.1em;box-decoration-break:clone}
+.prose mark[data-mm-tone=evidence]{background:var(--mm-evidence)!important}
+.prose mark[data-mm-tone=distinction]{background:var(--mm-distinction)!important}
+.prose mark[data-mm-tone=implication]{background:var(--mm-implication)!important}
+.prose mark[data-mm]:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.essay-margin-note{position:fixed;z-index:30;display:block;max-width:min(21rem,calc(100% - 20px));padding:.56rem .86rem .75rem;border:1px solid var(--mm-hairline);border-left:4px solid var(--mm-hairline);border-radius:3px 8px 7px 3px;background:var(--mm-note);color:var(--mm-note-ink);box-shadow:0 6px 22px var(--shadow);font-size:1rem}
+.essay-margin-note[hidden]{display:none!important}
+.margin-note-label{display:block;font:650 .73rem/1.3 var(--sans);margin-bottom:.17rem}
+.margin-note-copy{display:block;font:700 1.47rem/1.08 MarginHand,cursive}
+html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}

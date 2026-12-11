@@ -1230,5 +1230,33 @@
     }
    ]
   }
+ },
+ "what-we-wear": {
+  "example": {
+   "title": "A Shirt for Two Occasions",
+   "body": [
+    "You borrow your uncle’s bright embroidered shirt for a wedding and get compliments. On Monday you wear it to an office where everyone else has plain shirts, and somebody asks what you’re celebrating. Nothing about the shirt changed overnight. To understand the comments, you’d want to know what people expected on each occasion, and who in either room felt entitled to tell you what to wear."
+   ]
+  },
+  "check": {
+   "question": "What restriction did Travancore’s 1859 proclamation keep?",
+   "options": [
+    {
+     "label": "Nadar women were still barred from every kind of upper-body covering.",
+     "correct": false,
+     "feedback": "The order allowed jackets and other forms of covering."
+    },
+    {
+     "label": "Nadar women could cover themselves, but could not dress in the manner associated with women of higher castes.",
+     "correct": true,
+     "feedback": "The government relaxed the covering rule while keeping a distinction in how the cloth could be worn."
+    },
+    {
+     "label": "The proclamation told every woman to wear the same jacket.",
+     "correct": false,
+     "feedback": "It described more than one way to cover and preserved a caste distinction."
+    }
+   ]
+  }
  }
 }

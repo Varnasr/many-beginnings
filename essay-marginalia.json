@@ -1,0 +1,2000 @@
+{
+ "harappan-city": [
+  {
+   "tone": "evidence",
+   "note": "The stairs let people reach the water even as the level fell."
+  },
+  {
+   "tone": "distinction",
+   "note": "Finding a reservoir is easier than finding out who could draw from it."
+  },
+  {
+   "tone": "evidence",
+   "note": "This is the span of occupation, not the date of every feature at the site."
+  },
+  {
+   "tone": "distinction",
+   "note": "Putting features from different phases together could invent a water system that never existed."
+  },
+  {
+   "tone": "evidence",
+   "note": "The share of land shows how much room this city gave to storing and moving water."
+  },
+  {
+   "tone": "distinction",
+   "note": "Measuring the masonry cannot recover the cost in labour or the number of workers."
+  },
+  {
+   "tone": "implication",
+   "note": "Evidence that work got done leaves room for very different accounts of who organised it."
+  },
+  {
+   "tone": "evidence",
+   "note": "The physical layout gives us a way to see inequality without knowing anyone’s name."
+  },
+  {
+   "tone": "distinction",
+   "note": "You can reconstruct a busy route without knowing who had permission to take it."
+  },
+  {
+   "tone": "implication",
+   "note": "We cannot read the surviving signs for titles, rules, or the names of officeholders."
+  },
+  {
+   "tone": "distinction",
+   "note": "Competing city elites are one possible explanation for how the settlements were governed."
+  },
+  {
+   "tone": "evidence",
+   "note": "Monsoon evidence points to pressure building over time rather than identifying a single disastrous season."
+  },
+  {
+   "tone": "distinction",
+   "note": "A regional climate trend cannot tell us when a particular family ran out of options."
+  },
+  {
+   "tone": "evidence",
+   "note": "The earthquake is tied to a particular stage in the excavation, not the entire city’s decline."
+  }
+ ],
+ "ancestry": [
+  {
+   "tone": "distinction",
+   "note": "What was absent in this sample need not have been absent everywhere in Harappan territory."
+  },
+  {
+   "tone": "evidence",
+   "note": "The figure shows how much of the genome the researchers could actually compare."
+  },
+  {
+   "tone": "evidence",
+   "note": "The cemetery context matters because the team could not date this skeleton directly."
+  },
+  {
+   "tone": "distinction",
+   "note": "Related ancestry here does not establish a migration by the Iranian farmers in the comparison."
+  },
+  {
+   "tone": "evidence",
+   "note": "The unusual samples offer a comparison beyond the one genome recovered at Rakhigarhi."
+  },
+  {
+   "tone": "distinction",
+   "note": "The paper’s broader conclusion is an inference, with one directly sampled person at its centre."
+  },
+  {
+   "tone": "evidence",
+   "note": "Comparing paternal lineages with genome-wide ancestry reveals a pattern either measure alone would miss."
+  },
+  {
+   "tone": "implication",
+   "note": "Marriage within groups helps explain why neighbours can have markedly different ancestry estimates."
+  },
+  {
+   "tone": "distinction",
+   "note": "The argument about language brings in a premise that cannot be checked by sequencing these remains."
+  },
+  {
+   "tone": "distinction",
+   "note": "The age of a burial and the age of an ancestral lineage answer different questions."
+  },
+  {
+   "tone": "implication",
+   "note": "Ancestry results cannot settle who deserves rights or belongs in a country today."
+  },
+  {
+   "tone": "evidence",
+   "note": "Keeping the sample size in view helps prevent one burial from standing for an entire civilisation."
+  }
+ ],
+ "vedic-evidence": [
+  {
+   "tone": "distinction",
+   "note": "A wish for authority tells us what people could imagine for a bride."
+  },
+  {
+   "tone": "evidence",
+   "note": "Reuse gives us evidence for the life of the hymn after its composition."
+  },
+  {
+   "tone": "distinction",
+   "note": "The number belongs to a prayer, so it cannot be used as a household count."
+  }
+ ],
+ "historian-frame": [
+  {
+   "tone": "implication",
+   "note": "Starting in the Deccan changes whose decisions the historian needs to explain."
+  },
+  {
+   "tone": "distinction",
+   "note": "The ruler’s religious label cannot explain why he invoked Saraswati in a collection of songs."
+  },
+  {
+   "tone": "evidence",
+   "note": "One surviving book shows that the court drew on more than one literary language."
+  }
+ ],
+ "nichiren": [
+  {
+   "tone": "evidence",
+   "note": "The words of the chant lead back to the sutra’s title through two languages."
+  },
+  {
+   "tone": "distinction",
+   "note": "The scripture can be central to a practice without having instructed anyone to perform it."
+  },
+  {
+   "tone": "distinction",
+   "note": "The chapter allows for different ways of teaching while giving them a shared destination."
+  },
+  {
+   "tone": "implication",
+   "note": "The revelation changes what the reader is being asked to believe about the Buddha’s lifetime."
+  },
+  {
+   "tone": "evidence",
+   "note": "Two inscriptions on the same object show that the invocations could be used together."
+  },
+  {
+   "tone": "evidence",
+   "note": "Earlier chanting had a varied history that would disappear if we began with Nichiren."
+  },
+  {
+   "tone": "distinction",
+   "note": "What sets his teaching apart is the place he gives the chant in his own age."
+  },
+  {
+   "tone": "distinction",
+   "note": "His innovation concerns who should chant and what that practice should replace."
+  },
+  {
+   "tone": "implication",
+   "note": "A short phrase could serve as a practice for people without time for formal study."
+  },
+  {
+   "tone": "implication",
+   "note": "The words are being asked to do more than recall what the Buddha once taught."
+  },
+  {
+   "tone": "evidence",
+   "note": "Doubt about authorship changes whose teaching the passage can safely be taken to record."
+  },
+  {
+   "tone": "evidence",
+   "note": "The recorded followers complicate any assumption that a practice open to all drew equally from everyone."
+  },
+  {
+   "tone": "distinction",
+   "note": "History can document the practice and its reception without deciding whether the chant brings buddhahood."
+  }
+ ],
+ "karna-debt": [
+  {
+   "tone": "implication",
+   "note": "Duryodhana’s gift changes how the assembly must address Karna at the very moment it excludes him."
+  },
+  {
+   "tone": "distinction",
+   "note": "We can see what Karna receives before we know what either man expects in return."
+  },
+  {
+   "tone": "implication",
+   "note": "Advancement gives Karna standing but leaves his opponents free to question how he acquired it."
+  },
+  {
+   "tone": "evidence",
+   "note": "Duryodhana defends Karna by challenging the assembly’s reliance on whatever it knows about his birth."
+  },
+  {
+   "tone": "distinction",
+   "note": "We can name the gift without being able to say what would repay it."
+  },
+  {
+   "tone": "evidence",
+   "note": "Karna describes the benefits of his allegiance in years of kingship as well as gratitude."
+  },
+  {
+   "tone": "implication",
+   "note": "The debt helps explain Karna’s choices without making those choices any less his own."
+  },
+  {
+   "tone": "evidence",
+   "note": "Krishna appeals to a rule about parentage to give Karna a place among the Pāṇḍavas."
+  },
+  {
+   "tone": "implication",
+   "note": "The argument over where the child belongs leaves his mother without a say."
+  },
+  {
+   "tone": "distinction",
+   "note": "Being recognised as a son does not carry an automatic claim to inherit."
+  },
+  {
+   "tone": "implication",
+   "note": "Karna remembers who cared for him when Krishna asks him to think of family by descent."
+  },
+  {
+   "tone": "implication",
+   "note": "Karna notices that Kunti can ask for a son’s loyalty only after years of silence."
+  },
+  {
+   "tone": "evidence",
+   "note": "Naming the four brothers shows where Karna draws the line on what he owes Kunti."
+  }
+ ],
+ "food-boundaries": [
+  {
+   "tone": "implication",
+   "note": "Keeping a household rule can add work for someone who had no hand in choosing it."
+  },
+  {
+   "tone": "evidence",
+   "note": "The sherd count tells us how much pottery was tested and how often it yielded fats."
+  },
+  {
+   "tone": "evidence",
+   "note": "The scarcity of dairy residues is striking beside the evidence from recovered animal bones."
+  },
+  {
+   "tone": "distinction",
+   "note": "The two kinds of evidence disagree, and the study does not pretend to resolve that."
+  },
+  {
+   "tone": "distinction",
+   "note": "A residue can tell us about a pot’s contents without telling us who approved the meal."
+  },
+  {
+   "tone": "evidence",
+   "note": "The verse itself allows sacrificial meat, so it cannot support a blanket prohibition."
+  },
+  {
+   "tone": "distinction",
+   "note": "The occasion changes how the text judges the same act of eating."
+  },
+  {
+   "tone": "distinction",
+   "note": "The existence of a rule gives us no count of the people who kept it."
+  },
+  {
+   "tone": "evidence",
+   "note": "Ambedkar makes beef, rather than meat in general, central to the boundary he is explaining."
+  },
+  {
+   "tone": "distinction",
+   "note": "This is Ambedkar’s proposed date for the practice he describes, not a separately established date."
+  },
+  {
+   "tone": "evidence",
+   "note": "The distance between the surviving records and the proposed origin matters when weighing the argument."
+  },
+  {
+   "tone": "evidence",
+   "note": "The authors give ranges of plausibility rather than treating what people report as exact."
+  },
+  {
+   "tone": "implication",
+   "note": "A household may appear vegetarian because women carry the work of keeping it that way."
+  }
+ ],
+ "itihasa": [
+  {
+   "tone": "distinction",
+   "note": "A dated copy tells us when someone made that object, not when its story happened."
+  },
+  {
+   "tone": "distinction",
+   "note": "Different questions about the same epic can have answers of very different certainty."
+  },
+  {
+   "tone": "distinction",
+   "note": "An early mention of the epics does not establish which episodes were already in them."
+  },
+  {
+   "tone": "evidence",
+   "note": "The flood belongs to the sequence excavated at Hastinapur, apart from any epic chronology."
+  },
+  {
+   "tone": "distinction",
+   "note": "Pottery can show that a place was occupied without identifying anyone who lived there."
+  },
+  {
+   "tone": "evidence",
+   "note": "The excavators themselves set a limit that later identifications of the epic can overlook."
+  },
+  {
+   "tone": "evidence",
+   "note": "The figures come from the ruler’s own account and should be read with that attribution."
+  },
+  {
+   "tone": "evidence",
+   "note": "Comparing the sites shows that people inside Kalinga were addressed differently by the same ruler."
+  },
+  {
+   "tone": "distinction",
+   "note": "The possibility that a performance crossed caste lines needs to be checked against local practice."
+  },
+  {
+   "tone": "implication",
+   "note": "The evidence that can date a manuscript differs from what can explain a town’s performance."
+  }
+ ],
+ "bangle": [
+  {
+   "tone": "distinction",
+   "note": "An excavated bracelet can establish that a particular object existed without establishing what it signified."
+  },
+  {
+   "tone": "distinction",
+   "note": "A fragment in the ground tells us less about a wearer than its familiar shape suggests."
+  },
+  {
+   "tone": "evidence",
+   "note": "The deposit dates shell bangles at Harappa without dating any custom attached to them."
+  },
+  {
+   "tone": "evidence",
+   "note": "Unfinished pieces give stronger grounds for locating manufacture than a finished ornament alone would."
+  },
+  {
+   "tone": "evidence",
+   "note": "The pattern tells us where excavators find bangles on bodies in this particular cemetery."
+  },
+  {
+   "tone": "distinction",
+   "note": "A burial records what was placed with someone, while leaving many reasons for the choice open."
+  },
+  {
+   "tone": "distinction",
+   "note": "A familiar object can survive for millennia without any one meaning surviving alongside it."
+  },
+  {
+   "tone": "evidence",
+   "note": "The account records a bangle’s meaning through what a particular woman did with it."
+  },
+  {
+   "tone": "evidence",
+   "note": "Replacing the bangle shows how maintaining it could be understood as protecting a husband."
+  },
+  {
+   "tone": "distinction",
+   "note": "A familiar clue about dress can suggest widowhood but cannot establish it on its own."
+  },
+  {
+   "tone": "evidence",
+   "note": "The restriction is documented for a particular community, and it extended to children who were widowed."
+  },
+  {
+   "tone": "evidence",
+   "note": "The counts give a local measure of the difference in who remained unmarried after bereavement."
+  },
+  {
+   "tone": "implication",
+   "note": "The visible change makes a woman’s marital history something others can continually read."
+  },
+  {
+   "tone": "distinction",
+   "note": "We cannot use a practice recorded in West Bengal to explain an ancient maker’s intentions."
+  }
+ ],
+ "many-ramayanas": [
+  {
+   "tone": "evidence",
+   "note": "Who strikes the blow is the first sign that the two tellings judge the war differently."
+  },
+  {
+   "tone": "evidence",
+   "note": "Ramanujan’s term identifies a telling that argues with a predecessor it knows."
+  },
+  {
+   "tone": "evidence",
+   "note": "The tale gives the adversaries roles that extend beyond their encounter in this epic."
+  },
+  {
+   "tone": "implication",
+   "note": "Moving the killing to Lakshmana changes who bears its consequences and who can attain release."
+  },
+  {
+   "tone": "distinction",
+   "note": "Shulman’s reading gives Sita’s virtue a force that the ordeal itself cannot contain."
+  },
+  {
+   "tone": "implication",
+   "note": "The test meant to judge Sita leaves her examiner’s conduct open to judgment."
+  },
+  {
+   "tone": "evidence",
+   "note": "The song’s chronology makes room for the storyteller’s concern with how Sita recalls her life."
+  },
+  {
+   "tone": "distinction",
+   "note": "The source tells us whose songs these were, which limits how far we can generalise."
+  },
+  {
+   "tone": "implication",
+   "note": "The events a teller spends time on change who seems to be at the story’s centre."
+  },
+  {
+   "tone": "implication",
+   "note": "Comparison is more useful when it begins with the details each telling actually changes."
+  },
+  {
+   "tone": "distinction",
+   "note": "A surviving manuscript sets a limit for the age of a reading, not its starting date."
+  },
+  {
+   "tone": "evidence",
+   "note": "The vote gives a precise example of a dispute over which tellings students could study."
+  }
+ ],
+ "origins": [
+  {
+   "tone": "distinction",
+   "note": "The opening question reaches far enough to leave even the final witness’s knowledge in doubt."
+  },
+  {
+   "tone": "evidence",
+   "note": "The short line is a feature we can count, whatever we make of the hesitation."
+  },
+  {
+   "tone": "distinction",
+   "note": "Supplying a named subject would settle an ambiguity the hymn leaves for the listener."
+  },
+  {
+   "tone": "evidence",
+   "note": "The seers discover a relation; the verse does not give them an account of creation."
+  },
+  {
+   "tone": "distinction",
+   "note": "Calling the last figure all-knowing answers the poem’s question before it has finished asking."
+  },
+  {
+   "tone": "implication",
+   "note": "A translator’s choice of tense can make a passage sound like an account of a past event."
+  },
+  {
+   "tone": "evidence",
+   "note": "Wang Bi offers a particular reading of the One, not the only meaning available to readers."
+  },
+  {
+   "tone": "distinction",
+   "note": "The missing chapter limits what these bamboo slips can establish about that passage’s age."
+  },
+  {
+   "tone": "distinction",
+   "note": "A shared number tells us little unless we ask what each text does with it."
+  }
+ ],
+ "pramana": [
+  {
+   "tone": "distinction",
+   "note": "These are four ways of arriving at knowledge, each with a different claim to reliability."
+  },
+  {
+   "tone": "distinction",
+   "note": "Getting an answer right by accident tells us little about whether the method works."
+  },
+  {
+   "tone": "distinction",
+   "note": "Nyāya's definition builds accuracy into perception rather than treating every appearance as knowledge."
+  },
+  {
+   "tone": "evidence",
+   "note": "The water is observed downstream; the rain that explains it may be somewhere out of sight."
+  },
+  {
+   "tone": "implication",
+   "note": "An argument becomes easier to test once the step in dispute is visible."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ruling out one explanation strengthens an inference without ruling out every conceivable alternative."
+  },
+  {
+   "tone": "distinction",
+   "note": "The comparison teaches what a name refers to, beyond merely noticing that two animals look alike."
+  },
+  {
+   "tone": "evidence",
+   "note": "Vātsyāyana tests the witness's knowledge, intention and ability to tell what they know."
+  },
+  {
+   "tone": "implication",
+   "note": "His criterion gives a hearing to people across the social categories named in the commentary."
+  },
+  {
+   "tone": "distinction",
+   "note": "Counting citations can exaggerate the evidence when several writers repeat the same report."
+  },
+  {
+   "tone": "distinction",
+   "note": "The shorter list shows how much philosophical disagreement even an apparently technical classification could carry."
+  },
+  {
+   "tone": "distinction",
+   "note": "On this account seeing something and drawing a conclusion from what was seen have different standing."
+  },
+  {
+   "tone": "implication",
+   "note": "A useful example can make the disagreement clearer without turning one school into everybody's spokesman."
+  },
+  {
+   "tone": "implication",
+   "note": "A visible chain of reasoning lets another reader see where a plausible reading might still fail."
+  }
+ ],
+ "authority": [
+  {
+   "tone": "evidence",
+   "note": "The occasion explains why the text survives as a published address rather than a record of delivery."
+  },
+  {
+   "tone": "distinction",
+   "note": "Describing a custom accurately does not tell us whether anyone ought to obey it."
+  },
+  {
+   "tone": "implication",
+   "note": "Authority shapes the debate by deciding whose interpretation matters before anyone examines the words."
+  },
+  {
+   "tone": "distinction",
+   "note": "Grading and confining the workers makes this a hierarchy, not merely an allocation of tasks."
+  },
+  {
+   "tone": "implication",
+   "note": "Ambedkar connects hereditary occupation to whether people can change work when circumstances change."
+  },
+  {
+   "tone": "implication",
+   "note": "His remedy targets the source of legitimacy that makes the social rules difficult to challenge."
+  },
+  {
+   "tone": "distinction",
+   "note": "Putting a text aside leaves open whether someone can still invoke it to command obedience."
+  },
+  {
+   "tone": "distinction",
+   "note": "For Ambedkar, openly acting on a principle leaves room to make and defend a deliberate choice."
+  },
+  {
+   "tone": "distinction",
+   "note": "A sound reading can establish what a text says without establishing that it should govern anyone."
+  },
+  {
+   "tone": "evidence",
+   "note": "The date fixes the point at which the regulation made the practice a criminal matter."
+  },
+  {
+   "tone": "distinction",
+   "note": "Official reasons reveal the government's case; they cannot stand in for the views of those affected."
+  },
+  {
+   "tone": "implication",
+   "note": "The debate's focus shows why extensive archives can still leave the people most affected little heard."
+  },
+  {
+   "tone": "distinction",
+   "note": "Missing testimony leaves a question open; it does not prove the affected person faced no pressure."
+  },
+  {
+   "tone": "implication",
+   "note": "Before treating a record as complete, ask whose words its keepers considered worth preserving."
+  }
+ ],
+ "self": [
+  {
+   "tone": "distinction",
+   "note": "Hume examines grounds for identity; the discourse asks what we ought to identify with."
+  },
+  {
+   "tone": "evidence",
+   "note": "Hume tests the idea of permanent identity against the kinds of impressions we actually experience."
+  },
+  {
+   "tone": "evidence",
+   "note": "These relations explain why a succession of different experiences can nevertheless feel like one life."
+  },
+  {
+   "tone": "evidence",
+   "note": "The appendix records a difficulty Hume leaves unresolved, not a qualification invented by later readers."
+  },
+  {
+   "tone": "distinction",
+   "note": "The test asks whether a supposed self is something we can command or something that afflicts us."
+  },
+  {
+   "tone": "distinction",
+   "note": "The denial concerns a permanent essence; it does not eliminate selves as objects of psychological inquiry."
+  },
+  {
+   "tone": "implication",
+   "note": "The refrain turns a claim about change into a test we can apply to our attachments."
+  },
+  {
+   "tone": "distinction",
+   "note": "Letting go of a theory about the self and losing the felt sense of “I am” are different."
+  },
+  {
+   "tone": "distinction",
+   "note": "A blunt denial could leave the questioner's mistaken picture intact, merely changing what happens to the self."
+  },
+  {
+   "tone": "implication",
+   "note": "The name remains useful in ordinary speech even if it does not name a separate essence."
+  },
+  {
+   "tone": "evidence",
+   "note": "The attribution lets us see that a nun's formulation is part of this later argument."
+  },
+  {
+   "tone": "implication",
+   "note": "Being able to tell one continuous story does not settle what makes it continuous."
+  }
+ ],
+ "mary-in-two-scriptures": [
+  {
+   "tone": "distinction",
+   "note": "The parallel births are easier to compare once we notice what frightens Mary in each telling."
+  },
+  {
+   "tone": "distinction",
+   "note": "The miraculous pregnancies belong to both narratives; the signs are addressed to different people."
+  },
+  {
+   "tone": "evidence",
+   "note": "A translator's clarification should not be mistaken for a name given explicitly in the verse."
+  },
+  {
+   "tone": "evidence",
+   "note": "The child answers the charge while also telling the reader what kind of figure Jesus is here."
+  },
+  {
+   "tone": "implication",
+   "note": "Mary's vow changes how we should read her silence when she faces the people accusing her."
+  },
+  {
+   "tone": "distinction",
+   "note": "Who speaks, and under what conditions, tells us more than a single label for Mary's character."
+  },
+  {
+   "tone": "distinction",
+   "note": "A title that sounds familiar to Christian readers does not carry the same doctrinal conclusion here."
+  },
+  {
+   "tone": "evidence",
+   "note": "The verse makes denial and divine raising explicit, without telling the reader how each event unfolded."
+  },
+  {
+   "tone": "distinction",
+   "note": "An interpretation that supplies a substitute adds a detail the verse itself does not give."
+  },
+  {
+   "tone": "evidence",
+   "note": "A noncanonical Christian text widens the record beyond the four Gospels available to compare."
+  },
+  {
+   "tone": "distinction",
+   "note": "The church establishes a place of commemoration, not the historical location of the episode."
+  },
+  {
+   "tone": "distinction",
+   "note": "A resemblance opens an inquiry into transmission; it does not determine the direction the story travelled."
+  },
+  {
+   "tone": "implication",
+   "note": "Two texts can ground a close comparison without representing every community that reads them."
+  }
+ ],
+ "sanatan-dharma": [
+  {
+   "tone": "evidence",
+   "note": "The plural matters because the verse concerns enduring duties of families rather than naming a single religion."
+  },
+  {
+   "tone": "evidence",
+   "note": "His alarm reveals how tightly the speech links women's conduct to the continuity of social rank."
+  },
+  {
+   "tone": "implication",
+   "note": "An example from household life makes the commentator's limitation on truth-telling concrete."
+  },
+  {
+   "tone": "evidence",
+   "note": "The commentary grounds permanence in the authority of the Veda, not in an argument about dates."
+  },
+  {
+   "tone": "distinction",
+   "note": "A claim of timelessness cannot substitute for evidence of when the words took their present form."
+  },
+  {
+   "tone": "evidence",
+   "note": "The textbook announces a boundary between what its authors would gather together and what they would leave out."
+  },
+  {
+   "tone": "implication",
+   "note": "Calling the curriculum noncontroversial can hide judgments about whose position in society deserves to endure."
+  },
+  {
+   "tone": "distinction",
+   "note": "We can cite the book's position even when we cannot securely attribute it to one writer."
+  },
+  {
+   "tone": "evidence",
+   "note": "Gandhi's own wording makes the inherited character of his account explicit."
+  },
+  {
+   "tone": "distinction",
+   "note": "Opposition to the treatment of a group need not entail opposition to the scheme assigning its occupations."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ambedkar's objection turns on the people permanently sorted by caste, rather than the usefulness of specialised work."
+  },
+  {
+   "tone": "implication",
+   "note": "Evidence that a phrase is old establishes less than evidence that its meaning remained unchanged."
+  },
+  {
+   "tone": "distinction",
+   "note": "Even proving an expression ancient would give no warrant for making someone's citizenship conditional."
+  }
+ ],
+ "death-and-rebirth": [
+  {
+   "tone": "evidence",
+   "note": "The opening argument brings fears about marriage and social inheritance into the conversation about death."
+  },
+  {
+   "tone": "distinction",
+   "note": "Krishna's claim concerns what is embodied and therefore does not deny that a body can die."
+  },
+  {
+   "tone": "implication",
+   "note": "The emphasis on repeated conduct shifts attention from isolated acts to the character they form."
+  },
+  {
+   "tone": "distinction",
+   "note": "The text treats the person without desire differently rather than offering one mechanism for every death."
+  },
+  {
+   "tone": "implication",
+   "note": "A teaching about conduct can also lend moral weight to inequalities people inherit at birth."
+  },
+  {
+   "tone": "distinction",
+   "note": "The Jain account gives karma a material character; it is more than a record of deeds."
+  },
+  {
+   "tone": "distinction",
+   "note": "Liberation here ends bondage without doing away with the individuality of the liberated soul."
+  },
+  {
+   "tone": "implication",
+   "note": "An instruction about dress has consequences for who can be liberated within a lifetime."
+  },
+  {
+   "tone": "evidence",
+   "note": "This is Sāti's claim in the dialogue; its inclusion does not make it the Buddha's teaching."
+  },
+  {
+   "tone": "distinction",
+   "note": "The analogy allows continuity to depend on conditions rather than on a thing passing unchanged between them."
+  },
+  {
+   "tone": "distinction",
+   "note": "Putting intention first shifts the account away from treating every outwardly similar act as morally equivalent."
+  },
+  {
+   "tone": "implication",
+   "note": "Following the verbs exposes differences that the broad English word “rebirth” can efface."
+  },
+  {
+   "tone": "distinction",
+   "note": "A passage gives a position we can compare; it cannot count everyone who accepted it."
+  }
+ ],
+ "nirvana-and-emptiness": [
+  {
+   "tone": "distinction",
+   "note": "When the conditions for burning end, asking which way the fire went presumes the wrong kind of event."
+  },
+  {
+   "tone": "implication",
+   "note": "The discourse asks what adopting a view does to how one lives and practises."
+  },
+  {
+   "tone": "evidence",
+   "note": "The two forms help explain how liberation may be spoken of while a person is still alive."
+  },
+  {
+   "tone": "evidence",
+   "note": "The shared word lets the metaphor connect a fire's dependence on fuel to our dependence on clinging."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ending clinging is different from losing the capacity to register heat, pain or words."
+  },
+  {
+   "tone": "evidence",
+   "note": "This is the objection Nāgārjuna has to answer; it is not the conclusion he is defending."
+  },
+  {
+   "tone": "distinction",
+   "note": "Emptiness challenges independence from conditions without requiring us to deny that ordinary things occur."
+  },
+  {
+   "tone": "implication",
+   "note": "If suffering depended on nothing else, changing its conditions would offer no reason for it to cease."
+  },
+  {
+   "tone": "evidence",
+   "note": "The named citation gives a particularly firm link to a discourse rather than a resemblance inferred by readers."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ordinary words remain necessary for teaching even when the argument tests what those words can establish."
+  },
+  {
+   "tone": "distinction",
+   "note": "Macor's reading is one interpretation of what the argument is doing, not an uncontested definition."
+  },
+  {
+   "tone": "distinction",
+   "note": "The verses challenge an ultimate boundary while leaving room to ask about differences in lived experience."
+  },
+  {
+   "tone": "implication",
+   "note": "A philosophical claim about ultimate separation cannot excuse conduct that causes pain."
+  }
+ ],
+ "brahman-and-vedanta": [
+  {
+   "tone": "evidence",
+   "note": "The teacher's address makes the learner's own identity part of the lesson about what underlies appearances."
+  },
+  {
+   "tone": "distinction",
+   "note": "Knowing what the objects share leaves their names and shapes distinguishable."
+  },
+  {
+   "tone": "distinction",
+   "note": "For Advaita, the identity belongs to the deepest account of self, beyond any outward resemblance between people."
+  },
+  {
+   "tone": "implication",
+   "note": "An action can prepare someone to grasp the claim, but producing its truth would be something else."
+  },
+  {
+   "tone": "distinction",
+   "note": "Preparation changes the learner's readiness; it does not create the identity they come to know."
+  },
+  {
+   "tone": "distinction",
+   "note": "Mistaking one level of explanation for another makes this account sound as though nothing everyday counts."
+  },
+  {
+   "tone": "distinction",
+   "note": "Madhva's distinction between Viṣṇu and everything dependent on him gives difference a fundamental place."
+  },
+  {
+   "tone": "implication",
+   "note": "Madhva's enduring distinctions reach beyond present experience to what different souls are held capable of attaining."
+  },
+  {
+   "tone": "distinction",
+   "note": "Presence everywhere in the analogy does not require the two things to be the same."
+  },
+  {
+   "tone": "evidence",
+   "note": "Readers need to know where the wording reflects an interpreter's choice rather than a settled rendering."
+  },
+  {
+   "tone": "distinction",
+   "note": "Knowledge matters here because it removes a mistake about identity, rather than changing who one ultimately is."
+  },
+  {
+   "tone": "evidence",
+   "note": "The commentary links formal access to Vedic study with initiation and inherited rank."
+  },
+  {
+   "tone": "distinction",
+   "note": "The passage distinguishes exclusion from formal Vedic study from exclusion from every route to knowledge or its fruit."
+  }
+ ],
+ "justice-after-death": [
+  {
+   "tone": "evidence",
+   "note": "“Conscience” is the translator's choice; the encounter that follows shows more than that one gloss conveys."
+  },
+  {
+   "tone": "distinction",
+   "note": "The encounter gives the dead man someone to answer to as his deeds become visible."
+  },
+  {
+   "tone": "implication",
+   "note": "The image makes a person's conduct shape the crossing itself, down to how much room there is."
+  },
+  {
+   "tone": "evidence",
+   "note": "The text pictures judgment as an assembly where one's own actions become available to see."
+  },
+  {
+   "tone": "distinction",
+   "note": "The same ordeal feels different to different people; the difference is not in the substance."
+  },
+  {
+   "tone": "distinction",
+   "note": "Purification is possible for many wrongdoers in this account, though it is not universal."
+  },
+  {
+   "tone": "evidence",
+   "note": "Daniel specifies differing outcomes after waking, making resurrection part of a reckoning."
+  },
+  {
+   "tone": "implication",
+   "note": "Paul shows why resurrection is indispensable to his reasoning about Christ and the community's faith."
+  },
+  {
+   "tone": "distinction",
+   "note": "The contrast makes a change in the kind of body central to what resurrection means here."
+  },
+  {
+   "tone": "implication",
+   "note": "The measure of a deed is so small that readers cannot dismiss it as beneath notice."
+  },
+  {
+   "tone": "evidence",
+   "note": "The date of the fullest surviving evidence matters when reconstructing when the ideas were available elsewhere."
+  },
+  {
+   "tone": "distinction",
+   "note": "Later sources can illuminate a tradition without proving that a specific earlier writer knew their contents."
+  },
+  {
+   "tone": "implication",
+   "note": "The comparison brings out different objects of reckoning: conduct, resurrection and the conditions of judgment."
+  }
+ ],
+ "caste-and-cosmic-body": [
+  {
+   "tone": "evidence",
+   "note": "The bodily image gives differentiated origins; later readers have to supply claims about their social force."
+  },
+  {
+   "tone": "distinction",
+   "note": "A cosmological image cannot tell us who actually had rights to a well or to property."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ambedkar distinguishes what the hymn says from the uses that gave it political and social force."
+  },
+  {
+   "tone": "evidence",
+   "note": "The later legal text connects the origin story to prescribed duties in a way the hymn does not."
+  },
+  {
+   "tone": "distinction",
+   "note": "Collapsing the categories hides differences between the fourfold textual scheme and historical experiences of exclusion."
+  },
+  {
+   "tone": "implication",
+   "note": "Emphasising marriage directs attention to how a caste boundary can be reproduced across generations."
+  },
+  {
+   "tone": "evidence",
+   "note": "These are the mechanisms in Ambedkar's explanation; their inclusion locates the argument in household practices."
+  },
+  {
+   "tone": "implication",
+   "note": "Tracing how groups reproduce themselves makes restrictions on women's choices central to the account."
+  },
+  {
+   "tone": "implication",
+   "note": "Chakravarti links the preservation of caste boundaries to limits placed on women's mobility."
+  },
+  {
+   "tone": "distinction",
+   "note": "Influence is evidence about reception, not a guarantee of a passage's age or correctness."
+  },
+  {
+   "tone": "implication",
+   "note": "A conversion can change religious affiliation without unmaking the conditions under which someone works."
+  },
+  {
+   "tone": "distinction",
+   "note": "An account of custom can make coercion look incidental even when production relied on it."
+  },
+  {
+   "tone": "evidence",
+   "note": "The constitutional prohibition supplies a legal point of departure; it does not measure compliance."
+  }
+ ],
+ "four-aims": [
+  {
+   "tone": "evidence",
+   "note": "The ordering gives the reader a default against which to notice the departures that follow."
+  },
+  {
+   "tone": "distinction",
+   "note": "The exceptions are stated by the text rather than imposed by readers trying to reconcile it."
+  },
+  {
+   "tone": "evidence",
+   "note": "The relatively few early examples make it worth asking when the familiar fourfold scheme became common."
+  },
+  {
+   "tone": "evidence",
+   "note": "A possible later insertion makes this passage less secure as evidence of the earliest form."
+  },
+  {
+   "tone": "implication",
+   "note": "A choice can serve one concern and still fail because of what it costs the others."
+  },
+  {
+   "tone": "distinction",
+   "note": "Putting resources first here rests on a claim about dependency in the work of governing."
+  },
+  {
+   "tone": "implication",
+   "note": "An argument for priority in one job does not authorise every choice made in its name."
+  },
+  {
+   "tone": "distinction",
+   "note": "That role changes the balance of concerns; the general order does not decide the answer in advance."
+  },
+  {
+   "tone": "evidence",
+   "note": "The particular furnishings and goods help identify the social circumstances assumed by the advice."
+  },
+  {
+   "tone": "distinction",
+   "note": "The word “here” matters: letting go of desire is not presented merely as a reward after death."
+  },
+  {
+   "tone": "distinction",
+   "note": "Krishna's example leaves room for action to matter to liberation, rather than making withdrawal the only route."
+  },
+  {
+   "tone": "distinction",
+   "note": "Reading these as fields of activity changes the question from what to attain to how to act."
+  },
+  {
+   "tone": "implication",
+   "note": "Naming competing concerns makes them visible; judgment is still needed to decide what to do."
+  },
+  {
+   "tone": "implication",
+   "note": "A common vocabulary can outlast the prospect that everyone ever used it in the same way."
+  }
+ ],
+ "texts-in-context": [
+  {
+   "tone": "distinction",
+   "note": "Keep the battlefield in view: Arjuna has to decide whether to fight his kin."
+  },
+  {
+   "tone": "evidence",
+   "note": "Arjuna’s own account of disorder ties women’s conduct to the policing of caste boundaries."
+  },
+  {
+   "tone": "implication",
+   "note": "Arjuna is already weighing consequences for his family and for people who outlive the battle."
+  },
+  {
+   "tone": "distinction",
+   "note": "Compare translations here before treating one English rendering as the only meaning of the verse."
+  },
+  {
+   "tone": "distinction",
+   "note": "A hymn can set out a social order without showing how one village actually lived."
+  },
+  {
+   "tone": "implication",
+   "note": "The poem itself notices the difficulty of asking latecomers how the world began."
+  },
+  {
+   "tone": "distinction",
+   "note": "These hymns belong together in the collection without offering the same account of origins."
+  },
+  {
+   "tone": "evidence",
+   "note": "The narrative preserves a listener’s objection, so readers need not supply one from outside."
+  },
+  {
+   "tone": "implication",
+   "note": "The fire comparison makes power part of the explanation for why imitation is dangerous."
+  },
+  {
+   "tone": "evidence",
+   "note": "A matching chapter and verse can point readers to different text across editions."
+  },
+  {
+   "tone": "distinction",
+   "note": "Put the scenes side by side and ask who is supposed to follow whose example."
+  },
+  {
+   "tone": "implication",
+   "note": "A leader’s action matters here in part because other people may take it as permission."
+  },
+  {
+   "tone": "evidence",
+   "note": "The passage and the edition leave later readers something they can check for themselves."
+  }
+ ],
+ "indus-signs": [
+  {
+   "tone": "evidence",
+   "note": "The findspot and the width of the passage support the signboard reconstruction; its lettering remains unread."
+  },
+  {
+   "tone": "evidence",
+   "note": "Even thousands of inscriptions offer few long sequences on which to test a proposed reading."
+  },
+  {
+   "tone": "distinction",
+   "note": "The rebus is a possible move from picture to sound; it does not establish the language."
+  },
+  {
+   "tone": "evidence",
+   "note": "A proposed reading becomes shakier when a tiny stroke has to carry an unverified meaning."
+  },
+  {
+   "tone": "evidence",
+   "note": "A reading earns confidence when it makes predictions that another inscription could disprove."
+  },
+  {
+   "tone": "evidence",
+   "note": "This result concerns which signs follow one another; the study did not translate any signs."
+  },
+  {
+   "tone": "evidence",
+   "note": "Changing the comparison set changes the result, a reason not to call these statistics a decipherment."
+  },
+  {
+   "tone": "distinction",
+   "note": "Some researchers offer readings; the field has not converged on one that works across inscriptions."
+  },
+  {
+   "tone": "evidence",
+   "note": "A parallel text in a known language could constrain readings that otherwise fit several possibilities."
+  },
+  {
+   "tone": "distinction",
+   "note": "Even an agreed reading would tell us more about public or commercial writing than household speech."
+  }
+ ],
+ "harappans-and-indo-aryans": [
+  {
+   "tone": "evidence",
+   "note": "This range dates the large cities, rather than the beginning or end of all Harappan settlement."
+  },
+  {
+   "tone": "distinction",
+   "note": "A language family cannot name a race or assign everyone speaking it a single ancestry."
+  },
+  {
+   "tone": "evidence",
+   "note": "These estimates concern composition; they do not date a surviving manuscript or an excavated object."
+  },
+  {
+   "tone": "evidence",
+   "note": "The treaty puts these divine names outside South Asia without identifying who lived in Harappan cities."
+  },
+  {
+   "tone": "evidence",
+   "note": "Until the signs can be read securely, putting a Vedic name on an Indus seal begs the question."
+  },
+  {
+   "tone": "distinction",
+   "note": "The result belongs to one sampled person; Rakhigarhi cannot stand in for every Harappan community."
+  },
+  {
+   "tone": "evidence",
+   "note": "This is a modelled date range for mixture in Swat, not a date for a particular journey."
+  },
+  {
+   "tone": "evidence",
+   "note": "Linguists made the migration case from the relationship between two sets of texts, independently of DNA."
+  },
+  {
+   "tone": "evidence",
+   "note": "The timing puts the Sutlej’s change of course well before the cities arose along the old channel."
+  },
+  {
+   "tone": "distinction",
+   "note": "Movement over time need not take the form of one military event."
+  },
+  {
+   "tone": "implication",
+   "note": "Neither a language nor an ancestry component can turn an ancient date into a test of citizenship."
+  }
+ ],
+ "the-name-hinduism": [
+  {
+   "tone": "implication",
+   "note": "The reformers were shaping a shared religion as well as describing one they believed existed."
+  },
+  {
+   "tone": "distinction",
+   "note": "The history of the word is easier to trace than every older sense of religious kinship."
+  },
+  {
+   "tone": "distinction",
+   "note": "Ambedkar asks what common religious identification amounts to when caste blocks a shared social life."
+  },
+  {
+   "tone": "evidence",
+   "note": "Look for evidence of recognition in the actual conversations, arguments and stories people left behind."
+  },
+  {
+   "tone": "evidence",
+   "note": "The story shows that the contrast made sense to its audience, even if the meeting never occurred."
+  },
+  {
+   "tone": "distinction",
+   "note": "A contrast legible to one author gives us no map of agreement across regions."
+  },
+  {
+   "tone": "evidence",
+   "note": "Look here for an older attempt to arrange traditions together, before the colonial census."
+  },
+  {
+   "tone": "distinction",
+   "note": "The omission makes it harder to explain the whole classificatory project as a response to Islam."
+  },
+  {
+   "tone": "distinction",
+   "note": "Agreement that release matters leaves room for disagreement about what happens to the person who is released."
+  },
+  {
+   "tone": "implication",
+   "note": "A census category can combine people who give very different answers about worship and authority."
+  },
+  {
+   "tone": "evidence",
+   "note": "Follow the subclause: the provision extends a specific reform power, not a universal religious classification."
+  },
+  {
+   "tone": "distinction",
+   "note": "For Ambedkar, doing similar things is insufficient if people cannot participate in a common life."
+  },
+  {
+   "tone": "implication",
+   "note": "An old name does not resolve how much people shared or whether they could live as equals."
+  }
+ ],
+ "beyond-the-sanskrit-epics": [
+  {
+   "tone": "evidence",
+   "note": "The collection preserves a woman’s argument where a survey of Sanskrit epics alone would miss it."
+  },
+  {
+   "tone": "implication",
+   "note": "Who chose to preserve a text helps explain why it can answer some questions better than others."
+  },
+  {
+   "tone": "distinction",
+   "note": "The verse lets us hear her challenge as preserved by Buddhists; it cannot replay the encounter."
+  },
+  {
+   "tone": "implication",
+   "note": "The ending turns an inherited title into a judgement about how the speaker has changed."
+  },
+  {
+   "tone": "evidence",
+   "note": "One decision about tense determines whether the translation puts Puṇṇā’s work in the present or past."
+  },
+  {
+   "tone": "distinction",
+   "note": "One pointed exchange cannot supply a rate for similar encounters outside the collection."
+  },
+  {
+   "tone": "evidence",
+   "note": "Keep the introduction separate from the poem: the biographical explanation comes from a different source."
+  },
+  {
+   "tone": "evidence",
+   "note": "The famous line has a home in a particular Tamil poem, where its argument continues."
+  },
+  {
+   "tone": "implication",
+   "note": "Read to the end: the thought about kinship has something to say about rank, too."
+  },
+  {
+   "tone": "distinction",
+   "note": "The anthology number is an address for readers, not a timestamp for the ancient scene."
+  },
+  {
+   "tone": "evidence",
+   "note": "The inscription directs officials to credit a woman by name rather than subsume her gifts under the king’s."
+  },
+  {
+   "tone": "evidence",
+   "note": "The stone gives us the terms of recognition the royal order made public."
+  },
+  {
+   "tone": "evidence",
+   "note": "Brackets tell us where a modern reader is relying on an editor rather than intact lettering."
+  },
+  {
+   "tone": "distinction",
+   "note": "Survival gives us words to interpret without recovering everything about the moment they were first spoken."
+  },
+  {
+   "tone": "implication",
+   "note": "A poem and an order on stone make different kinds of women’s action visible."
+  }
+ ],
+ "draupadi-dice-hall": [
+  {
+   "tone": "implication",
+   "note": "The order of the losses matters because a man who has lost himself may have lost authority."
+  },
+  {
+   "tone": "evidence",
+   "note": "This recurring word marks the question the assembly is being asked to decide."
+  },
+  {
+   "tone": "distinction",
+   "note": "Bhishma can state two rules; he cannot say which governs once Yudhishthira has lost himself."
+  },
+  {
+   "tone": "implication",
+   "note": "Draupadi asks whether the terms under which the game began were themselves fair."
+  },
+  {
+   "tone": "implication",
+   "note": "Karna turns judgement about her marriage into permission for others to shame her in the hall."
+  },
+  {
+   "tone": "implication",
+   "note": "Her opponents attack her standing when the question she put about the wager stays unresolved."
+  },
+  {
+   "tone": "distinction",
+   "note": "A rule about ownership lets Karna move past the prior question of Yudhishthira’s authority to wager her."
+  },
+  {
+   "tone": "distinction",
+   "note": "A literary quarrel shows which arguments the poem imagines, not how often those marriages happened."
+  },
+  {
+   "tone": "implication",
+   "note": "The hall’s great authority admits that power influences whose interpretation of right conduct counts."
+  },
+  {
+   "tone": "distinction",
+   "note": "The boons change Draupadi’s situation without establishing a rule that would protect her again."
+  },
+  {
+   "tone": "evidence",
+   "note": "Her refusal to ask for more is tied to a limit she names herself."
+  },
+  {
+   "tone": "evidence",
+   "note": "The endless cloth survives in this edition even though the main text does not name Krishna here."
+  },
+  {
+   "tone": "distinction",
+   "note": "An edition reconstructs textual readings from witnesses; it cannot certify the scene as an event."
+  }
+ ],
+ "sita-two-ordeals": [
+  {
+   "tone": "implication",
+   "note": "Sita measures Rama’s rejection against what his messenger had given her reason to expect."
+  },
+  {
+   "tone": "implication",
+   "note": "Rama names the injury to his lineage when explaining why he went to war."
+  },
+  {
+   "tone": "distinction",
+   "note": "Sita separates her own choice from what happened while she was held captive."
+  },
+  {
+   "tone": "implication",
+   "note": "Public suspicion can undo what Rama accepts as true even without changing the facts."
+  },
+  {
+   "tone": "distinction",
+   "note": "The demand for proof returns because public opinion changes, without any change in the evidence."
+  },
+  {
+   "tone": "evidence",
+   "note": "The translators record a history of disagreement about this episode rather than treating objections as wholly new."
+  },
+  {
+   "tone": "evidence",
+   "note": "By Rama’s own account, fear of public judgement determined a decision he knew Sita did not deserve."
+  },
+  {
+   "tone": "implication",
+   "note": "The last witness answers by receiving Sita, closing off another return to court life."
+  },
+  {
+   "tone": "distinction",
+   "note": "Her final appeal asks Earth to take her in rather than seek another decision from Rama."
+  },
+  {
+   "tone": "evidence",
+   "note": "The starred number lets readers trace where the translators deliberately depart from their base text."
+  },
+  {
+   "tone": "distinction",
+   "note": "A passage can be located precisely on the page without dating anything that happens in it."
+  }
+ ],
+ "ashoka-after-kalinga": [
+  {
+   "tone": "evidence",
+   "note": "The regional inscriptions leave out the famous statement of remorse and give local magistrates orders instead."
+  },
+  {
+   "tone": "evidence",
+   "note": "These figures are worth retaining as what Ashoka claimed, not as independently verified totals."
+  },
+  {
+   "tone": "distinction",
+   "note": "Accurately translating a king’s statement does not turn it into an independent count."
+  },
+  {
+   "tone": "implication",
+   "note": "Ashoka imagines successors still conquering and asks them to restrain punishment if they do."
+  },
+  {
+   "tone": "evidence",
+   "note": "The edict names harms that officials can inflict; its survival does not show that they stopped."
+  },
+  {
+   "tone": "implication",
+   "note": "The instruction provides an inspection schedule and says what kind of officer should carry it out."
+  },
+  {
+   "tone": "implication",
+   "note": "The family metaphor voices an obligation of care while leaving the king in the father’s place."
+  },
+  {
+   "tone": "evidence",
+   "note": "Reading the stones by location shows which audience heard which part of the royal message."
+  },
+  {
+   "tone": "evidence",
+   "note": "The reprieve has a precise duration and applies to people already sentenced."
+  },
+  {
+   "tone": "distinction",
+   "note": "A stay before execution changes the procedure without taking away the power to execute."
+  },
+  {
+   "tone": "distinction",
+   "note": "Limits on punishment near the centre cannot be assumed to apply at the edges of empire."
+  },
+  {
+   "tone": "evidence",
+   "note": "Set the address to the Buddhist community beside public orders before generalising about every inscription."
+  }
+ ],
+ "what-you-leave-in-the-field": [
+  {
+   "tone": "evidence",
+   "note": "The rule names beneficiaries and covers several crops, so it extends beyond one forgotten sheaf."
+  },
+  {
+   "tone": "distinction",
+   "note": "Leaving food in a field, giving alms and sharing earnings place different duties on the giver."
+  },
+  {
+   "tone": "implication",
+   "note": "The restraint only makes sense because the landholder has the power to clear the field."
+  },
+  {
+   "tone": "implication",
+   "note": "The same legal passage limits what a creditor may take from someone who needs to borrow."
+  },
+  {
+   "tone": "implication",
+   "note": "Even a rule reserving food leaves the work, time and risk of collecting it to someone."
+  },
+  {
+   "tone": "evidence",
+   "note": "Naomi’s advice makes safety a practical condition of Ruth’s ability to keep gathering grain."
+  },
+  {
+   "tone": "implication",
+   "note": "The giver is asked to judge the gift by what they would accept themselves."
+  },
+  {
+   "tone": "implication",
+   "note": "The verse treats the hurt a giver inflicts as part of the exchange."
+  },
+  {
+   "tone": "distinction",
+   "note": "The verse specifies eligible recipients; that alone does not settle how anyone reaches them."
+  },
+  {
+   "tone": "implication",
+   "note": "For Maimonides, the best help can change whether the recipient needs to ask again tomorrow."
+  },
+  {
+   "tone": "implication",
+   "note": "The example names high standing precisely to deny that it entitles someone to be supported."
+  },
+  {
+   "tone": "distinction",
+   "note": "The giver in this verse earns a living and shares from it rather than renouncing work."
+  },
+  {
+   "tone": "evidence",
+   "note": "The translator’s choice affects whether English readers hear the force of inherited rank in this passage."
+  },
+  {
+   "tone": "implication",
+   "note": "Leaving food behind can spare the recipient an encounter in which they must ask the owner."
+  }
+ ],
+ "sarna-sacred-grove": [
+  {
+   "tone": "distinction",
+   "note": "Here the trees are the dwelling of a named presence, which helps explain the duties around them."
+  },
+  {
+   "tone": "evidence",
+   "note": "Bara records a usual pattern of inheritance and also tells us who can be chosen differently."
+  },
+  {
+   "tone": "implication",
+   "note": "The prohibitions give some idea of what tending a grove means in practice."
+  },
+  {
+   "tone": "distinction",
+   "note": "Bara starts with obligations to the grove; that is a different account from outsiders’ conservation language."
+  },
+  {
+   "tone": "evidence",
+   "note": "The calendar places the ceremony in relation to visible flowering, rather than on one fixed date."
+  },
+  {
+   "tone": "implication",
+   "note": "When rice depends on the monsoon, the turn of the season concerns worship and household food alike."
+  },
+  {
+   "tone": "distinction",
+   "note": "A common sign from the trees does not require every village to carry out identical rites."
+  },
+  {
+   "tone": "evidence",
+   "note": "The account records a regular urban festival, so the practice cannot be described as exclusively rural."
+  },
+  {
+   "tone": "evidence",
+   "note": "The account records women speaking through possession and identifies the communities represented in her fieldwork."
+  },
+  {
+   "tone": "evidence",
+   "note": "This is a dated decision by the state assembly to request a change, not proof of implementation."
+  },
+  {
+   "tone": "distinction",
+   "note": "Counting under the name someone chooses does not tell us how they worship."
+  },
+  {
+   "tone": "evidence",
+   "note": "Check the underlying responses before assuming that a broad table category reflects a nameless answer."
+  },
+  {
+   "tone": "implication",
+   "note": "A campaign and a census table may be counting different groups under seemingly comparable labels."
+  },
+  {
+   "tone": "distinction",
+   "note": "Rules of address and divisions of work are questions for local accounts, not state totals."
+  }
+ ],
+ "syriac-kerala": [
+  {
+   "tone": "distinction",
+   "note": "The colophon dates the scribe’s connection to the Thomas tradition, not the apostle’s journey."
+  },
+  {
+   "tone": "distinction",
+   "note": "The scripts show who witnessed a transaction without telling us what anyone believed."
+  },
+  {
+   "tone": "evidence",
+   "note": "The order of passages shows how this book was meant to be used in worship."
+  }
+ ],
+ "jain-many-sidedness": [
+  {
+   "tone": "distinction",
+   "note": "The potter changes the clay's form; nobody has to make the clay itself from scratch."
+  },
+  {
+   "tone": "distinction",
+   "note": "A true answer can still leave out the part someone else is asking about."
+  },
+  {
+   "tone": "evidence",
+   "note": "The text places change and persistence side by side, even in its definition of existence."
+  },
+  {
+   "tone": "evidence",
+   "note": "The shards make it easier to see what persists after the pitcher stops being a pitcher."
+  },
+  {
+   "tone": "distinction",
+   "note": "This answer treats existence as a question about both the stuff and its changing shape."
+  },
+  {
+   "tone": "distinction",
+   "note": "These limits tell us which pot we mean and when the claim holds."
+  },
+  {
+   "tone": "implication",
+   "note": "Qualifying a claim can make it sharper, as anyone giving directions at a crossroads knows."
+  },
+  {
+   "tone": "distinction",
+   "note": "Saying two things in turn is possible; the difficulty here is saying them at once."
+  },
+  {
+   "tone": "distinction",
+   "note": "The apparent contradiction lifts once we ask whether both claims are made in the same respect."
+  },
+  {
+   "tone": "implication",
+   "note": "Sometimes a disagreement calls for checking the facts rather than accommodating another point of view."
+  },
+  {
+   "tone": "distinction",
+   "note": "The fault is taking a description that works in one respect as the whole account."
+  },
+  {
+   "tone": "implication",
+   "note": "This is the harder part: showing that the overlooked feature changes how we understand the thing."
+  }
+ ],
+ "jain-vows": [
+  {
+   "tone": "distinction",
+   "note": "What happened, what someone meant, and whether they took care are three separate questions here."
+  },
+  {
+   "tone": "distinction",
+   "note": "The same principle gives rise to different obligations for a householder and a renunciant."
+  },
+  {
+   "tone": "evidence",
+   "note": "This boundary helps explain how a lay vow can coexist with work that sustains a household."
+  },
+  {
+   "tone": "distinction",
+   "note": "Comparing the lists means checking who wrote them and whose conduct they addressed."
+  },
+  {
+   "tone": "evidence",
+   "note": "The list puts everyday animal care squarely inside a discussion of non-injury."
+  },
+  {
+   "tone": "implication",
+   "note": "One doesn't need a dramatic act of violence to make an animal suffer at work."
+  },
+  {
+   "tone": "evidence",
+   "note": "This verse explains why an account of injury has to reach beyond animals."
+  },
+  {
+   "tone": "distinction",
+   "note": "Carelessness enters the moral account even where the harm we expected never happened."
+  },
+  {
+   "tone": "distinction",
+   "note": "The distinction runs the other way too: harm can occur despite careful conduct."
+  },
+  {
+   "tone": "evidence",
+   "note": "Here the text gets practical about the habits through which the vow is kept."
+  },
+  {
+   "tone": "distinction",
+   "note": "A rule and someone's account of keeping it answer different questions about Jain life."
+  },
+  {
+   "tone": "evidence",
+   "note": "The replacement meal makes visible the extra work an apparently small request can set in motion."
+  },
+  {
+   "tone": "implication",
+   "note": "The practice asks how to accept what someone offers without leaving them with an obligation."
+  },
+  {
+   "tone": "distinction",
+   "note": "This reading makes room for the household's reasons for acting, including those that are not monastic."
+  }
+ ],
+ "santal-jaher-than": [
+  {
+   "tone": "evidence",
+   "note": "The flowers carry a village ceremony into the ordinary gesture of putting something in one's hair."
+  },
+  {
+   "tone": "distinction",
+   "note": "Naming the grove identifies a place of worship; it cannot settle what everyone there calls their religion."
+  },
+  {
+   "tone": "evidence",
+   "note": "Two ritual sites in one village show that different offices carry different responsibilities."
+  },
+  {
+   "tone": "evidence",
+   "note": "Notice exactly where women are excluded; this detail doesn't describe every part of the festival."
+  },
+  {
+   "tone": "evidence",
+   "note": "The songs belong to the ritual itself, even though women are barred from the sacrifice."
+  },
+  {
+   "tone": "distinction",
+   "note": "Exceptions matter here because we are reading a pattern across places, rather than a universal prohibition."
+  },
+  {
+   "tone": "distinction",
+   "note": "The forest's seasonal changes belong to the account alongside people's hopes for rain and fertility."
+  },
+  {
+   "tone": "evidence",
+   "note": "The board supplies a date for the site's construction rather than for the festival's origins."
+  },
+  {
+   "tone": "distinction",
+   "note": "A newspaper photograph can show the dance without explaining why it matters to the people dancing."
+  },
+  {
+   "tone": "evidence",
+   "note": "Here the grove's claim to authority rests on its association with the village founders."
+  },
+  {
+   "tone": "evidence",
+   "note": "The priest singles out a local practice that complicates any blanket claim about women's participation."
+  },
+  {
+   "tone": "evidence",
+   "note": "A named founder and date help distinguish this movement from older village practices it invokes."
+  },
+  {
+   "tone": "implication",
+   "note": "An account of the festival can describe particular practices without deciding anyone's identity for them."
+  }
+ ],
+ "islamic-legal-reasoning": [
+  {
+   "tone": "distinction",
+   "note": "The direction stays fixed; the person looking for it can only work with the signs available."
+  },
+  {
+   "tone": "distinction",
+   "note": "Someone else's account can tell you where Mecca is; local signs help you turn towards it."
+  },
+  {
+   "tone": "distinction",
+   "note": "The prayer example explains why reasoning is necessary; it does not make every legal decision like navigation."
+  }
+ ],
+ "islam-dakhani-deccan": [
+  {
+   "tone": "evidence",
+   "note": "The comparison works because the listener already understands the wheel through her own work."
+  },
+  {
+   "tone": "distinction",
+   "note": "The turning makes a refrain easy to imagine, though the surviving words cannot tell us the tune."
+  },
+  {
+   "tone": "implication",
+   "note": "Counting hours at the mill would miss the teaching the singer could carry into her next task."
+  }
+ ],
+ "naga-baptist-christianity": [
+  {
+   "tone": "evidence",
+   "note": "Naming Subongmeren gives a village intermediary his place in a story often told through missionaries."
+  },
+  {
+   "tone": "evidence",
+   "note": "The council's account credits people from the village with building their own place of worship."
+  },
+  {
+   "tone": "distinction",
+   "note": "James through Jude shows what was in print at that point, and how much was still missing."
+  }
+ ],
+ "cochin-copper-plates": [
+  {
+   "tone": "distinction",
+   "note": "Where an object survives and where the events it records occurred are often different places."
+  },
+  {
+   "tone": "evidence",
+   "note": "Working back from a translation means reckoning with the hands that kept, copied and read it."
+  },
+  {
+   "tone": "distinction",
+   "note": "A merchant body's privileges and ownership of a village would be very different kinds of grant."
+  },
+  {
+   "tone": "evidence",
+   "note": "The list of relatives shows who could inherit a stake in the privileges named here."
+  },
+  {
+   "tone": "evidence",
+   "note": "The absence of a Hebrew signature matters when we compare what the two charters can establish."
+  },
+  {
+   "tone": "implication",
+   "note": "To make a claim about a kingdom we'd also need evidence of territory and rule."
+  },
+  {
+   "tone": "evidence",
+   "note": "The date is a reconstruction attributed to named scholars; the qualification is worth keeping."
+  },
+  {
+   "tone": "distinction",
+   "note": "We would read a date inscribed on the object differently from one inferred by an editor."
+  },
+  {
+   "tone": "implication",
+   "note": "The oldest date we can establish for a document need not mark a community's arrival."
+  },
+  {
+   "tone": "evidence",
+   "note": "The signatures show why identifying an alphabet doesn't automatically tell us what language we are reading."
+  },
+  {
+   "tone": "evidence",
+   "note": "The word 'surviving' matters: an earlier inscription could have disappeared or have yet to be found."
+  },
+  {
+   "tone": "implication",
+   "note": "Marriage helps explain how a trading network could become a community with ties across generations."
+  },
+  {
+   "tone": "evidence",
+   "note": "A grave and a building inscription let us see parts of communal life beyond formal privileges."
+  },
+  {
+   "tone": "evidence",
+   "note": "This example shows learners choosing among sources of instruction, rather than simply receiving what was taught."
+  }
+ ],
+ "rabbinic-disagreement": [
+  {
+   "tone": "evidence",
+   "note": "The Mishnah preserves the competing rulings even though the later story is better known for its miracles."
+  },
+  {
+   "tone": "distinction",
+   "note": "The rings are separate, yet they can still work together as an oven."
+  },
+  {
+   "tone": "distinction",
+   "note": "In Deuteronomy the verse is about access to the commandment; Yehoshua brings it into a legal dispute."
+  }
+ ],
+ "womens-property": [
+  {
+   "tone": "evidence",
+   "note": "The instruction gives the queen credit for the gift and tells officials how to record it."
+  },
+  {
+   "tone": "evidence",
+   "note": "Here is the place to look for what the text actually includes under a woman's property."
+  },
+  {
+   "tone": "distinction",
+   "note": "Receiving a gift does not always give someone the authority to sell it or give it away."
+  },
+  {
+   "tone": "implication",
+   "note": "An account of women's rights should ask which women gain, and who might lose a claim."
+  },
+  {
+   "tone": "distinction",
+   "note": "An inscription naming donors doesn't tell us how they raised the money for the gift."
+  },
+  {
+   "tone": "evidence",
+   "note": "Following the gifts into the monastery's accounts of itself gives women's donations real economic weight."
+  },
+  {
+   "tone": "evidence",
+   "note": "A named village and recipient give us a transaction to examine alongside general statements about ownership."
+  },
+  {
+   "tone": "distinction",
+   "note": "The charter tells us why this woman could act here; the basis of her authority matters."
+  },
+  {
+   "tone": "distinction",
+   "note": "A regent's power to grant a village tells us little about a cultivator's power over a field."
+  },
+  {
+   "tone": "evidence",
+   "note": "The wording is direct enough to check against the older distinction between full and limited ownership."
+  },
+  {
+   "tone": "implication",
+   "note": "Registration matters because a family's arrangement may affect whether a daughter can exercise a statutory right."
+  },
+  {
+   "tone": "evidence",
+   "note": "Keep the denominator in view: this is a share of landowners in the sample."
+  },
+  {
+   "tone": "distinction",
+   "note": "The bounds of the sample and the date matter as much as the percentage."
+  },
+  {
+   "tone": "implication",
+   "note": "The village figures bring us back to the question of who actually held the fields."
+  }
+ ],
+ "sarasvati-river": [
+  {
+   "tone": "distinction",
+   "note": "A hymn's sequence of names may help locate a river without telling us precisely where it flowed."
+  },
+  {
+   "tone": "distinction",
+   "note": "Dating the main river's departure doesn't by itself tell us when smaller flows along the valley ended."
+  }
+ ],
+ "when-verse-became-song": [
+  {
+   "tone": "distinction",
+   "note": "An accent on the page is a cue; a reciter still has to learn how to sound it."
+  },
+  {
+   "tone": "implication",
+   "note": "Try four words aloud and you'll hear how the pairings lock the original order into memory."
+  },
+  {
+   "tone": "evidence",
+   "note": "The same invitation to Agni has several melodies, so the verse alone cannot recover the performance."
+  }
+ ],
+ "what-we-wear": [
+  {
+   "tone": "evidence",
+   "note": "In this household, being seen in an outfit could age it faster than wear and tear."
+  },
+  {
+   "tone": "distinction",
+   "note": "A sculptor's rendering of cloth is evidence about representation. Everyday dress needs other kinds of evidence too."
+  },
+  {
+   "tone": "evidence",
+   "note": "The proclamation relaxed one restriction on dress while still reserving certain ways of wearing cloth for higher castes."
+  }
+ ]
+}
