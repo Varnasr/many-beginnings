@@ -14,12 +14,22 @@ function show(){
 }
 function open(){
  if(dialog.open)return;
- previous=d.activeElement;dialog.showModal();input.focus();
+ previous=d.activeElement===d.body?searchButton:d.activeElement;dialog.showModal();input.focus();
  if(window.notebookIndex){show();return}
  if(!loader){results.textContent='Loading index…';loader=d.createElement('script');loader.src=new URL('search-index.js',base);loader.onload=show;loader.onerror=()=>{results.textContent='Search could not load. Browse the essay index instead.';loader=null};d.head.append(loader)}
 }
-d.querySelector('.searchOpen').onclick=open;
-d.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();open()}});
+const searchButton=d.querySelector('.searchOpen');
+const searchLabel=dialog.querySelector('label[for="q"]');
+searchLabel.id='searchTitle';
+dialog.setAttribute('aria-labelledby',searchLabel.id);
+searchButton.setAttribute('aria-keyshortcuts','Meta+K Control+K');
+searchButton.onclick=open;
+d.addEventListener('keydown',e=>{
+ if(!e.isComposing&&e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();return}
+ if(e.isComposing||e.altKey||e.shiftKey||!(e.metaKey||e.ctrlKey)||!(e.key.toLowerCase()==='k'||e.code==='KeyK'))return;
+ e.preventDefault();
+ if(!e.repeat){if(dialog.open)input.focus();else open()}
+},true);
 input.oninput=show;
 dialog.addEventListener('close',()=>previous?.focus());
 const doc=d.documentElement,get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},put=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
@@ -29,7 +39,7 @@ const SZ=[90,100,112,125,140],size=()=>{const z=parseInt(get('mb-size')||'100',1
 d.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{const st=+b.dataset.size,i=SZ.indexOf(size()),z=st===0?100:SZ[Math.max(0,Math.min(SZ.length-1,i+st))];doc.style.setProperty('--zoom',z/100);put('mb-size',z===100?null:String(z))}));
 const tog=(sel,cls,key)=>{const b=d.querySelector(sel);if(!b)return;const s=()=>b.setAttribute('aria-pressed',doc.classList.contains(cls));b.addEventListener('click',()=>{const on=!doc.classList.contains(cls);doc.classList.toggle(cls,on);put(key,on?'1':null);s()});s()};
 tog('[data-dys]','dys','mb-dys');tog('[data-underline]','ul','mb-underline');tog('[data-motion]','still','mb-motion');
-const menu=d.querySelector('details.a11y');if(menu){d.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});d.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false})}
+const menu=d.querySelector('details.a11y');if(menu){d.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open&&!dialog.open){menu.open=false;menu.querySelector('summary').focus()}});d.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false})}
 
 /* Essay of the day: rotates daily (India time) and can be paged by hand. */
 (()=>{const box=document.querySelector('[data-featured]');if(!box||!window.featuredEssays)return;
