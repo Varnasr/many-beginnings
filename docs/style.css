@@ -143,10 +143,9 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* Palm-leaf notebook */
-@font-face{font-family:Alegreya;src:url("fonts/alegreya.woff") format("woff");font-style:normal;font-weight:400 900;font-display:swap}
 @font-face{font-family:"Source Serif";src:url("fonts/source-serif.woff") format("woff");font-style:normal;font-weight:200 900;font-display:swap}
 @font-face{font-family:"Source Serif";src:url("fonts/source-serif-italic.woff") format("woff");font-style:italic;font-weight:200 900;font-display:swap}
-:root{--display:Alegreya,Georgia,serif;--serif:"Source Serif",Georgia,serif}
+:root{--display:"Source Serif",Georgia,serif;--serif:"Source Serif",Georgia,serif}
 .brand{font:680 1.34rem/1 var(--display);letter-spacing:-.026em}
 .notebook-mark{display:block;flex:none;border-radius:7px}
 .footer span{font:670 1.16rem/1 var(--display);letter-spacing:-.019em}
@@ -162,14 +161,12 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
 .notebook-still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49% center;display:block}
 .notebook-intro{padding:2.7rem clamp(1.65rem,5vw,5.1rem);align-self:center}
 .notebook-eyebrow{font:660 .85rem/1.28 var(--sans);color:var(--leaf-gold);letter-spacing:.034em}
-.notebook-intro h1{font:535 clamp(3.75rem,7vw,7.15rem)/.81 var(--display);letter-spacing:-.065em;margin:.75rem 0 .72rem}
+.notebook-intro h1{font:500 clamp(3.7rem,6.3vw,6.65rem)/.91 var(--display);letter-spacing:-.052em;margin:.75rem 0 .72rem}
 .notebook-intro p:not(.notebook-eyebrow){font:400 1.12rem/1.49 var(--serif);max-width:46ch;color:#ece2cf}
 .notebook-intro p+p{margin-top:.6rem}
 .notebook-intro .notebook-byline{font:640 .91rem/1.4 var(--sans)!important;color:var(--leaf-gold)!important;margin-bottom:.83rem}
 .notebook-actions{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin-top:1.1rem}
 .notebook-actions a,.notebook-more a{display:inline-flex;min-height:44px;align-items:center;width:fit-content;color:var(--leaf-gold);font:680 .9rem/1.25 var(--sans)}
-.notebook-actions a.amber{padding:.62rem .82rem;border-radius:4px;color:#222d23;background:#edc58f;text-decoration:none}
-.notebook-actions a.amber:hover{background:#f5d6a6;text-decoration:underline}
 .notebook-actions a:focus-visible,.notebook-index a:focus-visible,.notebook-more a:focus-visible{outline-color:var(--leaf-gold)}
 .notebook-index{padding:2.45rem 0 3rem}
 .notebook-index>header{display:flex;gap:.55rem 1.55rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap;padding-bottom:.93rem;border-bottom:1px solid var(--leaf-line)}
@@ -210,4 +207,24 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
  .notebook-section,.notebook-section.has-plate{grid-template-columns:1fr;gap:.63rem;padding:1.15rem 0}
  .notebook-plate{margin-top:.65rem}.notebook-plate img{aspect-ratio:1.95}
  .notebook-section strong{font-size:1.17rem}.notebook-section small{font-size:.86rem}
+}
+
+/* Text links and simple rules keep the notebook's controls quiet. */
+.head .tools .searchOpen,.head .tools select{border:0;border-radius:0;background:transparent;padding-inline:.35rem;font-size:.9rem}
+.head .tools .searchOpen{font-weight:650;text-decoration:underline;text-underline-offset:.24em;text-decoration-color:currentColor}
+.head .tools kbd{display:none}
+.notebook-actions{border-top:1px solid #708274;margin-top:1rem;padding-top:.12rem;gap:.02rem 1.28rem;align-items:baseline}
+.notebook-actions a{font-size:.92rem;font-weight:670;text-underline-offset:.29em;text-decoration-thickness:1px}
+.notebook-actions a:hover{text-decoration-thickness:2px}
+.notebook-more a{font-weight:600}
+@media(max-width:620px){
+ .head{padding-block:.28rem}.head nav a{min-height:36px}
+ .head .tools .searchOpen,.head .tools select{min-height:38px;font-size:.81rem}
+ .notebook-still{order:0;aspect-ratio:2.3}
+ .notebook-still img{object-position:center 51%}
+ .notebook-intro{padding:1.05rem 1rem 1rem}
+ .notebook-intro h1{font-size:clamp(2.35rem,9.9vw,3.6rem);letter-spacing:-.04em;line-height:.98;margin:.42rem 0 .42rem}
+ .notebook-intro .notebook-byline{margin-bottom:.55rem}
+ .notebook-intro p:not(.notebook-eyebrow):not(.notebook-byline){font-size:1rem;line-height:1.4}
+ .notebook-actions{margin-top:.7rem;gap:0 1.17rem}.notebook-actions a{min-height:43px;font-size:.89rem}
 }
