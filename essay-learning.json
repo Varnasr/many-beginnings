@@ -1146,5 +1146,6 @@
         }
       ]
     }
-  }
+  },
+"womens-property":{"example":{"title":"The Keys and the Rent","body":["Suppose two sisters are registered as the owners of a shop. One has the keys, chooses the tenant and collects the rent. The other is named on the deed and gets a share only when she asks. The deed helps establish who owns the shop. Understanding who can make decisions about it takes a lease, records of payments and a conversation with both sisters."]},"check":{"question":"What can we establish from the inscription naming Sāmikā and her daughter?","options":[{"label":"They had equal rights to inherit land","feedback":"The inscription records a religious gift and says nothing about inheritance.","correct":false},{"label":"Both gave money earned from their own work","feedback":"We do not know where the resources came from, or how much each contributed.","correct":false},{"label":"The inscription credited both women with the gift","feedback":"It identifies who received credit, without recording the source of the funds.","correct":true}]}}
 }

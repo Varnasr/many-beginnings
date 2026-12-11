@@ -196,7 +196,11 @@ const readingThemes=[
   vedic[0],bib('Kumkum Roy (ed.)','Women in Early Indian Societies','https://wellcomecollection.org/works/nss67rq6'),
   ...indus.slice(5,7),
   bib('B. R. Ambedkar','Annihilation of Caste and Castes in India: editions and passages',link('authority')),
-  bib('Devdutt Pattanaik','Shikhandi and Pashu','https://devdutt.com/category/content/books/')
+  bib('Devdutt Pattanaik','Shikhandi and Pashu','https://devdutt.com/category/content/books/'),
+  bib('Manusmṛti, with Medhātithi’s commentary, translated by Ganganatha Jha','Chapter 9.194–200 on strīdhana',A['womens-property'].sources[1][1]),
+  bib('Georg Bühler','Sanchi votive inscriptions, including Sāmikā and her daughter',A['womens-property'].sources[4][1]),
+  bib('V. V. Mirashi, ed.','Poona copper plates of Prabhāvatīguptā',A['womens-property'].sources[6][1]),
+  bib('Bina Agarwal, Pervesh Anthwal and Malvika Mahesh','How Many and Which Women Own Land in India?',A['womens-property'].sources[9][1])
  ]],
  ['epics','Epics, Myth and Retellings',[
   bib('Paula Richman (ed.)','Many Ramayanas: The Diversity of a Narrative Tradition in South Asia','https://www.ucpress.edu/books/many-ramayanas/epub-pdf'),

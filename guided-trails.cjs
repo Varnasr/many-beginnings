@@ -2,14 +2,15 @@ const guides = [
   {
     id: 'women-and-power', topic: 0, image: 'leaf-manuscript.webp', label: 'Women, Work and Authority',
     title: 'What Could Women Say and Do?',
-    intro: 'A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song and a scene in an epic. They give us different answers about who could speak, give, work and be heard.',
+    intro: 'A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song, a scene in an epic and a dispute over property. They give us different answers about who could speak, give, work and be heard.',
     stops: [
       ['bangle', 'Start with a bangle. A fragment from Harappa tells us something about the craft of making it. Accounts of widowhood from much later tell us who was expected to take it off. The object alone cannot connect the two.'],
       ['beyond-the-sanskrit-epics', 'Compare two records. A Pali poem gives Puṇṇā room to challenge a Brahmin. A royal inscription records a queen’s gifts. Ask why each woman appears in the record and whose work or speech had less chance of being preserved.'],
       ['islam-dakhani-deccan', 'Listen for work seldom noticed in accounts of religious teaching. The songs use the movement of a mill and a spinning wheel to explain devotion to people who already know how to handle both.'],
-      ['draupadi-dice-hall', 'End with the question Draupadi asks after Yudhiṣṭhira stakes her in the dice game. Does the assembly’s willingness to hear her give her any power over what happens next?']
+      ['draupadi-dice-hall', 'Read the question Draupadi asks after Yudhiṣṭhira stakes her in the dice game. Does the assembly’s willingness to hear her give her any power over what happens next?'],
+      ['womens-property', 'End with a concrete question: what could a woman give or pass on? Read the rules for gifts beside a public record of a donation, then ask what a land survey can measure that neither can.']
     ],
-    prompt: 'Try asking the same questions of all four readings: Who can speak in public? Who can give away resources? Who sets the rules about marriage, work or respectability? How much of the answer comes from the source itself?',
+    prompt: 'Try asking the same questions of these readings: Who can speak in public? Who can give away resources? Who sets the rules about marriage, work or respectability? How much of the answer comes from the source itself?',
     extra: ['sita-two-ordeals', 'Compare the Sanskrit and Tamil accounts of Sita’s ordeal', '#sita-across-versions']
   },
   {
