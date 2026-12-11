@@ -693,3 +693,18 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
  .timeline-page .chronology h2{font-size:1.35rem;line-height:1.2}
  .timeline-page .chronology a{display:inline-block;padding:.32rem 0}
 }
+
+/* The forest header and its light popup use different foreground colours. */
+.header .tools .a11y-panel button{color:var(--ink)!important}
+.header .tools .a11y-panel .seg button[aria-pressed="true"]{background:var(--accent);color:var(--paper)!important}
+.header .tools .a11y-panel button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.essay-diagram{margin:2rem 0 2.45rem;padding:clamp(.85rem,3vw,1.45rem);border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--field);color:var(--ink);min-width:0}
+.prose .essay-diagram h2{margin:0 0 .9rem;font-size:clamp(1.23rem,3vw,1.62rem)}
+.essay-diagram ul,.essay-diagram ol{display:grid;grid-template-columns:minmax(0,1fr);gap:.68rem;list-style:none;padding:0;margin:0}
+.essay-diagram li{margin:0;padding:.68rem .78rem;border:1px solid var(--line);background:var(--paper);min-width:0;overflow-wrap:anywhere;font:400 1rem/1.48 var(--sans)}
+.essay-diagram li strong{display:block;font-weight:650;color:var(--accent)}
+.essay-diagram li p{margin:.22rem 0 0}
+.essay-diagram figcaption{margin:.75rem 0 0;color:var(--muted);font:400 .9rem/1.48 var(--sans)}
+.essay-diagram.diagram-sequence li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.68rem}
+.diagram-step{display:grid;place-items:center;width:1.65rem;height:1.65rem;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:650}
+@media(min-width:980px){.essay-diagram.diagram-compare ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
