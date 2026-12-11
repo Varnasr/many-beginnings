@@ -452,3 +452,4 @@ button:hover,select:hover{border-color:var(--muted)}
 .notebook-intro h1+p{padding-top:1.5rem;border-top:1px solid var(--line);font-size:1.28rem!important;line-height:1.5!important;font-style:italic;color:var(--accent)!important;max-width:46ch}
 .notebook-actions{border:0;padding:0}
 .notebook-more h2{margin-bottom:.5rem}
+.foot-brand p a{color:var(--accent)}
