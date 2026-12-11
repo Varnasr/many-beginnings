@@ -1018,8 +1018,9 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
  .page-home .notebook-intro {
   padding-block: clamp(3rem,5vw,5.4rem) clamp(4rem,6vw,6rem);
  }
- .page-home .notebook-intro > p {
-  max-width: min(58ch, 38rem);
+ .page-home .notebook-intro > p:not(.notebook-eyebrow) {
+  width: min(100%, 36rem);
+  max-width: none;
   margin-inline: auto;
  }
  .page-home .notebook-intro > .notebook-eyebrow,
