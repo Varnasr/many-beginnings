@@ -12,6 +12,7 @@ Edit `essays.json`. Each record contains:
 | `body` | Array of paragraph strings. A string beginning with `## ` is rendered as a section heading. |
 | `links` | Related essay slugs, not paths or full URLs. |
 | `sources` | Ordered pairs of a bibliographic label and a public source URL. |
+| `diagram` | Optional object with a `title`, `caption`, `kind` (`sequence`, `compare`, or `layers`) and `items` (a list of objects containing `label` and `text`). |
 
 Citations such as `[1]` and `[1, 3]` in the body link to entries 1 and 3 of the source list. Numbering is one-based. Keep the body references in sync if you reorder sources. The generator accepts small amounts of inline HTML from trusted editors for emphasis and links; avoid raw pasted markup. Use HTTPS links and include locators in the citation label when the URL cannot express them.
 
@@ -21,6 +22,10 @@ Citations such as `[1]` and `[1, 3]` in the body link to entries 1 and 3 of the 
 2. Keep the slug. Add a new record to the home page’s relevant subject in `build.cjs`. Put it in a reading route only if it belongs with the other pieces in that route. Search includes it automatically.
 3. Run the build and check the page. Follow a numbered note to its source list and back, and test the related essay links.
 4. For a substantive published correction, add a short dated note explaining what changed on the affected essay.
+
+## Diagrams
+
+Use a diagram to show a sequence, a comparison or layers of evidence. Label each part, keep the items short and say in the caption what the diagram does not establish. Do not imply that different traditions, types of evidence or sample sizes are equivalent because they share a row. Check the figure in light and dark modes and at phone width.
 
 ## Other reading material
 
