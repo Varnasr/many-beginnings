@@ -115,7 +115,8 @@
    "harappan-city",
    "vedic-evidence",
    "pramana",
-   "harappans-and-indo-aryans"
+   "harappans-and-indo-aryans",
+   "madurai-haplogroups"
   ],
   "sources": [
    [
@@ -2227,7 +2228,8 @@
    "indus-signs",
    "harappan-city",
    "vedic-evidence",
-   "sarasvati-river"
+   "sarasvati-river",
+   "madurai-haplogroups"
   ],
   "sources": [
    [
@@ -4108,6 +4110,109 @@
     }
    ],
    "caption": "A pose, a garment, an order and a scene tell us different things about the choices a wearer had."
+  }
+ },
+ {
+  "slug": "madurai-haplogroups",
+  "tag": "Reading the past",
+  "short": "Madurai and the DNA family tree",
+  "title": "What One Y Chromosome Can Tell Us",
+  "deck": "A college student from a village near Madurai carried a marker that made it into a National Geographic book. Follow his father’s line, then turn the family tree around and follow the mothers.",
+  "homeSubject": "past",
+  "body": [
+   "Virumandi was a college student from Jothirmanickam, a village west of Madurai, when the geneticist Ramasamy Pitchappan’s team tested his DNA. Among the results was a small variation on his Y chromosome with an unmemorable name: M130. Pitchappan described finding it in a symposium paper; Spencer Wells made Virumandi part of the public story of human migration in his book Deep Ancestry. The label was short enough to fit on a sample tube. The journey that came to be attached to it crossed continents. [1, 2]",
+   "It is easy to see why a film about prehistory would want a person like Virumandi in it. You can show a man and name a village. The people who passed that bit of DNA down to him are less available to the camera. We have no names for them, no record of the languages they spoke and no list of the places where their children were born. Yet somewhere among all the lines on a family tree, one can be followed from father to son, far beyond any written family record. What does it take to go from that line to a story about how India was peopled? [1, 2, 3]",
+   "## One Line Through a Family",
+   "Start with the people in a family photograph. You can be descended from everyone in the grandparents’ row, but your father’s father is only one of those grandparents. Go back one generation further and his father is one of eight genealogical great-grandparents, assuming no repeated ancestors in those generations. If you carry a Y chromosome, the part of it used in studies like this usually came down through that particular line. The rest of the photograph remains full of your relatives. [3]",
+   "From time to time a change occurs in the DNA passed down that line. Men whose Y chromosomes share certain inherited changes can be grouped into branches on a tree. Geneticists call a branch a haplogroup. C-M130 names one such branch using the marker that helps define it. Researchers can compare where different branches turn up and how much variation exists within them. <mark>A marker sorts lineages; it does not record where an ancestor was born.</mark> Even an estimate of when two branches last shared an ancestor cannot tell us when the people carrying them reached any particular village. [3, 4]",
+   "In 2012, G. ArunKumar and colleagues published results from 1,680 men in 31 sampled Tamil Nadu groups. They reported C-M130 in 74 samples. Of those, 66 carried M356, a marker on a branch the paper called C5. That is a useful bit of detail: the broad label C-M130 already contained differences worth following. Those 74 observations are a count within the study, whose researchers deliberately sampled particular communities. They do not give us the proportion for the state as a whole, and the paper’s breakdown should not be used to assign Virumandi himself to a more specific branch. [4]",
+   "## Through Our Mothers",
+   "Now look at the same photograph and follow your mother, her mother and her mother’s mother. The genetic record for this line lies in mitochondria, structures in our cells that carry a small amount of DNA of their own. Children generally inherit mitochondrial DNA from their mother. A son can carry it, but it is through daughters that the maternal line usually continues to the next generation. The abbreviation is mtDNA. The similarly named mRNA is messenger RNA, the molecule cells use to carry instructions for making proteins. [5, 12]",
+   "Studies of people in India have identified many deeply branching maternal lineages within a large family called M. In a 2006 study, Chang Sun and colleagues scrutinised complete mitochondrial sequences and sorted out relationships among branches including M2, M3 and M6. In 2009, A. Chandrasekar and colleagues analysed 641 complete mitochondrial genomes belonging to M, selected from samples taken across 26 communities in India. <mark>M is a family of maternal lines, with differences among its branches.</mark> The 641 genomes were selected to study that family. They do not show that everyone in the communities sampled carried M, let alone that everyone in India does. [7, 8]",
+   "There is another idea that may be behind the story of a common maternal line. In 1987, Rebecca Cann, Mark Stoneking and Allan Wilson compared mitochondrial DNA from 147 people and inferred that the sampled maternal lines met in a common ancestor, probably in Africa. That ancestor is popularly known as mitochondrial Eve. Imagine two sisters in a family whose descendants are alive today. If one sister has only sons, her mitochondrial DNA will usually stop with them, although her grandchildren are still her descendants. Over many generations, disappearance of maternal lines can leave one ancestral line connecting all the ones we can trace today. There were other women alive at the time. Some can be our ancestors through other paths through the family tree. The shared ancestor of the surviving maternal lines and the later branch called M are two different points on that tree. [6, 7]",
+   "## What a Burial Can Add",
+   "The dating problem gets easier when researchers can take DNA from people who lived at different times. A person buried in the Harappan cemetery at Rakhigarhi is one case. In the study published by Vasant Shinde and colleagues in 2019, only one of the people sampled at the site yielded enough authentic ancient DNA for genome-wide analysis. She had no detectable Steppe pastoralist-related ancestry in that analysis. A genome recovered from a burial lets us ask about the ancestry of someone alive in the past. It still leaves us with one person at the site, and with all the people whose bones did not yield enough DNA or whose graves were never excavated. [9]",
+   "A companion study led by Vagheesh Narasimhan reported genome-wide data from 523 ancient people across Central and northernmost South Asia. The researchers estimated that the ancestors of the later people sampled in the Swat District, in what is now Pakistan, acquired Steppe-related ancestry around 1900–1500 BCE. That range is the study’s 95% confidence interval for a mixing estimate in a particular set of ancestors. It is not a date assigned to the first movement across the subcontinent, or to the writing of any hymn. <mark>A date for genetic mixing is not a date for a language.</mark> People can change the language they speak within a generation; someone can acquire her grandmother’s DNA without acquiring a word of her grandmother’s language. [10]",
+   "A date for the common ancestor of a branch is itself an estimate. Researchers count differences between sequences and use an estimate of how quickly such changes accumulate. The Tamil Nadu Y-chromosome study explains how the choice of that rate affects the dates it can give. The study of maternal M lineages also discusses its estimate against results from other samples. If a headline turns one of these estimates into a year of arrival, a useful question is what was actually dated: the branching of surviving lines, or material excavated at a place? Those two dates can be thousands of years apart. [4, 8]",
+   "## Coming Back to Madurai",
+   "How does this bear on the argument that Indo-Aryan languages arose in India without any relevant movement into South Asia? Virumandi’s M130 result does not address that question. It concerns the history of one paternal branch. The Bronze Age evidence is better suited to testing whether people moved from one region to another at a time relevant to the language debate. The Swat results support later movement into South Asia and give us reason to take it seriously as one way Indo-Iranian languages spread. An argument about their spread still needs the evidence of historical linguistics, including comparisons between Vedic Sanskrit and other Indo-Iranian languages. The DNA cannot identify what anybody in a Swat grave called the person who buried them. [4, 10, 11]",
+   "A family could have a paternal line long established in South Asia, a maternal line with a different history, and ancestors from later migrations on other branches. All three could be true of the same person. That is an ordinary consequence of how families grow, even if it is hard to fit on a map with one arrow. There is plenty of room for both continuity and movement before we have said anything about language, custom or belonging. [3, 7, 10]",
+   "We began with a living person and a village we could find on a map. The closer we get to the people who passed that marker down to Virumandi, the fewer of those certainties we have. His result is worth knowing because a particular thread survived long enough for someone in Madurai to notice it. Most of the lives beside it are still beyond our sight. The next time we see an ancestry story with a neat line across a map, it is worth looking first at whose line was drawn, and who was left out."
+  ],
+  "links": [
+   "ancestry",
+   "harappans-and-indo-aryans",
+   "vedic-evidence",
+   "indus-signs"
+  ],
+  "sources": [
+   [
+    "Ramasamy Pitchappan, paper in Symposium on People of India, edited by P. C. Joshi, p. 17",
+    "https://serialsjournals.com/abstract/70391_15.pdf#page=14"
+   ],
+   [
+    "Spencer Wells, Deep Ancestry: Inside the Genographic Project, chapter 5, National Geographic (2006)",
+    "https://www.ncbi.nlm.nih.gov/nlmcatalog/101297063"
+   ],
+   [
+    "Y Chromosome Consortium, ‘A Nomenclature System for the Tree of Human Y-Chromosomal Binary Haplogroups,’ Genome Research (2002)",
+    "https://doi.org/10.1101/gr.217602"
+   ],
+   [
+    "G. ArunKumar et al., ‘Population Differentiation of Southern Indian Male Lineages Correlates with Agricultural Expansions Predating the Caste System,’ PLOS ONE (2012)",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0050269"
+   ],
+   [
+    "National Human Genome Research Institute, ‘Mitochondrial DNA’",
+    "https://www.genome.gov/genetics-glossary/Mitochondrial-DNA"
+   ],
+   [
+    "Rebecca L. Cann, Mark Stoneking and Allan C. Wilson, ‘Mitochondrial DNA and Human Evolution,’ Nature (1987)",
+    "https://www.nature.com/articles/325031a0"
+   ],
+   [
+    "Chang Sun et al., ‘The Dazzling Array of Basal Branches in the mtDNA Macrohaplogroup M from India as Inferred from Complete Genomes,’ Molecular Biology and Evolution (2006)",
+    "https://academic.oup.com/mbe/article/23/3/683/1110370"
+   ],
+   [
+    "A. Chandrasekar et al., ‘Updating Phylogeny of Mitochondrial DNA Macrohaplogroup M in India,’ PLOS ONE (2009)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757894/"
+   ],
+   [
+    "Vasant Shinde et al., ‘An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers,’ Cell (2019)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6800651/"
+   ],
+   [
+    "Vagheesh M. Narasimhan et al., ‘The Formation of Human Populations in South and Central Asia,’ Science (2019)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/"
+   ],
+   [
+    "Stephanie W. Jamison and Joel P. Brereton, The Rigveda, ‘Historical Context,’ Oxford University Press (2020)",
+    "https://academic.oup.com/book/33632/chapter-abstract/288152818"
+   ],
+   [
+    "National Human Genome Research Institute, ‘Messenger RNA (mRNA)’",
+    "https://www.genome.gov/genetics-glossary/Messenger-RNA-mRNA"
+   ]
+  ],
+  "diagram": {
+   "kind": "compare",
+   "title": "Three Ways to Read a Family Tree",
+   "items": [
+    {
+     "label": "A Y-chromosome branch",
+     "text": "Follow a father’s father’s father. C-M130 marks one branch of that line."
+    },
+    {
+     "label": "A mitochondrial branch",
+     "text": "Follow a mother’s mother’s mother. M names a family of maternal branches."
+    },
+    {
+     "label": "Evidence across a genome",
+     "text": "Look across many parts of DNA inherited from both parents. Compare dated samples to study when populations mixed."
+    }
+   ],
+   "caption": "The lines traced by the Y chromosome and mitochondrial DNA are two of many paths through a family tree."
   }
  }
 ]

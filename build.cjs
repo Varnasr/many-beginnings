@@ -55,7 +55,7 @@ function save(dir,html){
 
 const groups=[
  ['customs','Objects and customs','A bangle, a meal and the authority behind a household rule.',['bangle','food-boundaries','caste-and-cosmic-body','authority']],
- ['past','Evidence of the past','A city, a burial and the problem of reading an old text as historical evidence.',['harappan-city','ancestry','indus-signs','harappans-and-indo-aryans','vedic-evidence','historian-frame','texts-in-context','beyond-the-sanskrit-epics','ashoka-after-kalinga']],
+ ['past','Evidence of the past','A city, a burial and the problem of reading an old text as historical evidence.',['harappan-city','ancestry','madurai-haplogroups','indus-signs','harappans-and-indo-aryans','vedic-evidence','historian-frame','texts-in-context','beyond-the-sanskrit-epics','ashoka-after-kalinga']],
  ['epics','Epics and origins','A promise in the Mahābhārata, different tellings of the Rāma story and accounts of how a world begins.',['karna-debt','draupadi-dice-hall','many-ramayanas','sita-two-ordeals','itihasa','origins']],
  ['thought','Practice and knowledge','From chanting the Lotus Sutra to asking what can count as evidence.',['nichiren','pramana','self']],
  ['religion','Religion and public life','Read across religions and ask how a tradition is made into a test of belonging.',['mary-in-two-scriptures','sanatan-dharma','the-name-hinduism','justice-after-death','what-you-leave-in-the-field']],
@@ -93,7 +93,7 @@ const trails=[
  ['Liberation, reality and the good life','Set an early Buddhist discourse beside Nāgārjuna, then read Vedānta and the four aims of a life.',['nirvana-and-emptiness','brahman-and-vedanta','four-aims','self']],
  ['The Gītā, Vedas and Purāṇas','Start with the speaker and the passage. Follow the different ways these texts talk about conduct, creation and caste.',['texts-in-context','vedic-evidence','caste-and-cosmic-body','sanatan-dharma']],
  ['Reading the epics closely','Draupadi’s question in the dice hall, Sita’s two ordeals, and what a critical edition can tell us about a story.',['draupadi-dice-hall','sita-two-ordeals','many-ramayanas','karna-debt']],
- ['Harappans, migration and language','Read the Indus signs alongside archaeology, the Rakhigarhi genome and Indo-Aryan linguistic history.',['indus-signs','harappans-and-indo-aryans','ancestry','harappan-city']],
+ ['Harappans, migration and language','Read the Indus signs alongside archaeology, the Rakhigarhi genome and Indo-Aryan linguistic history.',['indus-signs','harappans-and-indo-aryans','ancestry','madurai-haplogroups','harappan-city']],
  ['Outside the epics','From a Buddhist nun and a Tamil poem to Ashoka’s edicts and the history of a religious name.',['beyond-the-sanskrit-epics','ashoka-after-kalinga','the-name-hinduism','sanatan-dharma']]
 ];
 const subjectInfo=require('./subject-pages.json');
@@ -196,6 +196,7 @@ const readingThemes=[
  ['indus','The Indus Cities and Their Signs',[indus[0],...indus.slice(7),...['sarasvati-river'].flatMap(id=>[1,12,13].map(i=>['',...A[id].sources[i]])),...A['indus-signs'].sources.filter(([label])=>label.includes('Rao')||label.includes('Farmer')).map(([label,url])=>['',label,url])]],
  ['ancestry','Migration, Language and Ancient DNA',[
   migration[3],migration[2],migration[1],migration[0],migration[5],peopling[3],peopling[5],peopling[6],...peopling.slice(0,3),
+  ...[3,6,7].map(i=>['',...A['madurai-haplogroups'].sources[i]]),
   bib('Stephanie W. Jamison and Joel P. Brereton','The Rigveda: historical context','https://academic.oup.com/book/33632/chapter-abstract/288152818')
  ]],
  ['scripture','Vedic and Hindu Texts',[
@@ -272,7 +273,7 @@ function articleBody(x){
      if(!x.sources[n-1])throw Error(x.slug+' missing source '+n);
      const first=!seen.has(n);seen.add(n);
      return '<a '+(first?'id="cite-'+n+'" ':'')+'href="#ref-'+n+'" aria-label="Source '+n+'">'+n+'</a>';
-   }).join(', ')+'</sup>')+'</p>'+(paragraphs===(x.slug==='ancestry'?2:1)?boxes(x):'')+(paragraphs===2?everydayExample(x):'')+guided.afterParagraph(x,t);
+   }).join(', ')+'</sup>')+'</p>'+(paragraphs===(['ancestry','madurai-haplogroups'].includes(x.slug)?2:1)?boxes(x):'')+(paragraphs===2?everydayExample(x):'')+guided.afterParagraph(x,t);
  }).join('');
 }
 function articleDiagram(x){

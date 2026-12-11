@@ -1258,5 +1258,33 @@
     }
    ]
   }
+ },
+ "madurai-haplogroups": {
+  "example": {
+   "title": "One Surname in a Family Group",
+   "body": [
+    "Look at a family WhatsApp group. Suppose a surname has passed down a single line for several generations. It might help you pick out that line, but the cousins and grandparents with other surnames are still family. A haplogroup is inherited differently from a surname; what the two share is the narrowness of the line you can follow."
+   ]
+  },
+  "check": {
+   "question": "What can Virumandi’s M130 result tell us on its own?",
+   "options": [
+    {
+     "label": "Which language his earliest ancestors spoke.",
+     "correct": false,
+     "feedback": "The genetic marker contains no record of language."
+    },
+    {
+     "label": "One branch of his father-to-son ancestry.",
+     "correct": true,
+     "feedback": "C-M130 identifies a paternal branch. Other parts of his family tree have histories of their own."
+    },
+    {
+     "label": "Whether Bronze Age migrants entered South Asia.",
+     "correct": false,
+     "feedback": "That takes comparisons across populations and periods. His modern Y chromosome gives one inherited line."
+    }
+   ]
+  }
  }
 }
