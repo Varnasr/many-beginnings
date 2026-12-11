@@ -6,7 +6,8 @@ const essays = require('../essays.json');
 const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
-const entries = ['', 'about', 'essays', 'map', 'reading', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
+const { guides } = require('../guided-trails.cjs');
+const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
   'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
@@ -49,5 +50,24 @@ for(const e of essays){
  const quiz=html.split('id="self-check"')[1]?.split('class="refs"')[0]||'';
  assert.equal((quiz.match(/name="essay-check"/g)||[]).length,3,'Quiz must have three choices: '+e.slug);
  assert.equal((quiz.match(/quiz-feedback answer-correct/g)||[]).length,1,'Quiz correct option: '+e.slug);
+}
+const guideHome=fs.readFileSync(path.join(root,'trails','index.html'),'utf8');
+for (const t of guides) {
+ const route='trails/'+t.id;
+ assert.ok(home.includes('href="./'+route+'/"'), 'Missing homepage entry: '+route);
+ assert.ok(guideHome.includes('href="../'+route+'/"'), 'Missing trail index entry: '+route);
+ assert.ok(search.includes('"url":"/'+route+'/"'), 'Missing trail search entry: '+route);
+ const html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
+ t.stops.forEach(([slug],i)=>{
+   const id='stop-'+(i+1);
+   assert.ok(html.includes('id="'+id+'"')&&html.includes('href="../../essays/'+slug+'/"'));
+   const essay=fs.readFileSync(path.join(root,'essays',slug,'index.html'),'utf8');
+   assert.ok(essay.includes('href="../../'+route+'/#'+id+'"'), 'Missing return to trail: '+slug);
+   const next=t.stops[i+1]?.[0];
+   if(next)assert.ok(essay.includes('href="../../essays/'+next+'/">Next:'), 'Missing next stop: '+slug);
+ });
+ const [extra,,anchor]=t.extra;
+ assert.ok(html.includes('href="../../essays/'+extra+'/'+anchor+'"'));
+ assert.ok(fs.readFileSync(path.join(root,'essays',extra,'index.html'),'utf8').includes('id="'+anchor.slice(1)+'"'));
 }
 console.log('Checked ' + entries.length + ' routes, their footers, citation targets and reader-help search entries.');

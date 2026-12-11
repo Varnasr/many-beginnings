@@ -1,0 +1,68 @@
+const guides = [
+  {
+    id: 'women-and-power', topic: 0, image: 'leaf-manuscript.webp', label: 'Women, Work and Authority',
+    title: 'What Could Women Say and Do?',
+    intro: 'A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song and a scene in an epic. They give us different answers about who could speak, give, work and be heard.',
+    stops: [
+      ['bangle', 'Start with a bangle. A fragment from Harappa tells us something about the craft of making it. Accounts of widowhood from much later tell us who was expected to take it off. The object alone cannot connect the two.'],
+      ['beyond-the-sanskrit-epics', 'Compare two records. A Pali poem gives Puṇṇā room to challenge a Brahmin. A royal inscription records a queen’s gifts. Ask why each woman appears in the record and whose work or speech had less chance of being preserved.'],
+      ['islam-dakhani-deccan', 'Listen for work seldom noticed in accounts of religious teaching. The songs use the movement of a mill and a spinning wheel to explain devotion to people who already know how to handle both.'],
+      ['draupadi-dice-hall', 'End with the question Draupadi asks after Yudhiṣṭhira stakes her in the dice game. Does the assembly’s willingness to hear her give her any power over what happens next?']
+    ],
+    prompt: 'Try asking the same questions of all four readings: Who can speak in public? Who can give away resources? Who sets the rules about marriage, work or respectability? How much of the answer comes from the source itself?',
+    extra: ['sita-two-ordeals', 'Compare the Sanskrit and Tamil accounts of Sita’s ordeal', '#sita-across-versions']
+  },
+  {
+    id: 'ancient-evidence', topic: 1, image: 'leaf-traces.webp', label: 'How We Know',
+    title: 'What Can We Know About Ancient India?',
+    intro: 'Start with signs we can see but cannot read with agreement. Then turn to words preserved by recitation and words cut into rock. The kind of evidence changes what we can claim about the people who left it.',
+    stops: [
+      ['indus-signs', 'Look at what survives: short sequences of signs and the objects that bear them. Before treating a proposed reading as fact, ask whether it can account for an inscription its author did not use to devise it.'],
+      ['vedic-evidence', 'A hymn poses the opposite problem. We can read the words, but the date of a surviving manuscript is not the date of the composition. Ask what a prayer tells us about the people who spoke it and what it cannot tell us about their neighbours.'],
+      ['ashoka-after-kalinga', 'Read the edicts from Dhauli and Jaugada alongside the famous passage about remorse. Where a king’s words were inscribed matters, especially when an expected passage is absent from the local versions.']
+    ],
+    prompt: 'For each source, write down one claim you would be willing to make and one you would withhold. What new evidence would change your mind?',
+    extra: ['syriac-kerala', 'Try the method on the Kollam copper plates', '#kollam-evidence']
+  }
+];
+
+function render({ e, link, A, save, shell, titleText }) {
+  const url = id => '/trails/' + id + '/';
+  const name = 'Reading Trails';
+  const desc = 'A question, a short sequence of essays and a reason to read them in that order.';
+  const heading = g => titleText(g.title);
+  const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';
+  const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Trails</h2><p>What would you like to understand better?</p></div><a class="under" href="/trails/">All Reading Trails</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';
+  function savePages() {
+    const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><img src="/' + g.image + '" width="700" height="400" alt=""><div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Trail <span aria-hidden="true">→</span></span></div></a></li>').join('');
+    save('trails', shell(name + ' | Many Beginnings', desc, '<section class="container subject-index"><h1>Reading Trails</h1><p class="subject-deck">' + e(desc) + '</p><ul class="guided-index">' + cards + '</ul></section>', 'trails'));
+    for (const g of guides) {
+      if (g.stops.some(([slug]) => !A[slug]) || new Set(g.stops.map(([slug]) => slug)).size !== g.stops.length) throw Error('Invalid essays in trail: ' + g.id);
+      const cards = g.stops.map(([slug, why], i) => '<li id="stop-' + (i+1) + '"><div><h3><a href="' + link(slug) + '">' + e(A[slug].title) + '</a></h3><p>' + e(why) + '</p></div></li>').join('');
+      const trailTop = '<section class="subject-hero topic-' + g.topic + '"><div class="container guided-hero"><div><nav class="subject-breadcrumb" aria-label="Breadcrumb"><a href="/trails/">All Reading Trails</a></nav><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h1>' + e(g.title) + '</h1><p class="subject-deck">' + e(g.intro) + '</p></div><img src="/' + g.image + '" width="700" height="400" alt=""></div></section>';
+      const extra = '<p><a href="' + link(g.extra[0]) + g.extra[2] + '">' + e(g.extra[1]) + '</a></p>';
+      save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Trail</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
+    }
+  }
+  function afterParagraph(x, text) {
+    if (x.slug === 'syriac-kerala' && text.startsWith('The copper plates of Kollam')) {
+      return '<aside class="source-panel" id="kollam-evidence" aria-labelledby="kollam-evidence-title"><h2 id="kollam-evidence-title">What the Kollam Plates Can Tell Us</h2><dl><dt>The record</dt><dd>A grant dated to 849 CE records land and privileges for a church and names a Christian merchant at Kollam.</dd><dt>The limit</dt><dd>The grant shows that a Christian institution was there by the ninth century. It does not record Thomas’s arrival or give us a date for the first Christian community in Kerala.</dd></dl><p><a href="#ref-4">Read the study and its discussion of the plates</a></p></aside>';
+    }
+    if (x.slug === 'sita-two-ordeals' && text.startsWith('Sita asks Lakshmana to prepare a pyre.')) {
+      return '<section class="source-panel version-panel" id="sita-across-versions" aria-labelledby="sita-across-versions-title"><h2 id="sita-across-versions-title">Sita’s Ordeal in Two Versions</h2><p>Two scenes from the war books, paraphrased below. In both, the fire god brings Sita out alive. Pay attention to what happens to the fire god himself.</p><div class="version-pair"><section><h3>Vālmīki’s Sanskrit Rāmāyaṇa</h3><p>Agni rises from the pyre carrying Sita. Her clothes, flowers and ornaments are intact. He gives her back to Rama and vouches for her conduct.</p><p><a href="#ref-3">Yuddha Kāṇḍa 6.118.1–10, with English translation</a></p></section><section><h3>Kampaṉ’s Tamil Irāmāvatāram</h3><p>When Sita leaps, her fidelity burns the fire as easily as cotton. Agni carries her out with his own body burning and complains to Rama.</p><p><a href="https://www.projectmadurai.org/pm_etexts/utf8/pmuni0561_02.html">Mīṭcip Paṭalam 6.37.83–88, Tamil text at Project Madurai</a></p></section></div><p>The Sanskrit passage gives us Agni as a witness. The Tamil poem also makes him suffer from the test he was meant to administer. That reversal gives the god grounds to question Rama himself.</p></section>';
+    }
+    return '';
+  }
+  function next(x) {
+    return guides.flatMap(g => {
+      const i = g.stops.findIndex(([slug]) => slug === x.slug);
+      if (i < 0) return [];
+      const n = g.stops[i+1]?.[0], back = url(g.id) + '#stop-' + (i+1);
+      return ['<nav class="source-panel guided-next" aria-label="Continue this reading trail"><h2>Continue the Reading Trail</h2><p><a href="' + back + '">' + e(heading(g)) + '</a> · ' + (i+1) + ' of ' + g.stops.length + '</p>' + (n ? '<p><a href="' + link(n) + '">Next: ' + e(A[n].title) + '</a></p>' : '') + '</nav>'];
+    }).join('');
+  }
+  const affected = dir => dir === '' || dir === 'essays' || dir === 'map' || dir === 'trails' || dir.startsWith('trails/') || (dir.startsWith('essays/') && (guides.some(g=>g.stops.some(([s])=>s===dir.slice(7))) || ['essays/sita-two-ordeals','essays/syriac-kerala'].includes(dir)));
+  const search = [{title:name,url:'/trails/',description:desc,terms:'start here reading guides'}].concat(guides.map(g => ({title:heading(g),url:url(g.id),description:g.intro,terms:[g.label,...g.stops.map(([s])=>A[s].title)].join(' ')})));
+  return { home, savePages, afterParagraph, next, affected, search };
+}
+module.exports = { guides, render };

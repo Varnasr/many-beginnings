@@ -20,6 +20,7 @@ jobs:
       - name: Build the site
         run: |
           node build.cjs
+          node scripts/check-site.cjs
           test -s docs/index.html
           test -s docs/search-index.js
       - name: Upload only the built site
