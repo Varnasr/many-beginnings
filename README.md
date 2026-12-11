@@ -26,6 +26,7 @@ Open `http://localhost:8000/` in a browser. Use the server rather than opening a
 | Essay features such as supplementary material and related displays | [essay-extras.json](essay-extras.json) and the corresponding rendering in [build.cjs](build.cjs). |
 | Public bibliography or listening notes | [reading-sources.json](reading-sources.json) or [listening-notes.json](listening-notes.json). |
 | Read by Tradition | [traditions.json](traditions.json) separates standalone essays and related readings. |
+| Everyday examples and self-checks | [essay-learning.json](essay-learning.json). Each check has three explained choices and no server-side scoring. |
 | Subject landing pages and essay connections | [subject-pages.json](subject-pages.json); subject membership is in [build.cjs](build.cjs). |
 | Navigation, timeline, editorial policy, corrections or support | [build.cjs](build.cjs), then rebuild. |
 | Styles, browser behaviour, illustrations or fonts | Source assets in [docs/](docs/). Do not edit generated HTML or `docs/search-index.js` by hand. |
