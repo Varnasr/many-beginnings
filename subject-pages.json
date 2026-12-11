@@ -1,0 +1,104 @@
+{
+  "customs": {
+    "intro": [
+      "Who decides what can be cooked in a family kitchen, or what someone ought to wear after a death? These essays begin with meals, bangles and household rules. They follow the work that goes into ordinary things and ask how caste, marriage and widowhood affect who may use them, on what occasion and with whose permission.",
+      "In The Bangles a Widow Takes Off, the ornament is still much the same object when a husband dies; what changes is what others expect his widow to do with it. Ambedkar on the Authority of Scripture asks where a custom gets the force to make such an expectation binding, and what it can cost to refuse."
+    ],
+    "start": "food-boundaries",
+    "startReason": "Start with a familiar distinction: eating a dish outside the house can be easier than bringing it into the kitchen.",
+    "pair": {
+      "from": "bangle",
+      "to": "authority",
+      "reason": "A rule about what a widow may wear leads to Ambedkar’s question of who can make a custom binding."
+    },
+    "cross": {
+      "slug": "vedic-evidence",
+      "reason": "The two neighbouring verses of a wedding hymn place the new bride inside a household full of claims on her work and loyalty."
+    }
+  },
+  "past": {
+    "intro": [
+      "A city leaves behind walls and drains. A burial may preserve fragments of one person’s DNA. A king leaves words he wanted others to read. These essays put such records next to one another without assuming they can all tell us the same things about ancient South Asia.",
+      "The Reservoirs at Dholavira follows the route water took through one Harappan city. A Signboard We Cannot Read examines ten large signs found near a gateway in that same city. To understand who could draw the water or whom the signs were meant to address, we need evidence beyond the structures themselves."
+    ],
+    "start": "indus-signs",
+    "startReason": "Ten signs near a Harappan gateway make it easy to see what survives even when the words cannot be read.",
+    "pair": {
+      "from": "harappan-city",
+      "to": "indus-signs",
+      "reason": "The reservoirs and the gateway signs survive at Dholavira, but they answer different questions about the city."
+    },
+    "cross": {
+      "slug": "itihasa",
+      "reason": "A dated manuscript lets us compare what an inscription, a pot and a copied epic can each tell us about a place."
+    }
+  },
+  "epics": {
+    "intro": [
+      "What did Draupadi ask the men in the dice hall? What was Karna returning when he stood by the prince who made him a king? This section reads particular scenes closely, follows the Rāma story between tellings and asks how poets imagined the beginning of a world.",
+      "Why Does Sita Have to Prove It Twice? reads the fire ordeal beside her later oath to the Earth in the Sanskrit epic. The Rāma Story Changes Hands takes us to Kampaṉ’s Tamil telling, where Sita’s fire burns Agni and he rebukes Rama. The change gives the witness a different part in the dispute, and gives the reader a reason to ask whose conduct is being judged."
+    ],
+    "start": "draupadi-dice-hall",
+    "startReason": "Draupadi asks a question simple enough to follow without knowing the rest of the epic, and the answers take you straight into the dispute.",
+    "pair": {
+      "from": "sita-two-ordeals",
+      "to": "many-ramayanas",
+      "reason": "After reading who vouches for Sita in the Sanskrit epic, see what happens when Agni challenges Rama in Tamil."
+    },
+    "cross": {
+      "slug": "beyond-the-sanskrit-epics",
+      "reason": "Try reading a Tamil poet, a Buddhist nun and a royal inscription alongside the stories of kings and households in the epics."
+    }
+  },
+  "thought": {
+    "intro": [
+      "How do you know it rained upstream? You might have stood in the rain, watched the river rise or taken someone’s word for it. A question about the grounds of knowledge can begin as plainly as that. These essays ask what counts as a good reason to believe something, including when the thing under examination is one’s own experience.",
+      "In Chanting the Lotus Sutra, Nichiren asks a reader to say the title aloud and tells them what he believes the practice can reveal. How Nyāya Tests a Claim gives us a way to separate what a practitioner notices, what they infer and what they take on a teacher’s authority."
+    ],
+    "start": "pramana",
+    "startReason": "The rising river is a simple example of why seeing something and inferring its cause are different ways of knowing.",
+    "pair": {
+      "from": "nichiren",
+      "to": "pramana",
+      "reason": "The report of an experience, the inference drawn from it and a teacher’s explanation deserve separate attention."
+    },
+    "cross": {
+      "slug": "nirvana-and-emptiness",
+      "reason": "Vacchagotta’s questions about an awakened person test the categories in which he expects the Buddha to answer."
+    }
+  },
+  "religion": {
+    "intro": [
+      "What happens when the words of a scripture become a rule for a household, an obligation to strangers or a test of who belongs? These essays read across traditions where there is a specific point of comparison: what Mary says when the messenger approaches, what a landowner is told to leave after harvest, or what the dead can expect of justice.",
+      "The Uses of Sanātana Dharma reads Arjuna’s concern for the duties of particular families in the Gītā. The History of the Name Hinduism opens a Benares textbook that uses Sanātana Dharma as the name of a religion and a subject to teach. The different uses help explain why the age of a phrase cannot settle what someone means by it today."
+    ],
+    "start": "mary-in-two-scriptures",
+    "startReason": "Reading Mary’s first words in the Qur’an beside Luke’s account gives a concrete place to begin comparing the two scriptures.",
+    "pair": {
+      "from": "sanatan-dharma",
+      "to": "the-name-hinduism",
+      "reason": "Read the phrase in Arjuna’s speech and then see how a college used it to organise a textbook in 1903."
+    },
+    "cross": {
+      "slug": "authority",
+      "reason": "Ambedkar asks what choosing an interpretation changes for the people who have to live under the rule."
+    }
+  },
+  "liberation": {
+    "intro": [
+      "The Bhagavad Gītā pictures a person putting aside worn clothes. A Buddhist discourse asks where a fire goes once its fuel is spent. These familiar actions lead into harder questions about whether anything survives death, what would keep a person bound to another life and what different philosophers mean by release.",
+      "What Is Reborn? asks whether the Gītā’s change of clothes requires a wearer who lasts. What Goes Out in Nirvāṇa? follows the Buddha’s reply to a visitor who assumes that an awakened person must go somewhere after death. Reading the two essays together brings out how much an apparently simple question about the next life already assumes about the person asking it."
+    ],
+    "start": "death-and-rebirth",
+    "startReason": "Krishna’s image of worn clothes opens a precise disagreement about what, if anything, passes from one life to another.",
+    "pair": {
+      "from": "death-and-rebirth",
+      "to": "nirvana-and-emptiness",
+      "reason": "The change of clothes assumes a wearer endures; the extinguished fire makes us examine the assumption that something must go elsewhere."
+    },
+    "cross": {
+      "slug": "justice-after-death",
+      "reason": "Accounts of resurrection and judgment ask what has to endure for a person to answer for a life."
+    }
+  }
+}

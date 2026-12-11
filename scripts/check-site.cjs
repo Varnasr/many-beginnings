@@ -3,7 +3,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..', 'docs');
 const essays = require('../essays.json');
-const entries = ['', 'about', 'essays', 'map', 'reading', 'timeline', 'listening',
+const subjects = Object.keys(require('../subject-pages.json'));
+const entries = ['', 'about', 'essays', 'map', 'reading', 'timeline', 'listening', 'subjects', ...subjects.map(k => 'subjects/' + k),
   'editorial', 'corrections', 'support', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
@@ -27,4 +28,11 @@ for (const route of ['editorial', 'corrections', 'support']) {
   assert.ok(search.includes('"url":"/' + route + '/"'), 'Missing search entry: ' + route);
 }
 assert.match(fs.readFileSync(path.join(root, 'corrections', 'index.html'), 'utf8'), /id="report"/);
+const home = fs.readFileSync(path.join(root,'index.html'),'utf8');
+for (const id of subjects) {
+  assert.ok(home.includes('href="./subjects/'+id+'/"'), 'Missing home link: '+id);
+  const page = fs.readFileSync(path.join(root,'subjects',id,'index.html'),'utf8');
+  assert.ok(page.includes('id="connections"') && page.includes('id="essays-in-this-subject"'), 'Incomplete subject page: '+id);
+  assert.ok(search.includes('"url":"/subjects/'+id+'/"'), 'Missing subject search entry: '+id);
+}
 console.log('Checked ' + entries.length + ' routes, their footers, citation targets and reader-help search entries.');
