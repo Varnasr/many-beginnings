@@ -121,7 +121,7 @@ def header_footer(slug):
         canvas.saveState()
         canvas.setTitle(doc.title)
         canvas.setAuthor("Many Beginnings")
-        canvas.setSubject("Cornell reading notes")
+        canvas.setSubject("Notes")
         canvas.setStrokeColor(LINE)
         canvas.setLineWidth(.5)
         canvas.line(SIDE, H - 57, W - SIDE, H - 57)
@@ -130,7 +130,7 @@ def header_footer(slug):
         canvas.setFont("NotebookHand", 24)
         canvas.drawString(SIDE, H - 45, "Many Beginnings")
         canvas.setFont("NotebookSans", 8.4)
-        canvas.drawRightString(W - SIDE, H - 42, "CORNELL READING NOTES")
+        canvas.drawRightString(W - SIDE, H - 42, "NOTES")
         canvas.setFont("NotebookSans", 8)
         label = "Read the essay online"
         canvas.drawString(SIDE, 31, label)
@@ -205,7 +205,7 @@ def build_pdf(essay, learning, extra, output):
         refs.append(Paragraph(val,st["src"]))
     content.extend([Spacer(1,9), KeepTogether([p("Sources","hand"),Spacer(1,5),*refs])])
     doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=SIDE, leftMargin=SIDE, topMargin=70,
-        bottomMargin=56, title=essay["title"]+" | Cornell Reading Notes", allowSplitting=1, invariant=True)
+        bottomMargin=56, title=essay["title"]+" | Notes", allowSplitting=1, invariant=True)
     decoration=header_footer(essay["slug"])
     doc.build(content,onFirstPage=decoration,onLaterPages=decoration)
 
