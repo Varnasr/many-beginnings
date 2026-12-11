@@ -925,3 +925,18 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
  nav[aria-label="Primary"] a{white-space:normal!important;font-size:.74rem!important}
 }
 @media print{.prose{font-size:11.5pt!important;line-height:1.45!important;max-width:none}}
+
+/* The notebook's illustrations and essay lead figures. */
+.notebook-intro .notebook-method a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+#how-we-read{scroll-margin-top:6rem}
+.essay-lead-art{margin:0 0 1.6rem;min-width:0}
+.essay-lead-art img{display:block;width:100%;height:auto;border-radius:6px}
+.essay-lead-art figcaption{color:var(--muted);font:500 .78rem/1.5 var(--sans);padding-top:.42rem}
+.subject-plate img{max-height:none}
+@media(max-width:640px){
+ .notebook-section .notebook-plate{display:block;margin:.72rem 0 .42rem}
+ .notebook-section .notebook-plate img{aspect-ratio:2.1;object-fit:cover;border-radius:5px}
+ .essay-lead-art{margin-bottom:1.2rem}
+}
+.subject-index-plate{margin:0 0 .85rem}
+.subject-index-plate img{display:block;width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:5px}

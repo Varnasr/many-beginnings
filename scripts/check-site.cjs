@@ -31,10 +31,23 @@ for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 
   assert.ok(search.includes('"url":"/' + route + '/"'), 'Missing search entry: ' + route);
 }
 assert.match(fs.readFileSync(path.join(root, 'corrections', 'index.html'), 'utf8'), /id="report"/);
+const art = require('../artwork.json');
+const imagesSeen = new Set();
+function checkArtwork(entry, label) {
+  assert.ok(entry?.length === 4 && entry[1].trim() && entry[2] > 0 && entry[3] > 0, 'Missing artwork metadata: ' + label);
+  assert.ok(!imagesSeen.has(entry[0]), 'Artwork reused: ' + label);
+  imagesSeen.add(entry[0]);
+  const bytes=fs.readFileSync(path.join(root,entry[0]));
+  assert.equal(bytes.toString('ascii',8,12),'WEBP','Expected WebP: '+label);
+  assert.ok(bytes.length <= (entry[0].startsWith('art/') ? 100000 : 600000),'Artwork exceeds size budget: '+label);
+}
 const home = fs.readFileSync(path.join(root,'index.html'),'utf8');
 for (const id of subjects) {
+  checkArtwork(art.subjects[id],id);
+  assert.ok(home.includes('src="./'+art.subjects[id][0]+'"'), 'Missing home artwork: '+id);
   assert.ok(home.includes('href="./subjects/'+id+'/"'), 'Missing home link: '+id);
   const page = fs.readFileSync(path.join(root,'subjects',id,'index.html'),'utf8');
+  assert.ok(page.includes('src="../../'+art.subjects[id][0]+'"'), 'Missing subject artwork: '+id);
   assert.ok(page.includes('id="connections"') && page.includes('id="essays-in-this-subject"'), 'Incomplete subject page: '+id);
   assert.ok(search.includes('"url":"/subjects/'+id+'/"'), 'Missing subject search entry: '+id);
 }
@@ -46,6 +59,8 @@ for(const t of traditions){
 }
 for(const e of essays){
  const html=fs.readFileSync(path.join(root,'essays',e.slug,'index.html'),'utf8');
+ checkArtwork(art.essays[e.slug],e.slug);
+ assert.ok(html.includes('src="../../'+art.essays[e.slug][0]+'"') && html.includes('class="essay-lead-art"'), 'Missing essay artwork: '+e.slug);
  assert.equal((html.match(/class="everyday-example"/g)||[]).length,1,'Example missing or duplicated: '+e.slug);
  const quiz=html.split('id="self-check"')[1]?.split('class="refs"')[0]||'';
  assert.equal((quiz.match(/name="essay-check"/g)||[]).length,3,'Quiz must have three choices: '+e.slug);

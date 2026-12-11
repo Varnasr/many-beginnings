@@ -1,0 +1,294 @@
+{
+  "subjects": {
+    "customs": [
+      "leaf-traces.webp",
+      "A pottery fragment, a broken bangle and grains of rice on blue cloth.",
+      1440,
+      960
+    ],
+    "past": [
+      "art/subject-past.webp",
+      "Stone steps descend to water in a landscape of excavated ruins.",
+      560,
+      400
+    ],
+    "epics": [
+      "art/subject-epics.webp",
+      "Three layers of painted cloth show deer, a tiger and a bird among trees.",
+      560,
+      400
+    ],
+    "thought": [
+      "art/subject-thought.webp",
+      "Rain falls over distant hills and a swollen river.",
+      560,
+      400
+    ],
+    "religion": [
+      "art/subject-religion.webp",
+      "Two differently bound books lie beside a sheaf of grain.",
+      560,
+      400
+    ],
+    "liberation": [
+      "leaf-thought.webp",
+      "A trace of smoke from a clay lamp next to a bowl of water.",
+      1440,
+      960
+    ]
+  },
+  "essays": {
+    "harappan-city": [
+      "art/harappan-city.webp",
+      "Steps of a weathered stone reservoir descend toward still water.",
+      560,
+      400
+    ],
+    "ancestry": [
+      "art/ancestry.webp",
+      "Sample tubes sit beside layers of excavated soil.",
+      560,
+      400
+    ],
+    "vedic-evidence": [
+      "art/vedic-evidence.webp",
+      "A wedding fire glows by the edge of a woven threshold.",
+      560,
+      400
+    ],
+    "historian-frame": [
+      "art/historian-frame.webp",
+      "Rain clouds gather over a hill fort in the Deccan.",
+      560,
+      400
+    ],
+    "nichiren": [
+      "art/nichiren.webp",
+      "A white lotus rests beside a stitched sutra book.",
+      560,
+      400
+    ],
+    "karna-debt": [
+      "art/karna-debt.webp",
+      "A chariot wheel and a gold earring lie on the ground.",
+      560,
+      400
+    ],
+    "food-boundaries": [
+      "art/food-boundaries.webp",
+      "A doorway separates a cooking pot from an empty plate.",
+      560,
+      400
+    ],
+    "itihasa": [
+      "art/itihasa.webp",
+      "Stacks of old manuscript leaves lie near a piece of stone.",
+      560,
+      400
+    ],
+    "bangle": [
+      "art/bangle.webp",
+      "Green glass bangles lie scattered on white cotton.",
+      560,
+      400
+    ],
+    "many-ramayanas": [
+      "art/many-ramayanas.webp",
+      "Two painted woodland paths fill the pages of an open book.",
+      560,
+      400
+    ],
+    "origins": [
+      "art/origins.webp",
+      "Faint light breaks over dark, rolling water.",
+      560,
+      400
+    ],
+    "pramana": [
+      "art/pramana.webp",
+      "Smoke rises above a roof in the mist.",
+      560,
+      400
+    ],
+    "authority": [
+      "art/authority.webp",
+      "A printed pamphlet and an empty chair stand beside a lectern.",
+      560,
+      400
+    ],
+    "self": [
+      "art/self.webp",
+      "Several window reflections break across the water in a bowl.",
+      560,
+      400
+    ],
+    "mary-in-two-scriptures": [
+      "art/mary-in-two-scriptures.webp",
+      "Two differently bound books lie on either side of a lily.",
+      560,
+      400
+    ],
+    "sanatan-dharma": [
+      "art/sanatan-dharma.webp",
+      "A devotional book and a clothbound textbook lie side by side.",
+      560,
+      400
+    ],
+    "death-and-rebirth": [
+      "art/death-and-rebirth.webp",
+      "Worn garments lie folded beside a clean piece of cloth.",
+      560,
+      400
+    ],
+    "nirvana-and-emptiness": [
+      "art/nirvana-and-emptiness.webp",
+      "A thin thread of smoke rises from the wick of an extinguished lamp.",
+      560,
+      400
+    ],
+    "brahman-and-vedanta": [
+      "art/brahman-and-vedanta.webp",
+      "A line of trees is reflected in still water.",
+      560,
+      400
+    ],
+    "justice-after-death": [
+      "art/justice-after-death.webp",
+      "An old balance stands at a doorway.",
+      560,
+      400
+    ],
+    "caste-and-cosmic-body": [
+      "art/caste-and-cosmic-body.webp",
+      "Bands of cloth in different patterns hang from a loom.",
+      560,
+      400
+    ],
+    "four-aims": [
+      "art/four-aims.webp",
+      "Books, flowers and coins sit next to an open window.",
+      560,
+      400
+    ],
+    "texts-in-context": [
+      "art/texts-in-context.webp",
+      "Palm leaves, loose papers and a stitched book lie in a stack.",
+      560,
+      400
+    ],
+    "indus-signs": [
+      "art/indus-signs.webp",
+      "A stone gateway bears weathered, indistinct marks.",
+      560,
+      400
+    ],
+    "harappans-and-indo-aryans": [
+      "art/harappans-and-indo-aryans.webp",
+      "Fragments of pottery rest on a surface streaked like layers of soil.",
+      560,
+      400
+    ],
+    "the-name-hinduism": [
+      "art/the-name-hinduism.webp",
+      "Books and blank catalogue tags lie on a writing desk.",
+      560,
+      400
+    ],
+    "beyond-the-sanskrit-epics": [
+      "art/beyond-the-sanskrit-epics.webp",
+      "A palm-leaf manuscript rests beside a stone and a lamp.",
+      560,
+      400
+    ],
+    "draupadi-dice-hall": [
+      "art/draupadi-dice-hall.webp",
+      "Dice lie scattered on the floor next to a seat.",
+      560,
+      400
+    ],
+    "sita-two-ordeals": [
+      "art/sita-two-ordeals.webp",
+      "Glowing embers and a fissure in the earth appear in two separate scenes.",
+      560,
+      400
+    ],
+    "ashoka-after-kalinga": [
+      "art/ashoka-after-kalinga.webp",
+      "Shallow marks run across a weathered rock face.",
+      560,
+      400
+    ],
+    "what-you-leave-in-the-field": [
+      "art/what-you-leave-in-the-field.webp",
+      "Stalks of grain remain standing at the edge of a harvested field.",
+      560,
+      400
+    ],
+    "sarna-sacred-grove": [
+      "art/sarna-sacred-grove.webp",
+      "Pale sal blossoms lie beneath trees in a grove.",
+      560,
+      400
+    ],
+    "syriac-kerala": [
+      "art/syriac-kerala.webp",
+      "A church courtyard in Kerala is framed by coconut palms.",
+      560,
+      400
+    ],
+    "jain-many-sidedness": [
+      "art/jain-many-sidedness.webp",
+      "An unfired pot sits on a clay-streaked workbench.",
+      560,
+      400
+    ],
+    "jain-vows": [
+      "art/jain-vows.webp",
+      "A merchant’s measure and a cloth pouch sit on a swept floor.",
+      560,
+      400
+    ],
+    "santal-jaher-than": [
+      "art/santal-jaher-than.webp",
+      "Two hands cradle pale sal flowers.",
+      560,
+      400
+    ],
+    "islamic-legal-reasoning": [
+      "art/islamic-legal-reasoning.webp",
+      "A compass lies on a prayer mat beside a window.",
+      560,
+      400
+    ],
+    "islam-dakhani-deccan": [
+      "art/islam-dakhani-deccan.webp",
+      "A hand turns a stone quern with grain scattered around it.",
+      560,
+      400
+    ],
+    "naga-baptist-christianity": [
+      "art/naga-baptist-christianity.webp",
+      "An open book sits on a table overlooking distant hills.",
+      560,
+      400
+    ],
+    "cochin-copper-plates": [
+      "art/cochin-copper-plates.webp",
+      "Three copper plates are tied together beside a view of the Kochi waterfront.",
+      560,
+      400
+    ],
+    "rabbinic-disagreement": [
+      "art/rabbinic-disagreement.webp",
+      "A tree with carob pods grows beside a low stone wall.",
+      560,
+      400
+    ],
+    "womens-property": [
+      "art/womens-property.webp",
+      "A woman’s hands sort a stack of papers beside a gold ornament.",
+      560,
+      400
+    ]
+  }
+}

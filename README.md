@@ -38,3 +38,7 @@ The maintained publication target is GitHub Pages. Changes merged to `main` trig
 ## Contributing and rights
 
 Use [Contributing](CONTRIBUTING.md) for pull requests and [Support](SUPPORT.md) for the right reporting channel. The [MIT licence](LICENSE) applies to original site code. Essay text, editorial copy, images and third-party material are separate; see [Content rights](CONTENT-RIGHTS.md) before reusing them.
+
+### Editorial Artwork
+
+`artwork.json` maps the six subjects and each essay to its illustration, alternative text and image dimensions. Optimised WebP artwork lives in `docs/art/`; the two original subject illustrations remain at the root of `docs/`. The generated illustrations accompany the writing and are not documentary images. Preserve the distinction between a lead illustration and the diagrams within essays, which explain the arguments. When adding an essay, add a unique illustration and descriptive alt text, then rebuild and check the site.
