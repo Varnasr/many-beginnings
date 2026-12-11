@@ -20,7 +20,7 @@ const groups=[
  ['past','Evidence of the past','A city, a burial and the problem of reading an old text as historical evidence.',['harappan-city','ancestry','indus-signs','harappans-and-indo-aryans','vedic-evidence','historian-frame','texts-in-context','beyond-the-sanskrit-epics','ashoka-after-kalinga']],
  ['epics','Epics and origins','A promise in the Mahābhārata, different tellings of the Rāma story and accounts of how a world begins.',['karna-debt','draupadi-dice-hall','many-ramayanas','sita-two-ordeals','itihasa','origins']],
  ['thought','Practice and knowledge','From chanting the Lotus Sutra to asking what can count as evidence.',['nichiren','pramana','self']],
- ['religion','Religion and public life','Read across religions and ask how a tradition is made into a test of belonging.',['mary-in-two-scriptures','sanatan-dharma','the-name-hinduism','justice-after-death']],
+ ['religion','Religion and public life','Read across religions and ask how a tradition is made into a test of belonging.',['mary-in-two-scriptures','sanatan-dharma','the-name-hinduism','justice-after-death','what-you-leave-in-the-field']],
  ['liberation','Death and liberation','Rebirth, nirvāṇa, mokṣa and the aims of a life.',['death-and-rebirth','nirvana-and-emptiness','brahman-and-vedanta','four-aims']]
 ];
 const intro='<p>Philosophy was my first degree. It taught me how to think.</p><p>I love the idea of India, and to me India is syncretism. I find communal hatred and xenophobia neither Indian nor logical. They rest on untruths about our past and about who belongs here.</p><p>I started Many Beginnings because I believe one way back to the India we know and love is to engage honestly with scripture, history and philosophy, including what they have to tell us about caste and religion.</p>';
@@ -38,7 +38,7 @@ const trails=[
 ['Rules in the household','Bangles, food and marriage are all places to look for the exercise of power.',['bangle','food-boundaries','karna-debt','authority']],
 ['Epics and their tellers','Start with the Deccan and follow what changes when an old story is told from somewhere else.',['historian-frame','itihasa','many-ramayanas','karna-debt']],
 ['Buddhist practice and philosophy','Read a Buddhist account of chanting, then compare ideas about perception and the self.',['nichiren','self','pramana','origins']],
- ['Religion and public life','Read Mary in two scriptures, then ask how an old name for religious duty takes on a political life.',['mary-in-two-scriptures','sanatan-dharma','authority','itihasa']],
+ ['Religion and public life','Read Mary in two scriptures, then ask how an old name for religious duty takes on a political life.',['mary-in-two-scriptures','what-you-leave-in-the-field','sanatan-dharma','authority','itihasa']],
  ['Death, rebirth and judgement','Begin with rebirth in Indian traditions and compare accounts of justice after death in Zoroastrian, Jewish, Christian and Muslim texts.',['death-and-rebirth','justice-after-death','mary-in-two-scriptures']],
  ['Liberation, reality and the good life','Set an early Buddhist discourse beside Nāgārjuna, then read Vedānta and the four aims of a life.',['nirvana-and-emptiness','brahman-and-vedanta','four-aims','self']],
  ['The Gītā, Vedas and Purāṇas','Start with the speaker and the passage. Follow the different ways these texts talk about conduct, creation and caste.',['texts-in-context','vedic-evidence','caste-and-cosmic-body','sanatan-dharma']],
