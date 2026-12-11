@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..', 'docs');
 const essays = require('../essays.json');
+const extras = require('../essay-extras.json');
 const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
@@ -69,6 +70,10 @@ for(const t of traditions){
 for(const e of essays){
  const html=fs.readFileSync(path.join(root,'essays',e.slug,'index.html'),'utf8');
  checkArtwork(art.essays[e.slug],e.slug);
+ const lede=html.indexOf('<p data-read-aloud');
+ const highlights=html.indexOf('class="takeaways"');
+ assert.ok(lede>=0, 'Missing opening paragraph: '+e.slug);
+ if(extras[e.slug])assert.ok(highlights>lede&&html.includes('class="inbrief"'),'The essay should open with the lede, then retain its highlights: '+e.slug);
  const pdf='notes/'+e.slug+'.pdf';
  const pdfBytes=fs.readFileSync(path.join(root,pdf));
  assert.ok(pdfBytes.subarray(0,5).toString()==='%PDF-'&&pdfBytes.length<150000,'Missing or oversized study PDF: '+e.slug);
