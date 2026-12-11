@@ -8,25 +8,25 @@
     ],
     "past": [
       "art/subject-past.webp",
-      "Stone steps descend to water in a landscape of excavated ruins.",
+      "A potsherd and a small stone rest in an excavation tray beside water.",
       560,
       400
     ],
     "epics": [
       "art/subject-epics.webp",
-      "Three layers of painted cloth show deer, a tiger and a bird among trees.",
+      "Painted cloth showing forest animals is draped behind two palm-leaf books.",
       560,
       400
     ],
     "thought": [
       "art/subject-thought.webp",
-      "Rain falls over distant hills and a swollen river.",
+      "A wet stone rests on a sill overlooking a river in the rain.",
       560,
       400
     ],
     "religion": [
       "art/subject-religion.webp",
-      "Two differently bound books lie beside a sheaf of grain.",
+      "Two worn books lie beside several stalks of grain.",
       560,
       400
     ],
@@ -64,7 +64,7 @@
     ],
     "nichiren": [
       "art/nichiren.webp",
-      "A white lotus rests beside a stitched sutra book.",
+      "A lotus floats in a dark bowl beside a stitched book.",
       560,
       400
     ],
@@ -82,7 +82,7 @@
     ],
     "itihasa": [
       "art/itihasa.webp",
-      "Stacks of old manuscript leaves lie near a piece of stone.",
+      "Two tied manuscript bundles lie beside a weathered stone fragment.",
       560,
       400
     ],
@@ -112,7 +112,7 @@
     ],
     "authority": [
       "art/authority.webp",
-      "A printed pamphlet and an empty chair stand beside a lectern.",
+      "An open book on a wooden stand beside an empty chair.",
       560,
       400
     ],
@@ -148,7 +148,7 @@
     ],
     "brahman-and-vedanta": [
       "art/brahman-and-vedanta.webp",
-      "A line of trees is reflected in still water.",
+      "Trees on the far bank are reflected in still water.",
       560,
       400
     ],
@@ -214,7 +214,7 @@
     ],
     "ashoka-after-kalinga": [
       "art/ashoka-after-kalinga.webp",
-      "Shallow marks run across a weathered rock face.",
+      "Light falls on shallow marks on a weathered rock face.",
       560,
       400
     ],
@@ -280,13 +280,25 @@
     ],
     "rabbinic-disagreement": [
       "art/rabbinic-disagreement.webp",
-      "A tree with carob pods grows beside a low stone wall.",
+      "A tree with carob pods grows over a low stone wall.",
       560,
       400
     ],
     "womens-property": [
       "art/womens-property.webp",
-      "A woman’s hands sort a stack of papers beside a gold ornament.",
+      "A woman’s hands sort papers beside a small gold ornament.",
+      560,
+      400
+    ],
+    "sarasvati-river": [
+      "art/sarasvati-river.webp",
+      "A shallow channel winds through the silty ground of a dry plain.",
+      560,
+      400
+    ],
+    "when-verse-became-song": [
+      "art/when-verse-became-song.webp",
+      "A reader keeps time with a hand raised over a palm-leaf manuscript.",
       560,
       400
     ]

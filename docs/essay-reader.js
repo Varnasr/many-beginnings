@@ -41,7 +41,7 @@
 
   const toolbar = document.createElement('div');
   toolbar.className = 'essay-reader-tools';
-  toolbar.innerHTML = '<div class="essay-reader-top"><fieldset><legend>Reading View</legend><button type="button" data-mode="scroll" aria-pressed="true">Scroll</button><button type="button" data-mode="pages" aria-pressed="false">Turn Pages</button></fieldset><button class="reader-open-notes" type="button" aria-controls="cornell-notes" aria-expanded="false">Cornell Notes</button></div>';
+  toolbar.innerHTML = '<div class="essay-reader-top"><fieldset><legend>Reading View</legend><button type="button" data-mode="scroll" aria-pressed="true">Scroll</button><button type="button" data-mode="pages" aria-pressed="false">Turn Pages</button></fieldset><button class="reader-open-notes" type="button" aria-controls="cornell-notes" aria-expanded="false">Click to Take Notes</button></div>';
   const navigation = () => {
     const nav = document.createElement('nav');
     nav.className = 'essay-page-nav';
@@ -69,7 +69,7 @@
   const notebook = document.createElement('details');
   notebook.className = 'cornell-notes';
   notebook.id = 'cornell-notes';
-  notebook.innerHTML = '<summary>Cornell Notes</summary><div class="cornell-sheet"><p class="cornell-privacy">Notes stay in this browser. They are not sent to the site or synced across devices.</p><label for="cornell-section">Essay Section</label><select id="cornell-section"></select><div class="cornell-columns"><label>Cues and Questions<textarea id="cornell-cues" rows="4" maxlength="8000" placeholder="What should I come back to?"></textarea></label><label>Notes<textarea id="cornell-writing" rows="6" maxlength="16000" placeholder="Arguments, passages or questions in your own words"></textarea></label></div><button type="button" data-cornell-quote hidden>Add Selected Passage</button><label class="cornell-summary">Essay Summary<textarea id="cornell-summary" rows="4" maxlength="8000" placeholder="How would I explain the essay to someone else?"></textarea></label><div class="cornell-actions"><button type="button" data-cornell-save>Save Notes</button><button type="button" data-cornell-download>Download Notes</button></div><p class="cornell-status" role="status"></p></div>';
+  notebook.innerHTML = '<summary>Your Notes</summary><div class="cornell-sheet"><p class="cornell-privacy">Notes stay in this browser. They are not sent to the site or synced across devices.</p><label for="cornell-section">Essay Section</label><select id="cornell-section"></select><div class="cornell-columns"><label>Cues and Questions<textarea id="cornell-cues" rows="4" maxlength="8000" placeholder="What should I come back to?"></textarea></label><label>Notes<textarea id="cornell-writing" rows="6" maxlength="16000" placeholder="Arguments, passages or questions in your own words"></textarea></label></div><button type="button" data-cornell-quote hidden>Add Selected Passage</button><label class="cornell-summary">Essay Summary<textarea id="cornell-summary" rows="4" maxlength="8000" placeholder="How would I explain the essay to someone else?"></textarea></label><div class="cornell-actions"><button type="button" data-cornell-save>Save Notes</button><button type="button" data-cornell-download>Download Notes</button></div><p class="cornell-status" role="status"></p></div>';
   const media = matchMedia('(min-width: 900px)');
   const positionNotebook = () => {
     if (media.matches && rail) rail.prepend(notebook);
@@ -147,7 +147,7 @@
   notebook.querySelector('[data-cornell-save]').addEventListener('click', () => persist(true));
   notebook.querySelector('[data-cornell-download]').addEventListener('click', () => {
     stage();
-    const lines = [title, 'Cornell Notes', location.origin + location.pathname, ''];
+    const lines = [title, 'Reading Notes', location.origin + location.pathname, ''];
     const keys = new Set(pages.map(p => p.key));
     const ordered = pages.map(p => saved.sections[p.key]).filter(Boolean);
     for (const [key, entry] of Object.entries(saved.sections)) {
@@ -223,7 +223,13 @@
   }));
   pagePicker.addEventListener('change', () => setActive(Number(pagePicker.value), true));
   function step(delta) {
-    if (inPages && index + delta >= 0 && index + delta < pages.length) setActive(index + delta, true);
+    if (!inPages || index + delta < 0 || index + delta >= pages.length) return;
+    setActive(index + delta, true);
+    if (document.documentElement.classList.contains('still') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    for(const element of pages[index].elements) element.animate?.(
+      [{opacity:.65,transform:'translateX('+ (delta*8) +'px)'},{opacity:1,transform:'none'}],
+      {duration:170,easing:'ease-out'}
+    );
   }
   [top, bottom].forEach(nav => {
     nav.querySelectorAll('[data-page-step]').forEach(button => button.addEventListener('click', () => step(Number(button.dataset.pageStep))));

@@ -2,19 +2,27 @@ const fs=require('node:fs'), path=require('node:path'), os=require('node:os');
 const {spawnSync}=require('node:child_process');
 const essays=require('../essays.json');
 const model='bulbul:v4-flash';
+const voices={male:'girish_en_documentary',female:'simran_en_narration'};
+const pronunciation=require('../narration-pronunciation.json');
+const normalized=Object.fromEntries(Object.entries(pronunciation).map(([k,v])=>[k.toLowerCase(),v]));
+const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const pronRe=new RegExp('(?<![\\p{L}\\p{M}])('+Object.keys(normalized).sort((a,b)=>b.length-a.length).map(escapeRegex).join('|')+')(?![\\p{L}\\p{M}])','giu');
+function spoken(text) { return plain(text).replace(pronRe,m=>normalized[m.toLowerCase()]||m); }
+
 const segmenter=new Intl.Segmenter('en-IN',{granularity:'sentence'});
 function plain(text){
  return text.replace(/<[^>]+>/g,' ').replace(/\[\d+(?:\s*[,–-]\s*\d+)*\]/g,'')
   .replace(/^##\s+/,'').replace(/&amp;/g,'&').replace(/&nbsp;|&#160;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 }
-function chunks(essay,max=2300){
+function chunks(essay,max=2300,sample=false){
  const out=[];let carry='';
- for(const para of [essay.title,...essay.body].map(plain).filter(Boolean)){
+ for(const [idx,para] of [essay.title,...(sample?essay.body.slice(0,2):essay.body)].map(spoken).filter(Boolean).entries()){
+   if(idx&&carry)carry+='\n';
    for(const {segment} of segmenter.segment(para)){
      const sentence=segment.trim();
      if(sentence.length>max)throw new Error('Split this sentence before narrating '+essay.slug);
      if(carry.length+sentence.length+1>max){out.push(carry);carry='';}
-     carry+=(carry?' ':'')+sentence;
+     carry+=(carry&&!carry.endsWith('\n')?' ':'')+sentence;
    }
  }
  if(carry)out.push(carry);
@@ -24,24 +32,25 @@ async function main(){
  const args=process.argv.slice(2);
  const estimate=args.includes('--estimate');
  const all=args.includes('--all');
+ const sample=args.includes('--sample');
  const positional=args.filter(x=>!x.startsWith('--'));
  const selected=all||(!positional.length&&estimate)?essays:positional.map(slug=>{
   const e=essays.find(item=>item.slug===slug);if(!e)throw new Error('Unknown essay: '+slug);return e;
  });
  if(!selected.length)throw new Error('Choose an essay slug or --all. Add --estimate to preview cost.');
- const jobs=selected.map(e=>[e,chunks(e)]);
+ const jobs=selected.map(e=>[e,chunks(e,2300,sample)]);
  const count=jobs.flatMap(([,parts])=>parts).reduce((n,s)=>n+[...s].length,0);
- const cost=2*count/1000;
- console.log(selected.length+' essays, '+count+' characters; estimated ₹'+cost.toFixed(2)+' before taxes, at ₹2 per 1,000 characters.');
+ const cost=2*count/1000*Object.keys(voices).length;
+ console.log(selected.length+' essays, '+count+' characters per voice; estimated ₹'+cost.toFixed(2)+' before taxes, at ₹2 per 1,000 characters.');
  if(estimate)return;
  const key=process.env.SARVAM_API_KEY;
- const speaker=process.env.SARVAM_SPEAKER;
+ const dict_id=process.env.SARVAM_DICT_ID;
  const budget=Number(process.env.SARVAM_MAX_INR);
- if(!key||!speaker||!Number.isFinite(budget)||budget<=0||cost>budget)
-  throw new Error('Configure SARVAM_API_KEY, a verified Indian-English SARVAM_SPEAKER, and a sufficient SARVAM_MAX_INR.');
- const out=path.resolve(__dirname,'../docs/audio');fs.mkdirSync(out,{recursive:true});
- for(const [essay,parts] of jobs){
-  const target=path.join(out,essay.slug+'.mp3');
+ if(!key||!Number.isFinite(budget)||budget<=0||cost>budget)
+  throw new Error('Configure SARVAM_API_KEY and a sufficient SARVAM_MAX_INR.');
+ const out=path.resolve(__dirname,sample?'../docs/audio/previews':'../docs/audio');fs.mkdirSync(out,{recursive:true});
+ for(const [essay,parts] of jobs) for(const [label,speaker] of Object.entries(voices)){
+  const target=path.join(out,essay.slug+'-'+label+'.mp3');
   if(fs.existsSync(target)){console.log('Already rendered: '+essay.slug);continue;}
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'mb-narration-'));
   try{
@@ -49,7 +58,7 @@ async function main(){
     const response=await fetch('https://api.sarvam.ai/text-to-speech',{
       method:'POST',headers:{'Content-Type':'application/json','api-subscription-key':key},
       signal:AbortSignal.timeout(45000),
-      body:JSON.stringify({model,speaker,text,language_code:'en-IN',pace:.94,speech_sample_rate:24000,output_audio_codec:'mp3'})
+      body:JSON.stringify({model,speaker,text,language_code:'en-IN',pace:1.02,speech_sample_rate:24000,output_audio_codec:'mp3',...(dict_id?{dict_id}:{})})
     });
     if(!response.ok)throw new Error('Sarvam returned HTTP '+response.status+' for '+essay.slug+', part '+(i+1)+'.');
     const result=await response.json();
@@ -67,4 +76,4 @@ async function main(){
  }
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
-module.exports={chunks,plain};
+module.exports={chunks,plain,spoken,voices};

@@ -41,6 +41,7 @@ for(const [id,,, ...refs] of lexicon){
 }
 const art = require('../artwork.json');
 const imagesSeen = new Set();
+const artURL = entry => entry[0]+(entry[0].startsWith('art/')?'?v=folio-2':'');
 function checkArtwork(entry, label) {
   assert.ok(entry?.length === 4 && entry[1].trim() && entry[2] > 0 && entry[3] > 0, 'Missing artwork metadata: ' + label);
   assert.ok(!imagesSeen.has(entry[0]), 'Artwork reused: ' + label);
@@ -52,10 +53,10 @@ function checkArtwork(entry, label) {
 const home = fs.readFileSync(path.join(root,'index.html'),'utf8');
 for (const id of subjects) {
   checkArtwork(art.subjects[id],id);
-  assert.ok(home.includes('src="./'+art.subjects[id][0]+'"'), 'Missing home artwork: '+id);
+  assert.ok(home.includes('src="./'+artURL(art.subjects[id])+'"'), 'Missing home artwork: '+id);
   assert.ok(home.includes('href="./subjects/'+id+'/"'), 'Missing home link: '+id);
   const page = fs.readFileSync(path.join(root,'subjects',id,'index.html'),'utf8');
-  assert.ok(page.includes('src="../../'+art.subjects[id][0]+'"'), 'Missing subject artwork: '+id);
+  assert.ok(page.includes('src="../../'+artURL(art.subjects[id])+'"'), 'Missing subject artwork: '+id);
   assert.ok(page.includes('id="connections"') && page.includes('id="essays-in-this-subject"'), 'Incomplete subject page: '+id);
   assert.ok(search.includes('"url":"/subjects/'+id+'/"'), 'Missing subject search entry: '+id);
 }
@@ -73,7 +74,7 @@ for(const e of essays){
  assert.ok(pdfBytes.subarray(0,5).toString()==='%PDF-'&&pdfBytes.length<150000,'Missing or oversized study PDF: '+e.slug);
  assert.ok(html.includes('href="../../'+pdf+'" download'),'Missing PDF link: '+e.slug);
  assert.ok(html.includes('data-essay-reader=')&&html.includes('data-applause'),'Reader controls missing: '+e.slug);
- assert.ok(html.includes('src="../../'+art.essays[e.slug][0]+'"') && html.includes('class="essay-lead-art"'), 'Missing essay artwork: '+e.slug);
+ assert.ok(html.includes('src="../../'+artURL(art.essays[e.slug])+'"') && html.includes('class="essay-lead-art"'), 'Missing essay artwork: '+e.slug);
  assert.equal((html.match(/class="everyday-example"/g)||[]).length,1,'Example missing or duplicated: '+e.slug);
  const quiz=html.split('id="self-check"')[1]?.split('class="refs"')[0]||'';
  assert.equal((quiz.match(/name="essay-check"/g)||[]).length,3,'Quiz must have three choices: '+e.slug);

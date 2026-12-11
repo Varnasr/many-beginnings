@@ -1174,5 +1174,61 @@
     }
    ]
   }
+ },
+ "sarasvati-river": {
+  "example": {
+   "title": "The stream behind the bus depot",
+   "body": [
+    "A neighbour tells you that she crossed a stream on her way to school. On an old aerial photograph, you can make out a bend behind the present bus depot. The shape is worth investigating. A dated photograph of the crossing could show the stream in use. The name the children used might survive in a school diary or in another person’s account. The bend itself cannot tell you either of those things."
+   ]
+  },
+  "check": {
+   "question": "What follows if sand near Kalibangan can be traced to the Sutlej and dated to about 8,000 years ago?",
+   "options": [
+    {
+     "label": "The authors of the Ṛgveda lived at Kalibangan.",
+     "feedback": "The sand provides no evidence of who composed a hymn or where they lived.",
+     "correct": false
+    },
+    {
+     "label": "Water carried Sutlej sediment there around the time the sand was buried.",
+     "feedback": "Source and burial age give grounds to infer past transport. They do not identify what people called the channel.",
+     "correct": true
+    },
+    {
+     "label": "The channel stopped carrying every kind of water at that date.",
+     "feedback": "The end of major flow can precede later seasonal runoff or supply through smaller branches.",
+     "correct": false
+    }
+   ]
+  }
+ },
+ "when-verse-became-song": {
+  "example": {
+   "title": "The Birthday Song",
+   "body": [
+    "Write down the words you use to wish someone a happy birthday. Then hear how people stretch the name to fit the tune, or start again together after someone comes in early. The written words alone do not tell you how many beats the name lasts. Nor do you need a melody to read those same words aloud."
+   ]
+  },
+  "check": {
+   "question": "What does the Smithsonian recording of the invitation to Agni let us hear?",
+   "options": [
+    {
+     "label": "Three tunes applied to a verse whose words also survive in the Ṛgveda.",
+     "feedback": "The three settings vary in their musical treatment of the same verse. The words can be compared with Ṛgveda 6.16.10.",
+     "correct": true
+    },
+    {
+     "label": "The only melody to which the verse has ever been sung.",
+     "feedback": "The track itself documents three settings in one recorded tradition.",
+     "correct": false
+    },
+    {
+     "label": "The metre and melody always change together.",
+     "feedback": "The settings change the performed sounds and timing. The underlying verse is the same.",
+     "correct": false
+    }
+   ]
+  }
  }
 }

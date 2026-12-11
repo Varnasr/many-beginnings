@@ -94,6 +94,12 @@
     "nirvana-and-emptiness"
   ],
   [
+    "palaeochannel",
+    "Palaeochannel",
+    "The remains of a former river channel. Its shape can show where water once flowed. Sediment and dating are needed to tell what kind of river occupied it and when.",
+    "sarasvati-river"
+  ],
+  [
     "pramana",
     "Pramāṇa",
     "A means of knowing. Classical Nyāya counts perception, inference, comparison and testimony. Whether a particular claim is warranted depends on how the means was used.",
@@ -118,6 +124,12 @@
     "islamic-legal-reasoning"
   ],
   [
+    "saman",
+    "Sāman",
+    "A melody used in Sāmavedic chanting. One verse may be sung in several different ways, with lengthened sounds or additional syllables.",
+    "when-verse-became-song"
+  ],
+  [
     "samsara",
     "Saṃsāra",
     "The cycle of birth and death. Different traditions explain differently what continues from one life to another, why the cycle continues and what brings it to an end.",
@@ -132,22 +144,34 @@
     "the-name-hinduism"
   ],
   [
+    "sarasvati",
+    "Sarasvatī",
+    "A river praised in Vedic hymns and the name of the later goddess associated with speech and learning. The literary references do not by themselves identify one ancient river channel.",
+    "sarasvati-river"
+  ],
+  [
     "sarna",
     "Sarna",
     "In the Oraon account discussed here, a sacred grove and a place of community worship. Some Adivasi people also use Sarna as a name for their religion. It should not be used as a blanket name for all Adivasi traditions.",
     "sarna-sacred-grove"
   ],
   [
-    "shunyata",
-    "Śūnyatā",
-    "Emptiness. In Madhyamaka Buddhist philosophy, things are empty of an independent nature of their own. The claim turns on dependence, rather than saying there is nothing at all.",
-    "nirvana-and-emptiness"
+    "shloka",
+    "Śloka",
+    "A verse form common in the Sanskrit epics, usually divided into four units of eight syllables. The metre gives the verse a pattern even when it is spoken rather than sung.",
+    "when-verse-became-song"
   ],
   [
     "stridhana",
     "Strīdhana",
     "A Sanskrit legal term for certain property belonging to a woman, including gifts recognised by particular texts. What counted, what she could dispose of, and who inherited it did not have a single answer across periods.",
     "womens-property"
+  ],
+  [
+    "shunyata",
+    "Śūnyatā",
+    "Emptiness. In Madhyamaka Buddhist philosophy, things are empty of an independent nature of their own. The claim turns on dependence, rather than saying there is nothing at all.",
+    "nirvana-and-emptiness"
   ],
   [
     "tzedakah",

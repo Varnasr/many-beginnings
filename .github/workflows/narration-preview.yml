@@ -1,0 +1,50 @@
+name: Render a Sarvam narration preview
+on:
+  workflow_dispatch:
+    inputs:
+      essay:
+        description: Essay slug, such as womens-property
+        required: true
+        default: womens-property
+      full_essay:
+        description: Render the complete essay rather than a short comparison
+        type: boolean
+        default: false
+      max_inr:
+        description: Maximum permitted estimate, before taxes, in INR
+        required: true
+        default: '10'
+permissions:
+  contents: read
+concurrency:
+  group: narration-preview
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: command -v ffmpeg
+      - name: Render a private preview artifact
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_DICT_ID: ${{ secrets.SARVAM_DICT_ID }}
+          FULL_ESSAY: ${{ inputs.full_essay }}
+          SARVAM_MAX_INR: ${{ inputs.max_inr }}
+          ESSAY: ${{ inputs.essay }}
+        run: |
+          [[ "$ESSAY" =~ ^[a-z0-9-]+$ ]] || exit 1
+          if [[ "$FULL_ESSAY" == "true" ]]; then
+            node scripts/narrate.cjs "$ESSAY"
+          else
+            node scripts/narrate.cjs --sample "$ESSAY"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: narration-preview
+          path: docs/audio/**/*.mp3
+          if-no-files-found: error
+          retention-days: 7
