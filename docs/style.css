@@ -862,3 +862,11 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
  .guided-index img{max-height:7.5rem}
  .prose .source-panel{padding:.8rem .85rem}
 }
+
+/* Highlighted key passages in essays */
+:root{--mark:#fff1a3;--mark-ink:inherit}
+[data-theme=dark]{--mark:#5a4b10;--mark-ink:#fff7d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--mark:#5a4b10;--mark-ink:#fff7d6}}
+.prose mark,.essay mark,article mark{background:var(--mark);color:var(--mark-ink);padding:.04em .16em;margin:0 -.04em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (forced-colors:active){.prose mark,article mark{background:Mark;color:MarkText}}
+@media print{.prose mark,article mark{background:#fff1a3!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
