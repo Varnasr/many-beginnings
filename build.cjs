@@ -30,7 +30,7 @@ const titleMarkup=s=>s.split(/(<[^>]+>)/).map((x,i)=>i%2?x:titleText(x)).join(''
 function titleLabels(html){
  const headings=html.replace(/(<h[1-6]\b[^>]*>)([\s\S]*?)(<\/h[1-6]>)/gi,(_,a,b,c)=>a+titleMarkup(b)+c);
  const menus=headings.replace(/(<nav\b[^>]*>)([\s\S]*?)(<\/nav>)/gi,(_,a,b,c)=>a+b.replace(/(<a\b[^>]*>)([\s\S]*?)(<\/a>)/gi,(_,start,label,end)=>start+label.split(/(<small\b[^>]*>[\s\S]*?<\/small>)/gi).map((part,i)=>i%2?part:titleMarkup(part)).join('')+end)+c)
-  .replace(/(<summary\b[^>]*>)([\s\S]*?)(<\/summary>)/gi,(_,a,b,c)=>a+titleMarkup(b)+c);
+  .replace(/(?<!<details name="essay-check">)(<summary\b[^>]*>)([\s\S]*?)(<\/summary>)/gi,(_,a,b,c)=>a+titleMarkup(b)+c);
  return menus.replace(/(<(?:p|a)\b[^>]*class="[^"]*\b(?:eyebrow|notebook-eyebrow|a11y-head|back)\b[^"]*"[^>]*>)([\s\S]*?)(<\/(?:p|a)>)/gi,(_,a,b,c)=>a+titleMarkup(b)+c);
 }
 function save(dir,html){
