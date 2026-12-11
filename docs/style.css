@@ -870,3 +870,58 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
 .prose mark,.essay mark,article mark{background:var(--mark);color:var(--mark-ink);padding:.04em .16em;margin:0 -.04em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media (forced-colors:active){.prose mark,article mark{background:Mark;color:MarkText}}
 @media print{.prose mark,article mark{background:#fff1a3!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* ===== Design pass, December 2026 =====
+   Type: EB Garamond for reading and headings (full coverage of IAST, Tamil
+   and Arabic transliteration, including ʿ ʾ ṁ ṟ ḻ ṉ), IBM Plex Sans for UI.
+   Literata stays as the fallback. */
+@font-face{font-family:"EB Garamond";src:url("fonts/eb-garamond.woff2") format("woff2");font-style:normal;font-weight:400 800;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("fonts/eb-garamond-italic.woff2") format("woff2");font-style:italic;font-weight:400 800;font-display:swap}
+:root{--serif:"EB Garamond",Literata,Georgia,serif;--display:"EB Garamond",Literata,Georgia,serif}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-kerning:normal}
+
+/* Reading column */
+.prose{font-family:var(--serif)!important;font-size:1.3rem!important;line-height:1.62!important;max-width:36em;font-variant-numeric:oldstyle-nums proportional-nums;font-feature-settings:"kern","liga","calt"}
+.prose p{text-wrap:pretty;hanging-punctuation:first allow-end;margin:0 0 1.05em}
+.prose p+p{margin-top:0}
+.prose i,.prose em{font-style:italic}
+.prose sup.cite{font-family:var(--sans);font-size:.62em;font-variant-numeric:lining-nums tabular-nums;margin-left:.08em}
+.prose h2{font:600 1.7rem/1.18 var(--display)!important;letter-spacing:-.005em!important;text-wrap:balance;margin:2.6rem 0 .85rem!important}
+h1{font-family:var(--display)!important;font-weight:500!important;letter-spacing:-.02em!important;text-wrap:balance}
+h2,h3{text-wrap:balance}
+.deck{font-family:var(--display);font-style:italic;font-size:1.32em;line-height:1.35;letter-spacing:0;text-wrap:balance}
+
+/* Labels: lighter tracking, easier to read */
+.eyebrow,.notebook-eyebrow{letter-spacing:.08em!important}
+
+/* Lists, takeaways, notes */
+.prose ul,.prose ol{padding-left:1.25em}
+.prose li{margin:.3em 0}
+.takeaways li,.everyday-example p{text-wrap:pretty}
+.notes li,.sources li,[id^="ref-"]{font-size:1.02rem;line-height:1.5;font-variant-numeric:lining-nums}
+
+/* In-page jumps land below the sticky header */
+[id]{scroll-margin-top:7.5rem}
+:target{scroll-margin-top:7.5rem}
+li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+
+/* Quiz answers read as sentences */
+.quiz-choices summary{text-transform:none;font-family:var(--serif);font-size:1.12rem;line-height:1.4}
+
+/* Tables and numbers in UI */
+.meta,.essay-meta,.essay-stats,time{font-variant-numeric:lining-nums tabular-nums}
+
+/* Phones */
+@media (max-width:640px){
+ .prose{font-size:1.2rem!important;line-height:1.58!important;hyphens:auto;-webkit-hyphens:auto;max-width:none}
+ .prose h2{font-size:1.45rem!important;margin-top:2.1rem!important}
+ h1{line-height:1.02!important}
+ nav[aria-label="Primary"]{grid-template-columns:repeat(4,auto)!important;justify-content:space-between!important;overflow:visible!important;gap:0!important}
+ nav[aria-label="Primary"] a{font-size:clamp(.74rem,3.35vw,.9rem)!important;padding-inline:.12rem!important;letter-spacing:0!important}
+ [id]{scroll-margin-top:8.5rem}
+}
+@media (max-width:360px){
+ nav[aria-label="Primary"] a{white-space:normal!important;font-size:.74rem!important}
+}
+@media print{.prose{font-size:11.5pt!important;line-height:1.45!important;max-width:none}}
