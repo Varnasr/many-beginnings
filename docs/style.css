@@ -972,3 +972,18 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
 .essay-applause button{display:inline-flex;align-items:center;gap:.48rem;background:var(--paper)}
 .essay-applause button[aria-pressed=true]{border-color:var(--accent);background:var(--field);color:var(--accent)}
 .essay-applause [role=status]{font:400 .87rem/1.45 var(--sans);color:var(--muted);margin:0}
+
+.lexicon{max-width:57rem;padding-block:clamp(2rem,6vw,4.5rem)}
+.lexicon>header p{max-width:63ch;color:var(--muted)}
+.lexicon-nav{display:flex;flex-wrap:wrap;gap:.25rem;margin:1rem 0 1.6rem}
+.lexicon-nav a{display:grid;place-items:center;min-width:44px;min-height:44px;border-bottom:1px solid var(--line);color:var(--accent);text-underline-offset:.2em}
+.lexicon-letter{display:grid;grid-template-columns:4.1rem minmax(0,1fr);gap:.3rem 1.35rem;border-top:1px solid var(--line);padding:.95rem 0;scroll-margin-top:6rem}
+.lexicon-letter h2{margin:.1rem 0 0;color:var(--accent)}
+.lexicon-letter dl,.lexicon-entry dd{margin:0}
+.lexicon-entry{scroll-margin-top:6rem;padding:.2rem 0 .85rem}
+.lexicon-entry+.lexicon-entry{border-top:1px solid var(--line);padding-top:.85rem}
+.lexicon-entry dt{font-weight:700;margin-bottom:.25rem}
+.lexicon-entry p{margin:0 0 .35rem}
+.lexicon-refs{font-size:.9rem;color:var(--muted)}
+.lexicon-refs a{color:var(--accent);text-underline-offset:.2em}
+@media(max-width:560px){.lexicon-letter{grid-template-columns:1fr}.lexicon-letter h2{padding-bottom:.45rem}}

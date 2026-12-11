@@ -7,7 +7,7 @@ const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
 const { guides } = require('../guided-trails.cjs');
-const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
+const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
   'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
@@ -31,6 +31,14 @@ for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 
   assert.ok(search.includes('"url":"/' + route + '/"'), 'Missing search entry: ' + route);
 }
 assert.match(fs.readFileSync(path.join(root, 'corrections', 'index.html'), 'utf8'), /id="report"/);
+const lexicon=require('../lexicon.json');
+const lexPage=fs.readFileSync(path.join(root,'lexicon','index.html'),'utf8');
+assert.ok(search.includes('"url":"/lexicon/"'),'Lexicon missing from site search');
+assert.equal(new Set(lexicon.map(([id])=>id)).size,lexicon.length,'Duplicated Lexicon entry');
+for(const [id,,, ...refs] of lexicon){
+ assert.ok(lexPage.includes('id="'+id+'"')&&search.includes('"url":"/lexicon/#'+id+'"'),'Missing Lexicon anchor or search result: '+id);
+ assert.ok(refs.every(slug=>slugs.has(slug)),'Unknown essay for Lexicon entry: '+id);
+}
 const art = require('../artwork.json');
 const imagesSeen = new Set();
 function checkArtwork(entry, label) {
