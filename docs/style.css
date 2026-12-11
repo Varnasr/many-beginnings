@@ -241,3 +241,31 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
 .chronology div p{margin:.35rem 0 .4rem}
 .chronology a{font-size:.93rem;color:var(--accent)}
 @media(max-width:620px){.chronology li{grid-template-columns:1fr;gap:.4rem;padding:.86rem 0}.chronology h2{font-size:1.4rem}}
+
+/* Reading typography */
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/plex.woff") format("woff");font-style:normal;font-weight:100 700;font-display:swap}
+@font-face{font-family:Literata;src:url("fonts/literata.woff") format("woff");font-style:normal;font-weight:200 900;font-display:swap}
+@font-face{font-family:Literata;src:url("fonts/literata-italic.woff") format("woff");font-style:italic;font-weight:200 900;font-display:swap}
+:root{--sans:"IBM Plex Sans",system-ui,sans-serif;--display:var(--sans);--serif:Literata,Georgia,serif}
+.brand,.footer span{font-weight:600;letter-spacing:-.025em}
+.notebook-intro h1{font-weight:600;letter-spacing:-.055em;line-height:1.01;font-size:clamp(3.3rem,6.2vw,6.2rem)}
+.notebook-intro p:not(.notebook-eyebrow):not(.notebook-byline){font-family:var(--serif);font-size:1.06rem;line-height:1.6}
+.notebook-index h2,.notebook-more h2,.notebook-section header h3{font-weight:600;letter-spacing:-.035em;line-height:1.08}
+.notebook-section strong{font-weight:600;font-size:1.19rem;line-height:1.26}
+.prose{font-size:1.12rem;line-height:1.76;max-width:70ch}
+.prose h1,.sectionTop h1{font-weight:600;line-height:1.07;letter-spacing:-.047em;font-size:clamp(2.3rem,5.4vw,4.35rem)}
+.prose h2{font-weight:600;font-size:1.57rem;line-height:1.18;margin-top:2rem}
+.prose .deck{font-family:var(--sans);font-weight:400;font-size:1.21rem}
+.prose .cite{font-family:var(--sans);font-size:.72em;padding-inline:.12em;line-height:0;vertical-align:super}
+.prose .cite a{text-decoration:underline;text-underline-offset:.14em;font-weight:600}
+.refs ol{padding-left:1.45em}
+.refs li{margin-bottom:.52em}
+.refs li:target{outline:2px solid var(--accent);outline-offset:3px}
+.cite-return{font:400 .85em var(--sans);white-space:nowrap}
+@media(max-width:560px){
+ .notebook-intro h1{font-size:clamp(2.28rem,10vw,3.5rem);letter-spacing:-.052em}
+ .notebook-intro p:not(.notebook-eyebrow):not(.notebook-byline){font-size:1.025rem;line-height:1.57}
+ .prose{font-size:1.065rem;line-height:1.73}
+ .prose h1{font-size:clamp(2.02rem,8.3vw,3rem)}
+ .prose .deck{font-size:1.1rem}
+}
