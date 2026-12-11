@@ -163,7 +163,7 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
 .notebook-eyebrow{font:660 .85rem/1.28 var(--sans);color:var(--leaf-gold);letter-spacing:.034em}
 .notebook-intro h1{font:500 clamp(3.7rem,6.3vw,6.65rem)/.91 var(--display);letter-spacing:-.052em;margin:.75rem 0 .72rem}
 .notebook-intro p:not(.notebook-eyebrow){font:400 1.12rem/1.49 var(--serif);max-width:46ch;color:#ece2cf}
-.notebook-intro p+p{margin-top:.6rem}
+.notebook-intro p+p,.notebook-purpose > p:first-child{margin-top:.6rem}
 .notebook-intro .notebook-byline{font:640 .91rem/1.4 var(--sans)!important;color:var(--leaf-gold)!important;margin-bottom:.83rem}
 .notebook-actions{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin-top:1.1rem}
 .notebook-actions a,.notebook-more a{display:inline-flex;min-height:44px;align-items:center;width:fit-content;color:var(--leaf-gold);font:680 .9rem/1.25 var(--sans)}
@@ -200,7 +200,7 @@ dialog input{clear:both;width:100%;min-height:44px;border:1px solid var(--line);
  .notebook-entrance{grid-template-columns:1fr}.notebook-still{order:2;min-height:0;aspect-ratio:1.78}.notebook-still img{object-position:center 55%}
  .notebook-intro{padding:1.43rem 1rem 1.31rem}
  .notebook-intro h1{font-size:clamp(2.85rem,12.7vw,4.6rem);letter-spacing:-.049em;margin:.48rem 0 .52rem}.notebook-intro h1 br{display:none}
- .notebook-intro .notebook-byline{margin-bottom:.65rem}.notebook-intro p:not(.notebook-eyebrow):not(.notebook-byline){font-size:1rem}.notebook-intro p+p{margin-top:.51rem}
+ .notebook-intro .notebook-byline{margin-bottom:.65rem}.notebook-intro p:not(.notebook-eyebrow):not(.notebook-byline){font-size:1rem}.notebook-intro p+p,.notebook-purpose > p:first-child{margin-top:.51rem}
  .notebook-actions{margin-top:.84rem;gap:.23rem .8rem}
  .notebook-index{padding:1.5rem 0 1.6rem}
  .notebook-index>header{padding-bottom:.57rem;gap:.13rem}.notebook-index nav{gap:.05rem .63rem}.notebook-index nav a{font-size:.85rem;min-height:35px}
@@ -449,7 +449,7 @@ button:hover,select:hover{border-color:var(--muted)}
 
 /* Hero refinements */
 .notebook-intro h1{margin-bottom:1.5rem}
-.notebook-intro h1+p{padding-top:1.5rem;border-top:1px solid var(--line);font-size:1.28rem!important;line-height:1.5!important;font-style:italic;color:var(--accent)!important;max-width:46ch}
+.notebook-intro .notebook-welcome > p:first-child{padding-top:1.5rem;border-top:1px solid var(--line);font-size:1.28rem!important;line-height:1.5!important;font-style:italic;color:var(--accent)!important;max-width:46ch}
 .notebook-actions{border:0;padding:0}
 .notebook-more h2{margin-bottom:.5rem}
 .foot-brand p a{color:var(--accent)}
@@ -589,7 +589,7 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
 .notebook-eyebrow{color:var(--gold)!important;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
 #site-title{color:var(--cream)!important;font-size:clamp(3.6rem,12vw,8.4rem)!important;line-height:.92!important;letter-spacing:-.035em;margin:.2em 0 .35em;max-width:none}
 #site-title{background:linear-gradient(180deg,var(--cream) 45%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.notebook-intro p{color:rgba(247,240,221,.92)!important}.notebook-intro p:nth-of-type(2){color:var(--gold)!important;font-size:1.3rem;font-style:normal}
+.notebook-intro p{color:rgba(247,240,221,.92)!important}.notebook-intro .notebook-welcome > p:first-child{color:var(--gold)!important;font-size:1.3rem;font-style:normal}
 .notebook-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
 .notebook-actions a{border-radius:999px!important;padding:.85rem 1.4rem!important;font-weight:700;text-decoration:none!important;border:2px solid var(--gold)!important;color:var(--gold)!important;background:transparent!important}
 .notebook-actions a:first-child{background:var(--gold)!important;color:var(--forest)!important}
@@ -769,7 +769,7 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
  .notebook-intro{width:calc(100% - 2.1rem);padding:.2rem 0 1.5rem}
  #site-title{font-size:clamp(2.4rem,11vw,4.65rem)!important;line-height:1.04!important;letter-spacing:-.038em;margin:.24em 0 .21em;overflow:visible}
  .notebook-intro p:not(.notebook-eyebrow){font-size:1rem!important;line-height:1.52!important}
- .notebook-intro h1+p{padding-top:.66rem;margin-top:.08rem}
+ .notebook-intro .notebook-welcome > p:first-child{padding-top:.66rem;margin-top:.08rem}
  .notebook-actions{margin-top:.8rem;row-gap:.45rem}
  .notebook-actions a{flex:0 0 auto;min-height:44px;font-size:.88rem;padding:.44rem .77rem!important}
  .page-home .featured{margin-block:1.3rem 0}
@@ -1010,7 +1010,8 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
 .margin-note-copy{display:block;font:700 1.47rem/1.08 MarginHand,cursive}
 html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 
-/* Use the full desktop content width without altering the phone layout. */
+/* Keep the full-width section, with a shorter measure for the paragraphs. */
+.notebook-copy,.notebook-copy > div { display: contents; }
 @media (min-width: 900px) {
  .page-home .notebook-entrance::after {
   background: linear-gradient(180deg, rgba(19,32,26,.43) 0%, rgba(19,32,26,.78) 36%, rgba(19,32,26,.93) 100%);
@@ -1018,10 +1019,26 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
  .page-home .notebook-intro {
   padding-block: clamp(3rem,5vw,5.4rem) clamp(4rem,6vw,6rem);
  }
- .page-home .notebook-intro > p:not(.notebook-eyebrow) {
+ .page-home .notebook-copy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
   width: 100%;
   max-width: none;
-  margin-inline: auto;
+  gap: clamp(2.2rem,5vw,5.2rem);
+  border-top: 1px solid var(--line);
+  padding-top: clamp(1.2rem,2.4vw,2rem);
+ }
+ .page-home .notebook-copy > div { display: block; min-width: 0; }
+ .page-home .notebook-intro .notebook-copy p { max-width: none; margin: 0; }
+ .page-home .notebook-intro .notebook-copy p + p { margin-top: .9rem; }
+ .page-home .notebook-copy .notebook-welcome > p:first-child {
+  border: 0; padding-top: 0; margin-top: 0; font-style: normal;
+ }
+ .page-home .notebook-purpose { position: relative; }
+ .page-home .notebook-purpose::before {
+  content: ''; position: absolute; inset-block: 0;
+  left: calc(clamp(2.2rem,5vw,5.2rem) / -2);
+  width: 1px; background: var(--line);
  }
  .page-home .notebook-intro > .notebook-eyebrow,
  .page-home #site-title { text-align: center; }
