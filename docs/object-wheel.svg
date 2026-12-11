@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390">
-<defs><pattern id="sand" width="7" height="9" patternUnits="userSpaceOnUse"><circle cx="1" cy="3" r=".65" fill="#fde0a3" opacity=".23"/><circle cx="5" cy="7" r=".8" fill="#2d1526" opacity=".53"/></pattern><path id="spoke" d="M0-20v-111 m-9-3 9 114 9-114"/></defs>
-<path fill="#513341" d="M0 0h600v390H0z"/><path fill="url(#sand)" d="M0 0h600v390H0z"/>
-<g stroke="#d69f77" fill="none"><path d="M0 66q179 57 295 10t305-19M-8 83q170 49 296 8t322-20M0 313q147-32 289-14t311-21M0 340q153-37 286-18t314-22" opacity=".5"/><path d="M103 90 41 59m450 251 60 29m-462-21-38 18m460-227 43-18" opacity=".65"/></g>
-<g transform="translate(300 192)" fill="none" stroke="#edbe89"><circle r="146" stroke-width="3"/><circle r="136" stroke-width="1.2"/><circle r="125" stroke-width="1.1"/><circle r="141" stroke-width="2.5" stroke-dasharray="1 4"/>
-<g stroke-width="1.4"><use href="#spoke"/><use href="#spoke" transform="rotate(45)"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(135)"/><use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(225)"/><use href="#spoke" transform="rotate(270)"/><use href="#spoke" transform="rotate(315)"/></g>
-<circle r="21" stroke-width="2"/><circle r="13" stroke-width="1.7"/><circle r="4" fill="#edbe89"/>
-<path d="M-165 0h10m310 0h10M0-162v9m0 307v9" stroke-width="2"/></g>
-</svg>

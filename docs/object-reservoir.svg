@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390">
-<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M1 0v7" stroke="#a69060" opacity=".68" stroke-width="1.1"/></pattern><pattern id="tide" width="31" height="12" patternUnits="userSpaceOnUse"><path d="M-9 7Q0 2 7 7t15 0 15 0" fill="none" stroke="#a7a17b" stroke-width="1.1"/></pattern><pattern id="wash" width="22" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="5" r=".6" fill="#a5b8a2" opacity=".35"/><circle cx="14" cy="13" r=".4" fill="#d9c28c" opacity=".5"/></pattern></defs>
-<path fill="#263d3c" d="M0 0h600v390H0z"/><path fill="url(#wash)" d="M0 0h600v390H0z"/>
-<g stroke="#c6ad74" fill="none"><path d="M40 104h520v29h-38v26h-38v26h-38v26h-38v26h-38v26h-38v26h-64v-26h-38v-26h-38v-26h-38v-26h-38v-26H78v-26H40z" stroke-width="2"/>
-<path d="M0 104h40v29h38v26h38v26h38v26h38v26h38v26h38v26h64v-26h38v-26h38v-26h38v-26h38v-26h38v-26h38v-29h40v236H0z" fill="url(#hatch)" stroke="none"/>
-<path d="M155 199q94-9 145 0t145 0v12h-38v26h-38v26h-38v24h-62v-24h-38v-26h-38v-26h-38z" fill="url(#tide)" stroke="none"/>
-<path d="M41 94h518M21 86h557M45 319h510m-488 13h466m-445 14h424M23 57h554" stroke-width=".7" opacity=".65"/>
-<path d="M302 81v209M52 179h500" stroke-dasharray="2 6" opacity=".6"/><circle cx="302" cy="130" r="16" opacity=".9"/><circle cx="302" cy="130" r="11" opacity=".65"/></g>
-</svg>

@@ -4,7 +4,7 @@ Varna Sri Raman’s reading notebook on history, myth, philosophy and religion.
 
 [Read Many Beginnings](https://many-beginnings.varnasr.chatgpt.site/)
 
-The essays link directly to their sources and to other pieces that take up the same question. Start with the cabinet on the homepage or follow a route in the reading map.
+The essays link directly to their sources and to other pieces that take up the same question. Start with the notebook on the homepage or follow a route in the reading map.
 
 ## Work on the site
 

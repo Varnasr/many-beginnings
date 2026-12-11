@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390">
-<defs><pattern id="stipple" width="12" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".8" fill="#e2c9a3" opacity=".3"/><circle cx="9" cy="9" r=".45" fill="#f1bc79" opacity=".42"/></pattern><path id="line" d="M0 0q45-14 114 0m-109 9q43-12 105 1m-105 9q47-10 111 2"/></defs>
-<path fill="#343b53" d="M0 0h600v390H0z"/><path fill="url(#stipple)" d="M0 0h600v390H0z"/>
-<g transform="rotate(-9 300 192)"><path d="M83 111q122-54 217-5 100-49 217 5v164q-114-40-217 9-106-49-217-9z" fill="#1b2533" stroke="#e3b77c" stroke-width="2"/>
-<path d="M94 103q111-53 206-7 99-46 207 7v160q-115-47-207 6-95-53-206-6z" fill="#d9bf90" stroke="#f4d5a0" stroke-width="1.8"/>
-<path d="M300 97v174" stroke="#6d4d3a" stroke-width="2"/><path d="M84 262q103-32 216 16 111-48 217-16m-429 7q112-28 212 15 105-43 214-14" fill="none" stroke="#9c7045" stroke-width="1.1"/>
-<g fill="none" stroke="#76523b" stroke-width="1"><use href="#line" x="130" y="131"/><use href="#line" x="132" y="169"/><use href="#line" x="138" y="208"/><use href="#line" x="350" y="133"/><use href="#line" x="351" y="173"/><use href="#line" x="349" y="211"/></g><path d="M303 116q5 74 3 151-4 35 35 40t25 20q-10 15-55 9" stroke="#a74d43" stroke-width="3" fill="none"/></g>
-</svg>
