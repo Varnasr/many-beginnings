@@ -798,3 +798,9 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
  .footer .foot-col a{min-height:40px}
  .footer .foot-legal{margin-top:.9rem;padding-bottom:.9rem}
 }
+
+.traditions-strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.4rem;border-top:1px solid var(--line);padding-block:1.1rem 1.5rem}
+.traditions-strip h2{font:600 clamp(1.45rem,3vw,2.15rem)/1.1 var(--serif);margin-bottom:.3rem}
+.traditions-strip p{color:var(--muted)}
+.traditions-strip a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-underline-offset:.19em}
+@media(max-width:700px){.traditions-strip{padding-block:1rem;gap:.25rem}}

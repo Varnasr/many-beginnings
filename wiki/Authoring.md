@@ -31,6 +31,10 @@ Use Title Case for navigation and headings, with small words such as “a” and
 
 Use a diagram to show a sequence, a comparison or layers of evidence. Label each part, keep the items short and say in the caption what the diagram does not establish. Do not imply that different traditions, types of evidence or sample sizes are equivalent because they share a row. Check the figure in light and dark modes and at phone width.
 
+## Standalone Traditions and Comparisons
+
+Place new essays under a subject with the optional `homeSubject` field. Use `traditions.json` to list a close reading or community history under a tradition. List comparisons separately under `related`, and name the community, place and source when an example is local. Do not group different communities as if a label settles what they practise.
+
 ## Other reading material
 
 - The thematic Reading Room draws from `reading-sources.json` and the subject groups in `build.cjs`. Add individual readings with a public link, not course or curriculum listings.
