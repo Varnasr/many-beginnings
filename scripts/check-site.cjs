@@ -60,6 +60,11 @@ for(const t of traditions){
 for(const e of essays){
  const html=fs.readFileSync(path.join(root,'essays',e.slug,'index.html'),'utf8');
  checkArtwork(art.essays[e.slug],e.slug);
+ const pdf='notes/'+e.slug+'.pdf';
+ const pdfBytes=fs.readFileSync(path.join(root,pdf));
+ assert.ok(pdfBytes.subarray(0,5).toString()==='%PDF-'&&pdfBytes.length<150000,'Missing or oversized study PDF: '+e.slug);
+ assert.ok(html.includes('href="../../'+pdf+'" download'),'Missing PDF link: '+e.slug);
+ assert.ok(html.includes('data-essay-reader=')&&html.includes('data-applause'),'Reader controls missing: '+e.slug);
  assert.ok(html.includes('src="../../'+art.essays[e.slug][0]+'"') && html.includes('class="essay-lead-art"'), 'Missing essay artwork: '+e.slug);
  assert.equal((html.match(/class="everyday-example"/g)||[]).length,1,'Example missing or duplicated: '+e.slug);
  const quiz=html.split('id="self-check"')[1]?.split('class="refs"')[0]||'';

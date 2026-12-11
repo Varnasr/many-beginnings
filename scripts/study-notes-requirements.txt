@@ -1,0 +1,3 @@
+# Isolated build dependencies for the Cornell notes booklet generator.
+fonttools==4.61.1
+reportlab==4.4.9

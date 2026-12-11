@@ -42,3 +42,11 @@ Use [Contributing](CONTRIBUTING.md) for pull requests and [Support](SUPPORT.md) 
 ### Editorial Artwork
 
 `artwork.json` maps the six subjects and each essay to its illustration, alternative text and image dimensions. Optimised WebP artwork lives in `docs/art/`; the two original subject illustrations remain at the root of `docs/`. The generated illustrations accompany the writing and are not documentary images. Preserve the distinction between a lead illustration and the diagrams within essays, which explain the arguments. When adding an essay, add a unique illustration and descriptive alt text, then rebuild and check the site.
+
+### Reading Tools
+
+Scrolling is the default. An essay’s optional page view, Cornell writing margin and selected passages run in the reader’s browser. Notes are local and can be exported as text. The authored study PDFs are independent downloads; see [the production notes](scripts/STUDY-NOTES.md) to rebuild them. They contain selectable text and clickable references.
+
+The main domain runs the applause function on Netlify. It stores one hashed random per-essay browser token per applause, with conditional writes; GitHub Pages calls that same endpoint. There is no reaction tracking on page load. Run `npm test` to check routes, PDF links, clap semantics and narration text preparation.
+
+If a device has an installed Indian-English voice, readers can choose it under **Read Aloud**. To offer prerecorded Indian-English narration instead, run `node scripts/narrate.cjs --estimate <essay-slug>` first. Rendering requires FFmpeg, an approved `SARVAM_MAX_INR` budget, a vetted `SARVAM_SPEAKER`, and `SARVAM_API_KEY` in the operator’s private environment. Do not commit the key or expose it to the website. Review names and quotations by ear before adding the MP3 to `docs/audio/`; rebuilding then enables a standard audio player for that essay.
