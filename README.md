@@ -1,15 +1,17 @@
 # Many Beginnings
 
-Varna Sri Raman’s reading notebook on history, myth, philosophy and religion.
+Varna Sri Raman’s notebook on history, religion and philosophy. The essays take up scripture, ancient history, caste, gender and the claims people make in their name. Each names its sources and links to related reading.
 
-[Read Many Beginnings](https://many-beginnings.varnasr.chatgpt.site/)
+**[Read the notebook](https://varnasr.github.io/many-beginnings/)** · [Reading map](https://varnasr.github.io/many-beginnings/map/) · [ChatGPT Sites edition](https://many-beginnings.varnasr.chatgpt.site/)
 
-The essays link directly to their sources and to other pieces that take up the same question. Start with the notebook on the homepage or follow a route in the reading map.
+## Maintaining the notebook
 
-## Work on the site
+- Start with the [maintainer wiki](wiki/Home.md).
+- Edit essay copy and references in `essays.json`, interview notes in `listening-notes.json`, and templates and reading routes in `build.cjs`.
+- Run `node build.cjs` to rebuild the HTML and search index in `docs/`. No external build packages are required.
+- Take a correction or technical issue to [Support](SUPPORT.md). See [Contributing](CONTRIBUTING.md) for the editorial standard.
+- The Actions workflow builds and deploys the GitHub Pages site from `docs/` on pushes to `main`. The ChatGPT Sites edition is a separate publication; see [Releasing](wiki/Releasing.md).
 
-Edit the essays in `essays.json` or the interview notes in `listening-notes.json`. Run `node build.cjs` from this folder to rebuild the HTML and search index in `docs/`. There are no build dependencies.
+## Rights and reuse
 
-GitHub Actions builds and deploys the site from `docs/`. In **Settings → Pages**, select **GitHub Actions** as the publishing source. The workflow runs on pushes to `main` and can also be run manually. The relative links work at both the GitHub Pages project path and the root of a custom domain.
-
-The webfonts are distributed under the SIL Open Font License. Copies of their licences are in `docs/fonts/`.
+The site code is [MIT licensed](LICENSE). That licence does not cover essays, artwork, or third-party materials. See [Content rights](CONTENT-RIGHTS.md). Webfont licences are in `docs/fonts/`.
