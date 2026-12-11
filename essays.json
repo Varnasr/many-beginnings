@@ -13,7 +13,8 @@
       "ancestry",
       "bangle",
       "pramana",
-      "itihasa"
+      "itihasa",
+      "indus-signs"
     ],
     "sources": [
       [
@@ -40,7 +41,8 @@
     "links": [
       "harappan-city",
       "vedic-evidence",
-      "pramana"
+      "pramana",
+      "harappans-and-indo-aryans"
     ],
     "sources": [
       [
@@ -68,7 +70,8 @@
       "authority",
       "ancestry",
       "origins",
-      "pramana"
+      "pramana",
+      "beyond-the-sanskrit-epics"
     ],
     "sources": [
       [
@@ -159,7 +162,8 @@
     "links": [
       "authority",
       "many-ramayanas",
-      "vedic-evidence"
+      "vedic-evidence",
+      "draupadi-dice-hall"
     ],
     "sources": [
       [
@@ -280,7 +284,8 @@
     "links": [
       "itihasa",
       "authority",
-      "bangle"
+      "bangle",
+      "sita-two-ordeals"
     ],
     "sources": [
       [
@@ -488,7 +493,8 @@
       "vedic-evidence",
       "mary-in-two-scriptures",
       "texts-in-context",
-      "caste-and-cosmic-body"
+      "caste-and-cosmic-body",
+      "the-name-hinduism"
     ],
     "sources": [
       [
@@ -762,7 +768,9 @@
       "vedic-evidence",
       "caste-and-cosmic-body",
       "sanatan-dharma",
-      "brahman-and-vedanta"
+      "brahman-and-vedanta",
+      "the-name-hinduism",
+      "beyond-the-sanskrit-epics"
     ],
     "sources": [
       [
@@ -784,6 +792,259 @@
       [
         "Devdutt Pattanaik, My Gita (Penguin catalogue)",
         "https://www.penguin.co.in/book_author/devdutt-patnaik/"
+      ]
+    ]
+  },
+  {
+    "slug": "indus-signs",
+    "short": "Indus signs",
+    "tag": "Reading the past",
+    "title": "A Signboard We Cannot Read",
+    "deck": "What the Indus signs can tell us before anyone agrees on how to read them.",
+    "body": [
+      "One of the finds at Dholavira is a row of ten large signs, formed from pieces of pale material and found by a gateway. It looks like something meant to be seen from a distance. That alone sets it apart from the tiny signs on many Indus seals. A name, a title and a symbol of authority would all make some sense there. So would a system of markings that does not spell out sentences. Until we can read the signs, the gate gives us a setting for the message, not its contents.",
+      "Most Indus inscriptions are short. Many are on seals, tablets and other small objects. We do not have a securely identified bilingual text that gives us the same message in an already readable script. A catalogue such as Iravatham Mahadevan’s <a href=\"https://books.google.com/books/about/The_Indus_Script.html?id=qp4SxwEACAAJ\"><i>The Indus Script: Texts, Concordance and Tables</i></a> helps a researcher see which signs recur and where they sit in a sequence. It helps distinguish a pattern in the finds from a pattern a reader might wish to see. A concordance cannot, on its own, assign sounds or meanings.",
+      "Asko Parpola’s <a href=\"https://researchportal.helsinki.fi/en/publications/deciphering-the-indus-script/\"><i>Deciphering the Indus Script</i></a> makes the case for a Dravidian linguistic basis for proposed readings. Steve Farmer, Richard Sproat and Michael Witzel <a href=\"https://etana.org/node/7709\">argued in 2004</a> that the signs did not encode a complete linguistic script. In 2009, Rajesh Rao and colleagues <a href=\"https://pubmed.ncbi.nlm.nih.gov/19389998/\">found statistical patterns in the ordering of signs</a> which, in their analysis, looked more like those in linguistic systems than in the nonlinguistic systems they tested. The statistical result does not produce a translation. And the fact that a system has proved difficult to decipher does not show that it was incapable of recording language.",
+      "A convincing reading would have to do work outside the handful of signs used to propose it. Could another reader apply its rules to a different inscription and get a result that fits the object, the context and the rest of the sign system? What does it predict about a sequence left out of the original analysis? Those tests matter more than how well an attractive translation fits one seal. There is no generally accepted decipherment. That means there are things we cannot yet say about the languages of the Indus cities, including whether a particular seal bears a Sanskrit, Dravidian or other name."
+    ],
+    "links": [
+      "harappan-city",
+      "harappans-and-indo-aryans",
+      "pramana"
+    ],
+    "sources": [
+      [
+        "Dholavira nomination dossier and archaeological documentation (UNESCO)",
+        "https://whc.unesco.org/en/list/1645/documents/"
+      ],
+      [
+        "Iravatham Mahadevan, The Indus Script: Texts, Concordance and Tables (ASI, 1977)",
+        "https://books.google.com/books/about/The_Indus_Script.html?id=qp4SxwEACAAJ"
+      ],
+      [
+        "Asko Parpola, Deciphering the Indus Script (1994)",
+        "https://researchportal.helsinki.fi/en/publications/deciphering-the-indus-script/"
+      ],
+      [
+        "Farmer, Sproat and Witzel, The Collapse of the Indus-Script Thesis (2004)",
+        "https://etana.org/node/7709"
+      ],
+      [
+        "Rao et al., Entropic Evidence for Linguistic Structure in the Indus Script, Science (2009)",
+        "https://pubmed.ncbi.nlm.nih.gov/19389998/"
+      ]
+    ]
+  },
+  {
+    "slug": "harappans-and-indo-aryans",
+    "short": "Harappans and Indo-Aryans",
+    "tag": "Reading the past",
+    "title": "Harappans, Indo-Aryans and the “Original Indian”",
+    "deck": "What archaeology, ancient DNA and historical linguistics can establish about early South Asia.",
+    "body": [
+      "There is a difficulty with asking whether the Harappans and the Aryans were the same people. “Harappan” names an archaeological civilisation, known through material remains distributed across a large area. “Indo-Aryan” names a branch of languages and, in a particular textual context, can describe the people who spoke those languages. It is not the name of a race. In the absence of a generally accepted decipherment of the Indus signs, we cannot look at a seal and identify the language of the person who made it.",
+      "The archaeological dates show why it helps to be precise. Mature Harappan urbanism is conventionally dated to about 2600–1900 BCE. That is a range for an urban phase, not the beginning and end of human life at every Indus site. The oldest surviving Vedic hymns are usually placed in the second millennium BCE on linguistic and comparative grounds. An orally transmitted hymn does not have the same dating evidence as a wall or a burial. We should not move either range until it matches the conclusion we wanted at the outset.",
+      "In 2019 Vasant Shinde and colleagues <a href=\"https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_1.pdf\">reported an ancient genome from Rakhigarhi</a>, with no detectable Steppe pastoralist-related ancestry in that person. In a separate study, Vagheesh Narasimhan and colleagues <a href=\"https://pubmed.ncbi.nlm.nih.gov/31488661/\">modelled ancestry from a wider sample across South and Central Asia</a> and found evidence for later movement of Steppe-related ancestry into South Asia. These studies work at different scales. The first cannot tell us what every Harappan person’s ancestry was, and the second does not observe any individual changing their language. The timing and pattern of migration can inform a linguistic argument without settling it by themselves.",
+      "None of this requires a choice between an untouched indigenous civilisation and a story in which every earlier inhabitant disappeared. Population movement can coexist with continuity in farming, settlement and ordinary life. The research question is which people moved, where, when and what changed as a result. The political question of who belongs to India cannot be adjudicated by a claim to have an especially old ancestor. “Indian” is a useful word for the present in a way it cannot be for a body from Rakhigarhi."
+    ],
+    "links": [
+      "ancestry",
+      "indus-signs",
+      "harappan-city",
+      "vedic-evidence"
+    ],
+    "sources": [
+      [
+        "Archaeological Site of Harappa, Pakistan’s UNESCO Tentative List entry",
+        "https://whc.unesco.org/en/tentativelists/1878/"
+      ],
+      [
+        "Shinde et al., An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers, Cell (2019)",
+        "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_1.pdf"
+      ],
+      [
+        "Narasimhan et al., The Formation of Human Populations in South and Central Asia, Science (2019)",
+        "https://pubmed.ncbi.nlm.nih.gov/31488661/"
+      ],
+      [
+        "Stephanie W. Jamison and Joel P. Brereton, The Rigveda, introduction and dating (2014)",
+        "https://academic.oup.com/book/33632"
+      ]
+    ]
+  },
+  {
+    "slug": "the-name-hinduism",
+    "short": "The name Hinduism",
+    "tag": "Religion and public life",
+    "title": "The History of the Name Hinduism",
+    "deck": "An argument about what a common name can, and cannot, tell us about a history of religious difference.",
+    "body": [
+      "The word “Hinduism” can usefully name a family of religious practices and traditions. It becomes less useful when it is made to name one ancient body of belief, with a single answer to questions about scripture, god, practice and belonging. The history of the name is one inquiry. The history of the people and practices it names is a much larger one.",
+      "In <a href=\"https://doi.org/10.1017/S0010417599003084\">“Who Invented Hinduism?”</a> (1999), David N. Lorenzen disputes the idea that British scholars created Hindu religious identity from nothing in the nineteenth century. He looks for precolonial evidence that people identified and debated religious differences. That finding matters. It gives no reason to imagine that everyone who might be included under the name agreed on a doctrine. Conversely, the influence of colonial classifications does not require pretending that there were no religious affinities or common names before colonial government.",
+      "The disagreements are visible within bodies of learning many people would readily call Hindu. Śaṅkara’s Advaita and Madhva’s Dvaita disagree about whether the self remains distinct from the divine in liberation. They work with overlapping textual inheritances. Reading a Purāṇa devoted to Viṣṇu alongside one centred on Śiva can raise a further question: who is supreme in this particular telling? Neither example exhausts the traditions. Both give us a reason to ask which work, lineage or practice a claim about “Hinduism” refers to.",
+      "The claim that there is one true Sanātana Dharma can mean several things. As a statement of faith, it belongs to whoever makes it. As a claim that every historical Hindu tradition taught the same doctrine, it can be checked against the texts and their disagreements. As a political demand that one interpretation should decide who belongs in India, it needs justification to the people it would place outside. The age or dignity of a name cannot supply that justification.",
+      "I use the name when it helps a reader know which traditions are being discussed. I want it to be possible to set the name aside for a few pages and read the actual argument. At that scale one can often see which differences disappear when a politician or a schoolbook tells us what everyone has always believed."
+    ],
+    "links": [
+      "sanatan-dharma",
+      "brahman-and-vedanta",
+      "texts-in-context",
+      "authority"
+    ],
+    "sources": [
+      [
+        "David N. Lorenzen, Who Invented Hinduism?, Comparative Studies in Society and History (1999)",
+        "https://doi.org/10.1017/S0010417599003084"
+      ],
+      [
+        "Madhva, Tattvaviveka, verses 1–5",
+        "https://madhva.in/tatvaviveka/tatvaviveka_01.html"
+      ],
+      [
+        "Central Hindu College, Sanâtana Dharma: An Advanced Text Book of Hindu Religion and Ethics (1903)",
+        "https://books.google.com/books/about/San%C3%A2tana_Dharma.html?id=iDBMAAAAIAAJ"
+      ]
+    ]
+  },
+  {
+    "slug": "beyond-the-sanskrit-epics",
+    "short": "Beyond the Sanskrit epics",
+    "tag": "Reading the past",
+    "title": "History Beyond the Sanskrit Epics",
+    "deck": "A Buddhist nun, a Tamil poem and a queen whose donations were recorded on a pillar.",
+    "body": [
+      "In the <a href=\"https://suttacentral.net/thig12.1/en/sujato/\"><i>Therīgāthā</i></a>, a woman named Puṇṇā goes to fetch water because she fears punishment from her employers. She asks a Brahmin why he stands in the same cold water when nobody is making him stand there. If bathing could wash away a wrong, she reasons, the creatures that spend their lives in water would have the advantage over everyone. Her argument starts in the difference between her work and his ritual. If we read only the ritual prescriptions, we miss the person in a position to ask that question.",
+      "Poem 192 of the Tamil <a href=\"https://projectmadurai.org/pm_etexts/utf8/pmuni0494_03.html\"><i>Puṟanāṉūṟu</i></a>, attributed to Kaṇiyaṉ Pūṅkuṉṟaṉār, opens by treating every place as one’s own and all people as kin. Its later lines compare a life to a raft carried by rushing water and look sceptically on the way we exalt the great and despise the small. The first line is widely quoted; the whole poem gives the thought a particular argument. As with the Sanskrit epics, it is worth distinguishing the poem, the collection in which it survives and the date of the copy or printed edition used to read it.",
+      "An inscription can be read beside either kind of poem. In the <a href=\"https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch\">Queen’s Edict</a>, Ashoka orders that gifts from Karuvaki, identified as the mother of Tivala, be credited to her. What survives is a directive about attribution, not a memoir by the queen. It gives us a name and something specific about how her donations were to be counted. The order also raises a question a genealogy might leave out: who normally received recognition for a gift made by a royal woman?",
+      "These sources come from different settings and ask different things of their listeners. A Buddhist verse makes an argument in a worker’s voice. A Tamil poem considers a life in relation to a world of strangers. A royal order records what officials were to do. One can read all three without drafting them into a single account of what ancient India believed. The point of reading across languages and genres is to find questions that a more familiar archive leaves unasked."
+    ],
+    "links": [
+      "vedic-evidence",
+      "authority",
+      "ashoka-after-kalinga",
+      "texts-in-context"
+    ],
+    "sources": [
+      [
+        "Therīgāthā 12.1, Puṇṇā, translated by Bhikkhu Sujato",
+        "https://suttacentral.net/thig12.1/en/sujato/"
+      ],
+      [
+        "Puṟanāṉūṟu 192, Tamil text and commentary, Project Madurai",
+        "https://projectmadurai.org/pm_etexts/utf8/pmuni0494_03.html"
+      ],
+      [
+        "Central Institute of Classical Tamil, Puṟanāṉūṟu editions",
+        "https://library.cict.in/ebooks/purananuru"
+      ],
+      [
+        "E. Hultzsch, Inscriptions of Asoka (1925), the Queen’s Edict",
+        "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch"
+      ]
+    ]
+  },
+  {
+    "slug": "draupadi-dice-hall",
+    "short": "Draupadi’s question",
+    "tag": "History & myth",
+    "title": "What Draupadi Asked the Dice Hall",
+    "deck": "A woman asks what power a man who has already surrendered his freedom can exercise over her.",
+    "body": [
+      "Before Draupadi enters the dice hall, she makes the messenger go back. He has told her that Yudhishthira lost her at dice. She asks him to find out which happened first: did the king lose himself, or did he lose her? The messenger has already told her the order. Her point is to make Yudhishthira answer for it in front of the people who watched him play. He says nothing. Read the exchange in <a href=\"https://www.ibiblio.org/sripedia/ebooks/mb/m02/m02066.htm\">Kisari Mohan Ganguli’s translation of the Sabhā Parva</a>.",
+      "The question is narrow enough to sound like a technicality. It concerns the standing of a man who has already surrendered his freedom. What power can he still exercise over someone else? Bhishma understands the difficulty and states both sides. A man who has lost his property cannot stake what belongs to another. Yet Bhishma also takes it for granted that a wife is subject to her husband. He further insists that Yudhishthira agreed to play. Draupadi challenges that account too. A man summoned to a game against practised gamblers, she argues, cannot simply be said to have staked freely. The assembly now has two questions to answer: what authority remained to him, and under what conditions had he acted?",
+      "Vikarna, one of the Kauravas, says Draupadi was never won. He points out that she was wife to all five Pandava brothers, that Yudhishthira had already lost himself and that Shakuni prompted the stake. Karna treats Draupadi as part of Yudhishthira’s possessions. He then uses her marriage to five men, the very circumstance Vikarna raised in her defence, as grounds to call her unchaste. He tells Duhshasana to strip her.",
+      "Draupadi never needs to formulate a general objection to marriage or to the ownership of women for her argument to expose what is happening. The assembly has treated the outcome of the game as settled, even though its men cannot agree on what made the wager valid. Duhshasana acts before that dispute is resolved. By asking the elders to decide in public, Draupadi makes their failure to intervene part of the story.",
+      "The section numbers above belong to Ganguli’s English translation. The <a href=\"https://bori.ac.in/department/mahabharata/\">Bhandarkar Oriental Research Institute</a> released its Sanskrit Critical Edition in September 1966 after consulting 1,259 manuscripts for the project as a whole. The editors printed a reconstructed text and recorded alternative readings in a separate apparatus. The date of a surviving manuscript tells us when that particular copy was made; the date of the edition tells us when editors finished comparing the evidence. Neither supplies a date for the dice game or establishes when its dialogue was first composed."
+    ],
+    "links": [
+      "karna-debt",
+      "sita-two-ordeals",
+      "caste-and-cosmic-body"
+    ],
+    "sources": [
+      [
+        "Mahābhārata, Sabhā Parva LXVI, translated by Kisari Mohan Ganguli",
+        "https://www.ibiblio.org/sripedia/ebooks/mb/m02/m02066.htm"
+      ],
+      [
+        "Bhandarkar Oriental Research Institute, project record of the Mahābhārata Critical Edition",
+        "https://bori.ac.in/department/mahabharata/"
+      ]
+    ]
+  },
+  {
+    "slug": "sita-two-ordeals",
+    "short": "Sita’s two ordeals",
+    "tag": "History & myth",
+    "title": "Why Does Sita Have to Prove It Twice?",
+    "deck": "Read the fire ordeal beside Sita’s later appeal to the Earth in the Sanskrit Rāmāyaṇa.",
+    "body": [
+      "After Ravana’s defeat, Sita explains to Rama that she had no control over what happened to her body while she was held captive. Her feelings towards him, she says, were within her control. Then she asks Lakshmana to build a pyre. In the <a href=\"https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga116/yuddharoman116.htm\"><i>Yuddha Kāṇḍa</i></a> of the Sanskrit <i>Rāmāyaṇa</i> attributed to Vālmīki, the proposal is hers, made in front of people who have just heard Rama reject her. Before stepping into the flames, she calls upon Agni to protect her. <a href=\"https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga118/yuddhaitrans118.htm\">Agni brings her out unharmed</a> and attests to her fidelity. Rama says he already knew it. He explains his conduct by invoking what people would have said had he taken her back without public proof.",
+      "That explanation becomes harder to accept if you keep reading. In the seventh book, the <i>Uttara Kāṇḍa</i>, Rama sends Sita away while she is pregnant after hearing what his subjects are saying about her. Years later, at his horse sacrifice, the sage Vālmīki testifies on her behalf. Rama accepts his word but again asks for a public oath. The previous ordeal has not been forgotten. Rama himself recalls it. It simply has not put an end to the demand.",
+      "The <a href=\"https://nithinpalal.com/granthalaya/ramayana/valmiki/7/97\">second scene</a> has a different conclusion. Sita stands before the assembly and calls on the Earth to open for her if she is telling the truth. She repeats the appeal three times. The goddess rises on a throne, takes Sita in her arms and descends with her. At the pyre, Agni could return her to Rama. This time the witness receives her and takes her away. The words of the oath still affirm her devotion to Rama. The difference is in what she asks the witness to do.",
+      "The numbering varies because editions make different decisions about the transmitted text. Robert P. Goldman and Sally J. Sutherland Goldman, in their <a href=\"https://assets.press.princeton.edu/chapters/i10906.pdf\">Princeton translation based on the Baroda Critical Edition</a>, give an example. The Baroda editors printed a passage describing Rama’s grief and anger after Sita’s departure in an appendix. The translators put it back into the narrative and mark it 88<sup>*</sup>, with a note explaining the choice. A critical edition reconstructs from surviving copies. It cannot tell us the year either episode was first composed.",
+      "Reading the passages together makes it possible to ask a question that the fire scene alone might seem to settle. What good is public vindication if a woman can be asked to prove the same thing again whenever the people judging her change their minds?"
+    ],
+    "links": [
+      "many-ramayanas",
+      "draupadi-dice-hall",
+      "bangle"
+    ],
+    "sources": [
+      [
+        "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa 6.116, Sanskrit Documents edition",
+        "https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga116/yuddharoman116.htm"
+      ],
+      [
+        "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa 6.118, Sanskrit Documents edition",
+        "https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga118/yuddhaitrans118.htm"
+      ],
+      [
+        "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa 7.97, Sita’s oath and return to the Earth",
+        "https://nithinpalal.com/granthalaya/ramayana/valmiki/7/97"
+      ],
+      [
+        "Goldman and Sutherland Goldman, introduction to Uttarakāṇḍa, p. 10 n. 17",
+        "https://assets.press.princeton.edu/chapters/i10906.pdf"
+      ]
+    ]
+  },
+  {
+    "slug": "ashoka-after-kalinga",
+    "short": "Ashoka after Kalinga",
+    "tag": "Reading the past",
+    "title": "What Ashoka Put on Stone After Kalinga",
+    "deck": "The famous expression of remorse survived outside Kalinga. What did Ashoka have inscribed in Kalinga itself?",
+    "body": [
+      "At Dhauli, near Bhubaneswar, Ashoka’s orders tell magistrates to think about what happens to people who are imprisoned without good reason. The king tells his officers to act impartially and says he will send a man to see whether they do. This is one of two inscriptions at Dhauli and Jaugada, in present-day Odisha, that give special instructions for the region. If you go looking for the famous account of Ashoka’s remorse after conquering Kalinga, you will not find it on either rock. The versions there omit three of the major edicts, including the one about the war.",
+      "That account survives elsewhere. In Major Rock Edict XIII, Ashoka says he conquered Kalinga eight years after his consecration. He gives enormous, round figures: 150,000 people deported, 100,000 killed and many more dead. Those are the king’s figures; the inscription does not tell us how they were obtained. What he says about the survivors is more particular. People who escaped the killing still suffered because their friends and relatives were dead or had been taken away. Among the people he names are religious practitioners of different kinds and householders. For a king to describe his own victory this way is worth noticing. The people of Kalinga do not get to tell us what it meant to them.",
+      "In the same edict Ashoka addresses forest communities within his dominions. He says he wants to win them over, then reminds them that he still has the power to kill. At the end he tells his descendants to prefer conquest by <i>dhamma</i>. If they do conquer, they are to exercise forbearance and impose light punishments. In Pillar Edict IV he sets out a three-day reprieve for people sentenced to death. It gives relatives time to intervene and the condemned, if no one comes forward, time to prepare for death. The edict leaves the death penalty in place.",
+      "Read the two inscriptions at Dhauli and Jaugada beside that one. The first asks magistrates to prevent unjust imprisonment and torture. The second tells officers to reassure people on the frontier who have yet to be conquered. Ashoka offers forgiveness within limits that he reserves the right to decide. In both inscriptions he speaks of people as his children. We do not know why the account of the war was left out at these sites. But the surviving instructions show what the king chose to say to his officials in Kalinga and what he wanted them to convey beyond it.",
+      "It is tempting to read all this as a story of conversion: Ashoka saw what the war had done and became a Buddhist. Minor Rock Edict I offers a less tidy account. Ashoka describes himself as a Buddhist lay follower and says that his commitment deepened after a period in which he made little progress. He supplies no scene at a battlefield to explain it. The Bhabru inscription, addressed to the Buddhist monastic community, recommends particular teachings for monks, nuns and lay followers. His advice to a wider public sounds different. Major Rock Edict XII asks people to exercise restraint when praising their own religious community or criticising another, and to learn about the teachings of others. There are also inscriptions at Barabar recording the gift of caves to the Ajivikas, a different religious community.",
+      "The question I come back to is what Ashoka thought a ruler owed the people he had the power to hurt. His edicts suggest he took that obligation seriously enough to give magistrates instructions and order inspections. They cannot tell us whether the man sent to inspect a prison took a complaint seriously, or whether a bereaved family in Kalinga thought the king had learnt anything at all. For that, we would need records other than the ones he ordered his officers to cut into stone.",
+      "<i>This essay is adapted from an earlier paper I wrote on Ashoka. I have revised it against the inscriptions and the sources listed below.</i>"
+    ],
+    "links": [
+      "beyond-the-sanskrit-epics",
+      "authority",
+      "justice-after-death"
+    ],
+    "sources": [
+      [
+        "E. Hultzsch, Inscriptions of Asoka (1925), Dhauli and Jaugada texts and translations, and Major Rock Edict XIII",
+        "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch"
+      ],
+      [
+        "Romila Thapar, A Translation of the Edicts of Aśoka: Separate Edicts I and II, Major Rock Edicts XII and XIII, and Pillar Edict IV",
+        "https://projects.mcah.columbia.edu/indianart/pdf/asoka_thapar.pdf#page=2"
+      ],
+      [
+        "Nayanjot Lahiri, Ashoka in Ancient India (2015)",
+        "https://www.jstor.org/stable/j.ctvjk2w8j"
+      ],
+      [
+        "Upinder Singh, Political Violence in Ancient India (2017)",
+        "https://www.jstor.org/stable/j.ctvgd32r"
       ]
     ]
   }
