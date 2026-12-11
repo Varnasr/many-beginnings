@@ -1,7 +1,11 @@
-# Editorial method
+# Sources and editorial review
 
-Start from a specific passage, artefact or historical claim. Name the text and translation, study, edition or excavation from which it comes. Prefer a source a reader can inspect. Use the linked text to check the exact words and a scholarly source to place them in context.
+The site’s own [Editorial Standard and Sources](https://varnasr.github.io/many-beginnings/editorial/) explains the approach to readers. This checklist is for editing a piece.
 
-Oral transmission, composition, redaction and manuscript copying are different events. A dated manuscript can show that a reading existed by the date of the copy. It does not independently date the narrated event. Archaeology, historical linguistics and genetics have different kinds of evidence. State when a conclusion needs more than one of them.
+- **Text:** Record the edition and translator, the book or chapter and the verse or page. Where a translation matters to the argument, compare another translation or the available original. Quote only what is needed.
+- **Archaeology and inscriptions:** Identify the object, findspot or inscription and the report or catalogue. Separate a dated find from a proposed use or identification and from an event in a text.
+- **Ancient DNA:** Name the study, sample and comparison. Keep claims about ancestry distinct from claims about language, social identity or religion.
+- **Interpretation:** Say what the writer is inferring. Link a source that would allow readers to check a claim even if they disagree with what the essay makes of it.
+- **Public material:** Publish bibliographic references and publicly available sources. Keep unpublished drafts, correspondence and restricted course files out of the public repository.
 
-The project has a position against communalism and xenophobia. That does not settle the meaning of a passage or allow a claim to outrun its evidence. Critique claims precisely. When evidence is insufficient, say so. Keep the original sources and the best objections visible.
+When a published factual error affects the argument, verify it against the source, correct the essay and add a dated note there. The reader-facing [Corrections page](https://varnasr.github.io/many-beginnings/corrections/) explains how to submit a report.

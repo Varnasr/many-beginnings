@@ -1,12 +1,17 @@
 # Contributing
 
-Corrections and source suggestions are welcome. Open an issue if a question requires discussion. Use a pull request for a clearly scoped fix.
+Use a branch and a pull request for a proposed change. Keep editorial, asset and infrastructure changes separate when possible. Link the affected page and explain what a reviewer should compare. If you only want to flag a problem, see [Support](SUPPORT.md).
 
-- Identify the edition or translation for a passage and distinguish its words from an interpretation.
-- Distinguish composition, redaction, the age of a surviving manuscript and the date of any event described in the text.
-- For an excavation, inscription or genetics paper, say what was actually observed and what the evidence cannot establish.
-- Link essays where the relation is clear; don't infer influence merely from resemblance.
-- Keep stable slugs, avoid restricted course materials and include the licences for any added fonts or other assets.
-- Run `node build.cjs` and review the changed pages and links. Do not publish drafts, personal data or private reading notes.
+## Editorial changes
 
-The maintainer has the final editorial decision. More detail is in the [wiki](wiki/Home.md).
+1. Identify the exact claim and whether the proposal changes the evidence, the interpretation or the wording.
+2. Link the primary passage or record and identify the edition, translator and locator where available. Use scholarly work to place it in context. A book title alone is not enough for a disputed claim about a specific verse, excavation or date.
+3. Follow the [essay format](wiki/Authoring.md). New full essays should be about 1,500 words, excluding notes and headings. Standalone short pieces should remain clearly identified as reading notes.
+4. Check the visible citation numbers, source descriptions and links. Where sources disagree, describe the disagreement. If a published mistake changes an argument, propose a dated correction note.
+5. Do not commit private course files, unpublished manuscripts, account details or secrets. Check asset and quotation rights before opening the pull request.
+
+## Site changes
+
+Run `node build.cjs` and `node scripts/check-site.cjs`. Review the generated diff so an intentional template change does not hide unrelated prose or citation edits. Check the affected pages on phone and desktop widths, including keyboard focus and links. If a repository file is generated, change its source and rebuild.
+
+See the [architecture notes](wiki/Architecture.md) for where files belong and the [release runbook](wiki/Releasing.md) for publication and rollback.

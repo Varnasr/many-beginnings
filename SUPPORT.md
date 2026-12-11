@@ -1,7 +1,8 @@
 # Support and corrections
 
-Use [GitHub Issues](https://github.com/Varnasr/many-beginnings/issues/new/choose) to report a broken page, a missing citation, an inaccessible layout or a factual correction.
+Many Beginnings has two public pages for reader enquiries:
 
-For a correction, include the page URL, the passage at issue and a source someone else can check. If the disagreement depends on a translation or edition, name it. For a display problem, include your browser and approximate screen size. Issues are public: do not include contact details, account information or unpublished material.
+- [Corrections](https://varnasr.github.io/many-beginnings/corrections/): factual errors, quotations, translations and citations. Include the essay URL, the passage at issue and a source to check.
+- [Support](https://varnasr.github.io/many-beginnings/support/): access or display problems, ways to help and contact information. For a technical issue, include the page, device and browser, what you did and what happened.
 
-For editorial contributions, see [Contributing](CONTRIBUTING.md). No response time is promised.
+Maintainers can also use the [repository issue templates](https://github.com/Varnasr/many-beginnings/issues/new/choose). Repository issues are public. Use the site’s email link if a report contains identifying information; do not post private notes or credentials. For a pull request, see [Contributing](CONTRIBUTING.md).

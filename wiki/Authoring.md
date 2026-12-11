@@ -1,9 +1,29 @@
-# Editing essays and sources
+# Authoring
 
-An entry in `essays.json` has a stable `slug`, a display `title`, a short `deck`, a `tag`, a list of body paragraphs, related essay `links` (by slug), and `sources` (label and URL). Use the existing entries as the model. Add publication-ready content only. The generator permits inline HTML in paragraphs, so never paste untrusted scripts or raw third-party markup.
+## Essay record
 
-To make a new essay discoverable, add it to the relevant notebook subject in `build.cjs`, and to a reading trail when there is a reason to read it alongside other essays. The search index is rebuilt automatically. Keep the same slug when changing a headline.
+Edit `essays.json`. Each record contains:
 
-For listening notes, add the timestamp in seconds, a heading, a paraphrase and an essay slug to `listening-notes.json`. Check the audio for quotes; auto-captions are not enough.
+| Field | Use |
+| --- | --- |
+| `slug` | Stable lower-case URL identifier. Do not change it for a headline revision. |
+| `tag`, `short` | Theme and short label. Use an existing theme in the generator. |
+| `title`, `deck` | Page heading and one-sentence description. |
+| `body` | Array of paragraph strings. A string beginning with `## ` is rendered as a section heading. |
+| `links` | Related essay slugs, not paths or full URLs. |
+| `sources` | Ordered pairs of a bibliographic label and a public source URL. |
 
-The four Paritosh Sinha lecture reading lists are recorded in `course-reading.json`. Publish bibliographic metadata and public source URLs, never a link to restricted course material. The historical timeline is maintained in `build.cjs`; identify whether each date concerns material evidence, estimated textual composition or modern publication.
+Citations such as `[1]` and `[1, 3]` in the body link to entries 1 and 3 of the source list. Numbering is one-based. Keep the body references in sync if you reorder sources. The generator accepts small amounts of inline HTML from trusted editors for emphasis and links; avoid raw pasted markup. Use HTTPS links and include locators in the citation label when the URL cannot express them.
+
+## Add or expand a piece
+
+1. Read the existing entry and its cited material. For a full essay aim for roughly 1,500 words of body prose, with evidence attached to particular claims.
+2. Keep the slug. Add a new record to the home page’s relevant subject in `build.cjs`. Put it in a reading route only if it belongs with the other pieces in that route. Search includes it automatically.
+3. Run the build and check the page. Follow a numbered note to its source list and back, and test the related essay links.
+4. For a substantive published correction, add a short dated note explaining what changed on the affected essay.
+
+## Other reading material
+
+- The thematic Reading Room draws from `reading-sources.json` and the subject groups in `build.cjs`. Add individual readings with a public link, not course or curriculum listings.
+- `listening-notes.json` contains timestamped notes. Paraphrase and check any short quotations against the audio.
+- The timeline lives in `build.cjs`. Distinguish a dated object, a proposed date of composition, the date of an event and the date of a modern edition.

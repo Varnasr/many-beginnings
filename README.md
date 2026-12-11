@@ -1,17 +1,36 @@
 # Many Beginnings
 
-Varna Sri Raman’s notebook on history, religion and philosophy. The essays take up scripture, ancient history, caste, gender and the claims people make in their name. Each names its sources and links to related reading.
+Many Beginnings is Varna Sri Raman’s notebook on history, religion and philosophy, published by ImpactMojo. The essays read scripture, argument and historical evidence with particular attention to caste and gender.
 
-**[Read the notebook](https://varnasr.github.io/many-beginnings/)** · [Reading map](https://varnasr.github.io/many-beginnings/map/) · [Timeline](https://varnasr.github.io/many-beginnings/timeline/) · [ChatGPT Sites edition](https://many-beginnings.varnasr.chatgpt.site/)
+[Read the site](https://varnasr.github.io/many-beginnings/) · [Reading Room](https://varnasr.github.io/many-beginnings/reading/) · [Editorial Standard and Sources](https://varnasr.github.io/many-beginnings/editorial/) · [Corrections](https://varnasr.github.io/many-beginnings/corrections/) · [Support](https://varnasr.github.io/many-beginnings/support/)
 
-## Maintaining the notebook
+## Build and preview
 
-- Start with the [maintainer wiki](wiki/Home.md).
-- Edit essay copy and references in `essays.json`, interview notes in `listening-notes.json`, the course bibliography in `course-reading.json`, and templates, timeline and reading routes in `build.cjs`.
-- Run `node build.cjs` to rebuild the HTML and search index in `docs/`. No external build packages are required.
-- Take a correction or technical issue to [Support](SUPPORT.md). See [Contributing](CONTRIBUTING.md) for the editorial standard.
-- The Actions workflow builds and deploys the GitHub Pages site from `docs/` on pushes to `main`. The ChatGPT Sites edition is a separate publication; see [Releasing](wiki/Releasing.md).
+Use a current LTS version of Node.js. The build uses only Node’s standard library. No package installation, environment variables, account or database is needed.
 
-## Rights and reuse
+```sh
+git clone https://github.com/Varnasr/many-beginnings.git
+cd many-beginnings
+node build.cjs
+node scripts/check-site.cjs
+python3 -m http.server 8000 --directory docs
+```
 
-The site code is [MIT licensed](LICENSE). That licence does not cover essays, artwork, or third-party materials. See [Content rights](CONTENT-RIGHTS.md). Webfont licences are in `docs/fonts/`.
+Open `http://localhost:8000/` in a browser. Use the server rather than opening an HTML file directly. Check a nested essay as well as the homepage.
+
+## What to edit
+
+| If you are changing… | Edit |
+| --- | --- |
+| Essay prose, citations or related readings | [essays.json](essays.json). See the [essay format](wiki/Authoring.md). |
+| Essay features such as supplementary material and related displays | [essay-extras.json](essay-extras.json) and the corresponding rendering in [build.cjs](build.cjs). |
+| Public bibliography or listening notes | [reading-sources.json](reading-sources.json) or [listening-notes.json](listening-notes.json). |
+| Navigation, timeline, editorial policy, corrections or support | [build.cjs](build.cjs), then rebuild. |
+| Styles, browser behaviour, illustrations or fonts | Source assets in [docs/](docs/). Do not edit generated HTML or `docs/search-index.js` by hand. |
+| Build or publication | [GitHub Pages workflow](.github/workflows/pages.yml) and the [release runbook](wiki/Releasing.md). |
+
+The maintained publication target is GitHub Pages. Changes merged to `main` trigger the Pages workflow. See the [maintainer handbook](wiki/Home.md) for previewing, reviewing and rolling back a release.
+
+## Contributing and rights
+
+Use [Contributing](CONTRIBUTING.md) for pull requests and [Support](SUPPORT.md) for the right reporting channel. The [MIT licence](LICENSE) applies to original site code. Essay text, editorial copy, images and third-party material are separate; see [Content rights](CONTENT-RIGHTS.md) before reusing them.
