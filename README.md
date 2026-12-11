@@ -2,7 +2,7 @@
 
 Varna Sri Raman’s notebook on history, religion and philosophy. The essays take up scripture, ancient history, caste, gender and the claims people make in their name. Each names its sources and links to related reading.
 
-**[Read the notebook](https://varnasr.github.io/many-beginnings/)** · [Reading map](https://varnasr.github.io/many-beginnings/map/) · [Timeline](https://varnasr.github.io/many-beginnings/timeline/) · [ChatGPT Sites edition](https://many-beginnings.varnasr.chatgpt.site/)
+**[Read the notebook](https://beginnings.impactmojo.in/)** · [Reading map](https://beginnings.impactmojo.in/map/) · [Timeline](https://beginnings.impactmojo.in/timeline/) · [ChatGPT Sites edition](https://many-beginnings.varnasr.chatgpt.site/)
 
 ## Maintaining the notebook
 
