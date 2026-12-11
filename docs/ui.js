@@ -24,3 +24,10 @@ input.oninput=show;
 dialog.addEventListener('close',()=>previous?.focus());
 theme.value=d.documentElement.dataset.theme||'device';
 theme.onchange=()=>{if(theme.value==='device')delete d.documentElement.dataset.theme;else d.documentElement.dataset.theme=theme.value;try{localStorage.setItem('mb-theme',theme.value)}catch{}};
+
+/* Essay of the day: rotates daily (India time) and can be paged by hand. */
+(()=>{const box=document.querySelector('[data-featured]');if(!box||!window.featuredEssays)return;
+const list=window.featuredEssays,card=box.querySelector('.featured-card');let i=Math.floor((Date.now()+19800000)/864e5)%list.length;
+const draw=(dir)=>{const x=list[i];card.href=x.u;card.querySelector('.featured-tag').textContent=x.g;card.querySelector('strong').textContent=x.t;card.querySelector('.featured-deck').textContent=x.d;
+if(dir&&!matchMedia('(prefers-reduced-motion:reduce)').matches)card.animate([{opacity:0,transform:'translateX('+(dir*14)+'px)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'})};
+box.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.f;i=(i+n+list.length)%list.length;draw(n)}));draw(0)})();
