@@ -1903,5 +1903,33 @@
         }
       ]
     }
+  },
+  "the-hour-before-sunset": {
+    "example": {
+      "title": "Singing Along From the Second Line",
+      "body": [
+        "Listen to a song you know from the beginning, then play it again from the same point in the middle. The sound at that point can be identical. When you hear the whole opening you can remember the lines you have just heard and anticipate the rest. When you start midway, you have to recognise where you have landed. The exercise lets you hear why Augustine needs attention, memory and expectation to explain the length of a psalm."
+      ]
+    },
+    "check": {
+      "question": "Why does Augustine choose a psalm he already knows?",
+      "options": [
+        {
+          "label": "He can distinguish what he has said, what he is saying, and what he still expects to say.",
+          "correct": true,
+          "feedback": "Yes. Memory and expectation change as his attention follows the words he is saying."
+        },
+        {
+          "label": "He can hear all the lines of the psalm at the same moment.",
+          "correct": false,
+          "feedback": "The lines pass one at a time. The earlier ones are available to him in memory, rather than in the sound he is hearing now."
+        },
+        {
+          "label": "He wants to show that everyone measures a minute differently.",
+          "correct": false,
+          "feedback": "His example concerns how someone attends to a sequence whose earlier and later parts are not sounding together."
+        }
+      ]
+    }
   }
 }

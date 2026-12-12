@@ -379,7 +379,7 @@ const wc=x=>x.body.filter(t=>!t.startsWith('## ')).join(' ').replace(/<[^>]+>|\[
 const WA='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.900 11.900 0 0 0 4.600 4.100c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.2-.2-.5-.3z"/></svg>';
 function boxes(x){const m=X[x.slug];if(!m)return '';const url=siteOrigin+link(x.slug);const txt=x.title+': '+m.summary;
 return '<aside class="takeaways"><p class="eyebrow">Key takeaways</p><ul>'+m.takeaways.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul></aside><aside class="inbrief"><p class="eyebrow">In brief · shareable summary</p><p class="inbrief-text">'+e(m.summary)+'</p><p class="share"><a class="share-wa" data-wa="'+e(txt)+'" href="https://wa.me/?text='+encodeURIComponent(txt+' '+url)+'" rel="noopener">'+WA+'Share on WhatsApp</a><button type="button" class="copy-sum" data-copy="'+e(txt+' '+url)+'">Copy summary</button></p></aside>';}
-const narrationPending=new Set(['galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones']);
+const narrationPending=new Set(['galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones','the-hour-before-sunset']);
 const essayDownloads=x=>{
  const pdf='notes/'+x.slug+'.pdf';
  if(!fs.existsSync('docs/'+pdf))throw Error('Missing study PDF: '+x.slug);
