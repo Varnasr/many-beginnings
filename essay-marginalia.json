@@ -2178,5 +2178,33 @@
       "tone": "implication",
       "note": "Two communities can have the same aromatic and put it to very different work."
     }
+  ],
+  "what-did-they-mean-by-bhang": [
+    {
+      "tone": "distinction",
+      "note": "The material in a seller’s records and what a host offers a guest are different parts of the story."
+    },
+    {
+      "tone": "evidence",
+      "note": "Check which kind of classification a document is using before translating one author’s words into another’s categories."
+    },
+    {
+      "tone": "implication",
+      "note": "This source can date an attestation. It cannot show who used the plant first or identify Vedic soma."
+    }
+  ],
+  "when-the-season-changes": [
+    {
+      "tone": "distinction",
+      "note": "Count what the writer has separated. Two rainy phases take the place of one of the cold-season distinctions."
+    },
+    {
+      "tone": "evidence",
+      "note": "This is a historical account of how habits were thought to change. The text gives no clinical test of the duration."
+    },
+    {
+      "tone": "implication",
+      "note": "Workload, shade and a source of heat can change exposure even when two workers share a calendar."
+    }
   ]
 }

@@ -1622,5 +1622,61 @@
         }
       ]
     }
+  },
+  "what-did-they-mean-by-bhang": {
+    "example": {
+      "title": "A Shop Ledger and a Guest List",
+      "body": [
+        "A grocer’s ledger can name the ingredients a family bought. A guest’s letter might mention that something was served as a welcome. The ledger and the letter can both be right without telling the same story. To know whether anyone felt obliged to accept the welcome, we would want to hear from the guests."
+      ]
+    },
+    "check": {
+      "question": "Why can the Bhāvaprakāśa put bhaṅgā and gañjā together when a colonial questionnaire separates them?",
+      "options": [
+        {
+          "label": "A medical list of names and an official classification have different purposes.",
+          "correct": true,
+          "feedback": "The Sanskrit entry identifies words in a medical tradition. The commission distinguishes materials for the purposes of regulation."
+        },
+        {
+          "label": "The terms refer to two plants unrelated to cannabis.",
+          "correct": false,
+          "feedback": "The terms can refer to different materials from the cannabis plant. They do not establish different species."
+        },
+        {
+          "label": "The commission proved that every historical medical use worked.",
+          "correct": false,
+          "feedback": "The commission’s text and witness testimony cannot establish modern clinical effectiveness."
+        }
+      ]
+    }
+  },
+  "when-the-season-changes": {
+    "example": {
+      "title": "When the Balcony Stays Wet",
+      "body": [
+        "Two households in the same city take a washing line down on different days. One has a covered balcony; the other has only an open terrace. A rainfall chart would help them understand when the rains usually come. It would not tell us who can dry a shirt without leaving it outside."
+      ]
+    },
+    "check": {
+      "question": "Why does a medical text sometimes distinguish the first rains from the later rains?",
+      "options": [
+        {
+          "label": "That distinction can serve a different purpose from dividing the year into two winters.",
+          "correct": true,
+          "feedback": "Caraka says a year can be divided differently according to what there is to do. Suśruta describes different conditions at the beginning and height of the rains."
+        },
+        {
+          "label": "It proves there is one set of modern dates for the monsoon across India.",
+          "correct": false,
+          "feedback": "Rainfall varies by place. The Tamil Nadu and Kerala examples show why that inference would be mistaken."
+        },
+        {
+          "label": "It shows that the texts stopped paying attention to winter entirely.",
+          "correct": false,
+          "feedback": "Winter still matters. One scheme groups it differently so that it can emphasise stages of rain."
+        }
+      ]
+    }
   }
 }
