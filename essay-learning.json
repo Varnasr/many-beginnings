@@ -2575,5 +2575,33 @@
         }
       ]
     }
+  },
+  "traditions-of-smoking": {
+    "example": {
+      "title": "What the Group Photo Leaves Out",
+      "body": [
+        "In a photo from a large meal, everyone seated may have a cup. The photo cannot tell you who was invited but stayed away, who washed the cups, or what rule decided who could sit. The evidence of cups and seating is still useful if you keep its limits in mind. Try looking at the chess print in the same way."
+      ]
+    },
+    "check": {
+      "question": "What does Asad Beg’s account establish most directly?",
+      "options": [
+        {
+          "label": "Asad brought tobacco he had found in Bijapur to Akbar’s court.",
+          "correct": true,
+          "feedback": "The episode tells us about a particular encounter at court. Tobacco was already available to Asad in Bijapur."
+        },
+        {
+          "label": "Asad was the first person to bring tobacco anywhere in India.",
+          "correct": false,
+          "feedback": "He says he obtained it in Bijapur, which means the account cannot establish the plant’s first arrival."
+        },
+        {
+          "label": "Akbar’s physician proved that water made tobacco smoke safe.",
+          "correct": false,
+          "feedback": "Asad describes an argument, not evidence that the smoke was safe."
+        }
+      ]
+    }
   }
 }

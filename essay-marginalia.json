@@ -2590,5 +2590,15 @@
       "tone": "evidence",
       "note": "A legal guarantee and a community’s room to act require separate evidence."
     }
+  ],
+  "traditions-of-smoking": [
+    {
+      "tone": "distinction",
+      "note": "A reference to smoke does not identify the plant or the way it was used."
+    },
+    {
+      "tone": "evidence",
+      "note": "Follow the two hoses in the print. Similar objects and a shared game do not show a shared pipe."
+    }
   ]
 }
