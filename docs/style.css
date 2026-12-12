@@ -960,6 +960,7 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
 .essay-resources{display:flex;flex-wrap:wrap;align-items:start;gap:.4rem 1.15rem;margin:0 0 1.6rem;padding-block:.45rem;border-block:1px solid var(--line)}
 .essay-resources [hidden],.essay-applause [hidden]{display:none!important}
 .essay-resources .essay-pdf,.essay-listen summary{display:inline-flex;align-items:center;min-height:44px;gap:.46rem;color:var(--accent);font:650 .92rem/1.35 var(--sans)}
+.essay-audio-status{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font:500 .88rem/1.35 var(--sans)}
 .essay-resources .essay-pdf{text-decoration:underline;text-underline-offset:.2em}
 .essay-pdf span{font-size:.68rem;letter-spacing:.08em;border:1px solid var(--line);padding:.12rem .22rem;text-decoration:none}
 .essay-listen summary{cursor:pointer;gap:.6rem}
