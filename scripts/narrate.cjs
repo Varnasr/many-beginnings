@@ -14,7 +14,29 @@ function plain(text){
  return text.replace(/<[^>]+>/g,' ').replace(/\[\d+(?:\s*[,–-]\s*\d+)*\]/g,'')
   .replace(/^##\s+/,'').replace(/&amp;/g,'&').replace(/&nbsp;|&#160;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 }
+function karnaChunks(essay,max,sample){
+ const parts=[];
+ let carry=spoken(essay.title)+': what he owed दुर्योधना.';
+ for(const raw of sample?essay.body.slice(0,2):essay.body){
+  const text=spoken(raw);
+  if(raw.startsWith('## ')){
+   if(carry)parts.push(carry);
+   carry=text.replace(/[.!?…]?$/,'.');
+   continue;
+  }
+  const sentences=[...segmenter.segment(text)].map(v=>v.segment.trim());
+  if(carry)carry+='\n\n';
+  for(const sentence of sentences){
+   if(sentence.length>max)throw Error('Split this sentence before narrating '+essay.slug);
+   if(carry.length+sentence.length+1>max){parts.push(carry.trim());carry='';}
+   carry+=(carry&&!carry.endsWith('\n')?' ':'')+sentence;
+  }
+ }
+ if(carry)parts.push(carry);
+ return parts;
+}
 function chunks(essay,max=2300,sample=false){
+ if(essay.slug==='karna-debt')return karnaChunks(essay,max,sample);
  const out=[];let carry='';
  for(const [idx,para] of [essay.title,...(sample?essay.body.slice(0,2):essay.body)].map(spoken).filter(Boolean).entries()){
    if(idx&&carry)carry+='\n';
@@ -56,9 +78,9 @@ async function main(){
   try{
    for(const [i,text] of parts.entries()){
     const response=await fetch('https://api.sarvam.ai/text-to-speech',{
-      method:'POST',headers:{'Content-Type':'application/json','api-subscription-key':key},
+      method:'POST',redirect:'error',headers:{'Content-Type':'application/json','api-subscription-key':key},
       signal:AbortSignal.timeout(45000),
-      body:JSON.stringify({model,speaker,text,language_code:'en-IN',pace:1.02,speech_sample_rate:24000,output_audio_codec:'mp3',...(dict_id?{dict_id}:{})})
+      body:JSON.stringify({model,speaker,text,language_code:'en-IN',pace:essay.slug==='karna-debt'&&label==='female'?0.97:1.02,temperature:essay.slug==='karna-debt'&&label==='female'?0.69:0.6,speech_sample_rate:24000,output_audio_codec:'mp3',...(dict_id?{dict_id}:{})})
     });
     if(!response.ok)throw new Error('Sarvam returned HTTP '+response.status+' for '+essay.slug+', part '+(i+1)+'.');
     const result=await response.json();
@@ -68,7 +90,7 @@ async function main(){
    }
    fs.writeFileSync(path.join(dir,'parts.txt'),parts.map((_,i)=>"file 'part-"+i+".mp3'").join('\n'));
    const joined=path.join(dir,'joined.mp3');
-   const ff=spawnSync('ffmpeg',['-v','error','-f','concat','-safe','1','-i','parts.txt','-map_metadata','-1','-codec:a','libmp3lame','-b:a','56k',joined],{cwd:dir,encoding:'utf8'});
+   const ff=spawnSync('ffmpeg',['-v','error','-f','concat','-safe','1','-i','parts.txt','-map_metadata','-1','-codec:a','libmp3lame','-b:a',(essay.slug==='karna-debt'?'40k':'56k'),joined],{cwd:dir,encoding:'utf8'});
    if(ff.status!==0)throw new Error('Unable to join audio for '+essay.slug+': '+(ff.stderr||ff.error));
    fs.copyFileSync(joined,target,fs.constants.COPYFILE_EXCL);
    console.log('Rendered '+target+'; audition proper names before publishing.');

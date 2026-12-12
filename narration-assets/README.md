@@ -1,0 +1,2 @@
+# Published Narration
+The manifest pins the exact MP3s that readers hear. The build verifies and assembles the binary parts into the public audio directory. To replace a recording, make new parts and update its byte count, part count and SHA-256 together. Do not include source text, credentials or any private narration previews in this directory. Only the Karna essay currently has published audio.

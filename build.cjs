@@ -1,4 +1,5 @@
 const fs=require('node:fs'), path=require('node:path');
+require('./scripts/assemble-audio.cjs');
 const E=require('./all-essays.cjs'), N=require('./listening-notes.json');
 const learning=require('./essay-learning.json');
 const A=Object.fromEntries(E.map(x=>[x.slug,x]));
@@ -335,9 +336,9 @@ return '<aside class="takeaways"><p class="eyebrow">Key takeaways</p><ul>'+m.tak
 const essayDownloads=x=>{
  const pdf='notes/'+x.slug+'.pdf';
  if(!fs.existsSync('docs/'+pdf))throw Error('Missing study PDF: '+x.slug);
- const versions=[['male','Girish · Documentary'],['female','Simran · Narration']].map(([id,label])=>['audio/'+x.slug+'-'+id+'.mp3',label]).filter(([src])=>fs.existsSync('docs/'+src));
+ const versions=[['male','Girish · Documentary'],['female','Simran · Documentary']].map(([id,label])=>['audio/'+x.slug+'-'+id+'.mp3',label]).filter(([src])=>fs.existsSync('docs/'+src));
  const voiceSelect=versions.length<2?'':'<label>Narrator <select>'+versions.map(([src,label])=>'<option value="/'+src+'">'+e(label)+'</option>').join('')+'</select></label>';
- const audio=versions.length?'<details class="essay-listen" data-recorded-voices><summary>Listen</summary><p>Indian-English narration generated with Sarvam.</p>'+voiceSelect+'<audio controls preload="none" src="/'+versions[0][0]+'" aria-label="Essay narration"></audio></details>':'';
+ const audio=versions.length?'<details class="essay-listen" id="listen" data-recorded-voices><summary>Listen</summary><p>Indian English narration generated with Sarvam. Choose a voice below.</p>'+voiceSelect+'<audio controls preload="none" src="/'+versions[0][0]+'" aria-label="Essay narration"></audio></details>':'';
  return '<div class="essay-resources" aria-label="Study options"><a class="essay-pdf" href="/'+pdf+'" download>Download Study Notes <span>PDF</span></a>'+audio+'</div>';
 };
 const applause='<aside class="essay-applause" data-applause><button type="button" hidden aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12 7 8a1.2 1.2 0 0 1 2.1-1l2 3-1.6-5.6a1.2 1.2 0 0 1 2.3-.7l2 6-.2-5.1a1.2 1.2 0 0 1 2.4-.1l.6 7.7 1.1-2.5a1.2 1.2 0 0 1 2.2.9l-1.1 4.5c-.7 3-2.1 5-5.5 5-2.5 0-4.4-1.5-5.6-3.3l-2.2-3a1.2 1.2 0 0 1 1.8-1.6l2 1.7"/><path d="M3 8 2 6m20 1 1-2M5 4 4 2m16 1 1-2"/></svg><span>Applaud</span></button><p role="status"></p></aside>';
