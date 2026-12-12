@@ -110,3 +110,23 @@
   .dys .object-caption{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem}
   .dys .object-subject{align-self:flex-start}
 }
+
+/* Bring the illustration closer to the masthead and close the gap after the catalogue. */
+.gallery-label-compact{display:none}
+.page-home .notebook-index{padding-bottom:.85rem}
+.page-home .notebook-index > .notebook-section:last-child{margin-bottom:0!important}
+.page-home .gallery-about{margin-top:clamp(1.15rem,2vw,1.8rem)}
+#notebook,#about-the-notebook{scroll-margin-top:8rem}
+@media(max-width:720px){
+  .gallery-mast.container,.exhibit.container{width:calc(100% - 2rem)}
+  .gallery-mast{padding-block:.8rem .35rem}
+  .page-home .gallery-name #site-title{font-size:clamp(2.05rem,9.6vw,3.4rem)!important;letter-spacing:-.032em}
+  .gallery-name h1 em{font-style:normal}
+  .gallery-name p{font-size:.87rem;line-height:1.32}
+  .gallery-subtitle-prefix,.gallery-label-wide,.gallery-domain{display:none}
+  .gallery-label-compact{display:inline}
+  .gallery-links{margin-top:0}
+  .gallery-links nav{gap:0 1.12rem}
+  .gallery-links nav a{font-weight:600}
+  .page-home .notebook-index{padding-bottom:.3rem}
+}

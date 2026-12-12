@@ -1,0 +1,36 @@
+/* Keep all primary destinations visible, including on a narrow phone. */
+.nav-compact{display:none}
+@media(max-width:1000px){
+  .header .head nav[aria-label="Primary"]{gap:.7rem}
+}
+@media(max-width:800px){
+  .header .head nav[aria-label="Primary"]{
+    grid-template-columns:repeat(6,max-content)!important;
+    justify-content:space-between!important;
+    gap:.1rem!important;
+    overflow-x:auto!important;
+  }
+  .header .head nav[aria-label="Primary"] a{
+    min-height:44px!important;
+    padding-inline:.07rem!important;
+    font-size:clamp(.71rem,3vw,.87rem)!important;
+    white-space:nowrap!important;
+  }
+  .nav-wide{display:none}
+  .nav-compact{display:inline}
+}
+
+/* Timeline entries remain in normal reading order on a phone. */
+.timeline-jump{display:flex;flex-wrap:wrap;gap:.25rem 1.05rem;border-block:1px solid var(--line);padding:.3rem 0;margin:1.1rem 0 1.8rem}
+.timeline-jump a{font-weight:650;text-decoration:underline;text-underline-offset:.2em;line-height:1.35}
+.timeline-section{scroll-margin-top:8rem}
+.timeline-section>h2{font:400 clamp(1.6rem,4.5vw,2.65rem)/1.15 var(--serif);margin:1.5rem 0 .45rem}
+.timeline-section .chronology{margin-top:.55rem}
+.timeline-section h3{font:650 clamp(1.2rem,3.8vw,1.45rem)/1.24 var(--serif);margin:0 0 .26rem}
+.timeline-links{display:flex;flex-wrap:wrap;gap:.05rem 1rem;margin-top:.28rem}
+.timeline-links a{line-height:1.35}
+.timeline-graphic details>summary{cursor:pointer;padding-block:.7rem;font-weight:650}
+@media(max-width:800px){
+ .timeline-jump{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.1rem .8rem}
+ .timeline-jump a{font-size:.83rem}
+}

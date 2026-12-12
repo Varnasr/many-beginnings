@@ -156,3 +156,11 @@ for (const entry of galleryEntries) {
 for (const marker of ['id="start-here"', 'id="notebook"', 'id="about-the-notebook"', 'data-featured', 'id="searchDialog"', 'guided-home', 'traditions-strip']) {
   assert.ok(galleryHome.includes(marker), 'Homepage lost entry point: ' + marker);
 }
+
+const timeline = fs.readFileSync(path.join(root,'timeline','index.html'),'utf8');
+for (const id of ['tl-0','tl-1','tl-2','tl-3','tl-4','tl-5']) assert.ok(timeline.includes('id="'+id+'"'), 'Existing timeline anchor was dropped: '+id);
+for (const [,,, , , , source, , slug] of require('../timeline-additions.cjs')) {
+  assert.ok(slugs.has(slug), 'Unknown essay linked from timeline: '+slug);
+  assert.match(source, /^https:\/\//, 'Timeline source needs a public HTTPS URL');
+}
+assert.ok(timeline.includes('aria-label="Reading Trails">Trails'), 'Reading Trails missing from primary navigation');
