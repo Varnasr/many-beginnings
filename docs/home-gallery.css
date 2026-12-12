@@ -78,7 +78,7 @@
 .page-home .home-start .home-start-arrow{color:var(--accent)}
 .page-home main > .home-start a:focus-visible{outline-color:var(--plum)}
 .gallery-about{
-  display:grid;grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr);align-items:start;gap:clamp(1rem,4vw,4rem);
+  display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);align-items:start;gap:clamp(1rem,3vw,3rem);
   padding:clamp(1.1rem,3vw,2.5rem);background:var(--field);border:1px solid var(--line);margin-block:clamp(2rem,5vw,4rem)
 }
 .gallery-about img{width:100%;height:auto;display:block}
@@ -104,7 +104,7 @@
   .object-controls{grid-area:1/2;margin:0;gap:.3rem}
   .filmstrip{padding-top:.35rem;gap:.42rem}
   .gallery-about{grid-template-columns:minmax(0,1fr)}
-  .gallery-about img{width:min(100%,20rem)}
+  .gallery-about img{width:100%}
   .page-home main > .home-start{width:calc(100% - 2rem)}
   .page-home main > .home-start li>a{grid-template-columns:4rem minmax(0,1fr) auto}
   .dys .object-caption{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem}
