@@ -46,7 +46,7 @@
 
 /* Readable labels in both explicit Dark and device-driven dark mode. */
 .map-page .net-wrap{background:var(--field);border-color:var(--line)}
-.map-page .net-nodes a text{fill:var(--ink);stroke:var(--field);stroke-width:3px;font-size:12px}
+.map-page .net-nodes a text{fill:var(--ink);stroke:var(--field);stroke-width:3px;font-size:14px}
 .map-page .net-nodes a circle{stroke:var(--ink);stroke-width:1.35px}
 .map-page .net-edges line{stroke:var(--muted);stroke-opacity:.36}
 .map-page .net.dim .net-nodes a{opacity:.45}
@@ -71,3 +71,9 @@
   margin-top:.24rem;padding:0;border:0;min-height:44px;background:transparent;color:var(--accent);
   text-decoration:underline;text-underline-offset:.24em;font-weight:600
 }
+
+/* Place map labels around the dots and show the full title on hover/focus. */
+.map-page .map-label-obscured{opacity:0;pointer-events:none}
+.map-page .map-label-tooltip{pointer-events:none}
+.map-page .map-label-tooltip rect{fill:var(--paper);stroke:var(--plum);stroke-width:1.4px}
+.map-page .map-label-tooltip text{fill:var(--ink);font:650 15px/1.2 var(--sans)}
