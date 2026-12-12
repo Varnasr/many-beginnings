@@ -1,13 +1,13 @@
 {
   "ancestry-female.mp3": {
-    "key": "ancestry-female-3de02a983b6d03d8.mp3",
-    "bytes": 3456356,
-    "sha256": "3de02a983b6d03d81db9c21d9b9dc289ab3badab65c6eea2e23677fc8a7b4318"
+    "key": "ancestry-female-ae13ae37e5dc06d4.mp3",
+    "bytes": 3465116,
+    "sha256": "ae13ae37e5dc06d4545f7998d902782338f2409f01243145f4e7cc618095d4f2"
   },
   "ancestry-male.mp3": {
-    "key": "ancestry-male-fa9d98ae3b7eb2d6.mp3",
-    "bytes": 3991076,
-    "sha256": "fa9d98ae3b7eb2d6a16b10f489210b851e02b3a6412a4c3b7cd3c3000c700923"
+    "key": "ancestry-male-3ba6e5dc49ec63dd.mp3",
+    "bytes": 4020956,
+    "sha256": "3ba6e5dc49ec63dd8921af03dbe3a1f64042e5fb28c7568841fc21bffcbd7e02"
   },
   "ashoka-after-kalinga-female.mp3": {
     "key": "ashoka-after-kalinga-female-e592baf4290347d8.mp3",
@@ -80,34 +80,34 @@
     "sha256": "2f0fe187ba3bd28ac33bb10bd4bec4ec4ee8596b133549f612cbd00b6d588249"
   },
   "cochin-copper-plates-female.mp3": {
-    "key": "cochin-copper-plates-female-d5851b7ac14acada.mp3",
-    "bytes": 3378836,
-    "sha256": "d5851b7ac14acada2d9a7bbf17c10670f75b60f26bb489fc7cbd0f265d42f617"
+    "key": "cochin-copper-plates-female-5c875a7a47b5f003.mp3",
+    "bytes": 3382556,
+    "sha256": "5c875a7a47b5f0039746568feea838ae8cc744409825ad4eb17e037056cd3a74"
   },
   "cochin-copper-plates-male.mp3": {
-    "key": "cochin-copper-plates-male-a0c51aa03917a029.mp3",
-    "bytes": 3844436,
-    "sha256": "a0c51aa03917a02948066366172d0026f337c339e2ed755d368247f8d3066017"
+    "key": "cochin-copper-plates-male-7e1915515f255397.mp3",
+    "bytes": 3849116,
+    "sha256": "7e1915515f2553974198b35e71b5db2f5727515432a5b8550a23ead2e89c988f"
   },
   "death-and-rebirth-female.mp3": {
-    "key": "death-and-rebirth-female-c72875a36fc8db7b.mp3",
-    "bytes": 3103196,
-    "sha256": "c72875a36fc8db7b23ae03de543ee53263030f586886c18baba35a6ce8ae97fa"
+    "key": "death-and-rebirth-female-8bcca1797fe285ac.mp3",
+    "bytes": 3102836,
+    "sha256": "8bcca1797fe285ac923c7043dde4d880ee45cc8f3146b4394d17b26d5467cca5"
   },
   "death-and-rebirth-male.mp3": {
-    "key": "death-and-rebirth-male-9a66039b8e19a0d4.mp3",
-    "bytes": 3560636,
-    "sha256": "9a66039b8e19a0d4c9793711b6385889405388788d538e0da2585c3f714539f5"
+    "key": "death-and-rebirth-male-5b551a55bdddd0d2.mp3",
+    "bytes": 3573716,
+    "sha256": "5b551a55bdddd0d248e639be4ad540e0de72eb052dbc67f197702ef6af0d3800"
   },
   "draupadi-dice-hall-female.mp3": {
-    "key": "draupadi-dice-hall-female-34db54a75f9a2c32.mp3",
-    "bytes": 3267116,
-    "sha256": "34db54a75f9a2c32f99923b46db2cb6d52d10980f6c056262a0d06020f3df60e"
+    "key": "draupadi-dice-hall-female-8324b8faac6e4a85.mp3",
+    "bytes": 3283196,
+    "sha256": "8324b8faac6e4a85d6aca3e4762a558be41db062175747d504c2d0e3ca3655d0"
   },
   "draupadi-dice-hall-male.mp3": {
-    "key": "draupadi-dice-hall-male-831a13a45c33c929.mp3",
-    "bytes": 3728756,
-    "sha256": "831a13a45c33c929d987594d3308e338b57904b580b44eb8896caf455f11f3aa"
+    "key": "draupadi-dice-hall-male-c73d3402929d934a.mp3",
+    "bytes": 3770756,
+    "sha256": "c73d3402929d934a3248a24ba7266c728f330d16dcad47c90af43e6daba03517"
   },
   "food-boundaries-female.mp3": {
     "key": "food-boundaries-female-2373d96439bb7878.mp3",
@@ -240,14 +240,14 @@
     "sha256": "6cc44efaf8862a2d2350feae0af3f307bfe02ca4d9cf1a550b598157748d5d98"
   },
   "many-ramayanas-female.mp3": {
-    "key": "many-ramayanas-female-06441215a9c47d34.mp3",
-    "bytes": 3069596,
-    "sha256": "06441215a9c47d34c6858914a2685b56d8f8bd1d66a186f08107c484b924ea4d"
+    "key": "many-ramayanas-female-4af81c2ffa0f2bd7.mp3",
+    "bytes": 3094676,
+    "sha256": "4af81c2ffa0f2bd791a14c558c4a2a83e4834fff27e71ec87541748a8bea93a3"
   },
   "many-ramayanas-male.mp3": {
-    "key": "many-ramayanas-male-89cfcc6e89ad8591.mp3",
-    "bytes": 3556076,
-    "sha256": "89cfcc6e89ad85914795d2ea2f07dfcb2ac5ce7304b3292580fa45ec12a330dc"
+    "key": "many-ramayanas-male-0b54146d31e7834c.mp3",
+    "bytes": 3571676,
+    "sha256": "0b54146d31e7834cf4e9ff9cbf5bbda80aba54d1c88e4f7a4a604c925da15644"
   },
   "mary-in-two-scriptures-female.mp3": {
     "key": "mary-in-two-scriptures-female-0950d81e9c6531b3.mp3",
@@ -350,14 +350,14 @@
     "sha256": "1c34f73e2c3a1fdf1a718335b81e2a0f15db6080d23f9b6dee044f8130b51fa6"
   },
   "santal-jaher-than-female.mp3": {
-    "key": "santal-jaher-than-female-6a9349488b2f857a.mp3",
-    "bytes": 3311636,
-    "sha256": "6a9349488b2f857a8315f081d13fd69bd2feee1efa04f16dd76f4d276d574e74"
+    "key": "santal-jaher-than-female-9093ed5966e2b36d.mp3",
+    "bytes": 3302156,
+    "sha256": "9093ed5966e2b36d24283a7567b89037e3ca53c60d5d79b4b0f4415da1b6065d"
   },
   "santal-jaher-than-male.mp3": {
-    "key": "santal-jaher-than-male-4bf53880454b8601.mp3",
-    "bytes": 3819116,
-    "sha256": "4bf53880454b860186b704091bdb74af2dff391d230698abec656549b35bf87e"
+    "key": "santal-jaher-than-male-afefd7b3deaab6f3.mp3",
+    "bytes": 3799556,
+    "sha256": "afefd7b3deaab6f32a3415dee3584657fdb66bc618c94c6719c7c93c032df3e4"
   },
   "sarasvati-river-female.mp3": {
     "key": "sarasvati-river-female-32a74c32f3c229c2.mp3",
@@ -390,14 +390,14 @@
     "sha256": "aff9387045c9f896fed937f57b64307c6cbfc18a7295f1f3cff58e4aba4c1416"
   },
   "sita-two-ordeals-female.mp3": {
-    "key": "sita-two-ordeals-female-963e3dddea8710cb.mp3",
-    "bytes": 2813036,
-    "sha256": "963e3dddea8710cbe6828cbb2db206905f289e9bd25bf70b492d67b4d048d4c2"
+    "key": "sita-two-ordeals-female-847ab2994dd34b72.mp3",
+    "bytes": 2836316,
+    "sha256": "847ab2994dd34b722c0d1fd807c048f940964a47f6f94f441fdf4aebca77fa3a"
   },
   "sita-two-ordeals-male.mp3": {
-    "key": "sita-two-ordeals-male-e9b0bd1d9348ca78.mp3",
-    "bytes": 3271316,
-    "sha256": "e9b0bd1d9348ca7840f6767418398dc842a6609c00dfd88bdf2633d1c5390ed8"
+    "key": "sita-two-ordeals-male-d6bb95466a4cfbe8.mp3",
+    "bytes": 3285956,
+    "sha256": "d6bb95466a4cfbe8bb4495561c2948fb2c04dddff31f66033a2b17e7e019feb1"
   },
   "sugar-in-the-milk-female.mp3": {
     "key": "sugar-in-the-milk-female-a0ea6da940c53101.mp3",
@@ -450,14 +450,14 @@
     "sha256": "6ceb6f36a1eb654aecfa84ccb83f3a89f2a81ef8d0c96bb6be38c0558b0049cc"
   },
   "vedic-evidence-female.mp3": {
-    "key": "vedic-evidence-female-a08a47e442050654.mp3",
-    "bytes": 2377676,
-    "sha256": "a08a47e4420506546fe50160e59746c1c45122ae21162d10a234864c3ddf19c3"
+    "key": "vedic-evidence-female-fd26cdd98157c8b0.mp3",
+    "bytes": 2382596,
+    "sha256": "fd26cdd98157c8b0309678c19d75ec1d4d66d2039e4153d46f2cf6328887ae51"
   },
   "vedic-evidence-male.mp3": {
-    "key": "vedic-evidence-male-843637734bcd29d2.mp3",
-    "bytes": 2774036,
-    "sha256": "843637734bcd29d2c8cf66a492f7e50f8eb5f7c5540e1e43ae6a53eaabef7c89"
+    "key": "vedic-evidence-male-4360d6ebc3c7adc4.mp3",
+    "bytes": 2775236,
+    "sha256": "4360d6ebc3c7adc460201ab7ced2969c2b17030d26e1b6b51914e11f031e1ba6"
   },
   "what-is-emptiness-female.mp3": {
     "key": "what-is-emptiness-female-327953077fe50fc3.mp3",
@@ -470,14 +470,34 @@
     "sha256": "ed76cf8904812d23bcb9b0ff959d264044c1569af6a64f758a5548e72f8cc915"
   },
   "what-manu-made-sacred-female.mp3": {
-    "key": "what-manu-made-sacred-female-d13f94932e7457c0.mp3",
-    "bytes": 2691956,
-    "sha256": "d13f94932e7457c059fe3b76c68aa932cfbe4ee5367a20eaba05a3d2ab281942"
+    "key": "what-manu-made-sacred-female-99387de7790995bc.mp3",
+    "bytes": 2727356,
+    "sha256": "99387de7790995bcd29eda4e5c5eafc024938b0bb1ddc950cb91f446c4a7a5a0"
   },
   "what-manu-made-sacred-male.mp3": {
-    "key": "what-manu-made-sacred-male-d6493feb57f5dfc2.mp3",
-    "bytes": 3137996,
-    "sha256": "d6493feb57f5dfc2623ee47588c5547f72d348e380b972e4a343ecfdb9594b72"
+    "key": "what-manu-made-sacred-male-3f3fee006e01489c.mp3",
+    "bytes": 3151676,
+    "sha256": "3f3fee006e01489cbd569d7e7eb734a95a70c7cc6b5390987b961ae80ef5f750"
+  },
+  "what-rama-ate-female.mp3": {
+    "key": "what-rama-ate-female-b7803a431964da9a.mp3",
+    "bytes": 2313956,
+    "sha256": "b7803a431964da9a920245c956d39099e705bd3efd66f00a16d363ad21a286c8"
+  },
+  "what-rama-ate-male.mp3": {
+    "key": "what-rama-ate-male-4fc42a1f070e344e.mp3",
+    "bytes": 2665316,
+    "sha256": "4fc42a1f070e344e1085a3cb4de2d3ebad5c5f218733f10bb43d7e05cd74f372"
+  },
+  "what-was-in-the-soma-cup-female.mp3": {
+    "key": "what-was-in-the-soma-cup-female-6ffe5c02118b3917.mp3",
+    "bytes": 2437436,
+    "sha256": "6ffe5c02118b3917763e1c5870031671630124b8893fde144c2d926e1c8b49a5"
+  },
+  "what-was-in-the-soma-cup-male.mp3": {
+    "key": "what-was-in-the-soma-cup-male-165a1d78db934623.mp3",
+    "bytes": 2843516,
+    "sha256": "165a1d78db934623a8fa35a0532948eeb9ce3ff04cb759dd932d903d00d83b44"
   },
   "what-we-wear-female.mp3": {
     "key": "what-we-wear-female-24362e191f68b6b2.mp3",
@@ -510,14 +530,14 @@
     "sha256": "bbf970f90db80970440322a265f3fecbb3d9d71632e6c261bf8d323f903fac01"
   },
   "women-and-buddhahood-female.mp3": {
-    "key": "women-and-buddhahood-female-61f1b6bc43227c53.mp3",
-    "bytes": 2346476,
-    "sha256": "61f1b6bc43227c53e89d6bca77fc1c12f571fc71f8d79ddcf3133ebeacc22c48"
+    "key": "women-and-buddhahood-female-9953a2dd592a7dd9.mp3",
+    "bytes": 2338676,
+    "sha256": "9953a2dd592a7dd9f411d031020799393d2327ffa729e3e01e6a843b513685a4"
   },
   "women-and-buddhahood-male.mp3": {
-    "key": "women-and-buddhahood-male-2970f6f024b519c8.mp3",
-    "bytes": 2717876,
-    "sha256": "2970f6f024b519c8d6462ba12c0aba5d532a611a6df50fb3f3efde4ed960829b"
+    "key": "women-and-buddhahood-male-ee2d7907b8ac6495.mp3",
+    "bytes": 2699396,
+    "sha256": "ee2d7907b8ac6495bbf4979881eb8ae642e10d9117e8fcaabee06c9c4c738be1"
   },
   "womens-property-female.mp3": {
     "key": "womens-property-female-3c1dba3d758cc3cd.mp3",
