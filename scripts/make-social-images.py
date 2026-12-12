@@ -40,3 +40,6 @@ for tradition in traditions:
     first = next((k for k in tradition["essays"] if k in art["essays"]), None)
     if first:
         make("tradition-" + tradition["id"], art["essays"][first])
+
+for slug, entry in json.loads((ROOT / "trail-artwork.json").read_text()).items():
+    make("trail-" + slug, entry)

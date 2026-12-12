@@ -1,8 +1,9 @@
+const trailArtwork=require('./trail-artwork.json');
 const guides = [
   {
     "id": "women-and-power",
     "topic": 0,
-    "image": "leaf-manuscript.webp",
+
     "label": "Marriage and Property",
     "title": "Women, Work and Authority",
     "intro": "A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song, a scene in an epic and a dispute over property. They give us different answers about who could speak, give, work and be heard.",
@@ -38,7 +39,7 @@ const guides = [
   {
     "id": "ancient-evidence",
     "topic": 1,
-    "image": "leaf-traces.webp",
+
     "label": "Inscriptions, Hymns and Objects",
     "title": "Reading the Evidence for Ancient India",
     "intro": "Start with signs we can see but cannot read with agreement. Then turn to words preserved by recitation and words cut into rock. The kind of evidence changes what we can claim about the people who left it.",
@@ -66,7 +67,7 @@ const guides = [
   {
     "id": "duty-and-departure",
     "topic": 0,
-    "image": "art/who-gets-to-leave.webp",
+
     "label": "Marriage and Religious Duty",
     "title": "Exile and Renunciation",
     "intro": "Sītā asks to share Rāma’s exile. Yaśodharā questions why Siddhārtha had to leave alone. The Buddhist nuns at the end of this trail ask to go forth themselves.",
@@ -98,7 +99,7 @@ const guides = [
   {
     "id": "texts-on-the-move",
     "topic": 1,
-    "image": "art/when-verse-became-song.webp",
+
     "label": "How Texts Travel",
     "title": "Songs, Retellings and Manuscripts",
     "intro": "The same hymn can be sung in more than one way. This trail goes from three melodies for an Agni verse to a Syriac book copied in Kerala and an Ethiopian manuscript in Addis Ababa.",
@@ -130,7 +131,7 @@ const guides = [
 {
   "id": "science-and-scripture",
   "topic": 7,
-  "image": "art/subject-science.webp",
+
   "label": "Science and Scripture",
   "title": "Science and Scripture",
   "intro": "Follow a set of marks Galileo made beside Jupiter, a reading from Apollo 8 and an argument about dragon bones. At each stop, ask what the evidence can distinguish.",
@@ -163,9 +164,10 @@ function render({ e, link, A, save, shell, titleText }) {
   const desc = 'Reading routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
   const heading = g => titleText(g.title);
   const trailImage = g => {
-    const [width,height] = g.image === 'art/who-gets-to-leave.webp' ? [960,640]
-      : g.image === 'art/when-verse-became-song.webp' ? [560,400] : g.image === 'art/subject-science.webp' ? [900,600] : [1440,960];
-    return '<img src="/' + g.image + '" width="' + width + '" height="' + height + '" alt="">';
+    const image=trailArtwork[g.id];
+    if(!image)throw Error('Missing trail artwork: '+g.id);
+    const [file,alt,width,height]=image;
+    return '<img src="/'+e(file)+'" width="'+width+'" height="'+height+'" decoding="async" alt="'+e(alt)+'">';
   };
   const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';
   const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Trails</h2><p>From ancient inscriptions to the stories people kept retelling.</p></div><a class="under" href="/trails/">All Reading Trails</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';

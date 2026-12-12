@@ -104,6 +104,10 @@ for (const t of guides) {
  assert.ok(guideHome.includes('href="../'+route+'/"'), 'Missing trail index entry: '+route);
  assert.ok(search.includes('"url":"/'+route+'/"'), 'Missing trail search entry: '+route);
  const html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
+ const cover=require('../trail-artwork.json')[t.id];
+ checkArtwork(cover,t.id+' trail');
+ assert.ok(html.includes('src="../../'+cover[0]+'"')&&guideHome.includes('src="../'+cover[0]+'"'),'Trail cover missing from page or index');
+ assert.ok(html.includes('/social/trail-'+t.id+'.jpg')&&fs.existsSync(path.join(root,'social','trail-'+t.id+'.jpg')),'Trail share preview missing');
  t.stops.forEach(([slug],i)=>{
    const id='stop-'+(i+1);
    assert.ok(html.includes('id="'+id+'"')&&html.includes('href="../../essays/'+slug+'/"'));
