@@ -148,7 +148,7 @@ guided.savePages();
 const forthcoming=require('./forthcoming.cjs').filter(([slug])=>!A[slug]);
 const comingSoon=forthcoming.length?'<section class="container forthcoming" id="coming-soon" aria-labelledby="forthcoming-title"><details><summary><h2 id="forthcoming-title">Coming Soon</h2><span>'+forthcoming.length+' essays in the works</span></summary><ul>'+forthcoming.map(([,title,deck])=>'<li><strong>'+e(title)+'</strong><p>'+e(deck)+'</p></li>').join('')+'</ul></details></section>':'';
 
-save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+index+comingSoon+aboutNotebook,'home'));
+save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+comingSoon+index+aboutNotebook,'home'));
 const trail=(name,note,slugs)=>'<section class="trail"><h2>'+e(name)+'</h2><p>'+e(note)+'</p><ol>'+slugs.map(k=>'<li><a href="'+link(k)+'">'+e(A[k].title)+'</a></li>').join('')+'</ol></section>';
 const trails=[
 ['Archaeology and ancient texts','Read Dholavira’s ruins alongside a burial, a hymn and an argument about evidence.',['harappan-city','ancestry','vedic-evidence','pramana']],
