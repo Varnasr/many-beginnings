@@ -13,5 +13,11 @@ module.exports=[
  ['who-got-the-water','Who Got the Water?','Reservoirs, wells and irrigation, and what we can learn about who built, maintained and used them.'],
  ['who-cleaned-the-streets','Who Cleaned the Streets?','Drains, rubbish and the labour that kept settlements habitable.'],
  ['the-salt-road','How Salt Travelled','How salt moved from coasts and inland deposits to kitchens, and who controlled the trade.'],
- ['a-night-on-the-road','A Night on the Road','Ferries, wells, rest houses and the people who made long journeys possible.']
+ ['a-night-on-the-road','A Night on the Road','Ferries, wells, rest houses and the people who made long journeys possible.'],
+ ['confucius-family-and-public-life','Confucius at Home and in Public','How the Analects connects family obligations, learning and the conduct of people who govern.'],
+ ['daoism-and-wu-wei','The Dao and the Art of Not Forcing','What the Daodejing and Zhuangzi mean by acting without forcing, and why their examples differ.'],
+ ['chinese-travellers-in-india','The Chinese Travellers Who Came to India','Read Faxian, Xuanzang and Yijing side by side: the texts, monasteries and practices each travelled to find.'],
+ ['ramayana-around-the-world','How the Ramayana Travelled','Follow the story from manuscript and performance to migration and new audiences beyond South Asia.'],
+ ['ramayana-in-southeast-asia','Ramayana Stories in Southeast Asia','Read Thai, Khmer, Javanese and other regional versions next to one another, with close attention to language and performance.'],
+ ['buddhism-around-the-world','How Buddhism Took Root Around the World','Follow monks, nuns, translators and lay communities as Buddhism found homes across Asia and beyond.']
 ];
