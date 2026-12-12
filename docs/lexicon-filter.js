@@ -4,6 +4,7 @@
   if(!filter)return;
   const input=filter.querySelector('input');
   const status=filter.querySelector('[role="status"]');
+  const search=filter.querySelector('[data-lexicon-search]');
   const sections=Array.from(document.querySelectorAll('.lexicon-letter'));
   const norm=(s)=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const groups=sections.map(section=>({
@@ -24,7 +25,8 @@
       if(nav)nav.hidden=section.hidden;
       count+=visible;
     }
-    status.textContent=count===0?'No matching terms. Try another spelling.':count+' '+(count===1?'term':'terms');
+    status.textContent=count===0?'No matching Lexicon terms.':count+' '+(count===1?'term':'terms');
+    search.hidden=!terms.length;
   };
   const reveal=()=>{
     if(location.hash.length<2)return;
@@ -34,6 +36,13 @@
       input.value='';apply();target.scrollIntoView();
     }
   };
+  search.addEventListener('click',()=>{
+    const q=document.querySelector('#searchDialog #q');
+    const trigger=document.querySelector('.searchOpen');
+    if(!q||!trigger)return;
+    q.value=input.value.trim();
+    trigger.click();
+  });
   input.addEventListener('input',apply);
   window.addEventListener('hashchange',reveal);
   filter.hidden=false;apply();reveal();

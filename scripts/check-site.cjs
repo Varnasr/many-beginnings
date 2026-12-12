@@ -183,3 +183,12 @@ const feedbackPage = fs.readFileSync(path.join(root,'feedback','index.html'),'ut
 assert.match(feedbackPage, /name="notebook-feedback" method="POST"[^>]+data-netlify="true" netlify-honeypot="website"/);
 assert.match(home, /href=".\/feedback\/" data-feedback-open/);
 assert.ok(!home.includes('data-netlify="true"'), 'Keep exactly one build-time registration for feedback');
+
+const waHref=(html)=>html.match(/class="feedback-tab whatsapp-tab" href="([^"]+)"/)?.[1];
+const homepageShare=new URL(waHref(home));
+assert.equal(homepageShare.origin,'https://wa.me');
+assert.match(homepageShare.searchParams.get('text'),/Many Beginnings.*\n\nhttps:\/\/manyroots\.in\/$/);
+const shareEssay=fs.readFileSync(path.join(root,'essays','leviathan-dragon-bones','index.html'),'utf8');
+assert.match(new URL(waHref(shareEssay)).searchParams.get('text'),/Leviathan.*\n\nhttps:\/\/manyroots\.in\/essays\/leviathan-dragon-bones\/$/);
+assert.ok(!waHref(feedbackPage),'No floating sharing controls on feedback page');
+for(const term of ['dragon','leviathan','griffin','wheel-of-time','x-chromosome','y-chromosome','zoroastrianism'])assert.ok(lexPage.includes('id="'+term+'"'),'Lexicon lookup missing: '+term);

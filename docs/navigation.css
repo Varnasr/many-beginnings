@@ -67,3 +67,7 @@
 .map-page .net-nodes a:focus-visible circle{stroke-width:3px;stroke:var(--plum)}
 .map-page .compact-subject{color:var(--ink)}
 .map-page .compact-subject .subject-dot{background:var(--map-dot,var(--accent))}
+.lexicon-filter [data-lexicon-search]{
+  margin-top:.24rem;padding:0;border:0;min-height:44px;background:transparent;color:var(--accent);
+  text-decoration:underline;text-underline-offset:.24em;font-weight:600
+}

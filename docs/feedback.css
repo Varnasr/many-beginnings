@@ -22,3 +22,10 @@
   .feedback-tab span{display:none}
   body > footer{padding-bottom:3.6rem}
 }
+
+.whatsapp-tab{
+  bottom:calc(max(.8rem,env(safe-area-inset-bottom)) + 3.2rem);
+  color:#fff;background:#20513e;border-color:#6c927b
+}
+.whatsapp-tab:hover{background:#153e2e;color:#fff}
+@media(max-width:600px){body > footer{padding-bottom:6.5rem}}

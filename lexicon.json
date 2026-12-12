@@ -30,6 +30,12 @@
     "women-and-buddhahood"
   ],
   [
+    "archaeological-context",
+    "Archaeological Context",
+    "Where something was found and what was found with it. At Rakhigarhi, pottery and the cemetery’s relationship to the settlement help place a burial in time even when the bones cannot be dated directly.",
+    "ancestry"
+  ],
+  [
     "arthapatti",
     "Arthāpatti",
     "Postulation: supplying a fact that would make two things already known fit together. The familiar example is someone who maintains his weight without eating during the day, and is presumed to eat at night. Mīmāṃsā gives this reasoning its own place among the means of knowledge; Nyāya treats it as inference.",
@@ -75,6 +81,13 @@
     "brahman-and-vedanta"
   ],
   [
+    "brahmin",
+    "Brahmin",
+    "The name of the priestly order in the fourfold varṇa scheme, also used for many communities with different histories. Being born into one of those communities and doing priestly work are distinct. Compare the Vedic hymn’s image of society with the rules and authority claimed in the Manusmṛti.",
+    "caste-and-cosmic-body",
+    "what-manu-made-sacred"
+  ],
+  [
     "brahman",
     "Brahman",
     "In Vedānta, what the Upaniṣads describe as ultimate reality. Vedānta schools disagree about its relation to individual selves and the world. Brahman is distinct from Brahmā, the deity.",
@@ -99,11 +112,43 @@
     "the-books-ethiopia-kept"
   ],
   [
+    "caste",
+    "Caste",
+    "An inherited system of social boundaries and unequal status. Its rules and effects vary across time and place, including through restrictions on marriage and access to work or public space. The four-part varṇa scheme does not describe every local caste group or its history.",
+    "caste-and-cosmic-body",
+    "what-manu-made-sacred"
+  ],
+  [
+    "census-code",
+    "Census Code",
+    "A number used to classify a census response. The codes printed on a questionnaire, the codes used to process written answers and the categories in published tables need not be the same. The Sarna essay explains why the difference matters.",
+    "sarna-census-code"
+  ],
+  [
     "colophon",
     "Colophon",
     "A note at the end of a manuscript that may name the scribe or patron, or say when the copying was finished. A dated colophon tells us about the making of that copy; it need not date the composition of the work.",
     "itihasa",
     "nichiren"
+  ],
+  [
+    "common-ancestor",
+    "Common Ancestor",
+    "A person or organism from whom two or more lines descend. A shared ancestor inferred from mitochondrial DNA is an ancestor along direct maternal lines. She is not the only woman alive in her time who has descendants today.",
+    "madurai-haplogroups"
+  ],
+  [
+    "copper-plate-grant",
+    "Copper Plate Grant",
+    "A written grant engraved on copper plates. The Cochin plates record privileges given to Joseph Rabban; they show what the issuing authority granted, while leaving much of the daily life of the people involved unrecorded.",
+    "cochin-copper-plates"
+  ],
+  [
+    "critical-edition",
+    "Critical Edition",
+    "An edition prepared by comparing surviving versions of a text. An editor may put a reading in the main text, explain it in notes or preserve it in an appendix. That editorial choice does not date the events described or decide which version communities should read.",
+    "sita-two-ordeals",
+    "what-rama-ate"
   ],
   [
     "dakhani",
@@ -116,6 +161,12 @@
     "Dargah",
     "A shrine at the tomb of a revered Muslim figure, often a Sufi teacher, and sometimes the larger complex that surrounds it. The tomb, mosque and places for listening can have different purposes and rules of access.",
     "listening-at-nizamuddin"
+  ],
+  [
+    "decipherment",
+    "Decipherment",
+    "Working out how to read a system of signs whose values are unknown. A proposed reading gains strength if its rules work on inscriptions that did not suggest them. No proposed decipherment of the Indus signs has won general acceptance.",
+    "indus-signs"
   ],
   [
     "dhamma-ashoka",
@@ -138,10 +189,23 @@
     "death-and-rebirth"
   ],
   [
+    "dragon",
+    "Dragon",
+    "An English name for creatures that differ widely across stories and traditions, often with serpentine or reptilian features. Some fossils, including mammal bones, were traded historically as ‘dragon bones’ in China. That does not show that dragons in general came from dinosaur finds.",
+    "leviathan-dragon-bones"
+  ],
+  [
     "dvaita",
     "Dvaita",
     "Duality. Madhva’s Vedānta holds that God and individual selves are really distinct. The distinction remains even in liberation.",
     "brahman-and-vedanta"
+  ],
+  [
+    "edict",
+    "Edict",
+    "A public order or proclamation issued by an authority. Aśoka’s edicts preserve what the king wanted people to hear. Comparing versions helps us see what he chose to say in a particular place, including what he left out.",
+    "ashoka-after-kalinga",
+    "itihasa"
   ],
   [
     "endogamy",
@@ -157,10 +221,34 @@
     "the-hour-before-sunset"
   ],
   [
+    "ethnography",
+    "Ethnography",
+    "A study of people’s practices and accounts, often based on sustained observation and conversations. Sarah Lamb’s work on widowhood distinguishes what people told her from what she was present to observe.",
+    "bangle"
+  ],
+  [
+    "evolution",
+    "Evolution",
+    "Change in inherited traits across generations. Evidence of shared ancestry can survive in genomes, as the fusion site in human chromosome 2 illustrates. That is a question about the history of life, distinct from how life first began.",
+    "light-before-the-sun"
+  ],
+  [
     "exogamy",
     "Exogamy",
     "Marriage outside a specified group. A rule requiring a spouse from another gotra can operate alongside caste endogamy: people must look outside one circle while remaining within another.",
     "caste-and-cosmic-body"
+  ],
+  [
+    "extinction",
+    "Extinction",
+    "The disappearance of a species or lineage when its last living members die. Non-bird dinosaurs disappeared about 66 million years ago. Their fossils could be found by humans much later, although the two did not live at the same time.",
+    "leviathan-dragon-bones"
+  ],
+  [
+    "fossil",
+    "Fossil",
+    "Preserved remains or traces of an organism from the past. Finding a fossil shows that someone could have come across the remains; connecting it to a particular story calls for evidence of how knowledge of it travelled.",
+    "leviathan-dragon-bones"
   ],
   [
     "gayatri-metre",
@@ -179,6 +267,12 @@
     "Gotra",
     "A lineage or clan designation. In the marriage rules Ambedkar discusses, a person must marry outside their gotra. That does not release them from rules about marrying within their caste.",
     "caste-and-cosmic-body"
+  ],
+  [
+    "griffin",
+    "Griffin",
+    "A creature in art and story that combines features of a bird of prey and a lion. The idea that fossils of the dinosaur Protoceratops inspired the griffin has been tested against the fossil finds, depictions and chronology. Resemblance alone does not show how the motif arose.",
+    "leviathan-dragon-bones"
   ],
   [
     "guru-granth-sahib",
@@ -210,6 +304,13 @@
     "Ijtihād",
     "The disciplined effort to reach a judgment on a question of Islamic law. Al-Shāfiʿī illustrates the work of reasoning from indications with a person trying to find the direction of prayer from afar. Jurists have differed about what methods and authorities it permits.",
     "islamic-legal-reasoning"
+  ],
+  [
+    "indus-script",
+    "Indus Script",
+    "A common name for signs found on seals, small objects and a large display at Dholavira. Scholars disagree over what kinds of information the signs recorded. There is no generally accepted reading, and naming them a script does not settle whether they recorded speech.",
+    "indus-signs",
+    "harappan-city"
   ],
   [
     "itihasa",
@@ -255,10 +356,22 @@
     "langar-and-caste"
   ],
   [
+    "leviathan",
+    "Leviathan",
+    "A powerful creature described in several biblical passages. Job imagines it defying attempts to capture it; Isaiah describes it as a serpent. Its different appearances do not add up to a single description that identifies a known animal.",
+    "leviathan-dragon-bones"
+  ],
+  [
     "lokasamgraha",
     "Lokasaṃgraha",
     "Holding the world together. In Bhagavad Gītā 3.20–26, Kṛṣṇa asks Arjuna to consider what his actions will do for others, including the example his conduct gives them.",
     "four-aims"
+  ],
+  [
+    "lotan",
+    "Lotan",
+    "A serpent in Ugaritic poetry from the ancient Syrian coast. Its association with flight and twisting recalls the language used for Leviathan in Isaiah. The resemblance points to a tradition of stories about sea creatures in the ancient Near East.",
+    "leviathan-dragon-bones"
   ],
   [
     "mahayana",
@@ -299,6 +412,12 @@
     "womens-property"
   ],
   [
+    "mitochondrial-dna",
+    "Mitochondrial DNA",
+    "DNA found in mitochondria, the structures that help cells obtain usable energy. It is usually passed down from mothers to their children. Researchers can use it to trace one maternal line; it represents only a fraction of anyone’s ancestry.",
+    "madurai-haplogroups"
+  ],
+  [
     "moksha",
     "Mokṣa",
     "Release from the cycle of birth and death, also called mukti in many texts. Indian traditions differ about what is released and what knowledge or practice can bring release.",
@@ -324,6 +443,12 @@
     "nirvana-and-emptiness"
   ],
   [
+    "oral-tradition",
+    "Oral Tradition",
+    "Knowledge or stories carried by speaking, reciting or singing over time. Oral traditions can preserve exact distinctions, such as Vedic accents, or give performers room to make different choices. Whether they do either depends on the practice.",
+    "when-verse-became-song"
+  ],
+  [
     "pahan",
     "Pahan",
     "A village ritual officer among Oraon and some other Adivasi communities. In the account from Lodhma, the pahan has duties at the sacred grove during the sal-flower festival and works alongside other village officers. The role varies by place.",
@@ -340,6 +465,12 @@
     "Pangat",
     "The row in which people sit to eat langar. The arrangement puts diners side by side, without a place set aside for rank or caste. It describes the seating for the meal; sangat names the congregation.",
     "langar-and-caste"
+  ],
+  [
+    "parallax",
+    "Parallax",
+    "The apparent shift in an object’s position when viewed from somewhere else, like a nearby post moving against a distant building as you change where you stand. The tiny annual shift Friedrich Bessel reported for 61 Cygni reflects our changing viewpoint as Earth orbits the Sun.",
+    "galileo-moving-earth"
   ],
   [
     "pramana",
@@ -388,6 +519,31 @@
     "Radiocarbon Dating",
     "Estimating the age of once-living material from its remaining carbon-14. A date for charcoal found in a town can help establish when the settlement was inhabited, but does not directly date a person buried nearby.",
     "ancestry"
+  ],
+  [
+    "rebirth",
+    "Rebirth",
+    "Birth into another life after death. Traditions that teach rebirth disagree about what connects one life to another: a continuing self or soul in some accounts, or a chain of causes without a permanent self in others.",
+    "death-and-rebirth"
+  ],
+  [
+    "rebus",
+    "Rebus",
+    "A picture used for the sound of what it represents rather than for its ordinary meaning, as when an eye stands for ‘I’. One proposed reading of a fish-shaped Indus sign uses a Dravidian word for fish that sounds like the word for star.",
+    "indus-signs"
+  ],
+  [
+    "renunciation",
+    "Renunciation",
+    "Giving up aspects of ordinary household life or attachment as part of a religious path. It can mean different things in different traditions, from taking monastic vows to giving up attachment to the results of one’s actions.",
+    "death-and-rebirth",
+    "jain-vows"
+  ],
+  [
+    "ritual-purity",
+    "Ritual Purity",
+    "A status that matters for a regulated activity such as entering a space, making an offering or observing a period of separation. The rules vary across traditions. Ritual status is not a measure of cleanliness, health or a person’s moral worth.",
+    "menstruation-and-religion"
   ],
   [
     "rtucarya",
@@ -550,5 +706,37 @@
     "Vyāvahārika",
     "The conventional or empirical order in Advaita Vedānta, where ordinary distinctions and standards of evidence apply. It is distinguished from the ultimate, pāramārthika order. A rope mistaken for a snake remains an error in ordinary experience.",
     "brahman-and-vedanta"
+  ],
+  [
+    "wheel-of-time",
+    "Wheel of Time",
+    "In Hemacandra’s Jain account, the wheel has six descending ages and six ascending ages. The spokes give their order. The ages have different lengths.",
+    "the-hour-before-sunset"
+  ],
+  [
+    "wine",
+    "Wine",
+    "A fermented grape drink with different uses in the texts here. It features in a wedding story and in Christian communion. Qur’ānic passages restrict or prohibit intoxicants, and Vedic soma is a separate substance.",
+    "what-is-in-the-cup",
+    "what-was-in-the-soma-cup"
+  ],
+  [
+    "x-chromosome",
+    "X Chromosome",
+    "One of the human sex chromosomes. In the usual XX and XY patterns, a child inherits an X from the mother and either an X or a Y from the father. The linked essay explains what research on the Y alone can trace.",
+    "madurai-haplogroups"
+  ],
+  [
+    "y-chromosome",
+    "Y Chromosome",
+    "One of the human sex chromosomes. Most of it passes from father to son with relatively little recombination. That part can trace one paternal line; it cannot describe the rest of a person’s ancestry.",
+    "madurai-haplogroups"
+  ],
+  [
+    "zoroastrianism",
+    "Zoroastrianism",
+    "A religious tradition with roots in ancient Iran. The Parsi community is one of its communities in South Asia. The story of sugar mixed into milk is a Parsi account of arrival and belonging, not a text of Zoroastrian scripture.",
+    "sugar-in-the-milk",
+    "justice-after-death"
   ]
 ]
