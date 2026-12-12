@@ -1,1318 +1,1346 @@
 {
- "harappan-city": {
-  "example": {
-   "title": "Two routes to the same tap",
-   "body": [
-    "Imagine a municipal tap marked on a neighbourhood map. Two homes are equally far from it. One has a lane straight to the tap; the other sits behind a gate that closes early. The map can tell you where the tap is and how far away it lies. To understand who can collect water before work, you would also need the gate hours and accounts from people who use it."
-   ]
-  },
-  "check": {
-   "question": "What would most directly help test whether two Dholavira neighbourhoods had similar access to stored water?",
-   "options": [
-    {
-     "label": "The maximum capacity of the largest reservoir",
-     "feedback": "Capacity estimates potential supply, not which households could reach it.",
-     "correct": false
+  "harappan-city": {
+    "example": {
+      "title": "Two routes to the same tap",
+      "body": [
+        "Imagine a municipal tap marked on a neighbourhood map. Two homes are equally far from it. One has a lane straight to the tap; the other sits behind a gate that closes early. The map can tell you where the tap is and how far away it lies. To understand who can collect water before work, you would also need the gate hours and accounts from people who use it."
+      ]
     },
-    {
-     "label": "Routes from each neighbourhood to water sources in use at the same time",
-     "feedback": "The routes could show gates or detours that affected access. They would still leave some rules unstated.",
-     "correct": true
-    },
-    {
-     "label": "The total number of sal or other tree species near the site",
-     "feedback": "Vegetation data might tell us something about the local environment, but not how those residents reached stored water.",
-     "correct": false
+    "check": {
+      "question": "What would most directly help test whether two Dholavira neighbourhoods had similar access to stored water?",
+      "options": [
+        {
+          "label": "The maximum capacity of the largest reservoir",
+          "feedback": "Capacity estimates potential supply, not which households could reach it.",
+          "correct": false
+        },
+        {
+          "label": "Routes from each neighbourhood to water sources in use at the same time",
+          "feedback": "The routes could show gates or detours that affected access. They would still leave some rules unstated.",
+          "correct": true
+        },
+        {
+          "label": "The total number of sal or other tree species near the site",
+          "feedback": "Vegetation data might tell us something about the local environment, but not how those residents reached stored water.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "ancestry": {
-  "example": {
-   "title": "The photos that happened to survive",
-   "body": [
-    "Suppose an old apartment association donated its photographs. Only one resident’s envelope survived a leak, and one photograph in it shows a bicycle. It is good evidence that there was a bicycle in that scene. Before estimating how many residents owned bicycles, you would want photographs from more envelopes, different years and other parts of the building. Survival of evidence is part of the story."
-   ]
   },
-  "check": {
-   "question": "What is the strongest conclusion from the Rakhigarhi result alone?",
-   "options": [
-    {
-     "label": "Steppe-related ancestry was not detected in the individual whose DNA could be analysed",
-     "feedback": "That is the direct result. How representative the individual was is a separate question.",
-     "correct": true
+  "ancestry": {
+    "example": {
+      "title": "The photos that happened to survive",
+      "body": [
+        "Suppose an old apartment association donated its photographs. Only one resident’s envelope survived a leak, and one photograph in it shows a bicycle. It is good evidence that there was a bicycle in that scene. Before estimating how many residents owned bicycles, you would want photographs from more envelopes, different years and other parts of the building. Survival of evidence is part of the story."
+      ]
     },
-    {
-     "label": "All Harappans had the same ancestry profile as this individual",
-     "feedback": "The study had one usable genome from Rakhigarhi. It cannot establish how common that profile was across the civilisation.",
-     "correct": false
-    },
-    {
-     "label": "The researchers identified the language spoken at Rakhigarhi",
-     "feedback": "Genetic ancestry does not record the language a person spoke.",
-     "correct": false
+    "check": {
+      "question": "What is the strongest conclusion from the Rakhigarhi result alone?",
+      "options": [
+        {
+          "label": "Steppe-related ancestry was not detected in the individual whose DNA could be analysed",
+          "feedback": "That is the direct result. How representative the individual was is a separate question.",
+          "correct": true
+        },
+        {
+          "label": "All Harappans had the same ancestry profile as this individual",
+          "feedback": "The study had one usable genome from Rakhigarhi. It cannot establish how common that profile was across the civilisation.",
+          "correct": false
+        },
+        {
+          "label": "The researchers identified the language spoken at Rakhigarhi",
+          "feedback": "Genetic ancestry does not record the language a person spoke.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "harappans-and-indo-aryans": {
-  "example": {
-   "title": "The parcel at the front desk",
-   "body": [
-    "You find a parcel with a courier’s sticker, a note in Bengali and a receipt showing a Delhi address. Each item tells you something: how the parcel travelled, the language used for a message and where it was going. None establishes the sender’s ancestry. And the note, on its own, does not tell you which language the sender used at home."
-   ]
   },
-  "check": {
-   "question": "Which finding would directly establish that an Indo-Aryan language was used in a particular Harappan settlement?",
-   "options": [
-    {
-     "label": "Two settlements used comparable stone weights",
-     "feedback": "The weights support a material connection. People who shared weights need not have shared a language.",
-     "correct": false
+  "harappans-and-indo-aryans": {
+    "example": {
+      "title": "The parcel at the front desk",
+      "body": [
+        "You find a parcel with a courier’s sticker, a note in Bengali and a receipt showing a Delhi address. Each item tells you something: how the parcel travelled, the language used for a message and where it was going. None establishes the sender’s ancestry. And the note, on its own, does not tell you which language the sender used at home."
+      ]
     },
-    {
-     "label": "A burial yielded a particular ancestry profile",
-     "feedback": "The profile concerns the ancestry of a person, not their speech.",
-     "correct": false
-    },
-    {
-     "label": "A securely dated local inscription was convincingly deciphered as Indo-Aryan",
-     "feedback": "That would be direct textual evidence for use of the language, though not proof that everyone there spoke it.",
-     "correct": true
+    "check": {
+      "question": "Which finding would directly establish that an Indo-Aryan language was used in a particular Harappan settlement?",
+      "options": [
+        {
+          "label": "Two settlements used comparable stone weights",
+          "feedback": "The weights support a material connection. People who shared weights need not have shared a language.",
+          "correct": false
+        },
+        {
+          "label": "A burial yielded a particular ancestry profile",
+          "feedback": "The profile concerns the ancestry of a person, not their speech.",
+          "correct": false
+        },
+        {
+          "label": "A securely dated local inscription was convincingly deciphered as Indo-Aryan",
+          "feedback": "That would be direct textual evidence for use of the language, though not proof that everyone there spoke it.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "indus-signs": {
-  "example": {
-   "title": "A second set of laundry tags",
-   "body": [
-    "At a laundry, you notice that a triangle appears at the end of several tags. You guess it means ‘ready for collection’. To check, write down what the rule predicts for tags you have not seen, then ask which bundles are actually ready. If the guess works only when you already know the answer, you have found a pattern you can explain after the fact, rather than a reliable way to read the tags."
-   ]
   },
-  "check": {
-   "question": "Which result would most strengthen a proposed reading of the Indus signs?",
-   "options": [
-    {
-     "label": "The researcher can tell a convincing story about one especially clear seal",
-     "feedback": "One example can suggest a reading, but many readings might fit it.",
-     "correct": false
+  "indus-signs": {
+    "example": {
+      "title": "A second set of laundry tags",
+      "body": [
+        "At a laundry, you notice that a triangle appears at the end of several tags. You guess it means ‘ready for collection’. To check, write down what the rule predicts for tags you have not seen, then ask which bundles are actually ready. If the guess works only when you already know the answer, you have found a pattern you can explain after the fact, rather than a reliable way to read the tags."
+      ]
     },
-    {
-     "label": "The same rules give independently checkable readings on objects that were not used to devise them",
-     "feedback": "A test on new evidence helps distinguish a general reading from a fit to selected examples.",
-     "correct": true
-    },
-    {
-     "label": "Some signs occur more often at the end than at the beginning",
-     "feedback": "That shows an ordering convention, but cannot establish what the signs mean.",
-     "correct": false
+    "check": {
+      "question": "Which result would most strengthen a proposed reading of the Indus signs?",
+      "options": [
+        {
+          "label": "The researcher can tell a convincing story about one especially clear seal",
+          "feedback": "One example can suggest a reading, but many readings might fit it.",
+          "correct": false
+        },
+        {
+          "label": "The same rules give independently checkable readings on objects that were not used to devise them",
+          "feedback": "A test on new evidence helps distinguish a general reading from a fit to selected examples.",
+          "correct": true
+        },
+        {
+          "label": "Some signs occur more often at the end than at the beginning",
+          "feedback": "That shows an ordering convention, but cannot establish what the signs mean.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "vedic-evidence": {
-  "example": {
-   "title": "A wish written on a card",
-   "body": [
-    "Imagine a school farewell card that wishes every pupil a place at university. A historian who found it could use it as evidence of what the writer hoped for or thought fitting to say. To learn who actually enrolled, who wanted something else and who could afford to go, the historian would need other records and, if available, the pupils’ accounts."
-   ]
   },
-  "check": {
-   "question": "What can the blessing for sons in Ṛgveda 10.85 establish by itself?",
-   "options": [
-    {
-     "label": "The typical number of children in the households that used it",
-     "feedback": "A blessing is not a record of births or family size.",
-     "correct": false
+  "vedic-evidence": {
+    "example": {
+      "title": "A wish written on a card",
+      "body": [
+        "Imagine a school farewell card that wishes every pupil a place at university. A historian who found it could use it as evidence of what the writer hoped for or thought fitting to say. To learn who actually enrolled, who wanted something else and who could afford to go, the historian would need other records and, if available, the pupils’ accounts."
+      ]
     },
-    {
-     "label": "How a bride could assert a right to inherit property",
-     "feedback": "Inheritance would require evidence about institutions, rules and their operation.",
-     "correct": false
-    },
-    {
-     "label": "Sons were a desired outcome in that blessing",
-     "feedback": "The verse expresses a wish. It does not say what happened in any particular household.",
-     "correct": true
+    "check": {
+      "question": "What can the blessing for sons in Ṛgveda 10.85 establish by itself?",
+      "options": [
+        {
+          "label": "The typical number of children in the households that used it",
+          "feedback": "A blessing is not a record of births or family size.",
+          "correct": false
+        },
+        {
+          "label": "How a bride could assert a right to inherit property",
+          "feedback": "Inheritance would require evidence about institutions, rules and their operation.",
+          "correct": false
+        },
+        {
+          "label": "Sons were a desired outcome in that blessing",
+          "feedback": "The verse expresses a wish. It does not say what happened in any particular household.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "sarna-sacred-grove": {
-  "example": {
-   "title": "The name on a city record",
-   "body": [
-    "Imagine a city record that lists a neighbourhood library under ‘community facilities’. The label may help officials count libraries and give residents a way to say what they run. It does not tell a new volunteer who opens the door, how decisions are made or how different branches work. The comparison concerns what a record can carry. It says nothing about the religious meaning of a grove."
-   ]
   },
-  "check": {
-   "question": "What would a separate Sarna census code establish?",
-   "options": [
-    {
-     "label": "It would provide a category for people who choose to identify their religion that way",
-     "feedback": "A category can record self-description. It does not dictate what a village or an individual does.",
-     "correct": true
+  "sarna-sacred-grove": {
+    "example": {
+      "title": "The name on a city record",
+      "body": [
+        "Imagine a city record that lists a neighbourhood library under ‘community facilities’. The label may help officials count libraries and give residents a way to say what they run. It does not tell a new volunteer who opens the door, how decisions are made or how different branches work. The comparison concerns what a record can carry. It says nothing about the religious meaning of a grove."
+      ]
     },
-    {
-     "label": "Every Adivasi community follows the same practices at a sacred grove",
-     "feedback": "The essay distinguishes local practices and shows why a broad name cannot stand in for them.",
-     "correct": false
-    },
-    {
-     "label": "It would describe who can speak for the grove at Lodhma",
-     "feedback": "That question requires local accounts of roles and responsibilities; a census category is not such an account.",
-     "correct": false
+    "check": {
+      "question": "What would a separate Sarna census code establish?",
+      "options": [
+        {
+          "label": "It would provide a category for people who choose to identify their religion that way",
+          "feedback": "A category can record self-description. It does not dictate what a village or an individual does.",
+          "correct": true
+        },
+        {
+          "label": "Every Adivasi community follows the same practices at a sacred grove",
+          "feedback": "The essay distinguishes local practices and shows why a broad name cannot stand in for them.",
+          "correct": false
+        },
+        {
+          "label": "It would describe who can speak for the grove at Lodhma",
+          "feedback": "That question requires local accounts of roles and responsibilities; a census category is not such an account.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "santal-jaher-than": {
-  "example": {
-   "title": "What the camera was pointed at",
-   "body": [
-    "Imagine a reporter at a school’s public open day. She photographs three groups performing in the hall. A reader who saw only those pictures might suppose the performances were the whole event, missing workshops in classrooms and conversations among families. The comparison concerns what becomes visible to an audience. It says nothing about the meaning of Baha. A public view of a gathering can be accurate and still leave much outside the frame."
-   ]
   },
-  "check": {
-   "question": "What can a photograph of organised dancing at the regional Baha at Surda Crossing tell us most directly?",
-   "options": [
-    {
-     "label": "That people at every village Baha followed the same programme",
-     "feedback": "One event cannot establish the order of festivities or rites at a different place.",
-     "correct": false
+  "santal-jaher-than": {
+    "example": {
+      "title": "What the camera was pointed at",
+      "body": [
+        "Imagine a reporter at a school’s public open day. She photographs three groups performing in the hall. A reader who saw only those pictures might suppose the performances were the whole event, missing workshops in classrooms and conversations among families. The comparison concerns what becomes visible to an audience. It says nothing about the meaning of Baha. A public view of a gathering can be accurate and still leave much outside the frame."
+      ]
     },
-    {
-     "label": "That worship had been replaced by a performance there",
-     "feedback": "The field study documents both worship and organised dancing; the photograph selects one.",
-     "correct": false
-    },
-    {
-     "label": "How the photographed group performed for visitors at that regional event",
-     "feedback": "That is a claim the image can support. Accounts of worship and village rites need other evidence.",
-     "correct": true
+    "check": {
+      "question": "What can a photograph of organised dancing at the regional Baha at Surda Crossing tell us most directly?",
+      "options": [
+        {
+          "label": "That people at every village Baha followed the same programme",
+          "feedback": "One event cannot establish the order of festivities or rites at a different place.",
+          "correct": false
+        },
+        {
+          "label": "That worship had been replaced by a performance there",
+          "feedback": "The field study documents both worship and organised dancing; the photograph selects one.",
+          "correct": false
+        },
+        {
+          "label": "How the photographed group performed for visitors at that regional event",
+          "feedback": "That is a claim the image can support. Accounts of worship and village rites need other evidence.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "draupadi-dice-hall": {
-  "example": {
-   "title": "The Order Matters",
-   "body": [
-    "A residents’ association elects a new treasurer, but the outgoing one approves a payment later that day. To decide whether the approval was valid, check when the handover took effect, not just whose name appears on the form. The analogy concerns only the order of events and who could authorise a decision. No office, old or new, gives someone authority over another person."
-   ]
   },
-  "check": {
-   "question": "Why does Draupadi send the messenger back to ask which wager Yudhishthira lost first?",
-   "options": [
-    {
-     "label": "To find out whether Shakuni was using unfair dice",
-     "feedback": "Draupadi does challenge the conditions of the game later. Her first question concerns the order of the wagers.",
-     "correct": false
+  "draupadi-dice-hall": {
+    "example": {
+      "title": "The Order Matters",
+      "body": [
+        "A residents’ association elects a new treasurer, but the outgoing one approves a payment later that day. To decide whether the approval was valid, check when the handover took effect, not just whose name appears on the form. The analogy concerns only the order of events and who could authorise a decision. No office, old or new, gives someone authority over another person."
+      ]
     },
-    {
-     "label": "To ask what authority Yudhishthira still claimed after losing himself",
-     "feedback": "Yes. Her question forces the assembly to consider whether a man who had already lost his freedom could still stake someone else.",
-     "correct": true
-    },
-    {
-     "label": "To find out whether the other Pandavas had won her back",
-     "feedback": "There has been no such reversal. Draupadi asks whether the original claim against her was valid at all.",
-     "correct": false
+    "check": {
+      "question": "Why does Draupadi send the messenger back to ask which wager Yudhishthira lost first?",
+      "options": [
+        {
+          "label": "To find out whether Shakuni was using unfair dice",
+          "feedback": "Draupadi does challenge the conditions of the game later. Her first question concerns the order of the wagers.",
+          "correct": false
+        },
+        {
+          "label": "To ask what authority Yudhishthira still claimed after losing himself",
+          "feedback": "Yes. Her question forces the assembly to consider whether a man who had already lost his freedom could still stake someone else.",
+          "correct": true
+        },
+        {
+          "label": "To find out whether the other Pandavas had won her back",
+          "feedback": "There has been no such reversal. Draupadi asks whether the original claim against her was valid at all.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "sita-two-ordeals": {
-  "example": {
-   "title": "Who Is Asking For Proof?",
-   "body": [
-    "Suppose you submit a certificate and the official checking it says it is valid. A second office later demands that you prove the same thing in front of a new panel, even though nobody disputes the original certificate. Keep the analogy to the demand for proof: the second audience has changed, but the underlying evidence has not. In Sita’s case, the cost of being made to appear again is far greater."
-   ]
   },
-  "check": {
-   "question": "What changes in Sita’s final oath compared with the scene at the fire?",
-   "options": [
-    {
-     "label": "She calls on the Earth to receive her rather than asking the fire to protect her",
-     "feedback": "Yes. Agni returns Sita after the fire. The Earth receives her and takes her away from the assembly.",
-     "correct": true
+  "sita-two-ordeals": {
+    "example": {
+      "title": "Who Is Asking For Proof?",
+      "body": [
+        "Suppose you submit a certificate and the official checking it says it is valid. A second office later demands that you prove the same thing in front of a new panel, even though nobody disputes the original certificate. Keep the analogy to the demand for proof: the second audience has changed, but the underlying evidence has not. In Sita’s case, the cost of being made to appear again is far greater."
+      ]
     },
-    {
-     "label": "Rama says he has only now learnt about her first ordeal",
-     "feedback": "Rama recalls the ordeal. The later oath is demanded despite evidence he already knows about.",
-     "correct": false
-    },
-    {
-     "label": "Vālmīki says her first ordeal was invalid",
-     "feedback": "Vālmīki vouches for Sita. It is Rama who still wants a public oath.",
-     "correct": false
+    "check": {
+      "question": "What changes in Sita’s final oath compared with the scene at the fire?",
+      "options": [
+        {
+          "label": "She calls on the Earth to receive her rather than asking the fire to protect her",
+          "feedback": "Yes. Agni returns Sita after the fire. The Earth receives her and takes her away from the assembly.",
+          "correct": true
+        },
+        {
+          "label": "Rama says he has only now learnt about her first ordeal",
+          "feedback": "Rama recalls the ordeal. The later oath is demanded despite evidence he already knows about.",
+          "correct": false
+        },
+        {
+          "label": "Vālmīki says her first ordeal was invalid",
+          "feedback": "Vālmīki vouches for Sita. It is Rama who still wants a public oath.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "karna-debt": {
-  "example": {
-   "title": "A Favour With No Due Date",
-   "body": [
-    "Suppose a colleague recommends you for your first serious job. Years later they ask you to support a proposal you doubt. You may feel that you owe them a careful hearing without owing them your vote. There is no agreed amount you can repay to end the obligation, as there would be with a loan. The hard part is deciding what gratitude reasonably asks of you now."
-   ]
   },
-  "check": {
-   "question": "What makes Duryodhana’s gift of Anga unlike an ordinary monetary loan?",
-   "options": [
-    {
-     "label": "Karna refuses to give Duryodhana anything in return",
-     "feedback": "Karna asks what he can give and agrees to the friendship Duryodhana requests. He later understands that relationship as an obligation.",
-     "correct": false
+  "karna-debt": {
+    "example": {
+      "title": "A Favour With No Due Date",
+      "body": [
+        "Suppose a colleague recommends you for your first serious job. Years later they ask you to support a proposal you doubt. You may feel that you owe them a careful hearing without owing them your vote. There is no agreed amount you can repay to end the obligation, as there would be with a loan. The hard part is deciding what gratitude reasonably asks of you now."
+      ]
     },
-    {
-     "label": "Duryodhana fixes in advance how long Karna must serve",
-     "feedback": "The tournament scene specifies no term of service or final payment. The obligation has to be interpreted later.",
-     "correct": false
-    },
-    {
-     "label": "Duryodhana asks for friendship, leaving what it requires open",
-     "feedback": "Yes. A loan can be discharged on stated terms. Karna has to decide how to honour his friendship as circumstances change.",
-     "correct": true
+    "check": {
+      "question": "What makes Duryodhana’s gift of Anga unlike an ordinary monetary loan?",
+      "options": [
+        {
+          "label": "Karna refuses to give Duryodhana anything in return",
+          "feedback": "Karna asks what he can give and agrees to the friendship Duryodhana requests. He later understands that relationship as an obligation.",
+          "correct": false
+        },
+        {
+          "label": "Duryodhana fixes in advance how long Karna must serve",
+          "feedback": "The tournament scene specifies no term of service or final payment. The obligation has to be interpreted later.",
+          "correct": false
+        },
+        {
+          "label": "Duryodhana asks for friendship, leaving what it requires open",
+          "feedback": "Yes. A loan can be discharged on stated terms. Karna has to decide how to honour his friendship as circumstances change.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "many-ramayanas": {
-  "example": {
-   "title": "Change Who Does It",
-   "body": [
-    "Imagine two short films about the same workplace dispute. In one, the manager reports a wrongdoing. In the other, a junior employee makes the report and bears its professional cost. Both films can end with the wrongdoing exposed, but the change matters to the kind of courage we are asked to notice. Compare what each version does with the action before calling one an inaccurate copy."
-   ]
   },
-  "check": {
-   "question": "Why does it matter that Lakshmana kills Ravana in Vimalasūri’s telling?",
-   "options": [
-    {
-     "label": "The act belongs to Lakshmana’s role and carries consequences for him after death",
-     "feedback": "Yes. Changing who kills Ravana changes whose moral life bears the consequences: Lakshmana goes to hell, while Rama’s path leads to release.",
-     "correct": true
+  "many-ramayanas": {
+    "example": {
+      "title": "Change Who Does It",
+      "body": [
+        "Imagine two short films about the same workplace dispute. In one, the manager reports a wrongdoing. In the other, a junior employee makes the report and bears its professional cost. Both films can end with the wrongdoing exposed, but the change matters to the kind of courage we are asked to notice. Compare what each version does with the action before calling one an inaccurate copy."
+      ]
     },
-    {
-     "label": "It means Ravana survives the war in this telling",
-     "feedback": "The war still ends in Ravana’s death. What changes is who kills him and what follows from that action.",
-     "correct": false
-    },
-    {
-     "label": "It identifies the historical person who won the war",
-     "feedback": "Comparing poems can show how writers understood the action. It does not identify a historical combatant.",
-     "correct": false
+    "check": {
+      "question": "Why does it matter that Lakshmana kills Ravana in Vimalasūri’s telling?",
+      "options": [
+        {
+          "label": "The act belongs to Lakshmana’s role and carries consequences for him after death",
+          "feedback": "Yes. Changing who kills Ravana changes whose moral life bears the consequences: Lakshmana goes to hell, while Rama’s path leads to release.",
+          "correct": true
+        },
+        {
+          "label": "It means Ravana survives the war in this telling",
+          "feedback": "The war still ends in Ravana’s death. What changes is who kills him and what follows from that action.",
+          "correct": false
+        },
+        {
+          "label": "It identifies the historical person who won the war",
+          "feedback": "Comparing poems can show how writers understood the action. It does not identify a historical combatant.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "itihasa": {
-  "example": {
-   "title": "Date The Copy First",
-   "body": [
-    "You find a school magazine dated 1985 that reprints a story about a headteacher who supposedly founded the school a century earlier. The date is useful: the story was in print by 1985. To check the founding claim, you would still look for an older register or letter. The date on the object establishes when this copy was published. It does not date every event the story describes."
-   ]
   },
-  "check": {
-   "question": "What does the date in Hirananda’s colophon establish?",
-   "options": [
-    {
-     "label": "The year Rama was sent into exile",
-     "feedback": "The date belongs to the manuscript. It does not date the event the story narrates.",
-     "correct": false
+  "itihasa": {
+    "example": {
+      "title": "Date The Copy First",
+      "body": [
+        "You find a school magazine dated 1985 that reprints a story about a headteacher who supposedly founded the school a century earlier. The date is useful: the story was in print by 1985. To check the founding claim, you would still look for an older register or letter. The date on the object establishes when this copy was published. It does not date every event the story describes."
+      ]
     },
-    {
-     "label": "When this particular copy of the Ayodhyākāṇḍa was completed",
-     "feedback": "Yes. The scribe’s note dates the copy and identifies its patrons; it does not date the exile or the first telling.",
-     "correct": true
-    },
-    {
-     "label": "When the Sanskrit poem first began to circulate",
-     "feedback": "A dated copy establishes that the work was in circulation by then. It does not identify the start of that circulation.",
-     "correct": false
+    "check": {
+      "question": "What does the date in Hirananda’s colophon establish?",
+      "options": [
+        {
+          "label": "The year Rama was sent into exile",
+          "feedback": "The date belongs to the manuscript. It does not date the event the story narrates.",
+          "correct": false
+        },
+        {
+          "label": "When this particular copy of the Ayodhyākāṇḍa was completed",
+          "feedback": "Yes. The scribe’s note dates the copy and identifies its patrons; it does not date the exile or the first telling.",
+          "correct": true
+        },
+        {
+          "label": "When the Sanskrit poem first began to circulate",
+          "feedback": "A dated copy establishes that the work was in circulation by then. It does not identify the start of that circulation.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "syriac-kerala": {
-  "example": {
-   "title": "One Network, Different Practices",
-   "body": [
-    "Two schools can belong to the same examination board and still conduct assembly in different languages, with different songs and readings. Joining the board does not tell you what will be heard at assembly. The comparison is only about two independent questions: what larger body an institution belongs to, and what it does in its own gatherings. A church’s communion and its rite likewise need separate names."
-   ]
   },
-  "check": {
-   "question": "What do the Syro-Malabar and Syro-Malankara churches illustrate?",
-   "options": [
-    {
-     "label": "All churches in communion with Rome must use the Latin rite",
-     "feedback": "Their communion with Rome does not require the Latin rite. Both are Eastern Catholic churches with their own liturgical traditions.",
-     "correct": false
+  "syriac-kerala": {
+    "example": {
+      "title": "One Network, Different Practices",
+      "body": [
+        "Two schools can belong to the same examination board and still conduct assembly in different languages, with different songs and readings. Joining the board does not tell you what will be heard at assembly. The comparison is only about two independent questions: what larger body an institution belongs to, and what it does in its own gatherings. A church’s communion and its rite likewise need separate names."
+      ]
     },
-    {
-     "label": "Syriac is proof that members of both churches migrated from modern Syria",
-     "feedback": "Syriac names a language used in worship; its use does not establish a congregation’s ancestry.",
-     "correct": false
-    },
-    {
-     "label": "Two churches can be in communion with Rome and retain different Syriac rites",
-     "feedback": "Yes. Syro-Malabar follows an East Syriac tradition and Syro-Malankara a West Syriac one.",
-     "correct": true
+    "check": {
+      "question": "What do the Syro-Malabar and Syro-Malankara churches illustrate?",
+      "options": [
+        {
+          "label": "All churches in communion with Rome must use the Latin rite",
+          "feedback": "Their communion with Rome does not require the Latin rite. Both are Eastern Catholic churches with their own liturgical traditions.",
+          "correct": false
+        },
+        {
+          "label": "Syriac is proof that members of both churches migrated from modern Syria",
+          "feedback": "Syriac names a language used in worship; its use does not establish a congregation’s ancestry.",
+          "correct": false
+        },
+        {
+          "label": "Two churches can be in communion with Rome and retain different Syriac rites",
+          "feedback": "Yes. Syro-Malabar follows an East Syriac tradition and Syro-Malankara a West Syriac one.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "naga-baptist-christianity": {
-  "example": {
-   "title": "Whose Words Go Into Print?",
-   "body": [
-    "A library prepares a local-language guide. Several readers agree on what the guide should say but use different words for the same service. A teacher, a volunteer and a librarian propose terms, and the editor chooses which to print. The finished booklet may look like one person’s work. The meeting notes would show whose speech shaped it and who decided which forms became standard."
-   ]
   },
-  "check": {
-   "question": "Why is the surviving 1914 publication of James through Jude useful evidence?",
-   "options": [
-    {
-     "label": "It shows one part of the Ao translation circulating before the complete Bible",
-     "feedback": "Yes. The volume contains a group of New Testament letters; later translators and revisers helped produce the complete Ao Bible.",
-     "correct": true
+  "naga-baptist-christianity": {
+    "example": {
+      "title": "Whose Words Go Into Print?",
+      "body": [
+        "A library prepares a local-language guide. Several readers agree on what the guide should say but use different words for the same service. A teacher, a volunteer and a librarian propose terms, and the editor chooses which to print. The finished booklet may look like one person’s work. The meeting notes would show whose speech shaped it and who decided which forms became standard."
+      ]
     },
-    {
-     "label": "It shows that the full Ao Bible was published in 1914",
-     "feedback": "The surviving volume is a portion. The complete Bible was dedicated for public use in 1964.",
-     "correct": false
-    },
-    {
-     "label": "It proves that everyone who identified as Ao used the same form of the language",
-     "feedback": "A printed text shows which forms its editors used. It cannot establish how everyone spoke at home.",
-     "correct": false
+    "check": {
+      "question": "Why is the surviving 1914 publication of James through Jude useful evidence?",
+      "options": [
+        {
+          "label": "It shows one part of the Ao translation circulating before the complete Bible",
+          "feedback": "Yes. The volume contains a group of New Testament letters; later translators and revisers helped produce the complete Ao Bible.",
+          "correct": true
+        },
+        {
+          "label": "It shows that the full Ao Bible was published in 1914",
+          "feedback": "The surviving volume is a portion. The complete Bible was dedicated for public use in 1964.",
+          "correct": false
+        },
+        {
+          "label": "It proves that everyone who identified as Ao used the same form of the language",
+          "feedback": "A printed text shows which forms its editors used. It cannot establish how everyone spoke at home.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "mary-in-two-scriptures": {
-  "example": {
-   "title": "Two readings at school",
-   "body": [
-    "Imagine a student preparing a school exhibition on Mary. One panel pairs Luke’s scene of Mary visiting Elizabeth with the Qur’an’s account of Mary returning with her child. The student wants to label both panels “Mary is praised.” Reading each scene aloud makes them rethink the label: Elizabeth blesses Mary in Luke; the Qur’anic scene begins with a public accusation and gives the infant a reply."
-   ]
   },
-  "check": {
-   "question": "What changes when we read Luke’s visit to Elizabeth alongside the Qur’anic scene in which Mary brings her child to her people?",
-   "options": [
-    {
-     "label": "Who speaks and what their words do",
-     "feedback": "Yes. Elizabeth greets and blesses Mary in Luke. In Qur’an 19, Mary’s people question her and the infant speaks.",
-     "correct": true
+  "mary-in-two-scriptures": {
+    "example": {
+      "title": "Two readings at school",
+      "body": [
+        "Imagine a student preparing a school exhibition on Mary. One panel pairs Luke’s scene of Mary visiting Elizabeth with the Qur’an’s account of Mary returning with her child. The student wants to label both panels “Mary is praised.” Reading each scene aloud makes them rethink the label: Elizabeth blesses Mary in Luke; the Qur’anic scene begins with a public accusation and gives the infant a reply."
+      ]
     },
-    {
-     "label": "Only the order in which the same events are told",
-     "feedback": "These are different scenes with different speakers. They cannot be treated as two versions of the same conversation.",
-     "correct": false
-    },
-    {
-     "label": "Whether Mary appears in the story",
-     "feedback": "Mary is central to both passages. The useful comparison is how each passage presents her and the other people in the scene.",
-     "correct": false
+    "check": {
+      "question": "What changes when we read Luke’s visit to Elizabeth alongside the Qur’anic scene in which Mary brings her child to her people?",
+      "options": [
+        {
+          "label": "Who speaks and what their words do",
+          "feedback": "Yes. Elizabeth greets and blesses Mary in Luke. In Qur’an 19, Mary’s people question her and the infant speaks.",
+          "correct": true
+        },
+        {
+          "label": "Only the order in which the same events are told",
+          "feedback": "These are different scenes with different speakers. They cannot be treated as two versions of the same conversation.",
+          "correct": false
+        },
+        {
+          "label": "Whether Mary appears in the story",
+          "feedback": "Mary is central to both passages. The useful comparison is how each passage presents her and the other people in the scene.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "justice-after-death": {
-  "example": {
-   "title": "A bridge on an exhibition label",
-   "body": [
-    "Imagine two illustrations for a library exhibition. In one, a bridge marks the point where a traveller’s deeds are assessed. In the other, graves open and the dead rise. A designer wants to combine them to save space. Keeping the illustrations separate lets readers ask what happens in each account, when it happens and whose fate the scene explains."
-   ]
   },
-  "check": {
-   "question": "Why does the essay distinguish the Chinvat Bridge from resurrection?",
-   "options": [
-    {
-     "label": "The two images refer to the same event under different names.",
-     "feedback": "The sequence matters. Crossing the bridge and the rising of the dead have different functions in the passages discussed.",
-     "correct": false
+  "justice-after-death": {
+    "example": {
+      "title": "A bridge on an exhibition label",
+      "body": [
+        "Imagine two illustrations for a library exhibition. In one, a bridge marks the point where a traveller’s deeds are assessed. In the other, graves open and the dead rise. A designer wants to combine them to save space. Keeping the illustrations separate lets readers ask what happens in each account, when it happens and whose fate the scene explains."
+      ]
     },
-    {
-     "label": "Some Zoroastrian texts describe both an individual’s passage after death and a later renewal.",
-     "feedback": "Yes. These scenes answer different questions about the fate of a person and what eventually happens to the world.",
-     "correct": true
-    },
-    {
-     "label": "A bridge image tells us which tradition borrowed from another.",
-     "feedback": "An image by itself cannot establish borrowing. That claim also needs a credible route of transmission and evidence of chronology.",
-     "correct": false
+    "check": {
+      "question": "Why does the essay distinguish the Chinvat Bridge from resurrection?",
+      "options": [
+        {
+          "label": "The two images refer to the same event under different names.",
+          "feedback": "The sequence matters. Crossing the bridge and the rising of the dead have different functions in the passages discussed.",
+          "correct": false
+        },
+        {
+          "label": "Some Zoroastrian texts describe both an individual’s passage after death and a later renewal.",
+          "feedback": "Yes. These scenes answer different questions about the fate of a person and what eventually happens to the world.",
+          "correct": true
+        },
+        {
+          "label": "A bridge image tells us which tradition borrowed from another.",
+          "feedback": "An image by itself cannot establish borrowing. That claim also needs a credible route of transmission and evidence of chronology.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "the-name-hinduism": {
-  "example": {
-   "title": "The words on a library shelf",
-   "body": [
-    "Suppose a neighbourhood library shelves a philosophy translation, a book of temple songs and a nineteenth-century reform pamphlet under “Hinduism.” The heading helps readers find the books. If someone wants to know how each writer described their own commitments, they still have to open the books and look at their dates, terms and audiences. A useful catalogue heading cannot do that work by itself."
-   ]
   },
-  "check": {
-   "question": "What can the change in how the word ‘Hindu’ was used tell us?",
-   "options": [
-    {
-     "label": "The date when the practices and texts placed under the heading first appeared",
-     "feedback": "Many practices and texts predate modern uses of the heading. Dating the name cannot date everything it came to cover.",
-     "correct": false
+  "the-name-hinduism": {
+    "example": {
+      "title": "The words on a library shelf",
+      "body": [
+        "Suppose a neighbourhood library shelves a philosophy translation, a book of temple songs and a nineteenth-century reform pamphlet under “Hinduism.” The heading helps readers find the books. If someone wants to know how each writer described their own commitments, they still have to open the books and look at their dates, terms and audiences. A useful catalogue heading cannot do that work by itself."
+      ]
     },
-    {
-     "label": "That the heading referred to exactly the same group whenever someone used it",
-     "feedback": "Its meaning varied with speaker, period and purpose. Some uses identify a place or people; others classify religious belonging.",
-     "correct": false
-    },
-    {
-     "label": "How people in particular settings identified or classified communities",
-     "feedback": "Yes. Checking who used the word and in what document helps distinguish a geographical description, a self-description and an administrative category.",
-     "correct": true
+    "check": {
+      "question": "What can the change in how the word ‘Hindu’ was used tell us?",
+      "options": [
+        {
+          "label": "The date when the practices and texts placed under the heading first appeared",
+          "feedback": "Many practices and texts predate modern uses of the heading. Dating the name cannot date everything it came to cover.",
+          "correct": false
+        },
+        {
+          "label": "That the heading referred to exactly the same group whenever someone used it",
+          "feedback": "Its meaning varied with speaker, period and purpose. Some uses identify a place or people; others classify religious belonging.",
+          "correct": false
+        },
+        {
+          "label": "How people in particular settings identified or classified communities",
+          "feedback": "Yes. Checking who used the word and in what document helps distinguish a geographical description, a self-description and an administrative category.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "historian-frame": {
-  "example": {
-   "title": "A timeline on the station wall",
-   "body": [
-    "Imagine a commuter reading a wall display about her railway station. On the national network map, the station appears on the date a new line opened. A town library’s display starts earlier, with the market that traders and buyers already travelled to each week. The opening date stays the same. On the town’s timeline, the reader can ask why the line came there and whose journeys it changed."
-   ]
   },
-  "check": {
-   "question": "Why does starting the Deccan story from Delhi change what readers see?",
-   "options": [
-    {
-     "label": "It makes a northern campaign the event that brings the Deccan into view.",
-     "feedback": "Yes. Beginning within the region puts its existing courts and rivalries in view before we meet the army arriving from the north.",
-     "correct": true
+  "historian-frame": {
+    "example": {
+      "title": "A timeline on the station wall",
+      "body": [
+        "Imagine a commuter reading a wall display about her railway station. On the national network map, the station appears on the date a new line opened. A town library’s display starts earlier, with the market that traders and buyers already travelled to each week. The opening date stays the same. On the town’s timeline, the reader can ask why the line came there and whose journeys it changed."
+      ]
     },
-    {
-     "label": "It means dates in a Delhi-centred history must be wrong.",
-     "feedback": "The same dates can support different accounts. The question is which events need explanation and which are treated as background.",
-     "correct": false
-    },
-    {
-     "label": "It means a historian should always choose the smallest possible area.",
-     "feedback": "There is no single best scale. A regional history and a history of one court answer different questions.",
-     "correct": false
+    "check": {
+      "question": "Why does starting the Deccan story from Delhi change what readers see?",
+      "options": [
+        {
+          "label": "It makes a northern campaign the event that brings the Deccan into view.",
+          "feedback": "Yes. Beginning within the region puts its existing courts and rivalries in view before we meet the army arriving from the north.",
+          "correct": true
+        },
+        {
+          "label": "It means dates in a Delhi-centred history must be wrong.",
+          "feedback": "The same dates can support different accounts. The question is which events need explanation and which are treated as background.",
+          "correct": false
+        },
+        {
+          "label": "It means a historian should always choose the smallest possible area.",
+          "feedback": "There is no single best scale. A regional history and a history of one court answer different questions.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "what-you-leave-in-the-field": {
-  "example": {
-   "title": "Leaving a shelf open",
-   "body": [
-    "Imagine a market association setting aside a shelf where neighbours can collect unsold fruit in good condition. People may take it without first asking an individual stallholder. What happens on the ground depends on whether they can reach the shelf after work and use it without being turned away. The example helps make visible a question that also matters when Ruth goes to glean: who can actually get to the food?"
-   ]
   },
-  "check": {
-   "question": "What does Ruth’s encounter with Boaz help us see alongside the rules about gleaning?",
-   "options": [
-    {
-     "label": "Every harvest followed the rules in exactly the same way.",
-     "feedback": "The Book of Ruth tells a story about one encounter. It gives no basis for estimating how often the rules were followed.",
-     "correct": false
+  "what-you-leave-in-the-field": {
+    "example": {
+      "title": "Leaving a shelf open",
+      "body": [
+        "Imagine a market association setting aside a shelf where neighbours can collect unsold fruit in good condition. People may take it without first asking an individual stallholder. What happens on the ground depends on whether they can reach the shelf after work and use it without being turned away. The example helps make visible a question that also matters when Ruth goes to glean: who can actually get to the food?"
+      ]
     },
-    {
-     "label": "Only the amount of grain left in the field matters.",
-     "feedback": "Ruth also has to be allowed to gather it safely. Boaz gives instructions to his workers about how they should treat her.",
-     "correct": false
-    },
-    {
-     "label": "Leaving a crop behind still leaves questions about who can gather it safely.",
-     "feedback": "Yes. The field has workers and an owner. What they do makes a practical difference to whether Ruth can collect the grain.",
-     "correct": true
+    "check": {
+      "question": "What does Ruth’s encounter with Boaz help us see alongside the rules about gleaning?",
+      "options": [
+        {
+          "label": "Every harvest followed the rules in exactly the same way.",
+          "feedback": "The Book of Ruth tells a story about one encounter. It gives no basis for estimating how often the rules were followed.",
+          "correct": false
+        },
+        {
+          "label": "Only the amount of grain left in the field matters.",
+          "feedback": "Ruth also has to be allowed to gather it safely. Boaz gives instructions to his workers about how they should treat her.",
+          "correct": false
+        },
+        {
+          "label": "Leaving a crop behind still leaves questions about who can gather it safely.",
+          "feedback": "Yes. The field has workers and an owner. What they do makes a practical difference to whether Ruth can collect the grain.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "cochin-copper-plates": {
-  "example": {
-   "title": "An older story and a dated record",
-   "body": [
-    "Suppose a neighbourhood association’s oldest surviving minutes, from 1988, record a lease in its name. Families remember meetings at a tea stall many years before. The minutes can establish that the association was recognised in the lease by 1988. To date the first meetings, a researcher would have to look for other records or ask what the families remember and how they learned it."
-   ]
   },
-  "check": {
-   "question": "What do the Cochin Jewish copper plates establish most directly?",
-   "options": [
-    {
-     "label": "The year the first Jews reached India",
-     "feedback": "A grant made to someone already living or doing business in a place cannot give the date of the first arrival.",
-     "correct": false
+  "cochin-copper-plates": {
+    "example": {
+      "title": "An older story and a dated record",
+      "body": [
+        "Suppose a neighbourhood association’s oldest surviving minutes, from 1988, record a lease in its name. Families remember meetings at a tea stall many years before. The minutes can establish that the association was recognised in the lease by 1988. To date the first meetings, a researcher would have to look for other records or ask what the families remember and how they learned it."
+      ]
     },
-    {
-     "label": "Privileges granted to Joseph Rabban in a particular political setting",
-     "feedback": "Yes. The plates record a ruler’s grant. Their disputed date calls for careful reading, and the grant cannot supply an origin story for all Indian Jewish communities.",
-     "correct": true
-    },
-    {
-     "label": "A common founding date for the Cochin Jews and the Bene Israel",
-     "feedback": "The plates concern Joseph Rabban in Kerala. Bene Israel history needs evidence from its own settings.",
-     "correct": false
+    "check": {
+      "question": "What do the Cochin Jewish copper plates establish most directly?",
+      "options": [
+        {
+          "label": "The year the first Jews reached India",
+          "feedback": "A grant made to someone already living or doing business in a place cannot give the date of the first arrival.",
+          "correct": false
+        },
+        {
+          "label": "Privileges granted to Joseph Rabban in a particular political setting",
+          "feedback": "Yes. The plates record a ruler’s grant. Their disputed date calls for careful reading, and the grant cannot supply an origin story for all Indian Jewish communities.",
+          "correct": true
+        },
+        {
+          "label": "A common founding date for the Cochin Jews and the Bene Israel",
+          "feedback": "The plates concern Joseph Rabban in Kerala. Bene Israel history needs evidence from its own settings.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "rabbinic-disagreement": {
-  "example": {
-   "title": "A rule and a minority view",
-   "body": [
-    "Imagine a library committee debating whether its lending rules apply to a kit returned in separate pieces. Members cite the same handbook and disagree about whether the pieces count as one item. The minutes keep both readings and tell staff what to do at the desk. The example offers a way into the dispute over a segmented oven: how does a community preserve a dissenting reading while deciding how to proceed?"
-   ]
   },
-  "check": {
-   "question": "In Bava Metzia 59b, why doesn’t the heavenly voice settle the oven dispute?",
-   "options": [
-    {
-     "label": "Rabbi Joshua invokes Torah to argue that the decision belongs within human legal interpretation.",
-     "feedback": "Yes. The story uses Deuteronomy to locate the authority to decide with those interpreting the law and links that authority to a rule about the majority.",
-     "correct": true
+  "rabbinic-disagreement": {
+    "example": {
+      "title": "A rule and a minority view",
+      "body": [
+        "Imagine a library committee debating whether its lending rules apply to a kit returned in separate pieces. Members cite the same handbook and disagree about whether the pieces count as one item. The minutes keep both readings and tell staff what to do at the desk. The example offers a way into the dispute over a segmented oven: how does a community preserve a dissenting reading while deciding how to proceed?"
+      ]
     },
-    {
-     "label": "The rabbis agree that the heavenly voice endorsed the majority.",
-     "feedback": "The voice supports Rabbi Eliezer. The dispute sharpens because the other rabbis do not take that endorsement as decisive.",
-     "correct": false
-    },
-    {
-     "label": "The story concludes that no decision about the oven can be made.",
-     "feedback": "The rabbis do reach a decision. The story goes on to reckon with what happens to Rabbi Eliezer after he loses.",
-     "correct": false
+    "check": {
+      "question": "In Bava Metzia 59b, why doesn’t the heavenly voice settle the oven dispute?",
+      "options": [
+        {
+          "label": "Rabbi Joshua invokes Torah to argue that the decision belongs within human legal interpretation.",
+          "feedback": "Yes. The story uses Deuteronomy to locate the authority to decide with those interpreting the law and links that authority to a rule about the majority.",
+          "correct": true
+        },
+        {
+          "label": "The rabbis agree that the heavenly voice endorsed the majority.",
+          "feedback": "The voice supports Rabbi Eliezer. The dispute sharpens because the other rabbis do not take that endorsement as decisive.",
+          "correct": false
+        },
+        {
+          "label": "The story concludes that no decision about the oven can be made.",
+          "feedback": "The rabbis do reach a decision. The story goes on to reckon with what happens to Rabbi Eliezer after he loses.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "bangle": {
-  "example": {
-   "title": "A watch in a photograph",
-   "body": [
-    "A jeweller can tell that a wristwatch has had its strap replaced. A photograph shows someone wearing it at her retirement party. Her daughter remembers it was borrowed for the afternoon. Each piece of evidence answers a different question. Finding a similar watch in a drawer would not, on its own, tell you who wore it or why."
-   ]
   },
-  "check": {
-   "question": "An unfinished shell bangle turns up at an archaeological site. Which inference is best supported?",
-   "options": [
-    {
-     "label": "The wearer was probably married.",
-     "feedback": "The piece does not establish that it was worn, let alone the wearer’s marital status.",
-     "correct": false
+  "bangle": {
+    "example": {
+      "title": "A watch in a photograph",
+      "body": [
+        "A jeweller can tell that a wristwatch has had its strap replaced. A photograph shows someone wearing it at her retirement party. Her daughter remembers it was borrowed for the afternoon. Each piece of evidence answers a different question. Finding a similar watch in a drawer would not, on its own, tell you who wore it or why."
+      ]
     },
-    {
-     "label": "If the find is securely associated with other workshop material, it helps make the case for local manufacture.",
-     "feedback": "An unfinished piece can preserve a stage of manufacture; its context helps show whether that work took place there.",
-     "correct": true
-    },
-    {
-     "label": "A similar bangle worn today must have the same social meaning.",
-     "feedback": "The survival of a material or shape does not establish continuity in a custom.",
-     "correct": false
+    "check": {
+      "question": "An unfinished shell bangle turns up at an archaeological site. Which inference is best supported?",
+      "options": [
+        {
+          "label": "The wearer was probably married.",
+          "feedback": "The piece does not establish that it was worn, let alone the wearer’s marital status.",
+          "correct": false
+        },
+        {
+          "label": "If the find is securely associated with other workshop material, it helps make the case for local manufacture.",
+          "feedback": "An unfinished piece can preserve a stage of manufacture; its context helps show whether that work took place there.",
+          "correct": true
+        },
+        {
+          "label": "A similar bangle worn today must have the same social meaning.",
+          "feedback": "The survival of a material or shape does not establish continuity in a custom.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "food-boundaries": {
-  "example": {
-   "title": "Three questions for the kitchen",
-   "body": [
-    "A neighbour orders fish at a café, never cooks it at home and serves only vegetarian food when hosting a particular festival. Ask whether she eats fish, whether she buys it for the household or what she serves on the festival, and you can get three different answers without anybody being inconsistent. You still do not know who set the rule for her kitchen."
-   ]
   },
-  "check": {
-   "question": "A household does not report buying fish for home consumption. What remains unanswered?",
-   "options": [
-    {
-     "label": "Whether anyone eats fish away from home or whose rules govern its preparation.",
-     "feedback": "The answer concerns household purchases. Individual meals and authority over the kitchen require different questions.",
-     "correct": true
+  "food-boundaries": {
+    "example": {
+      "title": "Three questions for the kitchen",
+      "body": [
+        "A neighbour orders fish at a café, never cooks it at home and serves only vegetarian food when hosting a particular festival. Ask whether she eats fish, whether she buys it for the household or what she serves on the festival, and you can get three different answers without anybody being inconsistent. You still do not know who set the rule for her kitchen."
+      ]
     },
-    {
-     "label": "Nothing: every household member can safely be classified as vegetarian.",
-     "feedback": "Members may have different habits and may eat food they do not buy or prepare at home.",
-     "correct": false
-    },
-    {
-     "label": "Only whether the fish they eat at home is fresh or frozen.",
-     "feedback": "The response does not establish that they eat fish at home in either form.",
-     "correct": false
+    "check": {
+      "question": "A household does not report buying fish for home consumption. What remains unanswered?",
+      "options": [
+        {
+          "label": "Whether anyone eats fish away from home or whose rules govern its preparation.",
+          "feedback": "The answer concerns household purchases. Individual meals and authority over the kitchen require different questions.",
+          "correct": true
+        },
+        {
+          "label": "Nothing: every household member can safely be classified as vegetarian.",
+          "feedback": "Members may have different habits and may eat food they do not buy or prepare at home.",
+          "correct": false
+        },
+        {
+          "label": "Only whether the fish they eat at home is fresh or frozen.",
+          "feedback": "The response does not establish that they eat fish at home in either form.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "caste-and-cosmic-body": {
-  "example": {
-   "title": "The key to the courtyard",
-   "body": [
-    "An apartment building’s founding brochure pictures it as a family under one roof. Years later, a resident finds a gate locked when she tries to use the common courtyard. The brochure may explain the language the committee uses about belonging. To find out who excluded her, she would need the rule, the account of whoever had the key and evidence of what happened when she objected."
-   ]
   },
-  "check": {
-   "question": "What could the Puruṣa hymn help explain about caste that it could not establish about a particular town?",
-   "options": [
-    {
-     "label": "Which local families had access to a well, but not how hierarchy was justified.",
-     "feedback": "The hymn cannot establish who could use a particular well. Local records and testimony would help with that.",
-     "correct": false
+  "caste-and-cosmic-body": {
+    "example": {
+      "title": "The key to the courtyard",
+      "body": [
+        "An apartment building’s founding brochure pictures it as a family under one roof. Years later, a resident finds a gate locked when she tries to use the common courtyard. The brochure may explain the language the committee uses about belonging. To find out who excluded her, she would need the rule, the account of whoever had the key and evidence of what happened when she objected."
+      ]
     },
-    {
-     "label": "How all the local jātis were formed, but not whether they married within their groups.",
-     "feedback": "The fourfold varṇa scheme is not a history of the town’s jātis or a census of its marriage practices.",
-     "correct": false
-    },
-    {
-     "label": "How a social hierarchy could be represented as part of creation, but not how exclusion was enforced there.",
-     "feedback": "The hymn supplies an account of origins. Reconstructing actual exclusion requires evidence from the place and period in question.",
-     "correct": true
+    "check": {
+      "question": "What could the Puruṣa hymn help explain about caste that it could not establish about a particular town?",
+      "options": [
+        {
+          "label": "Which local families had access to a well, but not how hierarchy was justified.",
+          "feedback": "The hymn cannot establish who could use a particular well. Local records and testimony would help with that.",
+          "correct": false
+        },
+        {
+          "label": "How all the local jātis were formed, but not whether they married within their groups.",
+          "feedback": "The fourfold varṇa scheme is not a history of the town’s jātis or a census of its marriage practices.",
+          "correct": false
+        },
+        {
+          "label": "How a social hierarchy could be represented as part of creation, but not how exclusion was enforced there.",
+          "feedback": "The hymn supplies an account of origins. Reconstructing actual exclusion requires evidence from the place and period in question.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "authority": {
-  "example": {
-   "title": "Who gets to refuse the rota?",
-   "body": [
-    "A school festival has a long-standing rota under which the same class always clears up. A pupil finds last year’s circular and confirms it was the official rule. When another pupil asks why the work cannot rotate, citing the circular answers the wrong question. You would have to explain why the arrangement is fair and what happens if that class refuses."
-   ]
   },
-  "check": {
-   "question": "In the distinction Ambedkar draws, what does an appeal to justice ask you to do?",
-   "options": [
-    {
-     "label": "Follow whatever instruction has the oldest documented source.",
-     "feedback": "The age or textual pedigree of an instruction does not establish that it is just.",
-     "correct": false
+  "authority": {
+    "example": {
+      "title": "Who gets to refuse the rota?",
+      "body": [
+        "A school festival has a long-standing rota under which the same class always clears up. A pupil finds last year’s circular and confirms it was the official rule. When another pupil asks why the work cannot rotate, citing the circular answers the wrong question. You would have to explain why the arrangement is fair and what happens if that class refuses."
+      ]
     },
-    {
-     "label": "Judge the proposed act and its consequences for other people, rather than simply follow a prescribed direction.",
-     "feedback": "For Ambedkar, a principle helps you judge what to do and leaves you responsible for the judgement.",
-     "correct": true
-    },
-    {
-     "label": "Check whether a direction has been repeated often enough to count as a principle.",
-     "feedback": "A repeated direction can remain a rule. Repetition does not turn it into a guide for moral judgement.",
-     "correct": false
+    "check": {
+      "question": "In the distinction Ambedkar draws, what does an appeal to justice ask you to do?",
+      "options": [
+        {
+          "label": "Follow whatever instruction has the oldest documented source.",
+          "feedback": "The age or textual pedigree of an instruction does not establish that it is just.",
+          "correct": false
+        },
+        {
+          "label": "Judge the proposed act and its consequences for other people, rather than simply follow a prescribed direction.",
+          "feedback": "For Ambedkar, a principle helps you judge what to do and leaves you responsible for the judgement.",
+          "correct": true
+        },
+        {
+          "label": "Check whether a direction has been repeated often enough to count as a principle.",
+          "feedback": "A repeated direction can remain a rule. Repetition does not turn it into a guide for moral judgement.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "ashoka-after-kalinga": {
-  "example": {
-   "title": "The circular and the complaint",
-   "body": [
-    "An apartment board sends the caretaker a circular saying residents’ complaints must be logged and reviewed. A resident wants to know whether an earlier complaint was heard. The circular establishes the procedure the board wanted. It cannot establish what the caretaker did that afternoon. The complaint book, a reply or the resident’s own account would help answer that question."
-   ]
   },
-  "check": {
-   "question": "What do Ashoka’s local inscriptions at Dhauli and Jaugada establish about imprisonment?",
-   "options": [
-    {
-     "label": "That Ashoka instructed officials to prevent unjust imprisonment and harsh treatment.",
-     "feedback": "The inscriptions address officials and preserve the policy Ashoka ordered. They do not record its results.",
-     "correct": true
+  "ashoka-after-kalinga": {
+    "example": {
+      "title": "The circular and the complaint",
+      "body": [
+        "An apartment board sends the caretaker a circular saying residents’ complaints must be logged and reviewed. A resident wants to know whether an earlier complaint was heard. The circular establishes the procedure the board wanted. It cannot establish what the caretaker did that afternoon. The complaint book, a reply or the resident’s own account would help answer that question."
+      ]
     },
-    {
-     "label": "That unjust imprisonment ended after the orders were carved.",
-     "feedback": "An instruction to officials is not evidence that every official followed it.",
-     "correct": false
-    },
-    {
-     "label": "That the local inscriptions reproduce the account of remorse for conquering Kalinga.",
-     "feedback": "Major Rock Edict XIII, which contains that account, is absent from the two local sets.",
-     "correct": false
+    "check": {
+      "question": "What do Ashoka’s local inscriptions at Dhauli and Jaugada establish about imprisonment?",
+      "options": [
+        {
+          "label": "That Ashoka instructed officials to prevent unjust imprisonment and harsh treatment.",
+          "feedback": "The inscriptions address officials and preserve the policy Ashoka ordered. They do not record its results.",
+          "correct": true
+        },
+        {
+          "label": "That unjust imprisonment ended after the orders were carved.",
+          "feedback": "An instruction to officials is not evidence that every official followed it.",
+          "correct": false
+        },
+        {
+          "label": "That the local inscriptions reproduce the account of remorse for conquering Kalinga.",
+          "feedback": "Major Rock Edict XIII, which contains that account, is absent from the two local sets.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "jain-many-sidedness": {
-  "example": {
-   "title": "The book on the wrong shelf",
-   "body": [
-    "You tell a friend the library has the book she wants. She checks the returns trolley and says it is not there. The catalogue and the empty trolley can both be right: the library owns the book, but it is not on that trolley now. If you both meant that exact trolley at the same time, you would need to look again rather than declare both answers true."
-   ]
   },
-  "check": {
-   "question": "What does ‘in a certain respect’ do in the Jain example of the clay and the pot?",
-   "options": [
-    {
-     "label": "It means the speaker has not decided whether the clay exists.",
-     "feedback": "A qualified claim can be definite. The phrase tells us the respect in which it holds.",
-     "correct": false
+  "jain-many-sidedness": {
+    "example": {
+      "title": "The book on the wrong shelf",
+      "body": [
+        "You tell a friend the library has the book she wants. She checks the returns trolley and says it is not there. The catalogue and the empty trolley can both be right: the library owns the book, but it is not on that trolley now. If you both meant that exact trolley at the same time, you would need to look again rather than declare both answers true."
+      ]
     },
-    {
-     "label": "It means any two contradictory claims are equally true.",
-     "feedback": "Claims made about exactly the same thing under the same conditions still need to be tested.",
-     "correct": false
-    },
-    {
-     "label": "It lets us specify that the material was already there and the vessel’s form had yet to arise.",
-     "feedback": "Both statements can hold because one concerns the persisting substance and the other concerns a changing form.",
-     "correct": true
+    "check": {
+      "question": "What does ‘in a certain respect’ do in the Jain example of the clay and the pot?",
+      "options": [
+        {
+          "label": "It means the speaker has not decided whether the clay exists.",
+          "feedback": "A qualified claim can be definite. The phrase tells us the respect in which it holds.",
+          "correct": false
+        },
+        {
+          "label": "It means any two contradictory claims are equally true.",
+          "feedback": "Claims made about exactly the same thing under the same conditions still need to be tested.",
+          "correct": false
+        },
+        {
+          "label": "It lets us specify that the material was already there and the vessel’s form had yet to arise.",
+          "feedback": "Both statements can hold because one concerns the persisting substance and the other concerns a changing form.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "jain-vows": {
-  "example": {
-   "title": "Different decisions around one meal",
-   "body": [
-    "At a community lunch, the people who cook can choose the ingredients and how much to make. A guest whose own commitments limit what she accepts has a different decision at the serving table. Both sets of decisions affect the meal. This comparison helps distinguish roles; it does not make an ordinary guest’s food preferences equivalent to a Jain mendicant’s vow."
-   ]
   },
-  "check": {
-   "question": "How does the Tattvārtha Sūtra distinguish the limited and great vows?",
-   "options": [
-    {
-     "label": "Householders and mendicants undertake the same scope of abstention, but in different places.",
-     "feedback": "The text distinguishes partial and comprehensive abstention; the difference is more than where a person lives.",
-     "correct": false
+  "jain-vows": {
+    "example": {
+      "title": "Different decisions around one meal",
+      "body": [
+        "At a community lunch, the people who cook can choose the ingredients and how much to make. A guest whose own commitments limit what she accepts has a different decision at the serving table. Both sets of decisions affect the meal. This comparison helps distinguish roles; it does not make an ordinary guest’s food preferences equivalent to a Jain mendicant’s vow."
+      ]
     },
-    {
-     "label": "The limited vows prescribe restraint within household life; the great vows concern comprehensive abstention undertaken by mendicants.",
-     "feedback": "Both forms impose obligations. Their scope differs in ways that matter for decisions about preparing, offering or accepting food.",
-     "correct": true
-    },
-    {
-     "label": "Only the great vows treat harm done to living things as a concern.",
-     "feedback": "The text lists concrete breaches of the limited non-injury vow, including overloading and withholding food or drink.",
-     "correct": false
+    "check": {
+      "question": "How does the Tattvārtha Sūtra distinguish the limited and great vows?",
+      "options": [
+        {
+          "label": "Householders and mendicants undertake the same scope of abstention, but in different places.",
+          "feedback": "The text distinguishes partial and comprehensive abstention; the difference is more than where a person lives.",
+          "correct": false
+        },
+        {
+          "label": "The limited vows prescribe restraint within household life; the great vows concern comprehensive abstention undertaken by mendicants.",
+          "feedback": "Both forms impose obligations. Their scope differs in ways that matter for decisions about preparing, offering or accepting food.",
+          "correct": true
+        },
+        {
+          "label": "Only the great vows treat harm done to living things as a concern.",
+          "feedback": "The text lists concrete breaches of the limited non-injury vow, including overloading and withholding food or drink.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "pramana": {
-  "example": {
-   "title": "Why the lift stopped",
-   "body": [
-    "A resident says she saw the lift stop between floors. A neighbour reasons that the power failed because the lights also went out. The building manager repeats what the technician told him. All three accounts can be true, but they contribute different things. Seeing the lift stop does not tell the resident why it stopped; the manager’s account depends on what the technician actually checked."
-   ]
   },
-  "check": {
-   "question": "A residents’ group and a local paper both repeat the technician’s account. What should you check before treating the reports as corroboration?",
-   "options": [
-    {
-     "label": "Whether the two reports use the same wording",
-     "feedback": "Different wording can still carry information from the same person.",
-     "correct": false
+  "pramana": {
+    "example": {
+      "title": "Why the lift stopped",
+      "body": [
+        "A resident says she saw the lift stop between floors. A neighbour reasons that the power failed because the lights also went out. The building manager repeats what the technician told him. All three accounts can be true, but they contribute different things. Seeing the lift stop does not tell the resident why it stopped; the manager’s account depends on what the technician actually checked."
+      ]
     },
-    {
-     "label": "Whether they rely on independent observations",
-     "feedback": "Two publications might have only one underlying source. Trace what each actually checked.",
-     "correct": true
-    },
-    {
-     "label": "Which of the two was published first",
-     "feedback": "The dates can offer a clue about who copied whom, but they cannot show independence by themselves.",
-     "correct": false
+    "check": {
+      "question": "A residents’ group and a local paper both repeat the technician’s account. What should you check before treating the reports as corroboration?",
+      "options": [
+        {
+          "label": "Whether the two reports use the same wording",
+          "feedback": "Different wording can still carry information from the same person.",
+          "correct": false
+        },
+        {
+          "label": "Whether they rely on independent observations",
+          "feedback": "Two publications might have only one underlying source. Trace what each actually checked.",
+          "correct": true
+        },
+        {
+          "label": "Which of the two was published first",
+          "feedback": "The dates can offer a clue about who copied whom, but they cannot show independence by themselves.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "self": {
-  "example": {
-   "title": "Waiting for a reply",
-   "body": [
-    "You send an awkward message and wait for an answer. There is a tight feeling in your chest, a memory of reading the message aloud and a guess about what the recipient will think. The tension passes when you start making tea. Hume asks what makes these experiences one person’s history. The Buddhist discourse asks what happens when you stop taking a passing experience as what you are."
-   ]
   },
-  "check": {
-   "question": "What is the point of Khemaka’s comparison with the scent of a flower?",
-   "options": [
-    {
-     "label": "The body is the enduring owner of the other aggregates",
-     "feedback": "Khemaka does not take any of the five aggregates, including bodily form, to be self.",
-     "correct": false
+  "self": {
+    "example": {
+      "title": "Waiting for a reply",
+      "body": [
+        "You send an awkward message and wait for an answer. There is a tight feeling in your chest, a memory of reading the message aloud and a guess about what the recipient will think. The tension passes when you start making tea. Hume asks what makes these experiences one person’s history. The Buddhist discourse asks what happens when you stop taking a passing experience as what you are."
+      ]
     },
-    {
-     "label": "Distress ends as soon as a person can explain not-self",
-     "feedback": "Khemaka can explain the point while still noticing the residual sense of ‘I am’.",
-     "correct": false
-    },
-    {
-     "label": "A sense of ‘I am’ can persist without identifying any one aggregate as self",
-     "feedback": "As the scent cannot be assigned exclusively to a single part of the flower, the feeling persists without a single aggregate being taken as self.",
-     "correct": true
+    "check": {
+      "question": "What is the point of Khemaka’s comparison with the scent of a flower?",
+      "options": [
+        {
+          "label": "The body is the enduring owner of the other aggregates",
+          "feedback": "Khemaka does not take any of the five aggregates, including bodily form, to be self.",
+          "correct": false
+        },
+        {
+          "label": "Distress ends as soon as a person can explain not-self",
+          "feedback": "Khemaka can explain the point while still noticing the residual sense of ‘I am’.",
+          "correct": false
+        },
+        {
+          "label": "A sense of ‘I am’ can persist without identifying any one aggregate as self",
+          "feedback": "As the scent cannot be assigned exclusively to a single part of the flower, the feeling persists without a single aggregate being taken as self.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "origins": {
-  "example": {
-   "title": "When a shop became a library",
-   "body": [
-    "Your neighbourhood library occupies what used to be a shop. The current librarian knows when the books arrived but started work after the conversion. She may have reliable records without having seen it happen. Asking who witnessed what resembles the question near the end of the Vedic hymn. The example does not tell us how to read the numbers in the Dao De Jing."
-   ]
   },
-  "check": {
-   "question": "Why is Legge’s English past tense consequential in Dao De Jing 42?",
-   "options": [
-    {
-     "label": "It encourages us to hear a sequence of events in time",
-     "feedback": "The Chinese verb does not specify an English tense. Wang Bi’s reading also allows priority in explanation without an earlier event.",
-     "correct": true
+  "origins": {
+    "example": {
+      "title": "When a shop became a library",
+      "body": [
+        "Your neighbourhood library occupies what used to be a shop. The current librarian knows when the books arrived but started work after the conversion. She may have reliable records without having seen it happen. Asking who witnessed what resembles the question near the end of the Vedic hymn. The example does not tell us how to read the numbers in the Dao De Jing."
+      ]
     },
-    {
-     "label": "It tells us which three substances the chapter names",
-     "feedback": "The sequence gives numbers rather than a complete key to what they denote.",
-     "correct": false
-    },
-    {
-     "label": "It puts those events after the gods arrive",
-     "feedback": "The remark about gods arriving later belongs to the Vedic hymn, not to chapter 42.",
-     "correct": false
+    "check": {
+      "question": "Why is Legge’s English past tense consequential in Dao De Jing 42?",
+      "options": [
+        {
+          "label": "It encourages us to hear a sequence of events in time",
+          "feedback": "The Chinese verb does not specify an English tense. Wang Bi’s reading also allows priority in explanation without an earlier event.",
+          "correct": true
+        },
+        {
+          "label": "It tells us which three substances the chapter names",
+          "feedback": "The sequence gives numbers rather than a complete key to what they denote.",
+          "correct": false
+        },
+        {
+          "label": "It puts those events after the gods arrive",
+          "feedback": "The remark about gods arriving later belongs to the Vedic hymn, not to chapter 42.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "islamic-legal-reasoning": {
-  "example": {
-   "title": "The school behind the buildings",
-   "body": [
-    "A friend asks you to meet at a school you cannot see from the bus stop. She says it lies beyond the water tower, and you know where the tower stands. You use that information to choose which road to take. This resembles one part of al-Shāfiʿī’s example: an instruction can be clear even when carrying it out requires someone to interpret the signs available at the time."
-   ]
   },
-  "check": {
-   "question": "For al-Shāfiʿī, what should a traveller do when the Sacred Mosque is out of sight?",
-   "options": [
-    {
-     "label": "Wait to pray until the Kaʿba can be seen",
-     "feedback": "The need to find the direction arises precisely because sight is unavailable.",
-     "correct": false
+  "islamic-legal-reasoning": {
+    "example": {
+      "title": "The school behind the buildings",
+      "body": [
+        "A friend asks you to meet at a school you cannot see from the bus stop. She says it lies beyond the water tower, and you know where the tower stands. You use that information to choose which road to take. This resembles one part of al-Shāfiʿī’s example: an instruction can be clear even when carrying it out requires someone to interpret the signs available at the time."
+      ]
     },
-    {
-     "label": "Seek the direction using relevant signs or reliable information",
-     "feedback": "A traveller can act on available indications without the certainty of seeing the House.",
-     "correct": true
-    },
-    {
-     "label": "Face whichever way seems most convenient",
-     "feedback": "Being unable to see the House makes a reasoned judgement necessary; it does not make the direction optional.",
-     "correct": false
+    "check": {
+      "question": "For al-Shāfiʿī, what should a traveller do when the Sacred Mosque is out of sight?",
+      "options": [
+        {
+          "label": "Wait to pray until the Kaʿba can be seen",
+          "feedback": "The need to find the direction arises precisely because sight is unavailable.",
+          "correct": false
+        },
+        {
+          "label": "Seek the direction using relevant signs or reliable information",
+          "feedback": "A traveller can act on available indications without the certainty of seeing the House.",
+          "correct": true
+        },
+        {
+          "label": "Face whichever way seems most convenient",
+          "feedback": "Being unable to see the House makes a reasoned judgement necessary; it does not make the direction optional.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "islam-dakhani-deccan": {
-  "example": {
-   "title": "A line at the sewing machine",
-   "body": [
-    "Imagine an aunt showing a niece how to sew an even seam. She repeats a short line at each turn of the handwheel. The niece later says the line while working alone, and someone nearby learns it before ever touching the machine. This is an analogy for what repeated work makes possible. Salar’s spinning song gives that repetition a devotional purpose by connecting stages of making thread to remembrance of God."
-   ]
   },
-  "check": {
-   "question": "What does the drive-rope do in Salar’s comparison?",
-   "options": [
-    {
-     "label": "It gives the spinner a way to understand what faith does",
-     "feedback": "The rope transmits movement between parts of the wheel. Salar uses a relation a spinner already knows to speak about faith.",
-     "correct": true
+  "islam-dakhani-deccan": {
+    "example": {
+      "title": "A line at the sewing machine",
+      "body": [
+        "Imagine an aunt showing a niece how to sew an even seam. She repeats a short line at each turn of the handwheel. The niece later says the line while working alone, and someone nearby learns it before ever touching the machine. This is an analogy for what repeated work makes possible. Salar’s spinning song gives that repetition a devotional purpose by connecting stages of making thread to remembrance of God."
+      ]
     },
-    {
-     "label": "It shows why the song had to be written in Dakhani",
-     "feedback": "Dakhani is the language of the surviving song; the rope is an image drawn from the work it addresses.",
-     "correct": false
-    },
-    {
-     "label": "It identifies the singer who taught the song to later households",
-     "feedback": "The text preserves an image and an address to a sister, rather than the identities of later singers.",
-     "correct": false
+    "check": {
+      "question": "What does the drive-rope do in Salar’s comparison?",
+      "options": [
+        {
+          "label": "It gives the spinner a way to understand what faith does",
+          "feedback": "The rope transmits movement between parts of the wheel. Salar uses a relation a spinner already knows to speak about faith.",
+          "correct": true
+        },
+        {
+          "label": "It shows why the song had to be written in Dakhani",
+          "feedback": "Dakhani is the language of the surviving song; the rope is an image drawn from the work it addresses.",
+          "correct": false
+        },
+        {
+          "label": "It identifies the singer who taught the song to later households",
+          "feedback": "The text preserves an image and an address to a sister, rather than the identities of later singers.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "nichiren": {
-  "example": {
-   "title": "A pledge you can say from memory",
-   "body": [
-    "A group of volunteers says a short pledge before opening its kitchen. The words stand for obligations written out at greater length. This helps explain how a few words can do more than save time, but the comparison stops there. Nichiren makes a religious claim about the particular title of the Lotus Sutra: it contains what the Buddha practised and attained, rather than simply helping someone recall the book."
-   ]
   },
-  "check": {
-   "question": "What does Nichiren say the five characters of the Sutra’s title contain?",
-   "options": [
-    {
-     "label": "Instructions for reading all its chapters in order",
-     "feedback": "His account makes a claim about the title’s religious content, not a plan for reading the scripture.",
-     "correct": false
+  "nichiren": {
+    "example": {
+      "title": "A pledge you can say from memory",
+      "body": [
+        "A group of volunteers says a short pledge before opening its kitchen. The words stand for obligations written out at greater length. This helps explain how a few words can do more than save time, but the comparison stops there. Nichiren makes a religious claim about the particular title of the Lotus Sutra: it contains what the Buddha practised and attained, rather than simply helping someone recall the book."
+      ]
     },
-    {
-     "label": "A shorter version of the doctor’s parable",
-     "feedback": "The parable helps explain teaching and apparent absence; it is not what the five characters are said to contain.",
-     "correct": false
-    },
-    {
-     "label": "Śākyamuni’s practices and the virtues he attained",
-     "feedback": "In The Object of Devotion for Observing the Mind, Nichiren describes the title as containing both what the Buddha did and what he attained.",
-     "correct": true
+    "check": {
+      "question": "What does Nichiren say the five characters of the Sutra’s title contain?",
+      "options": [
+        {
+          "label": "Instructions for reading all its chapters in order",
+          "feedback": "His account makes a claim about the title’s religious content, not a plan for reading the scripture.",
+          "correct": false
+        },
+        {
+          "label": "A shorter version of the doctor’s parable",
+          "feedback": "The parable helps explain teaching and apparent absence; it is not what the five characters are said to contain.",
+          "correct": false
+        },
+        {
+          "label": "Śākyamuni’s practices and the virtues he attained",
+          "feedback": "In The Object of Devotion for Observing the Mind, Nichiren describes the title as containing both what the Buddha did and what he attained.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "sanatan-dharma": {
-  "example": {
-   "title": "An old phrase on a new cover",
-   "body": [
-    "One family describes a way of caring for elders as a longstanding duty. Decades later, a school committee uses the same expression in the title of a handbook on religion and ethics. The words in the two settings may have a history in common, but the family and the committee are doing different things with them. The handbook’s publication date establishes when that edition appeared."
-   ]
   },
-  "check": {
-   "question": "What can the 1903 Central Hindu College textbook show directly?",
-   "options": [
-    {
-     "label": "When the expression Sanātana Dharma was first used",
-     "feedback": "Earlier passages already contain the words. A title page cannot establish the first use.",
-     "correct": false
+  "sanatan-dharma": {
+    "example": {
+      "title": "An old phrase on a new cover",
+      "body": [
+        "One family describes a way of caring for elders as a longstanding duty. Decades later, a school committee uses the same expression in the title of a handbook on religion and ethics. The words in the two settings may have a history in common, but the family and the committee are doing different things with them. The handbook’s publication date establishes when that edition appeared."
+      ]
     },
-    {
-     "label": "How its compilers arranged religious and ethical instruction for pupils",
-     "feedback": "The title, contents and structure attest to a particular institution’s teaching project at that date.",
-     "correct": true
-    },
-    {
-     "label": "How families in Benares taught religion two centuries earlier",
-     "feedback": "The textbook preserves a curriculum for pupils, rather than a record of earlier household teaching.",
-     "correct": false
+    "check": {
+      "question": "What can the 1903 Central Hindu College textbook show directly?",
+      "options": [
+        {
+          "label": "When the expression Sanātana Dharma was first used",
+          "feedback": "Earlier passages already contain the words. A title page cannot establish the first use.",
+          "correct": false
+        },
+        {
+          "label": "How its compilers arranged religious and ethical instruction for pupils",
+          "feedback": "The title, contents and structure attest to a particular institution’s teaching project at that date.",
+          "correct": true
+        },
+        {
+          "label": "How families in Benares taught religion two centuries earlier",
+          "feedback": "The textbook preserves a curriculum for pupils, rather than a record of earlier household teaching.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "death-and-rebirth": {
-  "example": {
-   "title": "The apron and the kitchen rota",
-   "body": [
-    "A volunteer swaps a flour-covered apron for a clean one. You can account for the change by pointing to the same wearer. A kitchen rota carries consequences differently: a missed handover changes what the next shift can prepare, even though the volunteers change. The rota does not demonstrate rebirth. It makes it easier to see why the question of what persists is different from the question of how something earlier affects what follows."
-   ]
   },
-  "check": {
-   "question": "What does the Buddha reject when Sāti says that the same consciousness wanders from life to life?",
-   "options": [
-    {
-     "label": "That earlier actions can affect what happens later.",
-     "feedback": "The discourse still traces later events to earlier conditions. Rejecting an unchanged bearer does not remove causal consequences.",
-     "correct": false
+  "death-and-rebirth": {
+    "example": {
+      "title": "The apron and the kitchen rota",
+      "body": [
+        "A volunteer swaps a flour-covered apron for a clean one. You can account for the change by pointing to the same wearer. A kitchen rota carries consequences differently: a missed handover changes what the next shift can prepare, even though the volunteers change. The rota does not demonstrate rebirth. It makes it easier to see why the question of what persists is different from the question of how something earlier affects what follows."
+      ]
     },
-    {
-     "label": "That one unchanged consciousness can be the bearer of those consequences.",
-     "feedback": "Sāti makes sameness do the explanatory work. The Buddha instead asks under what conditions particular occasions of consciousness arise.",
-     "correct": true
-    },
-    {
-     "label": "That passions can matter to what actions bring about.",
-     "feedback": "The discourse makes craving and clinging consequential. Its dispute with Sāti concerns what he takes consciousness to be.",
-     "correct": false
+    "check": {
+      "question": "What does the Buddha reject when Sāti says that the same consciousness wanders from life to life?",
+      "options": [
+        {
+          "label": "That earlier actions can affect what happens later.",
+          "feedback": "The discourse still traces later events to earlier conditions. Rejecting an unchanged bearer does not remove causal consequences.",
+          "correct": false
+        },
+        {
+          "label": "That one unchanged consciousness can be the bearer of those consequences.",
+          "feedback": "Sāti makes sameness do the explanatory work. The Buddha instead asks under what conditions particular occasions of consciousness arise.",
+          "correct": true
+        },
+        {
+          "label": "That passions can matter to what actions bring about.",
+          "feedback": "The discourse makes craving and clinging consequential. Its dispute with Sāti concerns what he takes consciousness to be.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "nirvana-and-emptiness": {
-  "example": {
-   "title": "A squeal from the speakers",
-   "body": [
-    "At a school assembly, a microphone picks up sound from the speaker and feeds it back until the room squeals. Turn the microphone away and the squeal stops; nobody has to ask where it went. This helps with the question raised by Vacchagotta’s fire: what sustained it? It also gives a modest illustration of why dependence makes change possible. It cannot tell us what Buddhist release amounts to."
-   ]
   },
-  "check": {
-   "question": "Why does Nāgārjuna think the possibility of ending suffering counts against its having a fixed nature?",
-   "options": [
-    {
-     "label": "If suffering existed in its own right, changing its conditions could not make it cease.",
-     "feedback": "This is the turn in his reply. The possibility of arising and ending requires that suffering depend on conditions.",
-     "correct": true
+  "nirvana-and-emptiness": {
+    "example": {
+      "title": "A squeal from the speakers",
+      "body": [
+        "At a school assembly, a microphone picks up sound from the speaker and feeds it back until the room squeals. Turn the microphone away and the squeal stops; nobody has to ask where it went. This helps with the question raised by Vacchagotta’s fire: what sustained it? It also gives a modest illustration of why dependence makes change possible. It cannot tell us what Buddhist release amounts to."
+      ]
     },
-    {
-     "label": "If suffering has no fixed nature, someone who is in pain is making a mistake.",
-     "feedback": "The argument concerns how suffering occurs and changes. It gives no reason to discount somebody’s experience of pain.",
-     "correct": false
-    },
-    {
-     "label": "If one cause of suffering changes, the person must immediately be free of all suffering.",
-     "feedback": "Dependence makes change possible. It does not say that changing any single condition ends every source of suffering.",
-     "correct": false
+    "check": {
+      "question": "Why does Nāgārjuna think the possibility of ending suffering counts against its having a fixed nature?",
+      "options": [
+        {
+          "label": "If suffering existed in its own right, changing its conditions could not make it cease.",
+          "feedback": "This is the turn in his reply. The possibility of arising and ending requires that suffering depend on conditions.",
+          "correct": true
+        },
+        {
+          "label": "If suffering has no fixed nature, someone who is in pain is making a mistake.",
+          "feedback": "The argument concerns how suffering occurs and changes. It gives no reason to discount somebody’s experience of pain.",
+          "correct": false
+        },
+        {
+          "label": "If one cause of suffering changes, the person must immediately be free of all suffering.",
+          "feedback": "Dependence makes change possible. It does not say that changing any single condition ends every source of suffering.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "brahman-and-vedanta": {
-  "example": {
-   "title": "Two questions at the craft table",
-   "body": [
-    "A child cuts a square and a star from one sheet. Asked what they are made of, she points to the same paper. When her teacher turns on a lamp, its light reaches both shapes; neither shape is therefore the lamp. These answer different questions: what something is, and how something distinct can be present to it. The paper and the lamp are prompts for reading the disagreement, not models of brahman."
-   ]
   },
-  "check": {
-   "question": "What does Madhva take the dissolved salt to illustrate?",
-   "options": [
-    {
-     "label": "That Viṣṇu and the soul were initially distinct but become identical at release.",
-     "feedback": "Madhva retains the distinction between Viṣṇu and souls, even in liberation.",
-     "correct": false
+  "brahman-and-vedanta": {
+    "example": {
+      "title": "Two questions at the craft table",
+      "body": [
+        "A child cuts a square and a star from one sheet. Asked what they are made of, she points to the same paper. When her teacher turns on a lamp, its light reaches both shapes; neither shape is therefore the lamp. These answer different questions: what something is, and how something distinct can be present to it. The paper and the lamp are prompts for reading the disagreement, not models of brahman."
+      ]
     },
-    {
-     "label": "That the soul becomes independent once it knows that Viṣṇu is present.",
-     "feedback": "Knowledge of Viṣṇu does not remove dependence. Independence is what Madhva reserves for Viṣṇu.",
-     "correct": false
-    },
-    {
-     "label": "That Viṣṇu can be present throughout a soul without being identical to it.",
-     "feedback": "The salt’s pervasiveness does not make it identical with the water. Madhva uses that distinction to explain presence without identity.",
-     "correct": true
+    "check": {
+      "question": "What does Madhva take the dissolved salt to illustrate?",
+      "options": [
+        {
+          "label": "That Viṣṇu and the soul were initially distinct but become identical at release.",
+          "feedback": "Madhva retains the distinction between Viṣṇu and souls, even in liberation.",
+          "correct": false
+        },
+        {
+          "label": "That the soul becomes independent once it knows that Viṣṇu is present.",
+          "feedback": "Knowledge of Viṣṇu does not remove dependence. Independence is what Madhva reserves for Viṣṇu.",
+          "correct": false
+        },
+        {
+          "label": "That Viṣṇu can be present throughout a soul without being identical to it.",
+          "feedback": "The salt’s pervasiveness does not make it identical with the water. Madhva uses that distinction to explain presence without identity.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "four-aims": {
-  "example": {
-   "title": "A shift or an evening class?",
-   "body": [
-    "A hospital worker can cover an extra paid shift, take a neighbour home after a procedure, or go to the music class she enjoys. The choice looks different if she is short of rent or if another person can help the neighbour. This brings out how obligations, livelihoods and pleasures can compete when time and resources are unevenly distributed. It does not make mokṣa a fourth appointment or a synonym for rest."
-   ]
   },
-  "check": {
-   "question": "What do the exceptions in Kāmasūtra 1.2 tell us about the ordering of the three aims discussed there?",
-   "options": [
-    {
-     "label": "Vātsyāyana includes liberation as a fourth aim with the same priority as the others.",
-     "feedback": "The general rule in Kāmasūtra 1.2 ranks three aims. Mokṣa appears only once in that chapter, in a line about old age that Patrick Olivelle thinks may be a later addition, and it is never given a place in the order of precedence.",
-     "correct": false
+  "four-aims": {
+    "example": {
+      "title": "A shift or an evening class?",
+      "body": [
+        "A hospital worker can cover an extra paid shift, take a neighbour home after a procedure, or go to the music class she enjoys. The choice looks different if she is short of rent or if another person can help the neighbour. This brings out how obligations, livelihoods and pleasures can compete when time and resources are unevenly distributed. It does not make mokṣa a fourth appointment or a synonym for rest."
+      ]
     },
-    {
-     "label": "A general priority does not settle every case; a person’s responsibilities and position can change the ordering.",
-     "feedback": "The ruler is one example: other livelihoods depend on the ruler’s attention to artha. An exception tells us what the general rule leaves to judgement.",
-     "correct": true
-    },
-    {
-     "label": "Money and pleasure are treated as purely private choices.",
-     "feedback": "The ruler’s example connects means and livelihoods across people, and the passage distinguishes the priorities associated with different positions.",
-     "correct": false
+    "check": {
+      "question": "What do the exceptions in Kāmasūtra 1.2 tell us about the ordering of the three aims discussed there?",
+      "options": [
+        {
+          "label": "Vātsyāyana includes liberation as a fourth aim with the same priority as the others.",
+          "feedback": "The general rule in Kāmasūtra 1.2 ranks three aims. Mokṣa appears only once in that chapter, in a line about old age that Patrick Olivelle thinks may be a later addition, and it is never given a place in the order of precedence.",
+          "correct": false
+        },
+        {
+          "label": "A general priority does not settle every case; a person’s responsibilities and position can change the ordering.",
+          "feedback": "The ruler is one example: other livelihoods depend on the ruler’s attention to artha. An exception tells us what the general rule leaves to judgement.",
+          "correct": true
+        },
+        {
+          "label": "Money and pleasure are treated as purely private choices.",
+          "feedback": "The ruler’s example connects means and livelihoods across people, and the passage distinguishes the priorities associated with different positions.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "texts-in-context": {
-  "example": {
-   "title": "One line from the school group chat",
-   "body": [
-    "A screenshot from a school group chat shows, “Go ahead without me.” In the preceding messages, a student asks her group to begin rehearsing because her bus is late. The crop could make her sound as if she has dropped out. Ancient works have transmission histories and genres that a chat does not. The comparison helps with one first step: find out who is speaking and what they are answering before treating their words as a general instruction."
-   ]
   },
-  "check": {
-   "question": "What does reading the whole exchange around Bhagavad Gītā 2.47 let us see that an isolated quotation can hide?",
-   "options": [
-    {
-     "label": "Krishna also warns against attachment to inaction, while speaking to Arjuna about whether to fight.",
-     "feedback": "Those details matter. Advice about action and its fruit is being given to someone who fears what his participation in a war will do.",
-     "correct": true
+  "texts-in-context": {
+    "example": {
+      "title": "One line from the school group chat",
+      "body": [
+        "A screenshot from a school group chat shows, “Go ahead without me.” In the preceding messages, a student asks her group to begin rehearsing because her bus is late. The crop could make her sound as if she has dropped out. Ancient works have transmission histories and genres that a chat does not. The comparison helps with one first step: find out who is speaking and what they are answering before treating their words as a general instruction."
+      ]
     },
-    {
-     "label": "Krishna tells Arjuna not to act when the result cannot be guaranteed.",
-     "feedback": "The final clause warns against attachment to inaction. Uncertainty about the result is not presented here as sufficient grounds to do nothing.",
-     "correct": false
-    },
-    {
-     "label": "The dialogue establishes that a person need never consider who is affected by their actions.",
-     "feedback": "That inference needs an argument the verse does not supply. Arjuna’s concerns about those affected are part of the surrounding dialogue.",
-     "correct": false
+    "check": {
+      "question": "What does reading the whole exchange around Bhagavad Gītā 2.47 let us see that an isolated quotation can hide?",
+      "options": [
+        {
+          "label": "Krishna also warns against attachment to inaction, while speaking to Arjuna about whether to fight.",
+          "feedback": "Those details matter. Advice about action and its fruit is being given to someone who fears what his participation in a war will do.",
+          "correct": true
+        },
+        {
+          "label": "Krishna tells Arjuna not to act when the result cannot be guaranteed.",
+          "feedback": "The final clause warns against attachment to inaction. Uncertainty about the result is not presented here as sufficient grounds to do nothing.",
+          "correct": false
+        },
+        {
+          "label": "The dialogue establishes that a person need never consider who is affected by their actions.",
+          "feedback": "That inference needs an argument the verse does not supply. Arjuna’s concerns about those affected are part of the surrounding dialogue.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "beyond-the-sanskrit-epics": {
-  "example": {
-   "title": "A name on the plaque, a voice in the newsletter",
-   "body": [
-    "A library plaque names the donor of a reading room. A student newsletter records an assistant questioning why the room closes before evening classes end. The plaque helps establish who received formal credit; the newsletter preserves an argument the plaque could hardly supply. Neither document on its own tells us how often the room was used. The comparison is about what different records can show, not about equating these people with Puṇṇā and Karuvaki."
-   ]
   },
-  "check": {
-   "question": "Which claim is supported by the Queen’s Edict, without asking the inscription to supply evidence it does not contain?",
-   "options": [
-    {
-     "label": "Karuvaki personally wrote the order after officials had miscredited a particular gift.",
-     "feedback": "That is a possible story about what prompted the order. Hultzsch restores a damaged word in the last line as “request”, but the reading is uncertain, and nothing in the inscription says she wrote the order or that a gift had been miscredited.",
-     "correct": false
+  "beyond-the-sanskrit-epics": {
+    "example": {
+      "title": "A name on the plaque, a voice in the newsletter",
+      "body": [
+        "A library plaque names the donor of a reading room. A student newsletter records an assistant questioning why the room closes before evening classes end. The plaque helps establish who received formal credit; the newsletter preserves an argument the plaque could hardly supply. Neither document on its own tells us how often the room was used. The comparison is about what different records can show, not about equating these people with Puṇṇā and Karuvaki."
+      ]
     },
-    {
-     "label": "The inscription records how often people used the gardens and alms-houses.",
-     "feedback": "Naming kinds of donations does not record what happened after people received or used them.",
-     "correct": false
-    },
-    {
-     "label": "Officials were told to record the queen’s gifts in her name.",
-     "feedback": "That is the instruction the edict preserves. Its wording shows formal attribution without establishing how the rule came about or was followed.",
-     "correct": true
+    "check": {
+      "question": "Which claim is supported by the Queen’s Edict, without asking the inscription to supply evidence it does not contain?",
+      "options": [
+        {
+          "label": "Karuvaki personally wrote the order after officials had miscredited a particular gift.",
+          "feedback": "That is a possible story about what prompted the order. Hultzsch restores a damaged word in the last line as “request”, but the reading is uncertain, and nothing in the inscription says she wrote the order or that a gift had been miscredited.",
+          "correct": false
+        },
+        {
+          "label": "The inscription records how often people used the gardens and alms-houses.",
+          "feedback": "Naming kinds of donations does not record what happened after people received or used them.",
+          "correct": false
+        },
+        {
+          "label": "Officials were told to record the queen’s gifts in her name.",
+          "feedback": "That is the instruction the edict preserves. Its wording shows formal attribution without establishing how the rule came about or was followed.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "womens-property": {
-  "example": {
-   "title": "The Keys and the Rent",
-   "body": [
-    "Suppose two sisters are registered as the owners of a shop. One has the keys, chooses the tenant and collects the rent. The other is named on the deed and gets a share only when she asks. The deed helps establish who owns the shop. Understanding who can make decisions about it takes a lease, records of payments and a conversation with both sisters."
-   ]
   },
-  "check": {
-   "question": "What can we establish from the inscription naming Sāmikā and her daughter?",
-   "options": [
-    {
-     "label": "They had equal rights to inherit land",
-     "feedback": "The inscription records a religious gift and says nothing about inheritance.",
-     "correct": false
+  "womens-property": {
+    "example": {
+      "title": "The Keys and the Rent",
+      "body": [
+        "Suppose two sisters are registered as the owners of a shop. One has the keys, chooses the tenant and collects the rent. The other is named on the deed and gets a share only when she asks. The deed helps establish who owns the shop. Understanding who can make decisions about it takes a lease, records of payments and a conversation with both sisters."
+      ]
     },
-    {
-     "label": "Both gave money earned from their own work",
-     "feedback": "We do not know where the resources came from, or how much each contributed.",
-     "correct": false
-    },
-    {
-     "label": "The inscription credited both women with the gift",
-     "feedback": "It identifies who received credit, without recording the source of the funds.",
-     "correct": true
+    "check": {
+      "question": "What can we establish from the inscription naming Sāmikā and her daughter?",
+      "options": [
+        {
+          "label": "They had equal rights to inherit land",
+          "feedback": "The inscription records a religious gift and says nothing about inheritance.",
+          "correct": false
+        },
+        {
+          "label": "Both gave money earned from their own work",
+          "feedback": "We do not know where the resources came from, or how much each contributed.",
+          "correct": false
+        },
+        {
+          "label": "The inscription credited both women with the gift",
+          "feedback": "It identifies who received credit, without recording the source of the funds.",
+          "correct": true
+        }
+      ]
     }
-   ]
-  }
- },
- "sarasvati-river": {
-  "example": {
-   "title": "The stream behind the bus depot",
-   "body": [
-    "A neighbour tells you that she crossed a stream on her way to school. On an old aerial photograph, you can make out a bend behind the present bus depot. The shape is worth investigating. A dated photograph of the crossing could show the stream in use. The name the children used might survive in a school diary or in another person’s account. The bend itself cannot tell you either of those things."
-   ]
   },
-  "check": {
-   "question": "What follows if sand near Kalibangan can be traced to the Sutlej and dated to about 8,000 years ago?",
-   "options": [
-    {
-     "label": "The authors of the Ṛgveda lived at Kalibangan.",
-     "feedback": "The sand provides no evidence of who composed a hymn or where they lived.",
-     "correct": false
+  "sarasvati-river": {
+    "example": {
+      "title": "The stream behind the bus depot",
+      "body": [
+        "A neighbour tells you that she crossed a stream on her way to school. On an old aerial photograph, you can make out a bend behind the present bus depot. The shape is worth investigating. A dated photograph of the crossing could show the stream in use. The name the children used might survive in a school diary or in another person’s account. The bend itself cannot tell you either of those things."
+      ]
     },
-    {
-     "label": "Water carried Sutlej sediment there around the time the sand was buried.",
-     "feedback": "Source and burial age give grounds to infer past transport. They do not identify what people called the channel.",
-     "correct": true
-    },
-    {
-     "label": "The channel stopped carrying every kind of water at that date.",
-     "feedback": "The end of major flow can precede later seasonal runoff or supply through smaller branches.",
-     "correct": false
+    "check": {
+      "question": "What follows if sand near Kalibangan can be traced to the Sutlej and dated to about 8,000 years ago?",
+      "options": [
+        {
+          "label": "The authors of the Ṛgveda lived at Kalibangan.",
+          "feedback": "The sand provides no evidence of who composed a hymn or where they lived.",
+          "correct": false
+        },
+        {
+          "label": "Water carried Sutlej sediment there around the time the sand was buried.",
+          "feedback": "Source and burial age give grounds to infer past transport. They do not identify what people called the channel.",
+          "correct": true
+        },
+        {
+          "label": "The channel stopped carrying every kind of water at that date.",
+          "feedback": "The end of major flow can precede later seasonal runoff or supply through smaller branches.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "when-verse-became-song": {
-  "example": {
-   "title": "The Birthday Song",
-   "body": [
-    "Write down the words you use to wish someone a happy birthday. Then hear how people stretch the name to fit the tune, or start again together after someone comes in early. The written words alone do not tell you how many beats the name lasts. Nor do you need a melody to read those same words aloud."
-   ]
   },
-  "check": {
-   "question": "What does the Smithsonian recording of the invitation to Agni let us hear?",
-   "options": [
-    {
-     "label": "Three tunes applied to a verse whose words also survive in the Ṛgveda.",
-     "feedback": "The three settings vary in their musical treatment of the same verse. The words can be compared with Ṛgveda 6.16.10.",
-     "correct": true
+  "when-verse-became-song": {
+    "example": {
+      "title": "The Birthday Song",
+      "body": [
+        "Write down the words you use to wish someone a happy birthday. Then hear how people stretch the name to fit the tune, or start again together after someone comes in early. The written words alone do not tell you how many beats the name lasts. Nor do you need a melody to read those same words aloud."
+      ]
     },
-    {
-     "label": "The only melody to which the verse has ever been sung.",
-     "feedback": "The track itself documents three settings in one recorded tradition.",
-     "correct": false
-    },
-    {
-     "label": "The metre and melody always change together.",
-     "feedback": "The settings change the performed sounds and timing. The underlying verse is the same.",
-     "correct": false
+    "check": {
+      "question": "What does the Smithsonian recording of the invitation to Agni let us hear?",
+      "options": [
+        {
+          "label": "Three tunes applied to a verse whose words also survive in the Ṛgveda.",
+          "feedback": "The three settings vary in their musical treatment of the same verse. The words can be compared with Ṛgveda 6.16.10.",
+          "correct": true
+        },
+        {
+          "label": "The only melody to which the verse has ever been sung.",
+          "feedback": "The track itself documents three settings in one recorded tradition.",
+          "correct": false
+        },
+        {
+          "label": "The metre and melody always change together.",
+          "feedback": "The settings change the performed sounds and timing. The underlying verse is the same.",
+          "correct": false
+        }
+      ]
     }
-   ]
-  }
- },
- "what-we-wear": {
-  "example": {
-   "title": "A Shirt for Two Occasions",
-   "body": [
-    "You borrow your uncle’s bright embroidered shirt for a wedding and get compliments. On Monday you wear it to an office where everyone else has plain shirts, and somebody asks what you’re celebrating. Nothing about the shirt changed overnight. To understand the comments, you’d want to know what people expected on each occasion, and who in either room felt entitled to tell you what to wear."
-   ]
   },
-  "check": {
-   "question": "What restriction did Travancore’s 1859 proclamation keep?",
-   "options": [
-    {
-     "label": "Nadar women were still barred from every kind of upper-body covering.",
-     "correct": false,
-     "feedback": "The order allowed jackets and other forms of covering."
+  "what-we-wear": {
+    "example": {
+      "title": "A Shirt for Two Occasions",
+      "body": [
+        "You borrow your uncle’s bright embroidered shirt for a wedding and get compliments. On Monday you wear it to an office where everyone else has plain shirts, and somebody asks what you’re celebrating. Nothing about the shirt changed overnight. To understand the comments, you’d want to know what people expected on each occasion, and who in either room felt entitled to tell you what to wear."
+      ]
     },
-    {
-     "label": "Nadar women could cover themselves, but could not dress in the manner associated with women of higher castes.",
-     "correct": true,
-     "feedback": "The government relaxed the covering rule while keeping a distinction in how the cloth could be worn."
-    },
-    {
-     "label": "The proclamation told every woman to wear the same jacket.",
-     "correct": false,
-     "feedback": "It described more than one way to cover and preserved a caste distinction."
+    "check": {
+      "question": "What restriction did Travancore’s 1859 proclamation keep?",
+      "options": [
+        {
+          "label": "Nadar women were still barred from every kind of upper-body covering.",
+          "correct": false,
+          "feedback": "The order allowed jackets and other forms of covering."
+        },
+        {
+          "label": "Nadar women could cover themselves, but could not dress in the manner associated with women of higher castes.",
+          "correct": true,
+          "feedback": "The government relaxed the covering rule while keeping a distinction in how the cloth could be worn."
+        },
+        {
+          "label": "The proclamation told every woman to wear the same jacket.",
+          "correct": false,
+          "feedback": "It described more than one way to cover and preserved a caste distinction."
+        }
+      ]
     }
-   ]
-  }
- },
- "madurai-haplogroups": {
-  "example": {
-   "title": "One Surname in a Family Group",
-   "body": [
-    "Look at a family WhatsApp group. Suppose a surname has passed down a single line for several generations. It might help you pick out that line, but the cousins and grandparents with other surnames are still family. A haplogroup is inherited differently from a surname; what the two share is the narrowness of the line you can follow."
-   ]
   },
-  "check": {
-   "question": "What can Virumandi’s M130 result tell us on its own?",
-   "options": [
-    {
-     "label": "Which language his earliest ancestors spoke.",
-     "correct": false,
-     "feedback": "The genetic marker contains no record of language."
+  "madurai-haplogroups": {
+    "example": {
+      "title": "One Surname in a Family Group",
+      "body": [
+        "Look at a family WhatsApp group. Suppose a surname has passed down a single line for several generations. It might help you pick out that line, but the cousins and grandparents with other surnames are still family. A haplogroup is inherited differently from a surname; what the two share is the narrowness of the line you can follow."
+      ]
     },
-    {
-     "label": "One branch of his father-to-son ancestry.",
-     "correct": true,
-     "feedback": "C-M130 identifies a paternal branch. Other parts of his family tree have histories of their own."
-    },
-    {
-     "label": "Whether Bronze Age migrants entered South Asia.",
-     "correct": false,
-     "feedback": "That takes comparisons across populations and periods. His modern Y chromosome gives one inherited line."
+    "check": {
+      "question": "What can Virumandi’s M130 result tell us on its own?",
+      "options": [
+        {
+          "label": "Which language his earliest ancestors spoke.",
+          "correct": false,
+          "feedback": "The genetic marker contains no record of language."
+        },
+        {
+          "label": "One branch of his father-to-son ancestry.",
+          "correct": true,
+          "feedback": "C-M130 identifies a paternal branch. Other parts of his family tree have histories of their own."
+        },
+        {
+          "label": "Whether Bronze Age migrants entered South Asia.",
+          "correct": false,
+          "feedback": "That takes comparisons across populations and periods. His modern Y chromosome gives one inherited line."
+        }
+      ]
     }
-   ]
-  }
- },
- "sugar-in-the-milk": {
-  "example": {
-   "title": "A Story in the Family Group",
-   "body": [
-    "Suppose a family has told the same story for years about why a grandmother left her village. Later, a letter turns up that tells you where she lived and when she wrote home. It may sit quite easily with the family story while leaving the reason she moved unresolved. As with the milk story and the record of a sacred fire at Navsari, putting the sources together is easier once you know what each can answer."
-   ]
   },
-  "check": {
-   "question": "Which find speaks most directly to Zoroastrian religious practice at medieval Sanjan?",
-   "options": [
-    {
-     "label": "A fragment of glazed pottery made in West Asia.",
-     "correct": false,
-     "feedback": "The pot indicates connections across the sea. A pot can be passed between people of different faiths."
+  "sugar-in-the-milk": {
+    "example": {
+      "title": "A Story in the Family Group",
+      "body": [
+        "Suppose a family has told the same story for years about why a grandmother left her village. Later, a letter turns up that tells you where she lived and when she wrote home. It may sit quite easily with the family story while leaving the reason she moved unresolved. As with the milk story and the record of a sacred fire at Navsari, putting the sources together is easier once you know what each can answer."
+      ]
     },
-    {
-     "label": "The remains of the excavated dakhma.",
-     "correct": true,
-     "feedback": "The structure is associated with Zoroastrian funerary practice. It does not tell us when the first refugees landed."
-    },
-    {
-     "label": "The bowl of milk in the widely told story.",
-     "correct": false,
-     "feedback": "The bowl belongs to a remembered story about hospitality. No bowl associated with the encounter has been identified."
+    "check": {
+      "question": "Which find speaks most directly to Zoroastrian religious practice at medieval Sanjan?",
+      "options": [
+        {
+          "label": "A fragment of glazed pottery made in West Asia.",
+          "correct": false,
+          "feedback": "The pot indicates connections across the sea. A pot can be passed between people of different faiths."
+        },
+        {
+          "label": "The remains of the excavated dakhma.",
+          "correct": true,
+          "feedback": "The structure is associated with Zoroastrian funerary practice. It does not tell us when the first refugees landed."
+        },
+        {
+          "label": "The bowl of milk in the widely told story.",
+          "correct": false,
+          "feedback": "The bowl belongs to a remembered story about hospitality. No bowl associated with the encounter has been identified."
+        }
+      ]
     }
-   ]
+  },
+  "what-manu-made-sacred": {
+    "example": {
+      "title": "A Notice at the Gate",
+      "body": [
+        "Imagine a housing society notice that says visitors must sign a register. The notice tells us what the committee wanted. The register shows who signed, but says little about people who were turned away. To learn how the rule worked, we would ask residents, workers and visitors about their encounters at the gate."
+      ]
+    },
+    "check": {
+      "question": "What can the Manusmṛti and Faxian’s account together tell us about segregation?",
+      "options": [
+        {
+          "label": "A Sanskrit text prescribed separation, and a traveller described a comparable practice.",
+          "correct": true,
+          "feedback": "The two sources give different kinds of evidence. They do not establish uniform enforcement."
+        },
+        {
+          "label": "The traveller proved that officials followed Manu’s instructions everywhere.",
+          "correct": false,
+          "feedback": "Faxian describes a practice. He does not trace it to Manu."
+        },
+        {
+          "label": "A written rule tells us how every person affected by it experienced it.",
+          "correct": false,
+          "feedback": "The text gives the rule-maker’s position. Other records would be needed to understand the people subject to it."
+        }
+      ]
+    }
   }
- }
 }

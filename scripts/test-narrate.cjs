@@ -15,7 +15,7 @@ test('native-script pronunciations do not alter surrounding English or the print
  assert.equal(spoken('Kampaṉ and Kollam.'),'கம்பன் and കൊല്ലം.');
  assert.equal(spoken('Karna challenges Arjuna. Kripa asks his name.'),'करना challenges अर्जुना. कृपा asks his name.');
  assert.equal(spoken('An agnificent example.'),'An agnificent example.');
- assert.deepEqual(Object.keys(voices),['male','female']);
+ assert.deepEqual(Object.keys(voices),['female','male']);
  const e=essays.find(e=>e.slug==='karna-debt');
  assert.ok(chunks(e,2300,true).join(' ').length<chunks(e).join(' ').length);
 });
@@ -28,4 +28,9 @@ test('spoken references expand Roman chapters and Arabic verse numbers without c
  const e=essays.find(e=>e.slug==='karna-debt');
  assert.ok(e.body.some(p=>p.includes('IX.172')));
  assert.ok(!chunks(e).some(p=>/\bIX\.\d/.test(p)));
+});
+
+test('new recordings pause after titles and section headings',()=>{
+ const essay={slug:'test',title:'A Short Title',body:['An opening sentence.','## A New Section','Another sentence.']};
+ assert.equal(chunks(essay).join(' '),'A Short Title.\n\nAn opening sentence.\n\nA New Section.\n\nAnother sentence.');
 });

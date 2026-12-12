@@ -252,6 +252,7 @@ const readingThemes=[
   ...indus.slice(5,7),
   bib('B. R. Ambedkar','Annihilation of Caste and Castes in India: editions and passages',link('authority')),
   bib('Devdutt Pattanaik','Shikhandi and Pashu','https://devdutt.com/category/content/books/'),
+  bib('Manusmṛti and Mahad','Manu’s rules, Ambedkar’s writings and the court record',link('what-manu-made-sacred')),
   bib('Manusmṛti, with Medhātithi’s commentary, translated by Ganganatha Jha','Chapter 9.194–200 on strīdhana',A['womens-property'].sources[1][1]),
   bib('Georg Bühler','Sanchi votive inscriptions, including Sāmikā and her daughter',A['womens-property'].sources[4][1]),
   bib('Aarti Kawlra','Sari and the Narrative of Nation in 20th-Century India',A['what-we-wear'].sources[6][1]),
