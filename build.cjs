@@ -135,7 +135,7 @@ const more='<section class="notebook-more"><div class="container"><div><h2>Keep 
 const traditionStrip='<section class="container traditions-strip" aria-labelledby="traditions-strip-title"><div><h2 id="traditions-strip-title">Read by Tradition</h2><p>Start with one tradition, then follow its links to other essays.</p></div><a href="/traditions/">Browse traditions</a></section>';
 const guided=require('./guided-trails.cjs').render({e,link,A,save,shell,titleText});
 guided.savePages();
-save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+guided.home+featured+index+aboutNotebook+traditionStrip+more,'home'));
+save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+index+aboutNotebook+more,'home'));
 const trail=(name,note,slugs)=>'<section class="trail"><h2>'+e(name)+'</h2><p>'+e(note)+'</p><ol>'+slugs.map(k=>'<li><a href="'+link(k)+'">'+e(A[k].title)+'</a></li>').join('')+'</ol></section>';
 const trails=[
 ['Archaeology and ancient texts','Read Dholavira’s ruins alongside a burial, a hymn and an argument about evidence.',['harappan-city','ancestry','vedic-evidence','pramana']],
