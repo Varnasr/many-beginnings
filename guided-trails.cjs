@@ -134,15 +134,20 @@ function render({ e, link, A, save, shell, titleText }) {
   const name = 'Reading Trails';
   const desc = 'Four routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
   const heading = g => titleText(g.title);
+  const trailImage = g => {
+    const [width,height] = g.image === 'art/who-gets-to-leave.webp' ? [960,640]
+      : g.image === 'art/when-verse-became-song.webp' ? [560,400] : [1440,960];
+    return '<img src="/' + g.image + '" width="' + width + '" height="' + height + '" alt="">';
+  };
   const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';
   const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Trails</h2><p>From ancient inscriptions to the stories people kept retelling.</p></div><a class="under" href="/trails/">All Reading Trails</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';
   function savePages() {
-    const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><img src="/' + g.image + '" width="700" height="400" alt=""><div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Trail <span aria-hidden="true">→</span></span></div></a></li>').join('');
+    const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '">' + trailImage(g) + '<div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Trail <span aria-hidden="true">→</span></span></div></a></li>').join('');
     save('trails', shell(name + ' | Many Beginnings', desc, '<section class="container subject-index"><h1>Reading Trails</h1><p class="subject-deck">' + e(desc) + '</p><ul class="guided-index">' + cards + '</ul></section>', 'trails'));
     for (const g of guides) {
       if (g.stops.some(([slug]) => !A[slug]) || new Set(g.stops.map(([slug]) => slug)).size !== g.stops.length) throw Error('Invalid essays in trail: ' + g.id);
       const cards = g.stops.map(([slug, why], i) => '<li id="stop-' + (i+1) + '"><div><h3><a href="' + link(slug) + '">' + e(A[slug].title) + '</a></h3><p>' + e(why) + '</p></div></li>').join('');
-      const trailTop = '<section class="subject-hero topic-' + g.topic + '"><div class="container guided-hero"><div><nav class="subject-breadcrumb" aria-label="Breadcrumb"><a href="/trails/">All Reading Trails</a></nav><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h1>' + e(g.title) + '</h1><p class="subject-deck">' + e(g.intro) + '</p></div><img src="/' + g.image + '" width="700" height="400" alt=""></div></section>';
+      const trailTop = '<section class="subject-hero topic-' + g.topic + '"><div class="container guided-hero"><div><nav class="subject-breadcrumb" aria-label="Breadcrumb"><a href="/trails/">All Reading Trails</a></nav><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h1>' + e(g.title) + '</h1><p class="subject-deck">' + e(g.intro) + '</p></div>' + trailImage(g) + '</div></section>';
       const extra = '<p><a href="' + link(g.extra[0]) + g.extra[2] + '">' + e(g.extra[1]) + '</a></p>';
       save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Trail</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
     }

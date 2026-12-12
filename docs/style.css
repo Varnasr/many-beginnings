@@ -845,7 +845,7 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
 .guided-index li a:hover h2,.guided-index li a:focus-visible h2{text-decoration:underline;text-underline-offset:.16em}
 .guided-index li a>div{padding:1rem 1.2rem}
 .guided-index h2{font:550 clamp(1.2rem,2.3vw,1.65rem)/1.25 var(--serif);margin:.35rem 0}
-.guided-index img,.guided-hero img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:2.3;max-height:13rem}
+.guided-index img,.guided-hero img{display:block;width:100%;height:auto;border-radius:3px}
 .guided-hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;gap:1.8rem}
 .guided-hero h1{font-size:clamp(2rem,5.1vw,4.5rem)}
 .prose .guided-steps{padding-left:1.85rem;margin:.6rem 0}
@@ -864,8 +864,6 @@ html.still *,html.still *::before,html.still *::after{transition:none!important;
 @media(max-width:640px){
  .guided-home ol,.subject-index .guided-index,.guided-hero,.version-pair{grid-template-columns:minmax(0,1fr)}
  .guided-hero{gap:.9rem}
- .guided-hero img{max-height:6.5rem}
- .guided-index img{max-height:7.5rem}
  .prose .source-panel{padding:.8rem .85rem}
 }
 
@@ -941,11 +939,11 @@ li[id^="ref-"]:target{outline:2px solid var(--accent);outline-offset:4px;border-
 .subject-plate img{max-height:none}
 @media(max-width:640px){
  .notebook-section .notebook-plate{display:block;margin:.72rem 0 .42rem}
- .notebook-section .notebook-plate img{aspect-ratio:2.1;object-fit:cover;border-radius:5px}
+ .notebook-section .notebook-plate img{aspect-ratio:auto;object-fit:contain;border-radius:5px}
  .essay-lead-art{margin-bottom:1.2rem}
 }
 .subject-index-plate{margin:0 0 .85rem}
-.subject-index-plate img{display:block;width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:5px}
+.subject-index-plate img{display:block;width:100%;height:auto;border-radius:5px}
 
 /* Folio rules and print plate framing, using the existing type and colours. */
 .essay-lead-art{background:var(--light);border:1px solid var(--line);padding:clamp(.26rem,1.5vw,.73rem);box-shadow:0 4px 15px color-mix(in srgb,var(--shadow) 65%,transparent)}
