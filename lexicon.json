@@ -738,5 +738,163 @@
     "A religious tradition with roots in ancient Iran. The Parsi community is one of its communities in South Asia. The story of sugar mixed into milk is a Parsi account of arrival and belonging, not a text of Zoroastrian scripture.",
     "sugar-in-the-milk",
     "justice-after-death"
+  ],
+  [
+    "transhumance",
+    "Transhumance",
+    "Seasonal movement of people and animals between grazing areas. It can be combined with cultivation or with a permanent home.",
+    "herders-and-farmers",
+    "cow-and-working-ox"
+  ],
+  [
+    "ashmound",
+    "Ashmound",
+    "An archaeological deposit whose ash may have come largely from burned cattle dung. Some Southern Neolithic examples are associated with repeated use of cattle pens.",
+    "herders-and-farmers"
+  ],
+  [
+    "punch-marked-coin",
+    "Punch-Marked Coin",
+    "A piece of metal whose marks were struck separately with punches. The presence of coins establishes a form of exchange, not that all labour was paid that way.",
+    "who-did-the-work"
+  ],
+  [
+    "irrigation-tank",
+    "Irrigation Tank",
+    "An artificial or modified reservoir, often held behind an embankment, used to store water for cultivation or other needs.",
+    "who-got-the-water",
+    "harappan-city"
+  ],
+  [
+    "mahads-water",
+    "Mahad Satyagraha",
+    "The 1927 Dalit assertion of equal access to the Chavdar tank in Mahad. The struggle over water and the public burning of the Manusmṛti happened at different gatherings that year.",
+    "who-got-the-water",
+    "what-manu-made-sacred"
+  ],
+  [
+    "covered-drain",
+    "Covered Drain",
+    "A channel capped with a removable or permanent cover. Its remains may show how water moved and suggest where repair was possible; they do not identify all the people who maintained it.",
+    "who-cleaned-the-streets"
+  ],
+  [
+    "salt-monopoly",
+    "Salt Monopoly",
+    "Exclusive control by a government or its licensees over some combination of producing, selling and taxing salt. The rules can differ by period and region.",
+    "the-salt-road"
+  ],
+  [
+    "sarai",
+    "Sarai",
+    "A rest house or inn serving travellers. Its facilities, arrangements and users depended on where it was and who maintained it.",
+    "a-night-on-the-road"
+  ],
+  [
+    "xiao",
+    "Xiào",
+    "Respect and care within the family, often translated as filial piety. The Analects includes room for respectfully correcting a parent.",
+    "confucius-family-and-public-life"
+  ],
+  [
+    "li-rites",
+    "Lǐ (禮)",
+    "Rites and fitting conduct in early Confucian texts, from ceremonies to the ways in which people show consideration in an ordinary encounter.",
+    "confucius-family-and-public-life"
+  ],
+  [
+    "ren",
+    "Rén",
+    "Humaneness. The Analects approaches it through habits and relationships rather than supplying one definition for every setting.",
+    "confucius-family-and-public-life"
+  ],
+  [
+    "wuwei",
+    "Wúwéi",
+    "Acting without forcing. In Daoist texts the idea can concern government or a person’s way of acting; it need not mean avoiding all action.",
+    "daoism-and-wu-wei"
+  ],
+  [
+    "ziran",
+    "Zìrán",
+    "What is so of itself or happens naturally, a term used in readings of the Daodejing and other Daoist texts.",
+    "daoism-and-wu-wei"
+  ],
+  [
+    "srivijaya",
+    "Śrīvijaya",
+    "A polity associated with Sumatra and maritime Southeast Asia. In Yijing’s account it is also a place for Buddhist study before travelling to India.",
+    "chinese-travellers-in-india",
+    "buddhism-around-the-world"
+  ],
+  [
+    "vinaya-traditions",
+    "Vinaya",
+    "Monastic discipline, preserved in distinct textual traditions. Travellers sought out texts and practices rather than assuming that every monastery used the same code.",
+    "chinese-travellers-in-india",
+    "women-and-buddhahood"
+  ],
+  [
+    "ramlila",
+    "Ramlila",
+    "Performance of the story of Rama, often across several evenings. The form changes with region, language and the people who put it on.",
+    "ramayana-around-the-world",
+    "many-ramayanas"
+  ],
+  [
+    "ramakien",
+    "Ramakien",
+    "Thai tellings of the Ramayana associated with court literature, performance and visual art. They contain episodes and characters not found in all other versions.",
+    "ramayana-in-southeast-asia"
+  ],
+  [
+    "reamker",
+    "Reamker",
+    "A Khmer telling of the Rama story. It is performed in forms including Cambodian large-shadow theatre.",
+    "ramayana-in-southeast-asia"
+  ],
+  [
+    "sbek-thom",
+    "Sbek Thom",
+    "Cambodian large-shadow theatre using cut leather figures, music and voices. The Reamker supplies its principal stories.",
+    "ramayana-in-southeast-asia"
+  ],
+  [
+    "theravada-routes",
+    "Theravāda",
+    "The Buddhist tradition drawing on a Pāli textual canon and maintained by diverse communities. It took different institutional forms as texts and people travelled.",
+    "buddhism-around-the-world",
+    "women-and-buddhahood"
+  ],
+  [
+    "kami",
+    "Kami",
+    "A being or presence revered in Japanese shrine traditions. A kami may be associated with a place, lineage or person. The English word ‘god’ conveys only some of these uses.",
+    "shrines-and-temples-in-japan"
+  ],
+  [
+    "honji-suijaku",
+    "Honji Suijaku",
+    "A way of relating Buddhist figures and Japanese kami as underlying forms and local manifestations. The Kasuga mandalas give one visual instance.",
+    "shrines-and-temples-in-japan"
+  ],
+  [
+    "shinbutsu-bunri",
+    "Shinbutsu Bunri",
+    "The modern Japanese separation of kami worship and Buddhist worship begun in 1868. It affected institutions that had long shared places and staff.",
+    "shrines-and-temples-in-japan"
+  ],
+  [
+    "theosis",
+    "Theosis",
+    "In Eastern Orthodox Christian theology, coming to participate in God’s life by grace. It does not mean that a human being becomes God.",
+    "religions-of-russia"
+  ],
+  [
+    "khurul",
+    "Khurul",
+    "A Buddhist temple or monastery in Kalmyk usage. The Central Khurul in Elista opened in 2005.",
+    "religions-of-russia",
+    "buddhism-around-the-world"
   ]
 ]

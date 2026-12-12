@@ -2430,5 +2430,165 @@
       "tone": "evidence",
       "note": "In the 2019 model, the formation of ASI includes ancestry related to people already on the Indus Periphery gradient."
     }
+  ],
+  "herders-and-farmers": [
+    {
+      "tone": "evidence",
+      "note": "The feed and the creature that ate it did not necessarily travel together."
+    },
+    {
+      "tone": "implication",
+      "note": "Harvest is the end of one job and can be the beginning of another."
+    }
+  ],
+  "who-did-the-work": [
+    {
+      "tone": "evidence",
+      "note": "This is an official list of allowances. The land and harvest also had workers who are visible only indirectly."
+    },
+    {
+      "tone": "distinction",
+      "note": "Read the identifying relationships separately from the action the inscription attributes to her."
+    },
+    {
+      "tone": "implication",
+      "note": "The last name in an account is rarely the last person on whom the work depended."
+    }
+  ],
+  "who-got-the-water": [
+    {
+      "tone": "evidence",
+      "note": "The second breach tells us something the first account cannot: its celebrated repair did not make the lake permanent."
+    },
+    {
+      "tone": "implication",
+      "note": "Start with whose name could go into the pot. The fairness of the draw begins earlier."
+    }
+  ],
+  "who-cleaned-the-streets": [
+    {
+      "tone": "distinction",
+      "note": "The report records the structures; the arrival of an occupational group in its prose is an inference."
+    },
+    {
+      "tone": "evidence",
+      "note": "Successful maintenance can leave fewer archaeological traces than a blocked drain."
+    }
+  ],
+  "the-salt-road": [
+    {
+      "tone": "implication",
+      "note": "The boat carries paddy on this leg. Following the return load tells us who had reason to carry salt in the first place."
+    },
+    {
+      "tone": "evidence",
+      "note": "The chapter names the charges an official should collect. It cannot tell us where or how routinely they were collected."
+    }
+  ],
+  "a-night-on-the-road": [
+    {
+      "tone": "distinction",
+      "note": "Read what a passenger pays separately from how the work is financed and who does it."
+    },
+    {
+      "tone": "evidence",
+      "note": "An order to plant a tree tells us less about its shade than it tells us about a plan and a claim."
+    },
+    {
+      "tone": "implication",
+      "note": "Waiting, drawing water and making repairs are part of the history of moving."
+    }
+  ],
+  "confucius-family-and-public-life": [
+    {
+      "tone": "distinction",
+      "note": "Gentle remonstrance asks for judgement as well as reverence; neither the advice nor the power to disregard it is shared equally."
+    },
+    {
+      "tone": "implication",
+      "note": "Shun relinquishes office instead of telling the officer what to do. The victim’s family is still missing from the ending."
+    }
+  ],
+  "daoism-and-wu-wei": [
+    {
+      "tone": "evidence",
+      "note": "The cook describes his pause after describing his ease. It is part of the account of his skill."
+    },
+    {
+      "tone": "implication",
+      "note": "A person who offers help can still leave others space to determine how a situation develops."
+    }
+  ],
+  "chinese-travellers-in-india": [
+    {
+      "tone": "evidence",
+      "note": "The narrative records a physical repair alongside the monk’s prayer. Both have a place in his account."
+    },
+    {
+      "tone": "implication",
+      "note": "A visitor could use the prestige of an institution even if he had not studied there."
+    },
+    {
+      "tone": "distinction",
+      "note": "Instructions for a routine tell us what the author wanted people to do. They do not prove that everybody did it."
+    }
+  ],
+  "ramayana-around-the-world": [
+    {
+      "tone": "distinction",
+      "note": "Date the copy, the transaction and the telling separately."
+    },
+    {
+      "tone": "implication",
+      "note": "People can know an episode through actions and cues even when older verses need explaining."
+    }
+  ],
+  "ramayana-in-southeast-asia": [
+    {
+      "tone": "distinction",
+      "note": "More stone will not solve the Thai builders’ problem while somebody keeps carrying it away."
+    },
+    {
+      "tone": "implication",
+      "note": "Her earlier refusal remains part of what the passage says."
+    },
+    {
+      "tone": "evidence",
+      "note": "The surviving poem lets us read the passage that the reader inside the poem loses."
+    }
+  ],
+  "buddhism-around-the-world": [
+    {
+      "tone": "evidence",
+      "note": "The scroll is dated. A whole country’s religious history cannot be dated from that inscription."
+    },
+    {
+      "tone": "distinction",
+      "note": "The chronicle links the journey of a living object with the training of new women practitioners."
+    },
+    {
+      "tone": "implication",
+      "note": "Continuity also depended on people making new arrangements after the state displaced them."
+    }
+  ],
+  "shrines-and-temples-in-japan": [
+    {
+      "tone": "distinction",
+      "note": "Read the picture as evidence of a particular arrangement, not a survey of Japan."
+    },
+    {
+      "tone": "evidence",
+      "note": "Separating institutions also meant separating people from established responsibilities."
+    }
+  ],
+  "religions-of-russia": [
+    {
+      "tone": "distinction",
+      "note": "Sharing in divine life does not mean becoming God."
+    },
+    {
+      "tone": "evidence",
+      "note": "A legal guarantee and a community’s room to act require separate evidence."
+    }
   ]
 }

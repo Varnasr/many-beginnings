@@ -98,7 +98,7 @@ function pageSEO(dir,html){
 function save(dir,html){
  html=pageSEO(dir,html).replace('</body>',whatsappShare(dir)+'</body>');
  if(dir.startsWith('essays/')) html=html.replace('</head>','<link rel="stylesheet" href="/essay-reader.css?v=4"></head>');
- html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-27-audio-status');
+ html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-28-trails');
  const p=path.join('docs',dir), base=dir ? '../'.repeat(dir.split('/').length) : './';
  fs.mkdirSync(p,{recursive:true});
  fs.writeFileSync(path.join(p,'index.html'),titleLabels(guided.affected(dir)?html.replace('style.css?v=reader-tools-16','style.css?v=reading-trails-17'):html).replace(/((?:href|src|value)=")\/(?=[^/"]|")/g,'$1'+base));
@@ -146,7 +146,7 @@ const traditionStrip='<section class="container traditions-strip" aria-labelledb
 const guided=require('./guided-trails.cjs').render({e,link,A,save,shell,titleText});
 guided.savePages();
 const forthcoming=require('./forthcoming.cjs').filter(([slug])=>!A[slug]);
-const comingSoon=forthcoming.length?'<section class="container forthcoming" id="coming-soon" aria-labelledby="forthcoming-title"><details><summary><h2 id="forthcoming-title">Coming Soon</h2><span>'+forthcoming.length+' essays in the works</span></summary><ul>'+forthcoming.map(([,title,deck])=>'<li><strong>'+e(title)+'</strong><p>'+e(deck)+'</p></li>').join('')+'</ul></details></section>':'';
+const comingSoon=forthcoming.length?'<section class="container forthcoming" id="coming-soon" aria-labelledby="forthcoming-title"><details><summary><h2 id="forthcoming-title">Coming Soon</h2><span>'+forthcoming.length+(forthcoming.length===1?' essay in the works':' essays in the works')+'</span></summary><ul>'+forthcoming.map(([,title,deck])=>'<li><strong>'+e(title)+'</strong><p>'+e(deck)+'</p></li>').join('')+'</ul></details></section>':'';
 
 save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+comingSoon+index+aboutNotebook,'home'));
 const trail=(name,note,slugs)=>'<section class="trail"><h2>'+e(name)+'</h2><p>'+e(note)+'</p><ol>'+slugs.map(k=>'<li><a href="'+link(k)+'">'+e(A[k].title)+'</a></li>').join('')+'</ol></section>';
@@ -166,6 +166,7 @@ const trails=[
  ['Worship, caste and kingship','Follow what went into a ritual, a land grant and a king’s claim to rule.',['worship-before-temples','brahmins-birth-and-work','what-a-king-owed']],
  ['Reading an excavation','Compare a name scratched on a pot at Keeladi, the signs at Dholavira and names invented in a genetics paper.',['keeladi-on-the-vaigai','indus-signs','ani-and-asi','ancestry']]
 ];
+trails.push(...[["Fields, Roads and Water", "Follow the work of growing food, moving salt and keeping wells, drains and roads usable. The sources give us stores and coins, but also people whose work rarely earned a record of its own.", ["herders-and-farmers", "who-did-the-work", "who-got-the-water", "who-cleaned-the-streets", "the-salt-road", "a-night-on-the-road"]], ["Reading Confucius, Laozi and Zhuangzi", "One conversation starts with a stolen sheep. Another begins in a kitchen. Read what these scenes ask of families, rulers and people learning a skill.", ["confucius-family-and-public-life", "daoism-and-wu-wei"]], ["Where Stories of Rama Went", "A story changes when it is copied, staged, taken to another country or told in a language new to it. Begin with the different tellings, then follow a manuscript and a performance.", ["many-ramayanas", "ramayana-around-the-world", "ramayana-in-southeast-asia"]], ["Religious Life Across Borders", "A traveller brings back monastic texts, a printer records a gift and a community reopens a place of worship. Begin with the work that lets practices travel or survive.", ["chinese-travellers-in-india", "buddhism-around-the-world", "shrines-and-temples-in-japan", "religions-of-russia"]]]);
 const subjectInfo=require('./subject-pages.json');
 const subjectEntries=groups.map(([id,title,note,items],idx)=>'<li class="subject-choice topic-'+idx+'"><a href="'+subjectLink(id)+'"><figure class="subject-index-plate">'+plateImg(inlinePlate[id])+'</figure><h2>'+e(title)+'</h2><p>'+e(note)+'</p><span>'+items.length+' essays</span></a></li>').join('');
 save('subjects',shell('Subjects | Many Beginnings','Subjects and ways into the essays on history, religion and philosophy.','<section class="container subject-index"><h1>Subjects</h1><p class="subject-deck">Choose a subject and see how the essays in it connect.</p><ul>'+subjectEntries+'</ul></section>','subjects'));
@@ -251,7 +252,8 @@ const tlGroups=[
  ['settlements-and-hymns','Settlements and Early Hymns'],
  ['inscriptions-and-texts','Inscriptions, Epics and Early Texts'],
  ['manuscripts-and-observation','Manuscripts, Charters and Observations'],
- ['protest-and-public-record','Public Records, Protest and New Evidence']
+ ['protest-and-public-record','Public Records, Protest and New Evidence'],
+ ['routes-shrines-and-states','Travellers, Shrines and States']
 ];
 const addedDates=require('./timeline-additions.cjs');
 const newDate=([,id,d,k,t,n,url,l,slug])=>{
@@ -265,7 +267,8 @@ const timelineRows=[
  [extra.mehrgarh,extra.dholavira,keptDate(0),keptDate(1),extra['keeladi-charcoal']],
  [keptDate(2),keptDate(3),extra.sanchi,extra['gandhara-scroll'],keptDate(4),extra.prabhavatigupta,extra.aryabhata],
  additions(2),
- [...additions(3).slice(0,3),keptDate(5),...additions(3).slice(3)]
+ [...additions(3).slice(0,3),keptDate(5),...additions(3).slice(3)],
+ additions(4)
 ];
 function timelineEntry([id,d,k,t,n,url,l,slug]){
  return '<li id="'+e(id)+'"><header><p>'+e(titleText(k))+'</p><strong>'+e(d)+'</strong></header><div><h3>'+e(t)+'</h3><p>'+e(n)+'</p><div class="timeline-links"><a href="'+e(url)+'">'+e(l)+'</a>'+(slug?'<a href="'+link(slug)+'">Read the Related Essay</a>':'')+'</div></div></li>';
@@ -342,6 +345,24 @@ const readingThemes=[
   bib('Devdutt Pattanaik','Eden','https://www.penguin.co.in/book/eden/')
  ]]
 ];
+const essayReadings=(slug,numbers)=>numbers.map(n=>{const [label,url]=A[slug].sources[n-1];return bib('',label,url);});
+readingThemes.push(
+ ['fields-and-public-works','Land, Work and Public Works',[
+  ...essayReadings('herders-and-farmers',[2,3]),...essayReadings('who-did-the-work',[1,3]),
+  ...essayReadings('who-got-the-water',[1,3,6]),...essayReadings('who-cleaned-the-streets',[1,9]),
+  ...essayReadings('the-salt-road',[3,4,8]),...essayReadings('a-night-on-the-road',[1,4])
+ ]],
+ ['early-china','Early Chinese Thought',[
+  ...essayReadings('confucius-family-and-public-life',[1,3,5,6]),...essayReadings('daoism-and-wu-wei',[1,2,3,4])
+ ]],
+ ['rama-across-languages','The Ramayana Across Languages and Stages',[
+  ...essayReadings('ramayana-around-the-world',[2,4,6,10,11]),...essayReadings('ramayana-in-southeast-asia',[1,4,5,7])
+ ]],
+ ['religion-and-travel','Religious Life Across Borders',[
+  ...essayReadings('chinese-travellers-in-india',[1,2,3]),...essayReadings('buddhism-around-the-world',[1,2,3,5,8]),
+  ...essayReadings('shrines-and-temples-in-japan',[1,5,8,9]),...essayReadings('religions-of-russia',[1,4,7,8])
+ ]]
+);
 const subjectNav='<nav aria-label="Reading subjects"><ul>'+readingThemes.map(([id,title])=>'<li><a href="#'+id+'">'+e(title)+'</a></li>').join('')+'</ul></nav>';
 const readingList=readingThemes.map(([id,title,items])=>'<section class="reading-subject" id="'+id+'"><h2>'+e(title)+'</h2><ul class="bibliography">'+items.map(([author,title,url])=>'<li><a href="'+e(url)+'">'+e(title)+'</a>'+(author?'<span>'+e(author)+'</span>':'')+'</li>').join('')+'</ul></section>').join('');
 save('reading',shell('Reading Room | Many Beginnings','Books, articles and primary texts arranged by subject.', '<section class="container articleLayout"><article class="prose reading-room"><h1>Reading Room</h1><p class="deck">Books, articles and primary texts behind the notebook, arranged by subject.</p><p><a href="/lexicon/">Look Up a Term in the Lexicon</a></p><div class="reading-jump">'+subjectNav+'</div>'+readingList+'</article><aside class="rail"><p class="eyebrow">On this page</p>'+subjectNav+'<p><a href="/map/">Reading map</a></p><p><a href="/timeline/">Historical timeline</a></p></aside></section>','reading'));
@@ -395,7 +416,7 @@ const wc=x=>x.body.filter(t=>!t.startsWith('## ')).join(' ').replace(/<[^>]+>|\[
 const WA='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.900 11.900 0 0 0 4.600 4.100c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.2-.2-.5-.3z"/></svg>';
 function boxes(x){const m=X[x.slug];if(!m)return '';const url=siteOrigin+link(x.slug);const txt=x.title+': '+m.summary;
 return '<aside class="takeaways"><p class="eyebrow">Key takeaways</p><ul>'+m.takeaways.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul></aside><aside class="inbrief"><p class="eyebrow">In brief · shareable summary</p><p class="inbrief-text">'+e(m.summary)+'</p><p class="share"><a class="share-wa" data-wa="'+e(txt)+'" href="https://wa.me/?text='+encodeURIComponent(txt+' '+url)+'" rel="noopener">'+WA+'Share on WhatsApp</a><button type="button" class="copy-sum" data-copy="'+e(txt+' '+url)+'">Copy summary</button></p></aside>';}
-const narrationPending=new Set([...["worship-before-temples", "keeladi-on-the-vaigai", "cooking-pots", "people-who-worked-iron", "cow-and-working-ox", "what-horses-were-for", "what-a-king-owed", "brahmins-birth-and-work", "ani-and-asi"],'galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones','the-hour-before-sunset']);
+const narrationPending=new Set([...["herders-and-farmers", "who-did-the-work", "who-got-the-water", "who-cleaned-the-streets", "the-salt-road", "a-night-on-the-road", "confucius-family-and-public-life", "daoism-and-wu-wei", "chinese-travellers-in-india", "ramayana-around-the-world", "ramayana-in-southeast-asia", "buddhism-around-the-world", "shrines-and-temples-in-japan", "religions-of-russia"],...["worship-before-temples", "keeladi-on-the-vaigai", "cooking-pots", "people-who-worked-iron", "cow-and-working-ox", "what-horses-were-for", "what-a-king-owed", "brahmins-birth-and-work", "ani-and-asi"],'galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones','the-hour-before-sunset']);
 const essayDownloads=x=>{
  const pdf='notes/'+x.slug+'.pdf';
  if(!fs.existsSync('docs/'+pdf))throw Error('Missing study PDF: '+x.slug);

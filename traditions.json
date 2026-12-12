@@ -16,7 +16,9 @@
       "the-hour-before-sunset",
       "worship-before-temples",
       "brahmins-birth-and-work",
-      "what-a-king-owed"
+      "what-a-king-owed",
+      "ramayana-around-the-world",
+      "ramayana-in-southeast-asia"
     ],
     "related": [
       "many-ramayanas",
@@ -33,7 +35,10 @@
       "nirvana-and-emptiness",
       "women-and-buddhahood",
       "what-is-emptiness",
-      "who-gets-to-leave"
+      "who-gets-to-leave",
+      "chinese-travellers-in-india",
+      "buddhism-around-the-world",
+      "shrines-and-temples-in-japan"
     ],
     "related": [
       "self",
@@ -41,7 +46,8 @@
       "beyond-the-sanskrit-epics",
       "people-who-worked-iron",
       "what-a-king-owed",
-      "brahmins-birth-and-work"
+      "brahmins-birth-and-work",
+      "religions-of-russia"
     ]
   },
   {
@@ -86,7 +92,8 @@
     ],
     "related": [
       "mary-in-two-scriptures",
-      "justice-after-death"
+      "justice-after-death",
+      "religions-of-russia"
     ]
   },
   {
@@ -118,7 +125,8 @@
       "mary-in-two-scriptures",
       "what-you-leave-in-the-field",
       "justice-after-death",
-      "historian-frame"
+      "historian-frame",
+      "religions-of-russia"
     ]
   },
   {
@@ -146,6 +154,54 @@
     "related": [
       "authority",
       "listening-at-nizamuddin"
+    ]
+  },
+  {
+    "id": "confucian",
+    "name": "Confucian Traditions",
+    "intro": "Read the Analects and Mencius on what families, teachers and those who govern owe to others.",
+    "essays": [
+      "confucius-family-and-public-life"
+    ],
+    "related": [
+      "daoism-and-wu-wei",
+      "what-a-king-owed"
+    ]
+  },
+  {
+    "id": "daoist",
+    "name": "Daoist Traditions",
+    "intro": "Read the Daodejing and Zhuangzi on ways of acting, governing and learning a craft.",
+    "essays": [
+      "daoism-and-wu-wei"
+    ],
+    "related": [
+      "confucius-family-and-public-life",
+      "pramana"
+    ]
+  },
+  {
+    "id": "shinto",
+    "name": "Shinto Traditions",
+    "intro": "Start with a painting of Kasuga in Nara and read how kami worship and Buddhist institutions have been connected and separated.",
+    "essays": [
+      "shrines-and-temples-in-japan"
+    ],
+    "related": [
+      "nichiren",
+      "buddhism-around-the-world"
+    ]
+  },
+  {
+    "id": "eastern-orthodox",
+    "name": "Eastern Orthodox Christianity",
+    "intro": "Begin in Kazan and read about Orthodox worship and theosis alongside the lives of other religious communities in Russia.",
+    "essays": [
+      "religions-of-russia"
+    ],
+    "related": [
+      "carpenter-from-nazareth",
+      "the-books-ethiopia-kept"
     ]
   }
 ]

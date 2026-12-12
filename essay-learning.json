@@ -2183,5 +2183,397 @@
         }
       ]
     }
+  },
+  "herders-and-farmers": {
+    "example": {
+      "title": "The Same Field Twice",
+      "body": [
+        "Look at a harvested field and list what different people might want to take from it. The grain might be sold, the stalks saved for fodder, and the plot left open for grazing before sowing begins. Any account of that land based on just the grain sale leaves out a set of decisions about what happens afterwards."
+      ]
+    },
+    "check": {
+      "question": "Why do strontium values in an animal's tooth not always prove that the animal walked to a distant place?",
+      "options": [
+        {
+          "label": "Fodder from a different geological area can contribute a signal too.",
+          "correct": true,
+          "feedback": "The animal takes up strontium through its food and water; those can move separately from it."
+        },
+        {
+          "label": "Strontium can only indicate exactly what species the animal was.",
+          "correct": false,
+          "feedback": "The signal helps trace geological sources, not species identity."
+        },
+        {
+          "label": "Enamel changes to match the soil whenever the animal walks through a field.",
+          "correct": false,
+          "feedback": "It takes up chemical signals as the tooth forms, rather than recording every patch of ground under the animal."
+        }
+      ]
+    }
+  },
+  "who-did-the-work": {
+    "example": {
+      "title": "The Handover Sheet",
+      "body": [
+        "A community kitchen writes down the person who buys supplies and the person who holds the cash box. Some volunteers arrive early to wash vegetables, an older neighbour takes a child for the afternoon, and two others carry everything upstairs. The sheet may be accurate. It can still give a reader a very incomplete account of the work that made the kitchen possible. Think about whose contribution would show up if the only surviving evidence were a receipt for grain."
+      ]
+    },
+    "check": {
+      "question": "What does the Tañjāvūr record show about payment?",
+      "options": [
+        {
+          "label": "One institution could use grain, money or both to meet its obligations to workers.",
+          "correct": true,
+          "feedback": "Yes. It specifies paddy for some allowances and combines it with kāśu in some others."
+        },
+        {
+          "label": "Everyone who worked for the temple was paid only in cash.",
+          "correct": false,
+          "feedback": "Several entries are reckoned in paddy. Even the kinds of payments made to different workers can vary."
+        },
+        {
+          "label": "The money used at Nāśik and Tañjāvūr can be identified as the same coins.",
+          "correct": false,
+          "feedback": "The two records use different names for monetary units and belong to different places and periods."
+        }
+      ]
+    }
+  },
+  "who-got-the-water": {
+    "example": {
+      "title": "The Tap at the End of the Lane",
+      "body": [
+        "Imagine a newly installed public tap. Write down who can physically reach it, at what times it runs, who keeps the approach clear and what happens if the water stops. Then ask whether any person is barred even though they can reach it. A count of completed taps answers none of those questions by itself."
+      ]
+    },
+    "check": {
+      "question": "What does the Uttaramerur inscription tell us about access to water?",
+      "options": [
+        {
+          "label": "It shows how a tank committee was constituted; it does not list who actually drew water.",
+          "correct": true,
+          "feedback": "The text sets qualifications and a procedure for choosing officeholders. Access to water needs other evidence."
+        },
+        {
+          "label": "It proves that all households could serve on the committee and draw water equally.",
+          "correct": false,
+          "feedback": "The text restricts who qualifies for a ticket and does not establish how water reached different households."
+        },
+        {
+          "label": "It reveals the exact day on which every field received irrigation.",
+          "correct": false,
+          "feedback": "A procedure for appointing a committee is not an irrigation schedule."
+        }
+      ]
+    }
+  },
+  "who-cleaned-the-streets": {
+    "example": {
+      "title": "The Blockage Downstairs",
+      "body": [
+        "Suppose water backs up in three flats connected to one pipe. What can each resident learn from the layout? Which additional records or conversations would tell them who must arrange the repair and who gets paid to do it?"
+      ]
+    },
+    "check": {
+      "question": "What can a brick pit beside a Harappan drain establish about work?",
+      "options": [
+        {
+          "label": "It points to a possible need for clearing or maintenance, without identifying the people who did it.",
+          "correct": true,
+          "feedback": "Yes. The layout helps us infer a task, not the worker’s identity or the terms of work."
+        },
+        {
+          "label": "It proves a caste-based occupation identical to modern manual scavenging.",
+          "correct": false,
+          "feedback": "The modern labour practice is documented by a different body of evidence. The pit cannot establish that social arrangement."
+        },
+        {
+          "label": "It establishes the existence of a paid municipal service.",
+          "correct": false,
+          "feedback": "We would need other evidence for the organisation and payment of workers."
+        }
+      ]
+    }
+  },
+  "the-salt-road": {
+    "example": {
+      "title": "The Last Spoon in the Jar",
+      "body": [
+        "Think of a small purchase such as a bag of salt. If you wanted to work out why its price changed, what evidence would separate the cost of collection, transport, a levy and the shop’s own charge? Think of one record you could look for at each stop."
+      ]
+    },
+    "check": {
+      "question": "What does the Paṭṭiṉappālai passage allow us to say?",
+      "options": [
+        {
+          "label": "The poet depicts paddy arriving by boat after an exchange involving white salt.",
+          "correct": true,
+          "feedback": "Yes. It gives us a route in a literary scene without reporting exact volumes or prices."
+        },
+        {
+          "label": "The poem records the government’s toll rate on every load of salt.",
+          "correct": false,
+          "feedback": "The poem neither gives a toll rate nor describes the procedure of charging one."
+        },
+        {
+          "label": "The poem proves all salt available in the Chola country travelled by boat.",
+          "correct": false,
+          "feedback": "This passage shows a particular form of trade, not an inventory of all routes."
+        }
+      ]
+    }
+  },
+  "a-night-on-the-road": {
+    "example": {
+      "title": "The Broken Tap at the Bus Stand",
+      "body": [
+        "Think of a route with a bus every hour and a public tap at the place where passengers change. A timetable can correctly show the connection while offering no hint that the tap has been broken for a week. To understand what the journey was like, you would want the repair records or someone’s account of waiting there as well as the timetable. A royal inscription about a well has some of the same limits."
+      ]
+    },
+    "check": {
+      "question": "What can the Nāśik cave inscription tell us about the ferry across the Tāpi?",
+      "options": [
+        {
+          "label": "Its patron claimed to have provided a free boat crossing, and water and shelter on both banks.",
+          "correct": true,
+          "feedback": "Yes. The inscription records the claim. It does not tell us the operating history of the service."
+        },
+        {
+          "label": "Every boat worker was paid an identified cash wage.",
+          "correct": false,
+          "feedback": "The inscription does not specify wages for the workers who kept the crossing going."
+        },
+        {
+          "label": "The ferry was one stage of the same continuous route Aśoka and Ibn Baṭṭūṭa describe.",
+          "correct": false,
+          "feedback": "These are records from different places and periods. No source establishes a continuous route between the examples."
+        }
+      ]
+    }
+  },
+  "confucius-family-and-public-life": {
+    "example": {
+      "title": "A Family Bid for a Contract",
+      "body": [
+        "A panel member can remain close to a brother who is bidding for public work. If she leaves the decision to others, the other bidders have less reason to suspect that her concern for him changed their chances."
+      ]
+    },
+    "check": {
+      "question": "In the thought experiment about Shun, what does Mencius say the justice official should do?",
+      "options": [
+        {
+          "label": "Drop the case because the suspect is the ruler’s father.",
+          "correct": false,
+          "feedback": "Mencius gives the official no exemption on account of kinship."
+        },
+        {
+          "label": "Arrest the man. The ruler cannot prohibit the official from doing so.",
+          "correct": true,
+          "feedback": "Gao Yao still has a public duty even when the suspect is the ruler’s father."
+        },
+        {
+          "label": "Resign so that Shun can make the decision himself.",
+          "correct": false,
+          "feedback": "It is Shun who is imagined giving up the throne, not the justice official who gives up his position."
+        }
+      ]
+    }
+  },
+  "daoism-and-wu-wei": {
+    "example": {
+      "title": "Let the Door Swing",
+      "body": [
+        "When a cupboard door starts to stick, leaning harder on it can pull a hinge out of line. Notice where it catches and what happens if you apply less force. The example is about paying attention to the thing you are working with, not standing by whenever something is broken."
+      ]
+    },
+    "check": {
+      "question": "What does Cook Ding do when he comes to a difficult part?",
+      "options": [
+        {
+          "label": "He keeps the same pace to preserve the appearance of ease.",
+          "correct": false,
+          "feedback": "He varies his pace according to what he finds."
+        },
+        {
+          "label": "He assumes his previous experience will make attention unnecessary.",
+          "correct": false,
+          "feedback": "Experience helps him recognise when he needs to pay more attention."
+        },
+        {
+          "label": "He slows down, steadies himself and attends more carefully.",
+          "correct": true,
+          "feedback": "The pause is as much a part of his skill as the movements that look effortless."
+        }
+      ]
+    }
+  },
+  "chinese-travellers-in-india": {
+    "example": {
+      "title": "A recipe sent home",
+      "body": [
+        "A relative sends you a recipe that says to cook the mixture until it changes. By itself the instruction leaves room for mistakes: how should it smell, how sticky will it be, and how will you recognise the change? A quick lesson from a cook can tell you what the note alone does not. Think of what Yijing wants a reader to learn before joining a community that already knows where, when and how to carry out a rule."
+      ]
+    },
+    "check": {
+      "question": "Why did Yijing advise Chinese monks to stop in Śrībhoga on their way to India?",
+      "options": [
+        {
+          "label": "He found an established place to study language and monastic practice before going on.",
+          "correct": true,
+          "feedback": "He saw the port as a centre of Buddhist learning in its own right."
+        },
+        {
+          "label": "Every ship to India had to be repaired there.",
+          "correct": false,
+          "feedback": "The recommendation concerns preparation for study, not the repair of vessels."
+        },
+        {
+          "label": "He thought there were no materials worth studying in India.",
+          "correct": false,
+          "feedback": "His suggested stay was preparation for further study in India."
+        }
+      ]
+    }
+  },
+  "ramayana-around-the-world": {
+    "example": {
+      "title": "The Copy and the Story",
+      "body": [
+        "Find a known story in an old book, a recording or a text message. Note the earliest date you can vouch for and decide what it dates: the telling, the making of this copy, or when someone saved it. Imagine trying to recover what was said from the object alone."
+      ]
+    },
+    "check": {
+      "question": "What does 1633 establish for the Bodleian copy of Hikayat Seri Rama?",
+      "options": [
+        {
+          "label": "A copy already existed and was acquired by that year.",
+          "correct": true,
+          "feedback": "Yes. This is a documented event in the life of a copy, independent of when the work was first told in Malay."
+        },
+        {
+          "label": "The first Malay telling of the story was composed in 1633.",
+          "correct": false,
+          "feedback": "An acquisition record cannot date the composition or its oral circulation."
+        },
+        {
+          "label": "This is the year James Tod took the Mewar folio to England.",
+          "correct": false,
+          "feedback": "Tod’s acquisition and gift belong to a different manuscript’s nineteenth-century history."
+        }
+      ]
+    }
+  },
+  "ramayana-in-southeast-asia": {
+    "example": {
+      "title": "What the Scene Hides",
+      "body": [
+        "Imagine first hearing the bridge scene from a builder who can only see the waterline, then from a fish carrying stones away. Which actions would you have to add to the second version? Try retelling it with a figure that can tilt and slide but whose limbs cannot bend. Decide what a voice in the room would have to tell the audience."
+      ]
+    },
+    "check": {
+      "question": "What changes when the Old Javanese poem includes Sītā’s letter?",
+      "options": [
+        {
+          "label": "Readers hear her instructions and anxieties before Rāma confronts the partly illegible letter.",
+          "correct": true,
+          "feedback": "Yes. The letter gives Sītā a sustained turn, and the poem shows why her intended reader hears less than we do."
+        },
+        {
+          "label": "Rāma writes the letter in order to ask Sītā where she is.",
+          "correct": false,
+          "feedback": "Sītā addresses Rāma from Laṅkā. The letter moves in the other direction."
+        },
+        {
+          "label": "Hanuman reads the ending that Rāma cannot make out.",
+          "correct": false,
+          "feedback": "He is asked to try, but he and Lakṣmaṇa are also unable to read what the tears blurred."
+        }
+      ]
+    }
+  },
+  "buddhism-around-the-world": {
+    "example": {
+      "title": "The book with a note inside",
+      "body": [
+        "Open a secondhand book and look for a name, date, dedication or receipt tucked into it. Such a trace lets you ask what somebody did with the book; it cannot give you the date the text was written, or even prove that the person who received the gift read it. The inscription at the end of Wang Jie’s scroll gives us the record of a gift in much the same way."
+      ]
+    },
+    "check": {
+      "question": "What can the date on the 868 Diamond Sūtra scroll establish?",
+      "options": [
+        {
+          "label": "The date that particular copy was made.",
+          "correct": true,
+          "feedback": "The colophon identifies the day and the person who commissioned the copy."
+        },
+        {
+          "label": "The day Buddhism first reached Dunhuang.",
+          "correct": false,
+          "feedback": "The book already uses a Chinese translation, and its date relates to one print."
+        },
+        {
+          "label": "The date the Buddha pronounced the teaching.",
+          "correct": false,
+          "feedback": "The date belongs to the printed artefact, not to the speech attributed to the Buddha."
+        }
+      ]
+    }
+  },
+  "shrines-and-temples-in-japan": {
+    "example": {
+      "title": "Three People at a Ceremony",
+      "body": [
+        "One person attends because they believe in the rite; another comes to keep an older relative company; a third organised it because the family always does. Attendance tells us who came. We need different evidence to say what it meant to them."
+      ]
+    },
+    "check": {
+      "question": "What does the Kasuga Deer Mandala help us establish?",
+      "options": [
+        {
+          "label": "The artist placed kami and Buddhist counterparts in a single devotional image.",
+          "correct": true,
+          "feedback": "The deer and the figures in the mirror can be read together."
+        },
+        {
+          "label": "Everyone in medieval Japan held an identical view of Buddhism.",
+          "correct": false,
+          "feedback": "A painting tied to one place cannot establish a universal belief."
+        },
+        {
+          "label": "Government policy in 1868 prohibited all visits to shrines.",
+          "correct": false,
+          "feedback": "The separation of shrines and temples was a different issue from whether individuals could visit."
+        }
+      ]
+    }
+  },
+  "religions-of-russia": {
+    "example": {
+      "title": "Reading a Neighbourhood Map",
+      "body": [
+        "A municipal map names two sites. A building permit says when one was rebuilt. The person who remembers where a religious group met before rebuilding supplies a different kind of information. Use all three without making any one do the work of the others."
+      ]
+    },
+    "check": {
+      "question": "What does the 2005 date of the current mosque in the Kazan Kremlin tell us?",
+      "options": [
+        {
+          "label": "When a present-day building came into use.",
+          "correct": true,
+          "feedback": "The building has one date; Muslim life in Kazan has a much longer history."
+        },
+        {
+          "label": "When Islam first reached Kazan.",
+          "correct": false,
+          "feedback": "The city’s earlier Islamic history is independently attested."
+        },
+        {
+          "label": "How many people in Kazan identify as Muslim.",
+          "correct": false,
+          "feedback": "That would need evidence about residents rather than a building date."
+        }
+      ]
+    }
   }
 }

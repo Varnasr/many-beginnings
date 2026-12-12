@@ -40,5 +40,29 @@
     "A loop binds copper plates beside grains of rice and a clay seal.",
     636,
     850
+  ],
+  "fields-roads-and-water": [
+    "art/trail-fields-roads-and-water.webp",
+    "Tools, grain and scales by a field.",
+    504,
+    333
+  ],
+  "early-chinese-thought": [
+    "art/trail-early-chinese-thought.webp",
+    "An open book and a painted scroll rest on a wood table.",
+    504,
+    334
+  ],
+  "where-rama-stories-went": [
+    "art/trail-where-rama-stories-went.webp",
+    "A bound book lies near a shadow-puppet screen, with ships beyond.",
+    504,
+    334
+  ],
+  "religion-across-borders": [
+    "art/trail-religion-across-borders.webp",
+    "Manuscript bundles and robes sit at the open door of a temple.",
+    504,
+    334
   ]
 }

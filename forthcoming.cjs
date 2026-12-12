@@ -21,5 +21,6 @@ module.exports=[
  ['ramayana-in-southeast-asia','Ramayana Stories in Southeast Asia','Read Thai, Khmer, Javanese and other regional versions next to one another, with close attention to language and performance.'],
  ['buddhism-around-the-world','How Buddhism Took Root Around the World','Follow monks, nuns, translators and lay communities as Buddhism found homes across Asia and beyond.'],
  ['shrines-and-temples-in-japan','A Shrine and a Temple in Japan','What Shinto and Buddhism mean in everyday life, and why taking part in a rite and claiming a religious affiliation are different things.'],
- ['religions-of-russia','The Religions of Russia','Start with an Orthodox church, a mosque in Tatarstan and a Buddhist temple in Kalmykia, then ask how religious life changed under and after Soviet rule.']
+ ['religions-of-russia','The Religions of Russia','Start with an Orthodox church, a mosque in Tatarstan and a Buddhist temple in Kalmykia, then ask how religious life changed under and after Soviet rule.'],
+ ['traditions-of-smoking','Traditions of Smoking','Pipes, hookahs and bidis, the places people smoked together, and what changed when tobacco reached South Asia.']
 ];

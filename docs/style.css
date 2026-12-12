@@ -1100,3 +1100,13 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 :root{--c7:#516781}.g7{color:var(--c7)}.essay-hero.g7{--c:var(--c7)}.topic-7{--topic:var(--c7,var(--accent))}
 
 .page-home #science{--c:var(--c7)}
+
+/* Trail cards keep their own height, including when the neighbouring copy is longer. */
+.subject-index .guided-index{display:block;columns:2;column-gap:1rem}
+.guided-index li{break-inside:avoid;margin-block:0 1rem}
+.guided-index li a{height:auto}
+.trail-hero{padding-block:clamp(1rem,2.6vw,2rem)}
+.trail-hero .guided-hero{align-items:start}
+.trail-layout{padding-block-start:clamp(.75rem,2vw,1.45rem)}
+.trail-layout .subject-copy>section:first-child{margin-block-start:.35rem}
+@media(max-width:640px){.subject-index .guided-index{columns:1}.trail-hero .guided-hero{gap:1rem}}

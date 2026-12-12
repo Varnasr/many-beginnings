@@ -517,6 +517,90 @@
       "Laboratory sample tubes stand in a row with bands of coloured light behind them.",
       506,
       336
+    ],
+    "herders-and-farmers": [
+      "art/herders-and-farmers.webp",
+      "Sheep and goats graze near cultivated fields below dry foothills.",
+      522,
+      233
+    ],
+    "who-did-the-work": [
+      "art/who-did-the-work.webp",
+      "Small silver coins and baskets of grain sit beside folded market cloth.",
+      522,
+      233
+    ],
+    "who-got-the-water": [
+      "art/who-got-the-water.webp",
+      "Steps descend to a tank beside fields and a tree-lined path.",
+      522,
+      233
+    ],
+    "who-cleaned-the-streets": [
+      "art/who-cleaned-the-streets.webp",
+      "An excavated brick drain runs alongside a narrow lane.",
+      522,
+      233
+    ],
+    "the-salt-road": [
+      "art/the-salt-road.webp",
+      "Mounds of salt and loaded sacks stand beside salt pans.",
+      522,
+      233
+    ],
+    "a-night-on-the-road": [
+      "art/a-night-on-the-road.webp",
+      "Travellers sit near a water jar in a courtyard at dusk.",
+      522,
+      233
+    ],
+    "confucius-family-and-public-life": [
+      "art/confucius-family-and-public-life.webp",
+      "Two people read bamboo slips by lamplight.",
+      526,
+      234
+    ],
+    "daoism-and-wu-wei": [
+      "art/daoism-and-wu-wei.webp",
+      "A small boat crosses water beneath a village in mist.",
+      526,
+      234
+    ],
+    "chinese-travellers-in-india": [
+      "art/chinese-travellers-in-india.webp",
+      "Two travellers follow a mountain path through a steep and hazy landscape.",
+      526,
+      234
+    ],
+    "ramayana-around-the-world": [
+      "art/ramayana-around-the-world.webp",
+      "A puppeteer holds a leather figure near a lit screen.",
+      504,
+      333
+    ],
+    "ramayana-in-southeast-asia": [
+      "art/ramayana-in-southeast-asia.webp",
+      "Carved figures appear along the walls of a weathered stone gallery.",
+      504,
+      333
+    ],
+    "buddhism-around-the-world": [
+      "art/buddhism-around-the-world.webp",
+      "Manuscript leaves are set near a vessel on the sea at dusk.",
+      504,
+      333
+    ],
+    "shrines-and-temples-in-japan": [
+      "art/shrines-and-temples-in-japan.webp",
+      "A red torii gate frames a narrow tree-lined path in the morning mist.",
+      504,
+      333
+    ],
+    "religions-of-russia": [
+      "art/religions-of-russia.webp",
+      "Three illustrated vignettes feature a mosque, a Buddhist temple and an Orthodox church in winter.",
+      504,
+      333
     ]
   }
 }
