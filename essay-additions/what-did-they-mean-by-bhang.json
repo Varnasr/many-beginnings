@@ -1,10 +1,10 @@
 {
   "slug": "what-did-they-mean-by-bhang",
-  "title": "What Did They Mean by Bhang?",
+  "title": "Bhang in the Archive",
   "short": "Bhang in the Archive",
   "tag": "Religion and public life",
   "homeSubject": "ritual",
-  "deck": "A cup offered after Durga Puja, a Sanskrit list of names and a colonial survey give us three histories of the same plant.",
+  "deck": "A witness tells a colonial commission about a cup served after Durga Puja. A Sanskrit medical book uses the same name differently.",
   "links": [
     "what-was-in-the-soma-cup",
     "what-the-smoke-left-behind",
@@ -108,5 +108,6 @@
       }
     ],
     "caption": "Each source names the plant for its own purpose. None gives a complete account of its uses."
-  }
+  },
+  "recordedTitle": "What Did They Mean by Bhang?"
 }

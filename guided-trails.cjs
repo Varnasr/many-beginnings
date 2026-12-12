@@ -1,37 +1,75 @@
 const guides = [
   {
-    id: 'women-and-power', topic: 0, image: 'leaf-manuscript.webp', label: 'Women, Work and Authority',
-    title: 'What Could Women Say and Do?',
-    intro: 'A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song, a scene in an epic and a dispute over property. They give us different answers about who could speak, give, work and be heard.',
-    stops: [
-      ['bangle', 'Start with a bangle. A fragment from Harappa tells us something about the craft of making it. Accounts of widowhood from much later tell us who was expected to take it off. The object alone cannot connect the two.'],
-      ['beyond-the-sanskrit-epics', 'Compare two records. A Pali poem gives Puṇṇā room to challenge a Brahmin. A royal inscription records a queen’s gifts. Ask why each woman appears in the record and whose work or speech had less chance of being preserved.'],
-      ['islam-dakhani-deccan', 'Listen for work seldom noticed in accounts of religious teaching. The songs use the movement of a mill and a spinning wheel to explain devotion to people who already know how to handle both.'],
-      ['draupadi-dice-hall', 'Read the question Draupadi asks after Yudhiṣṭhira stakes her in the dice game. Does the assembly’s willingness to hear her give her any power over what happens next?'],
-      ['womens-property', 'End with a concrete question: what could a woman give or pass on? Read the rules for gifts beside a public record of a donation, then ask what a land survey can measure that neither can.']
+    "id": "women-and-power",
+    "topic": 0,
+    "image": "leaf-manuscript.webp",
+    "label": "Marriage and Property",
+    "title": "Women, Work and Authority",
+    "intro": "A woman’s standing could change with marriage, widowhood, wealth or the work she did. Read a widow’s ornament beside a nun’s poem, a queen’s inscription, a work song, a scene in an epic and a dispute over property. They give us different answers about who could speak, give, work and be heard.",
+    "stops": [
+      [
+        "bangle",
+        "Start with a bangle. A fragment from Harappa tells us something about the craft of making it. Accounts of widowhood from much later tell us who was expected to take it off. The object alone cannot connect the two."
+      ],
+      [
+        "beyond-the-sanskrit-epics",
+        "Compare two records. A Pali poem gives Puṇṇā room to challenge a Brahmin. A royal inscription records a queen’s gifts. Ask why each woman appears in the record and whose work or speech had less chance of being preserved."
+      ],
+      [
+        "islam-dakhani-deccan",
+        "Listen for work seldom noticed in accounts of religious teaching. The songs use the movement of a mill and a spinning wheel to explain devotion to people who already know how to handle both."
+      ],
+      [
+        "draupadi-dice-hall",
+        "Read the question Draupadi asks after Yudhiṣṭhira stakes her in the dice game. Does the assembly’s willingness to hear her give her any power over what happens next?"
+      ],
+      [
+        "womens-property",
+        "End with a concrete question: what could a woman give or pass on? Read the rules for gifts beside a public record of a donation, then ask what a land survey can measure that neither can."
+      ]
     ],
-    prompt: 'Try asking the same questions of these readings: Who can speak in public? Who can give away resources? Who sets the rules about marriage, work or respectability? How much of the answer comes from the source itself?',
-    extra: ['sita-two-ordeals', 'Compare the Sanskrit and Tamil accounts of Sita’s ordeal', '#sita-across-versions']
+    "prompt": "Try asking the same questions of these readings: Who can speak in public? Who can give away resources? Who sets the rules about marriage, work or respectability? How much of the answer comes from the source itself?",
+    "extra": [
+      "sita-two-ordeals",
+      "Compare the Sanskrit and Tamil accounts of Sita’s ordeal",
+      "#sita-across-versions"
+    ]
   },
   {
-    id: 'ancient-evidence', topic: 1, image: 'leaf-traces.webp', label: 'How We Know',
-    title: 'What Can We Know About Ancient India?',
-    intro: 'Start with signs we can see but cannot read with agreement. Then turn to words preserved by recitation and words cut into rock. The kind of evidence changes what we can claim about the people who left it.',
-    stops: [
-      ['indus-signs', 'Look at what survives: short sequences of signs and the objects that bear them. Before treating a proposed reading as fact, ask whether it can account for an inscription its author did not use to devise it.'],
-      ['vedic-evidence', 'A hymn poses the opposite problem. We can read the words, but the date of a surviving manuscript is not the date of the composition. Ask what a prayer tells us about the people who spoke it and what it cannot tell us about their neighbours.'],
-      ['ashoka-after-kalinga', 'Read the edicts from Dhauli and Jaugada alongside the famous passage about remorse. Where a king’s words were inscribed matters, especially when an expected passage is absent from the local versions.']
+    "id": "ancient-evidence",
+    "topic": 1,
+    "image": "leaf-traces.webp",
+    "label": "Inscriptions, Hymns and Objects",
+    "title": "Reading the Evidence for Ancient India",
+    "intro": "Start with signs we can see but cannot read with agreement. Then turn to words preserved by recitation and words cut into rock. The kind of evidence changes what we can claim about the people who left it.",
+    "stops": [
+      [
+        "indus-signs",
+        "Look at what survives: short sequences of signs and the objects that bear them. Before treating a proposed reading as fact, ask whether it can account for an inscription its author did not use to devise it."
+      ],
+      [
+        "vedic-evidence",
+        "A hymn poses the opposite problem. We can read the words, but the date of a surviving manuscript is not the date of the composition. Ask what a prayer tells us about the people who spoke it and what it cannot tell us about their neighbours."
+      ],
+      [
+        "ashoka-after-kalinga",
+        "Read the edicts from Dhauli and Jaugada alongside the famous passage about remorse. Where a king’s words were inscribed matters, especially when an expected passage is absent from the local versions."
+      ]
     ],
-    prompt: 'For each source, write down one claim you would be willing to make and one you would withhold. What new evidence would change your mind?',
-    extra: ['syriac-kerala', 'Try the method on the Kollam copper plates', '#kollam-evidence']
+    "prompt": "For each source, write down one claim you would be willing to make and one you would withhold. What new evidence would change your mind?",
+    "extra": [
+      "syriac-kerala",
+      "Try the method on the Kollam copper plates",
+      "#kollam-evidence"
+    ]
   },
   {
     "id": "duty-and-departure",
     "topic": 0,
     "image": "art/who-gets-to-leave.webp",
-    "label": "Marriage, Duty and Renunciation",
-    "title": "Who Decides What Duty Requires?",
-    "intro": "A woman who asks to go into exile, a wife who questions the need for a solitary search, and nuns who ask to go forth themselves. Follow their arguments about what people owe each other.",
+    "label": "Marriage and Religious Duty",
+    "title": "Exile and Renunciation",
+    "intro": "Sītā asks to share Rāma’s exile. Yaśodharā questions why Siddhārtha had to leave alone. The Buddhist nuns at the end of this trail ask to go forth themselves.",
     "stops": [
       [
         "who-gets-to-leave",
@@ -50,7 +88,7 @@ const guides = [
         "End with the women who want to go forth. Compare the texts’ claims about women’s capacity for awakening with the conditions attached to joining a community of nuns."
       ]
     ],
-    "prompt": "In each reading, who gets to state what a duty is? Who is heard when they object, and what changes after they speak?",
+    "prompt": "Compare the choices Sītā and Yaśodharā were offered with the ones the nuns had to fight for.",
     "extra": [
       "death-and-rebirth",
       "Read a Buddhist king’s question about who comes back after death",
@@ -61,9 +99,9 @@ const guides = [
     "id": "texts-on-the-move",
     "topic": 1,
     "image": "art/when-verse-became-song.webp",
-    "label": "Text, Voice and Travel",
-    "title": "What Changes When a Story Travels?",
-    "intro": "Listen to one verse in several melodies, follow an epic into a different tradition, then open two books whose readers kept them in use far from where their texts took shape.",
+    "label": "How Texts Travel",
+    "title": "Songs, Retellings and Manuscripts",
+    "intro": "The same hymn can be sung in more than one way. This trail goes from three melodies for an Agni verse to a Syriac book copied in Kerala and an Ethiopian manuscript in Addis Ababa.",
     "stops": [
       [
         "when-verse-became-song",
@@ -82,7 +120,7 @@ const guides = [
         "End with Enoch and Jubilees in an Ethiopian manuscript. Read the manuscript beside fragments from Qumran and ask what survived because communities kept recopying it."
       ]
     ],
-    "prompt": "At each stop, write down one thing people kept and one thing they changed. Which changes came from a singer, a poet, a worshipping community or the people who assembled a book?",
+    "prompt": "Listen for what stays the same in the Agni recordings. Then look for what a poet, a scribe or a church could change in the later readings.",
     "extra": [
       "sarasvati-river",
       "Follow the name Sarasvatī from hymn to pilgrimage",
@@ -94,10 +132,10 @@ const guides = [
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Trails';
-  const desc = 'A question, a short sequence of essays and a reason to read them in that order.';
+  const desc = 'Four routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
   const heading = g => titleText(g.title);
   const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';
-  const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Trails</h2><p>What would you like to understand better?</p></div><a class="under" href="/trails/">All Reading Trails</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';
+  const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Trails</h2><p>From ancient inscriptions to the stories people kept retelling.</p></div><a class="under" href="/trails/">All Reading Trails</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';
   function savePages() {
     const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><img src="/' + g.image + '" width="700" height="400" alt=""><div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Trail <span aria-hidden="true">→</span></span></div></a></li>').join('');
     save('trails', shell(name + ' | Many Beginnings', desc, '<section class="container subject-index"><h1>Reading Trails</h1><p class="subject-deck">' + e(desc) + '</p><ul class="guided-index">' + cards + '</ul></section>', 'trails'));

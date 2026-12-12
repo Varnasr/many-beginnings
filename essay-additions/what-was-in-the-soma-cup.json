@@ -1,8 +1,8 @@
 {
   "slug": "what-was-in-the-soma-cup",
-  "title": "What Was in the Soma Cup?",
+  "title": "Soma and Surā",
   "short": "Soma and Surā",
-  "deck": "Pressing stones speak in a Vedic hymn. What they make has been called wine, but the old texts distinguish two drinks.",
+  "deck": "The pressing stones speak in a Vedic hymn. The juice they release is called Soma. Surā is a different drink.",
   "tag": "Religion and public life",
   "homeSubject": "ritual",
   "body": [
@@ -125,5 +125,6 @@
       }
     ],
     "caption": "The poems, ritual descriptions and archaeological objects let us ask different questions about what went into a vessel."
-  }
+  },
+  "recordedTitle": "What Was in the Soma Cup?"
 }

@@ -1,8 +1,8 @@
 {
   "customs": {
     "intro": [
-      "Who decides what can be cooked in a family kitchen, or what someone ought to wear after a death? These essays begin with meals, bangles and household rules. They follow the work that goes into ordinary things and ask how caste, marriage and widowhood affect who may use them, on what occasion and with whose permission.",
-      "In The Bangles a Widow Takes Off, the ornament is still much the same object when a husband dies; what changes is what others expect his widow to do with it. Ambedkar on the Authority of Scripture asks where a custom gets the force to make such an expectation binding, and what it can cost to refuse. Whose Was the Property? follows a different question about things women received: whether they could decide what happened to them."
+      "A widow takes off her bangles. A queen gives away a grove. The rules behind those acts tell us something about the power women held in the household, and what others could take from them.",
+      "In The Bangles a Widow Takes Off, the ornament is still much the same object when a husband dies; what changes is what others expect his widow to do with it. Ambedkar on the Authority of Scripture asks where a custom gets the force to make such an expectation binding, and what it can cost to refuse. Women’s Property: From Gifts to Land follows a different question about things women received: whether they could decide what happened to them."
     ],
     "start": "bangle",
     "startReason": "Start with a bangle: the material seems familiar, but the evidence for what it meant varies with place and time.",
@@ -35,8 +35,8 @@
   },
   "epics": {
     "intro": [
-      "What did Draupadi ask the men in the dice hall? What was Karna returning when he stood by the prince who made him a king? This section reads particular scenes closely, follows the Rāma story between tellings and asks how poets imagined the beginning of a world.",
-      "Why Does Sita Have to Prove It Twice? reads the fire ordeal beside her later oath to the Earth in the Sanskrit epic. The Rāma Story Changes Hands takes us to Kampaṉ’s Tamil telling, where Sita’s fire burns Agni and he rebukes Rama. The change gives the witness a different part in the dispute, and gives the reader a reason to ask whose conduct is being judged."
+      "Draupadi questions a wager. Karna stands by the prince who made him a king. These essays read the scenes closely and follow the Rāma story into other languages and traditions.",
+      "Sītā’s Two Ordeals reads the fire ordeal beside her later oath to the Earth in the Sanskrit epic. The Rāma Story Changes Hands takes us to Kampaṉ’s Tamil telling, where Sita’s fire burns Agni and he rebukes Rama. The change gives the witness a different part in the dispute, and gives the reader a reason to ask whose conduct is being judged."
     ],
     "start": "draupadi-dice-hall",
     "startReason": "Draupadi asks a question simple enough to follow without knowing the rest of the epic, and the answers take you straight into the dispute.",
@@ -52,7 +52,7 @@
   },
   "thought": {
     "intro": [
-      "How do you know it rained upstream? You might have stood in the rain, watched the river rise or taken someone’s word for it. A question about the grounds of knowledge can begin as plainly as that. These essays ask what counts as a good reason to believe something, including when the thing under examination is one’s own experience.",
+      "A rising river may give us reason to think it rained upstream, though we never saw the rain. Nyāya philosophers distinguish that kind of inference from what we see or hear ourselves. Other essays ask what we can know about the self and why saying a text aloud can matter.",
       "In Chanting the Lotus Sutra, Nichiren asks a reader to say the title aloud and tells them what he believes the practice can reveal. How Nyāya Tests a Claim gives us a way to separate what a practitioner notices, what they infer and what they take on a teacher’s authority."
     ],
     "start": "pramana",
@@ -69,7 +69,7 @@
   },
   "religion": {
     "intro": [
-      "What happens when the words of a scripture become a rule for a household, an obligation to strangers or a test of who belongs? These essays read across traditions where there is a specific point of comparison: what Mary says when the messenger approaches, what a landowner is told to leave after harvest, or what the dead can expect of justice.",
+      "Mary answers a messenger. A harvest law leaves something in the field for someone else. These are places to start reading across religions without assuming they have the same rules or tell the same story.",
       "The Uses of Sanātana Dharma reads Arjuna’s concern for the duties of particular families in the Gītā. The History of the Name Hinduism opens a Benares textbook that uses Sanātana Dharma as the name of a religion and a subject to teach. The different uses help explain why the age of a phrase cannot settle what someone means by it today."
     ],
     "start": "mary-in-two-scriptures",
@@ -103,7 +103,7 @@
   },
   "ritual": {
     "intro": [
-      "What makes something fit to eat, drink or offer? In a kitchen the answer can depend on who cooked the food and who is allowed to sit down. In a story or a ritual, it can depend on who is receiving the offering and what the occasion calls for.",
+      "The food served at a wedding, the wine poured at a service and the resin burned on an altar belong to different settings. These essays look at what people chose for each occasion and who was allowed to take part.",
       "The essays here move between the forest meals imagined in the Rāmāyaṇa, the drink pressed in Vedic hymns, the cup at a wedding or a shared supper, and what a trace of smoke can tell us. A recipe or a rule can say what someone wanted people to do. A charred residue or the record of a quarrel can answer a different question."
     ],
     "start": "food-boundaries",

@@ -1,34 +1,34 @@
 // Curated triples. Each week mixes subjects; keep the catalogue below unchanged.
 const rounds=[
  [
-  ['what-manu-made-sacred','Why did a fight over drinking water end with a book being burned?'],
-  ['what-is-emptiness','A monk asks a king to point to his chariot. The answer takes a while.'],
-  ['the-books-ethiopia-kept','What can a manuscript in Addis Ababa tell us about how a Bible takes shape?']
+  ['what-manu-made-sacred','At Mahad, a campaign for the right to draw water turned into a public challenge to Manu.'],
+  ['what-is-emptiness','The king can point to the wheels and the axle. Nāgasena asks him to point to the chariot.'],
+  ['the-books-ethiopia-kept','An Ethiopian manuscript preserves two books also found in fragments at Qumran.']
  ],
  [
-  ['ancestry','What can one burial at Rakhigarhi tell us about migration?'],
-  ['women-and-buddhahood','What did Somā say when she was told that women could not awaken?'],
-  ['what-we-wear','Who got to decide what women and men could wear in public?']
+  ['ancestry','One burial yielded DNA. It could tell us about ancestry, but not which language the person spoke.'],
+  ['women-and-buddhahood','In the grove, Somā answers a challenge to a woman’s capacity for awakening.'],
+  ['what-we-wear','A coat with embroidered poppies and a sari as seen on screen.']
  ],
  [
-  ['carpenter-from-nazareth','How did the people in Jesus’s hometown describe him?'],
+  ['carpenter-from-nazareth','In Mark, the neighbours call Jesus a carpenter. In Matthew, they call him a carpenter’s son.'],
   ['menstruation-and-religion','A temple notice gives two different reasons a woman might stop at a doorway.'],
-  ['sarasvati-river','When a hymn names a river, how far can we follow it on a map?']
+  ['sarasvati-river','A Rigvedic river, a pilgrimage site and a channel beneath the plains.']
  ],
  [
-  ['karna-debt','What did Karna owe the friend who gave him a kingdom?'],
+  ['karna-debt','Duryodhana makes Karna a king. Years later, Kunti asks him to change sides.'],
   ['neti-neti','Maitreyī is offered a share of the property. She asks what it can buy.'],
-  ['sugar-in-the-milk','What does the story of milk and sugar leave out about the Parsis at Sanjan?']
+  ['sugar-in-the-milk','The version with a bowl of milk is better known than the Persian poem about the landing.']
  ],
  [
-  ['ashoka-after-kalinga','What does Ashoka say about remorse, and where does he say it?'],
-  ['jain-vows','What changes in an ordinary day when you take a vow against harm?'],
-  ['rabbinic-disagreement','A tree moves in a dispute between rabbis. Does that settle the argument?']
+  ['ashoka-after-kalinga','The edicts in Kalinga itself omit the passage about remorse.'],
+  ['jain-vows','A mendicant and a householder make different promises about non-harm.'],
+  ['rabbinic-disagreement','A rabbi calls a carob tree as his witness. The others refuse to take it as proof.']
  ],
  [
-  ['when-verse-became-song','What happens to a Vedic verse when it is sung three ways?'],
-  ['what-you-leave-in-the-field','What do you owe someone who comes to gather what the harvest leaves behind?'],
-  ['cochin-copper-plates','What did a ruler promise on two copper plates, and who kept them?']
+  ['when-verse-became-song','Listen to three ways of singing the same invitation to Agni.'],
+  ['what-you-leave-in-the-field','The Torah tells a landowner to leave part of the crop for others to gather.'],
+  ['cochin-copper-plates','The Cochin plates name the recipient of a royal grant and the privileges he was given.']
  ]
 ];
 // Midnight Monday, 7 December 2026, India Standard Time.

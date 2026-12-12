@@ -1,10 +1,10 @@
 {
   "slug": "what-is-in-the-cup",
-  "title": "What Is in the Cup?",
+  "title": "Wine, Worship and Abstinence",
   "short": "Wine and Religious Practice",
   "tag": "Religion and public life",
   "homeSubject": "ritual",
-  "deck": "A wedding steward, a quarrel at supper and a monk who cannot sit up give us three ways to read what a sacred text says about drink.",
+  "deck": "Wine runs out at Cana. At Corinth, some come to supper and go hungry. The same drink has very different uses in worship.",
   "links": [
     "what-you-leave-in-the-field",
     "islamic-legal-reasoning",
@@ -117,5 +117,6 @@
       }
     ],
     "caption": "A story, a picture of paradise and a rule for conduct answer different questions."
-  }
+  },
+  "recordedTitle": "What Is in the Cup?"
 }
