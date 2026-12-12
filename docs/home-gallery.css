@@ -151,3 +151,11 @@
   text-underline-offset:.2em;text-decoration-thickness:.07em;
 }
 .dys .gallery-links nav a{font-family:var(--serif)}
+
+.forthcoming{padding-block:clamp(1.5rem,4vw,3rem)}
+.forthcoming details{border-block:1px solid currentColor}
+.forthcoming summary{padding:.9rem 0;cursor:pointer}
+.forthcoming summary h2{display:inline;margin:0 .9rem 0 .4rem;font-size:clamp(1.3rem,3vw,1.65rem)}
+.forthcoming summary span{display:inline-block;margin:.25rem .45rem;font-size:.95rem}
+.forthcoming ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem 2rem;list-style:none;padding:0;margin:0 0 1.2rem}
+.forthcoming li p{margin:.35rem 0 0;font-size:.94rem}
