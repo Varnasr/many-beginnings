@@ -2038,5 +2038,89 @@
       "tone": "implication",
       "note": "At Mahad, the right to draw water raised a question about who could declare a neighbour’s touch polluting."
     }
+  ],
+  "women-and-buddhahood": [
+    {
+      "tone": "evidence",
+      "note": "Vimalā gets to say in her own voice what changed for her."
+    },
+    {
+      "tone": "distinction",
+      "note": "The wording differs among collections. That matters when somebody claims the rule was always the same."
+    },
+    {
+      "tone": "implication",
+      "note": "Read the girl’s challenge and the change of form together. Later readers gave them different weight."
+    }
+  ],
+  "what-is-emptiness": [
+    {
+      "tone": "distinction",
+      "note": "The labour that makes a wheel and the convention that lets us call something a chariot are two different kinds of dependence."
+    },
+    {
+      "tone": "evidence",
+      "note": "Try applying the question to the word “emptiness” too. What do we mean by it, and what is it said of?"
+    },
+    {
+      "tone": "implication",
+      "note": "You may need a description to decide where to help. Be careful about what you let it settle in advance."
+    }
+  ],
+  "neti-neti": [
+    {
+      "tone": "distinction",
+      "note": "Ordinary knowledge has a knower and something known. Is the knower available in the same way?"
+    },
+    {
+      "tone": "evidence",
+      "note": "A long vowel in a joined sentence does not turn brahman into the deity Brahmā."
+    },
+    {
+      "tone": "implication",
+      "note": "The two readings disagree about what anyone can say of the divine."
+    }
+  ],
+  "menstruation-and-religion": [
+    {
+      "tone": "distinction",
+      "note": "He tests the rule on a monk to see whether the same condition would invalidate his vows."
+    },
+    {
+      "tone": "evidence",
+      "note": "Read the start and end of the count carefully. The number is the same; what it measures has changed."
+    },
+    {
+      "tone": "implication",
+      "note": "A notice can show what the rule says. It rarely gives the voice of the person who has to explain an absence."
+    }
+  ],
+  "carpenter-from-nazareth": [
+    {
+      "tone": "distinction",
+      "note": "An image can tell us how people pictured someone without being a portrait from life."
+    },
+    {
+      "tone": "evidence",
+      "note": "Look at the date of Paul’s letter. It puts this language about Christ centuries before the creed."
+    },
+    {
+      "tone": "implication",
+      "note": "An ancestor is not a descendant. The evidence a claim about children would need is different."
+    }
+  ],
+  "the-books-ethiopia-kept": [
+    {
+      "tone": "evidence",
+      "note": "Jude’s quotation and an Ethiopian Bible’s table of contents preserve two different sorts of connection to Enoch."
+    },
+    {
+      "tone": "distinction",
+      "note": "Two lists can have the same total without naming the same works. Translating Meqabyan as Maccabees can hide that problem."
+    },
+    {
+      "tone": "implication",
+      "note": "Constantine says how to make the copies. The question of their contents remains open."
+    }
   ]
 }

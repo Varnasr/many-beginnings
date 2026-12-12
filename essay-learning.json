@@ -1342,5 +1342,173 @@
         }
       ]
     }
+  },
+  "women-and-buddhahood": {
+    "example": {
+      "title": "Two Lines in a Rulebook",
+      "body": [
+        "Imagine a music school that accepts women for its highest diploma but lets only men direct the school. One clause tells us who can complete the training. The other tells us who can occupy a particular role. Buddhahood is no administrative appointment. The point of the example is to spot when the question has changed."
+      ]
+    },
+    "check": {
+      "question": "Why can the Pāli canon describe liberated nuns and also say a woman cannot become a perfectly awakened Buddha?",
+      "options": [
+        {
+          "label": "It distinguishes a liberated disciple from a Buddha who discovers and teaches the path.",
+          "correct": true,
+          "feedback": "The restriction in MN 115 concerns perfectly awakened Buddhahood. It does not rule out a woman becoming an arahant disciple."
+        },
+        {
+          "label": "The stories of liberated nuns come only from the Mahāyāna.",
+          "correct": false,
+          "feedback": "The Pāli collection itself preserves the nuns’ verses and the account of liberated nuns in MN 73."
+        },
+        {
+          "label": "Nothing in any Buddhist text describes women attaining liberation.",
+          "correct": false,
+          "feedback": "Several Pāli sources explicitly describe women attaining liberation."
+        }
+      ]
+    }
+  },
+  "what-is-emptiness": {
+    "example": {
+      "title": "Waiting at the Old Bus Stop",
+      "body": [
+        "You and your neighbour both wait where the bus always used to stop. The sign says it still stops there, but roadworks mean the route was changed last night. You can get the question of where to stand wrong. Agreeing among yourselves or pointing to the old sign will not make the bus pull in. To know where to wait, find out what the drivers have been told and where a passenger can now board. Conventional descriptions can be checked against what actually happens."
+      ]
+    },
+    "check": {
+      "question": "For Nāgārjuna, what is compatible with a chariot being empty of intrinsic nature?",
+      "options": [
+        {
+          "label": "The king rode in it, and it depends on parts and conditions.",
+          "correct": true,
+          "feedback": "Yes. The king’s journey is an ordinary fact about a vehicle that relies on parts, work and conditions."
+        },
+        {
+          "label": "The king must have made up the journey, since an empty chariot cannot exist.",
+          "correct": false,
+          "feedback": "The argument concerns the absence of an independently established nature. It gives us no reason to disbelieve an ordinary account of the journey."
+        },
+        {
+          "label": "The chariot is really made of a permanent substance called emptiness.",
+          "correct": false,
+          "feedback": "That makes emptiness into the kind of independent essence under examination. The essay gives no grounds for positing one."
+        }
+      ]
+    }
+  },
+  "neti-neti": {
+    "example": {
+      "title": "The Job Title on a Form",
+      "body": [
+        "Suppose a form asks what you do and you enter “teacher”. The answer may be accurate. When someone treats it as a complete account of you, you can reject that claim while keeping the job title. This is a way to see the distinction Rāmānuja is drawing. It gives us no answer to Śaṅkara’s further question: whether words that distinguish one object from another can describe the awareness in which objects are known."
+      ]
+    },
+    "check": {
+      "question": "What does Rāmānuja think the phrase neti neti denies in Bṛhadāraṇyaka 2.3?",
+      "options": [
+        {
+          "label": "That the descriptions just given tell us everything about brahman.",
+          "correct": true,
+          "feedback": "He reads the denial as a refusal of the limit, while preserving the earlier teaching."
+        },
+        {
+          "label": "That brahman has any qualities or can be the Lord of a devotee.",
+          "correct": false,
+          "feedback": "For Rāmānuja, brahman is the highest self and has genuine excellences."
+        },
+        {
+          "label": "That there is any brahman for the text to refer to.",
+          "correct": false,
+          "feedback": "The passage continues by naming its subject. Neither commentator reads the words as denying brahman."
+        }
+      ]
+    }
+  },
+  "menstruation-and-religion": {
+    "example": {
+      "title": "The Day of the Ceremony",
+      "body": [
+        "Imagine two women are absent from a family ceremony. One chose to sit it out; the other was told she could not attend. A photograph would show two empty spaces. It could not tell us who made either decision or how the women felt about it. The same problem arises when all we have is a record of who followed a rule."
+      ]
+    },
+    "check": {
+      "question": "Why did Meghavijaya discuss a monk who bleeds?",
+      "options": [
+        {
+          "label": "He wanted to apply the same standard to monks and nuns.",
+          "correct": true,
+          "feedback": "He asks whether something a person cannot prevent can undo a vow."
+        },
+        {
+          "label": "He wanted to show that menstruation was an offence only inside temples.",
+          "correct": false,
+          "feedback": "He was arguing about eligibility for mendicant vows, not writing temple entry rules."
+        },
+        {
+          "label": "He wanted to argue that mendicants need not worry about harming anything small.",
+          "correct": false,
+          "feedback": "He takes nonviolence seriously and asks what role care and restraint have when harm cannot be avoided."
+        }
+      ]
+    }
+  },
+  "carpenter-from-nazareth": {
+    "example": {
+      "title": "A Photograph and a Painting",
+      "body": [
+        "Say a neighbourhood historian has a photograph of a shop and a painting of its owner made long after she died. The photograph can establish what the shop looked like when the shutter clicked. The artist might show her as younger than the owner ever looked during the years remembered, surrounded by the things her family associates with her. The painting is still evidence, but for a different question. Read the depictions of Jesus in that spirit."
+      ]
+    },
+    "check": {
+      "question": "What does Philippians let us say about Nicaea?",
+      "options": [
+        {
+          "label": "Devotion to Jesus was already expressed in first-century Christian writing.",
+          "correct": true,
+          "feedback": "The letter predates Nicaea by centuries. The council later disputed what terms to use about the Son and the Father."
+        },
+        {
+          "label": "Paul records the exact terms of the 325 creed.",
+          "correct": false,
+          "feedback": "Paul writes with a different purpose and vocabulary. Nicaea used a later technical formulation."
+        },
+        {
+          "label": "Nicaea settled Jesus’s biological ancestry.",
+          "correct": false,
+          "feedback": "The council’s creed addressed the Son’s relationship to the Father. The two Gospel genealogies present other questions."
+        }
+      ]
+    }
+  },
+  "the-books-ethiopia-kept": {
+    "example": {
+      "title": "Two Books with the Same Title",
+      "body": [
+        "Imagine two editions of a family cookbook. One binds a handwritten sweets booklet at the back; the other lists its recipes in the index alongside everything else. Seeing the booklet in the first copy tells you it was kept. You would need more evidence to know whether it carried the same authority at family gatherings as the original recipes. A manuscript and a formal list of Scripture can differ in a similar way."
+      ]
+    },
+    "check": {
+      "question": "What does Constantine’s request for fifty copies of the Scriptures tell us?",
+      "options": [
+        {
+          "label": "He commissioned copies for churches in Constantinople, but his request does not name their books.",
+          "correct": true,
+          "feedback": "The letter concerns manufacture and delivery. It gives no list of the books the scribes copied."
+        },
+        {
+          "label": "Bishops at Nicaea voted out Enoch, and Constantine ordered the remaining books copied.",
+          "correct": false,
+          "feedback": "No such decision appears in the surviving acts of Nicaea. Constantine’s letter does not mention Enoch."
+        },
+        {
+          "label": "Each copy included the same books as the Ethiopian Orthodox Bible.",
+          "correct": false,
+          "feedback": "We cannot recover the contents of those copies from the commission. The Ethiopian tradition has its own documented history."
+        }
+      ]
+    }
   }
 }

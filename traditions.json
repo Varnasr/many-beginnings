@@ -1,10 +1,119 @@
 [
-  {"id":"hindu","name":"Hindu Traditions","intro":"Read the hymns, epics and commentaries in their different settings. The essays ask what a writer means by duty, where a practice gets its authority and what changes when an old name is used to describe a religion.","essays":["vedic-evidence","texts-in-context","sanatan-dharma","the-name-hinduism","brahman-and-vedanta","four-aims"],"related":["many-ramayanas","caste-and-cosmic-body","authority"]},
-  {"id":"buddhist","name":"Buddhist Traditions","intro":"A discourse in the Pāli canon, a verse by Nāgārjuna and a letter from Nichiren address different readers and different problems. Read them in their own settings before asking what they have in common.","essays":["nichiren","nirvana-and-emptiness"],"related":["self","death-and-rebirth","beyond-the-sanskrit-epics"]},
-  {"id":"jain","name":"Jain Traditions","intro":"Start with two different kinds of work: giving an account of why a thing can be described in more than one way, and deciding which commitments a lay person or mendicant can actually keep.","essays":["jain-many-sidedness","jain-vows"],"related":["death-and-rebirth","many-ramayanas","pramana"]},
-  {"id":"sarna-adivasi","name":"Sarna and Other Adivasi Traditions","intro":"Start with a named community and place. The essays keep Sarna and the Santal Jaher distinct and ask who looks after a sacred place, who conducts a rite and how people name their own practice.","essays":["sarna-sacred-grove","santal-jaher-than"],"related":[]},
-  {"id":"christian","name":"Christian Traditions","intro":"Christian communities in India have followed different liturgies, translated into different languages and built different kinds of institutions. Read a specific local history before drawing conclusions about Christianity as a whole.","essays":["syriac-kerala","naga-baptist-christianity"],"related":["mary-in-two-scriptures","justice-after-death"]},
-  {"id":"jewish","name":"Jewish Traditions","intro":"The records of a community in Kerala and a rabbinic argument about law call for different ways of reading. Start with an object or a passage and ask how an obligation becomes binding.","essays":["cochin-copper-plates","rabbinic-disagreement"],"related":["what-you-leave-in-the-field","justice-after-death"]},
-  {"id":"islamic","name":"Islamic Traditions","intro":"A legal argument and a devotional text ask different things of their readers. Follow the sources jurists use to answer a new question, then see what a vernacular tradition can tell us about its own audience.","essays":["islamic-legal-reasoning","islam-dakhani-deccan"],"related":["mary-in-two-scriptures","what-you-leave-in-the-field","justice-after-death","historian-frame"]},
-  {"id":"zoroastrian","name":"Parsi and Zoroastrian Traditions","intro":"Begin with the Parsi story of settlement at Sanjan. Read a Persian poem alongside the finds from a Gujarat port, then follow the sacred fire to Udvada and into the Zoroastrian liturgy.","essays":["sugar-in-the-milk"],"related":["justice-after-death","historian-frame","cochin-copper-plates"]}
+  {
+    "id": "hindu",
+    "name": "Hindu Traditions",
+    "intro": "Read the hymns, epics and commentaries in their different settings. The essays ask what a writer means by duty, where a practice gets its authority and what changes when an old name is used to describe a religion.",
+    "essays": [
+      "vedic-evidence",
+      "texts-in-context",
+      "sanatan-dharma",
+      "the-name-hinduism",
+      "brahman-and-vedanta",
+      "four-aims",
+      "neti-neti",
+      "what-manu-made-sacred"
+    ],
+    "related": [
+      "many-ramayanas",
+      "caste-and-cosmic-body",
+      "authority"
+    ]
+  },
+  {
+    "id": "buddhist",
+    "name": "Buddhist Traditions",
+    "intro": "A discourse in the Pāli canon, a verse by Nāgārjuna and a letter from Nichiren address different readers and different problems. Read them in their own settings before asking what they have in common.",
+    "essays": [
+      "nichiren",
+      "nirvana-and-emptiness",
+      "women-and-buddhahood",
+      "what-is-emptiness"
+    ],
+    "related": [
+      "self",
+      "death-and-rebirth",
+      "beyond-the-sanskrit-epics"
+    ]
+  },
+  {
+    "id": "jain",
+    "name": "Jain Traditions",
+    "intro": "Start with two different kinds of work: giving an account of why a thing can be described in more than one way, and deciding which commitments a lay person or mendicant can actually keep.",
+    "essays": [
+      "jain-many-sidedness",
+      "jain-vows",
+      "menstruation-and-religion"
+    ],
+    "related": [
+      "death-and-rebirth",
+      "many-ramayanas",
+      "pramana"
+    ]
+  },
+  {
+    "id": "sarna-adivasi",
+    "name": "Sarna and Other Adivasi Traditions",
+    "intro": "Start with a named community and place. The essays keep Sarna and the Santal Jaher distinct and ask who looks after a sacred place, who conducts a rite and how people name their own practice.",
+    "essays": [
+      "sarna-sacred-grove",
+      "santal-jaher-than"
+    ],
+    "related": []
+  },
+  {
+    "id": "christian",
+    "name": "Christian Traditions",
+    "intro": "Christian communities in India have followed different liturgies, translated into different languages and built different kinds of institutions. Read a specific local history before drawing conclusions about Christianity as a whole.",
+    "essays": [
+      "syriac-kerala",
+      "naga-baptist-christianity",
+      "carpenter-from-nazareth",
+      "the-books-ethiopia-kept"
+    ],
+    "related": [
+      "mary-in-two-scriptures",
+      "justice-after-death"
+    ]
+  },
+  {
+    "id": "jewish",
+    "name": "Jewish Traditions",
+    "intro": "The records of a community in Kerala and a rabbinic argument about law call for different ways of reading. Start with an object or a passage and ask how an obligation becomes binding.",
+    "essays": [
+      "cochin-copper-plates",
+      "rabbinic-disagreement"
+    ],
+    "related": [
+      "what-you-leave-in-the-field",
+      "justice-after-death"
+    ]
+  },
+  {
+    "id": "islamic",
+    "name": "Islamic Traditions",
+    "intro": "A legal argument and a devotional text ask different things of their readers. Follow the sources jurists use to answer a new question, then see what a vernacular tradition can tell us about its own audience.",
+    "essays": [
+      "islamic-legal-reasoning",
+      "islam-dakhani-deccan"
+    ],
+    "related": [
+      "mary-in-two-scriptures",
+      "what-you-leave-in-the-field",
+      "justice-after-death",
+      "historian-frame"
+    ]
+  },
+  {
+    "id": "zoroastrian",
+    "name": "Parsi and Zoroastrian Traditions",
+    "intro": "Begin with the Parsi story of settlement at Sanjan. Read a Persian poem alongside the finds from a Gujarat port, then follow the sacred fire to Udvada and into the Zoroastrian liturgy.",
+    "essays": [
+      "sugar-in-the-milk"
+    ],
+    "related": [
+      "justice-after-death",
+      "historian-frame",
+      "cochin-copper-plates"
+    ]
+  }
 ]
