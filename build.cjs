@@ -281,6 +281,10 @@ const readingThemes=[
   bib('Devdutt Pattanaik','Myth = Mithya','https://www.penguin.co.in/book/myth-mithya/'),
   bib('Amruta Patil and Devdutt Pattanaik','Aranyaka: Book of the Forest','https://www.penguin.co.in/book_author/devdutt-patnaik/')
  ]],
+ ['renunciation','Marriage, Duty and Renunciation',[
+  bib('Reading Trail','Who Decides What Duty Requires?','/trails/duty-and-departure/'),
+  ...[0,1,4,5,7,8].map(i=>['',...A['who-gets-to-leave'].sources[i]])
+ ]],
  ['practice','Buddhist, Jain and Vedānta Traditions',[
   bib('Nichiren and the Lotus Sutra','On Attaining Buddhahood and chapters 2 and 16 of the Lotus Sutra',link('nichiren')),
   bib('Pūjyapāda (commentary)','Tattvārtha Sūtra, chapter 10 on liberation','https://www.wisdomlib.org/jainism/book/tattvartha-sutra-with-commentary/d/doc1084940.html'),

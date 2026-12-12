@@ -1678,5 +1678,33 @@
         }
       ]
     }
+  },
+  "who-gets-to-leave": {
+    "example": {
+      "title": "Who Makes The Move Possible?",
+      "body": [
+        "Two people are caring for an ageing parent. When one takes a job in another city, the question of who goes to the clinic with the parent still needs an answer. Ask what the person moving away gets to decide and which decisions are left to everyone else."
+      ]
+    },
+    "check": {
+      "question": "What is Yaśodharā’s argument in Aśvaghoṣa’s poem?",
+      "options": [
+        {
+          "label": "He should have left before Rāhula was born",
+          "feedback": "She asks what it means for Rāhula to grow up without his father. She does not suggest leaving earlier.",
+          "correct": false
+        },
+        {
+          "label": "Dharma can be practised together, as partners",
+          "feedback": "Yes. She calls herself his partner in dharma and points to people who went to the forest and performed rites together.",
+          "correct": true
+        },
+        {
+          "label": "Only a person who rules can practise dharma",
+          "feedback": "She recalls kings who went to the forest with their wives. The point is how they went, not the need to keep a throne.",
+          "correct": false
+        }
+      ]
+    }
   }
 }

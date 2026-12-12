@@ -24,6 +24,70 @@ const guides = [
     ],
     prompt: 'For each source, write down one claim you would be willing to make and one you would withhold. What new evidence would change your mind?',
     extra: ['syriac-kerala', 'Try the method on the Kollam copper plates', '#kollam-evidence']
+  },
+  {
+    "id": "duty-and-departure",
+    "topic": 0,
+    "image": "art/who-gets-to-leave.webp",
+    "label": "Marriage, Duty and Renunciation",
+    "title": "Who Decides What Duty Requires?",
+    "intro": "A woman who asks to go into exile, a wife who questions the need for a solitary search, and nuns who ask to go forth themselves. Follow their arguments about what people owe each other.",
+    "stops": [
+      [
+        "who-gets-to-leave",
+        "Start with the riderless horse and the journey across the Gaṅgā. The prince and the king make different choices. Ask what part Sītā and Yaśodharā were allowed to play in either decision."
+      ],
+      [
+        "sita-two-ordeals",
+        "Follow Sītā to the public assembly. Read what Rāma already knows beside the proof he still asks her to give."
+      ],
+      [
+        "neti-neti",
+        "Another departure begins with a conversation. Yājñavalkya proposes to settle the property before he leaves; Maitreyī changes the subject by asking what wealth could do for her."
+      ],
+      [
+        "women-and-buddhahood",
+        "End with the women who want to go forth. Compare the texts’ claims about women’s capacity for awakening with the conditions attached to joining a community of nuns."
+      ]
+    ],
+    "prompt": "In each reading, who gets to state what a duty is? Who is heard when they object, and what changes after they speak?",
+    "extra": [
+      "death-and-rebirth",
+      "Read a Buddhist king’s question about who comes back after death",
+      "#death-in-a-conversation-with-a-king"
+    ]
+  },
+  {
+    "id": "texts-on-the-move",
+    "topic": 1,
+    "image": "art/when-verse-became-song.webp",
+    "label": "Text, Voice and Travel",
+    "title": "What Changes When a Story Travels?",
+    "intro": "Listen to one verse in several melodies, follow an epic into a different tradition, then open two books whose readers kept them in use far from where their texts took shape.",
+    "stops": [
+      [
+        "when-verse-became-song",
+        "Begin with the invitation to Agni. Use the recordings to hear what changes when singers carry the same words in different melodies."
+      ],
+      [
+        "many-ramayanas",
+        "In one Jain telling, Lakṣmaṇa kills Rāvaṇa. Ask what that single change does to the moral lives and fates of the brothers."
+      ],
+      [
+        "syriac-kerala",
+        "Open a lectionary copied on the Malabar Coast. Its arrangement tells us how readings were used. It cannot tell us which language a person in the congregation spoke at home."
+      ],
+      [
+        "the-books-ethiopia-kept",
+        "End with Enoch and Jubilees in an Ethiopian manuscript. Read the manuscript beside fragments from Qumran and ask what survived because communities kept recopying it."
+      ]
+    ],
+    "prompt": "At each stop, write down one thing people kept and one thing they changed. Which changes came from a singer, a poet, a worshipping community or the people who assembled a book?",
+    "extra": [
+      "sarasvati-river",
+      "Follow the name Sarasvatī from hymn to pilgrimage",
+      "#where-balarama-goes-to-bathe"
+    ]
   }
 ];
 

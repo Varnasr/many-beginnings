@@ -2206,5 +2206,19 @@
       "tone": "implication",
       "note": "Workload, shade and a source of heat can change exposure even when two workers share a calendar."
     }
+  ],
+  "who-gets-to-leave": [
+    {
+      "tone": "evidence",
+      "note": "The king accepts her innocence. The rumours change what he is willing to do, not what he knows."
+    },
+    {
+      "tone": "distinction",
+      "note": "Her question concerns the practice of religion itself. She offers examples of shared duty."
+    },
+    {
+      "tone": "implication",
+      "note": "Notice whose account of the family’s pain prompts a new rule, and whose is absent."
+    }
   ]
 }
