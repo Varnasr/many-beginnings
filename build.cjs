@@ -61,7 +61,11 @@ function whatsappShare(dir) {
  if(dir==='feedback'||dir.startsWith('feedback/'))return '';
  const essay=dir.startsWith('essays/')&&A[dir.slice(7)];
  const url=siteOrigin+'/'+(dir?dir+'/':'');
- const message=essay?'Thought you might enjoy “'+essay.title+'” from Many Beginnings.':'Thought you might enjoy Many Beginnings, an illustrated notebook on Indian history, religion and philosophy.';
+ const message=essay
+  ? 'Thought this might be up your street: “'+essay.title+'” from Many Beginnings.\n'+essay.deck
+  : dir
+   ? 'Have a look at this corner of Many Beginnings. It’s a notebook for anyone curious about where our stories and ideas came from.'
+   : 'What did Rama eat in the forest? Why did a Chinese monk stop in Sumatra on his way to India? Those are the kinds of questions in Many Beginnings. Thought you’d like it.';
  const icon='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4 14.9l-.4-.2-2.7.7.7-2.6-.3-.4A8 8 0 0 1 12 4zm-3 3.2c-.4-1-.9-1-1.2-1h-.5c-.5 0-1.4.7-1.4 2s1.4 3.6 3.2 5.3c1.9 1.6 3.9 2.5 5.1 2.3 1.1-.2 2.2-.9 2.5-1.7.2-.6.2-1.1.1-1.2s-.3-.3-.6-.4l-1.8-.9c-.4-.2-.6-.2-.9.2l-.8.9c-.2.2-.4.3-.8.1a7.1 7.1 0 0 1-3.4-2.9c-.2-.3 0-.5.2-.7l.5-.6c.2-.2.3-.4.1-.8L9 7.2z"/></svg>';
  return '<a class="feedback-tab whatsapp-tab" href="https://wa.me/?text='+encodeURIComponent(message+'\n\n'+url)+'" aria-label="Share on WhatsApp" target="_blank" rel="noopener noreferrer">'+icon+'<span>Share on WhatsApp</span></a>';
 }

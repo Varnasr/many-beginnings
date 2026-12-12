@@ -187,8 +187,14 @@ assert.ok(!home.includes('data-netlify="true"'), 'Keep exactly one build-time re
 const waHref=(html)=>html.match(/class="feedback-tab whatsapp-tab" href="([^"]+)"/)?.[1];
 const homepageShare=new URL(waHref(home));
 assert.equal(homepageShare.origin,'https://wa.me');
-assert.match(homepageShare.searchParams.get('text'),/Many Beginnings.*\n\nhttps:\/\/manyroots\.in\/$/);
-const shareEssay=fs.readFileSync(path.join(root,'essays','leviathan-dragon-bones','index.html'),'utf8');
-assert.match(new URL(waHref(shareEssay)).searchParams.get('text'),/Leviathan.*\n\nhttps:\/\/manyroots\.in\/essays\/leviathan-dragon-bones\/$/);
+assert.match(homepageShare.searchParams.get('text'),/^What did Rama eat in the forest\?.*Many Beginnings.*\n\nhttps:\/\/manyroots\.in\/$/);
+for(const essay of essays){
+ const page=fs.readFileSync(path.join(root,'essays',essay.slug,'index.html'),'utf8');
+ const share=new URL(waHref(page));
+ const message=share.searchParams.get('text');
+ assert.equal(share.origin,'https://wa.me');
+ assert.ok(message.includes(essay.title)&&message.includes(essay.deck),'WhatsApp message needs an essay-specific hook: '+essay.slug);
+ assert.ok(message.endsWith('\n\nhttps://manyroots.in/essays/'+essay.slug+'/'),'WhatsApp message URL does not point to the essay: '+essay.slug);
+}
 assert.ok(!waHref(feedbackPage),'No floating sharing controls on feedback page');
 for(const term of ['dragon','leviathan','griffin','wheel-of-time','x-chromosome','y-chromosome','zoroastrianism'])assert.ok(lexPage.includes('id="'+term+'"'),'Lexicon lookup missing: '+term);
