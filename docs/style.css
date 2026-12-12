@@ -1073,3 +1073,11 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
  .home-start li+li{border-top:0;border-inline-start:1px solid rgba(247,240,221,.24);padding-inline-start:1.05rem}
  .home-start li>a{grid-template-columns:3.45rem minmax(0,1fr) auto;min-height:74px}
 }
+/* The address reads as a small imprint, not a second masthead. */
+.page-home .notebook-intro > .home-domain{
+  margin:.38rem 0 .72rem;
+  color:var(--gold);
+  font:550 .88rem/1.35 var(--sans);
+  letter-spacing:.065em;
+  text-transform:none;
+}

@@ -79,7 +79,7 @@ function pageSEO(dir,html){
 function save(dir,html){
  html=pageSEO(dir,html);
  if(dir.startsWith('essays/')) html=html.replace('</head>','<link rel="stylesheet" href="/essay-reader.css?v=3"></head>');
- html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-22');
+ html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-23');
  const p=path.join('docs',dir), base=dir ? '../'.repeat(dir.split('/').length) : './';
  fs.mkdirSync(p,{recursive:true});
  fs.writeFileSync(path.join(p,'index.html'),titleLabels(guided.affected(dir)?html.replace('style.css?v=reader-tools-16','style.css?v=reading-trails-17'):html).replace(/((?:href|src|value)=")\/(?=[^/"]|")/g,'$1'+base));
@@ -104,7 +104,7 @@ const starterEssays=[
  ['what-we-wear','Who got to decide what women and men could wear in public?']
 ];
 const startHere='<section class="home-start" id="start-here" aria-labelledby="start-here-title"><h2 id="start-here-title">Start Here</h2><ul>'+starterEssays.map(([slug,hook])=>{const item=A[slug];const plate=artwork.essays[slug];return '<li><a href="'+link(slug)+'" aria-labelledby="start-'+slug+'"><img src="/'+e(plate[0])+'" alt="" width="'+plate[2]+'" height="'+plate[3]+'" decoding="async" loading="lazy"><span><strong id="start-'+slug+'">'+e(item.title)+'</strong><small>'+e(hook)+'</small></span><span class="home-start-arrow" aria-hidden="true">→</span></a></li>';}).join('')+'</ul></section>';
-const cover='<section class="notebook-entrance" aria-labelledby="site-title"><figure class="notebook-still"><img src="/leaf-manuscript.webp" alt="A stack of long palm leaves bound with cotton cord." width="1440" height="960" fetchpriority="high"></figure><div class="notebook-intro"><p class="notebook-eyebrow">A notebook on history, religion and philosophy</p><h1 id="site-title"><span>Many</span> <span class="hero-word">Beginnings</span></h1>'+startHere+'<div class="notebook-copy"><div class="notebook-welcome">'+intro+introVersions+'</div><div class="notebook-purpose">'+introMethod+foundingIntro+'</div></div><nav class="notebook-actions" aria-label="Start reading"><a href="#notebook">Browse subjects</a><a href="/map/">Reading map</a></nav></div></section>';
+const cover='<section class="notebook-entrance" aria-labelledby="site-title"><figure class="notebook-still"><img src="/leaf-manuscript.webp" alt="A stack of long palm leaves bound with cotton cord." width="1440" height="960" fetchpriority="high"></figure><div class="notebook-intro"><p class="notebook-eyebrow">A notebook on history, religion and philosophy</p><h1 id="site-title"><span>Many</span> <span class="hero-word">Beginnings</span></h1><p class="home-domain">manyroots.in</p>'+startHere+'<div class="notebook-copy"><div class="notebook-welcome">'+intro+introVersions+'</div><div class="notebook-purpose">'+introMethod+foundingIntro+'</div></div><nav class="notebook-actions" aria-label="Start reading"><a href="#notebook">Browse subjects</a><a href="/map/">Reading map</a></nav></div></section>';
 const fgroup=s=>{for(const g of groups)if(g[3].includes(s))return g[1];return ''};
 const fdata=groups.flatMap(g=>g[3]).map(s=>({u:link(s),t:A[s].title,d:A[s].deck||'',g:titleText(fgroup(s))}));
 const fday=Math.floor((Date.now()+19800000)/864e5)%fdata.length, f0=fdata[fday];
