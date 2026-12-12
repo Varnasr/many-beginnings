@@ -11,7 +11,7 @@ const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
 const { guides } = require('../guided-trails.cjs');
 const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
-  'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', ...essays.map(e => 'essays/' + e.slug)];
+  'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', 'feedback', 'feedback/thanks', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
   const file = path.join(root, entry, 'index.html');
@@ -125,7 +125,7 @@ console.log('Checked ' + entries.length + ' routes, their footers, citation targ
 // Search crawlers and social scrapers should read useful metadata without JS.
 const origin='https://manyroots.in';
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-assert.deepEqual(new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])),new Set(entries.map(e=>origin+'/'+(e?e+'/':''))));
+assert.deepEqual(new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])),new Set(entries.filter(e=>e!=='feedback/thanks').map(e=>origin+'/'+(e?e+'/':''))));
 assert.match(fs.readFileSync(path.join(root,'robots.txt'),'utf8'),/Sitemap: https:\/\/manyroots\.in\/sitemap\.xml/);
 for(const route of entries){
  const html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
@@ -178,3 +178,8 @@ for (const essay of essays.filter(x=>x.depthRevision)) {
   });
   assert.equal(page.includes('class="audio-edition"'), oldVoice, 'Recording note must only accompany a playable earlier recording: '+essay.slug);
 }
+
+const feedbackPage = fs.readFileSync(path.join(root,'feedback','index.html'),'utf8');
+assert.match(feedbackPage, /name="notebook-feedback" method="POST"[^>]+data-netlify="true" netlify-honeypot="website"/);
+assert.match(home, /href=".\/feedback\/" data-feedback-open/);
+assert.ok(!home.includes('data-netlify="true"'), 'Keep exactly one build-time registration for feedback');

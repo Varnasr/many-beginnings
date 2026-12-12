@@ -1,0 +1,24 @@
+.feedback-tab{
+  position:fixed;z-index:15;inset:auto max(.8rem,env(safe-area-inset-right)) max(.8rem,env(safe-area-inset-bottom)) auto;
+  display:inline-flex;align-items:center;gap:.36rem;min-height:44px;padding:.38rem .68rem;
+  border-radius:6px;border:1px solid #8b7568;background:#29212c;color:#fff8f2;
+  box-shadow:0 .15rem .55rem #0003;text-decoration:none;font:650 .85rem/1.25 var(--sans)
+}
+.feedback-tab:hover{background:#463544;color:#fff}
+#feedback-dialog{width:min(34rem,calc(100% - 1.4rem));max-height:min(88dvh,48rem);overflow:auto}
+#feedback-dialog header{display:flex;align-items:start;justify-content:space-between;gap:1rem;margin-bottom:.5rem}
+#feedback-dialog h2{font:650 1.58rem/1.25 var(--serif)}
+#feedback-dialog header form{margin:0}
+.feedback-form{display:grid;gap:.8rem;max-width:34rem;margin-top:1rem}
+.feedback-form label{display:grid;gap:.26rem;font:650 .94rem/1.4 var(--sans)}
+.feedback-form label small{font-weight:400;color:var(--muted)}
+.feedback-form :is(select,input,textarea){width:100%;min-height:44px;padding:.48rem .56rem;border:1px solid var(--line);border-radius:5px;background:var(--field);color:var(--ink);font:400 1rem/1.4 var(--sans)}
+.feedback-form textarea{resize:vertical}
+.feedback-privacy{color:var(--muted);font:.86rem/1.4 var(--sans)}
+.feedback-send{justify-self:start;background:var(--accent);color:var(--paper);border:1px solid var(--accent);font-weight:650}
+.feedback-send:hover{filter:brightness(.92)}
+@media(max-width:600px){
+  .feedback-tab{width:44px;height:44px;justify-content:center;padding:0;border-radius:50%}
+  .feedback-tab span{display:none}
+  body > footer{padding-bottom:3.6rem}
+}
