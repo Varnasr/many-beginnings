@@ -1931,5 +1931,257 @@
         }
       ]
     }
+  },
+  "worship-before-temples": {
+    "example": {
+      "title": "The Lamp on a Shelf",
+      "body": [
+        "Imagine a lamp standing next to a framed image in a flat. The lamp tells a visitor little about who lights it. A conversation or a household note could reveal who buys oil, whether it is lit daily and what the light means to the people there. The comparison gives a sense of what an inscription supplies that a building alone cannot."
+      ]
+    },
+    "check": {
+      "question": "What does the Thanjavur enclosure inscription establish that the Great Bath cannot tell us about its users?",
+      "options": [
+        {
+          "label": "A named donor made a vow; the account records resources for a shepherd to supply lamp fuel.",
+          "correct": true,
+          "feedback": "Yes. The inscription makes an arrangement visible in its own terms."
+        },
+        {
+          "label": "The same rules of worship were followed at both places.",
+          "correct": false,
+          "feedback": "The evidence does not establish a historical connection between the two places."
+        },
+        {
+          "label": "In both places everyone could approach without restrictions.",
+          "correct": false,
+          "feedback": "The record at Thanjavur is about endowment. It does not give every rule of entry; the bath’s users remain uncertain."
+        }
+      ]
+    }
+  },
+  "keeladi-on-the-vaigai": {
+    "example": {
+      "title": "An Older Coin Under a Newer Floor",
+      "body": [
+        "Imagine finding a worn coin in the material someone used to fill a hole beneath a recently repaired floor. The coin is a clue to the earliest possible date of the fill, provided we know it really came from that fill. It need not be the year the floor was repaired. At a dig the position and the relationship between deposits make this distinction possible."
+      ]
+    },
+    "check": {
+      "question": "Why does a sixth-century BCE radiocarbon result from Keeladi not automatically date the name on a potsherd?",
+      "options": [
+        {
+          "label": "The test dated separate organic material; the association with the sherd’s context must be demonstrated.",
+          "correct": true,
+          "feedback": "Yes. The sample’s age and the inscription’s age are different questions."
+        },
+        {
+          "label": "Radiocarbon dates every object at that depth to the same year.",
+          "correct": false,
+          "feedback": "Depth measures position relative to the surface. A pit or other later disturbance can change which period its contents represent."
+        },
+        {
+          "label": "A readable name supplies an exact year on its own.",
+          "correct": false,
+          "feedback": "A readable name can identify a person or a form of writing. It only dates itself closely if there is further evidence."
+        }
+      ]
+    }
+  },
+  "cooking-pots": {
+    "example": {
+      "title": "The Sink and the Bin",
+      "body": [
+        "Think about what a visitor could recover from a strainer, a saucepan and a compost bin after you cooked. Would the three point to the same ingredients? Which parts of dinner would they miss?"
+      ]
+    },
+    "check": {
+      "question": "What do the dairy residues from Kotada Bhadli tell us?",
+      "options": [
+        {
+          "label": "Some sampled pots held dairy products; the exact preparations are unknown.",
+          "correct": true,
+          "feedback": "Yes. The residues indicate dairy fat without giving a recipe."
+        },
+        {
+          "label": "The pots were used to make a particular kind of curd.",
+          "correct": false,
+          "feedback": "Dairy fat alone cannot distinguish this preparation from the alternatives."
+        },
+        {
+          "label": "Every household in the settlement processed dairy in clay pots.",
+          "correct": false,
+          "feedback": "The samples establish a practice at the site, not its prevalence across households."
+        }
+      ]
+    }
+  },
+  "people-who-worked-iron": {
+    "example": {
+      "title": "The Repaired Hoe",
+      "body": [
+        "Imagine a repaired hoe in a shared garden. What could you learn from the tool itself, the shop receipt and a record from the person who repaired it? Which could tell you who uses it, and under what terms?"
+      ]
+    },
+    "check": {
+      "question": "What is the date 3345 BCE attached to in the Tamil Nadu report?",
+      "options": [
+        {
+          "label": "A charcoal sample from a grave context that yielded iron objects.",
+          "correct": true,
+          "feedback": "Yes. The report links the dated charcoal to the context; it does not date the metal directly."
+        },
+        {
+          "label": "The year an excavated iron tool was made.",
+          "correct": false,
+          "feedback": "The laboratory dated an organic sample, which must be interpreted in relation to the metal."
+        },
+        {
+          "label": "The year iron became common across South Asia.",
+          "correct": false,
+          "feedback": "One site’s dated samples cannot tell us how widespread a technology was across a subcontinent."
+        }
+      ]
+    }
+  },
+  "cow-and-working-ox": {
+    "example": {
+      "title": "The Cart and Its Cargo",
+      "body": [
+        "Follow a vegetable crate from a farm to a neighbourhood shop. It might go first by handcart, then by truck. The crate and the cart share the first leg, and only the crate goes on. A result showing that a draught animal remained local does not show where its load ended up."
+      ]
+    },
+    "check": {
+      "question": "What do dairy fats in the Kotada Bhadli sherds establish?",
+      "options": [
+        {
+          "label": "Some of the pots had held or processed a dairy product.",
+          "correct": true,
+          "feedback": "Yes. The researchers found signatures consistent with dairy fat in the absorbed residues."
+        },
+        {
+          "label": "The pots were used chiefly to make ghee.",
+          "correct": false,
+          "feedback": "The chemical result does not identify what recipe was made or the main use of all the pots."
+        },
+        {
+          "label": "All cattle in the settlement were kept for milk.",
+          "correct": false,
+          "feedback": "The contents of a pot do not tell us all the uses of the herd."
+        }
+      ]
+    }
+  },
+  "what-horses-were-for": {
+    "example": {
+      "title": "Changing at the Depot",
+      "body": [
+        "Think of a city bus that changes drivers at a depot. The person making the trip may stay aboard, or transfer to another bus, but the trip depends on more than keeping the first driver moving. A message on a relay travelled through a comparable division of work. The difference was that riders and animals both needed to be available and rested when their leg began."
+      ]
+    },
+    "check": {
+      "question": "If a new study securely identified a horse bone in a Harappan layer, what would that establish on its own?",
+      "options": [
+        {
+          "label": "The horse's remains were present in that archaeological context.",
+          "correct": true,
+          "feedback": "Yes. A secure identification and association would establish that narrow claim."
+        },
+        {
+          "label": "People there spoke the language of the Rigveda.",
+          "correct": false,
+          "feedback": "An animal's presence cannot identify the language used around it."
+        },
+        {
+          "label": "The settlement employed mounted couriers.",
+          "correct": false,
+          "feedback": "A report of that work would need separate evidence from the identification of the animal."
+        }
+      ]
+    }
+  },
+  "what-a-king-owed": {
+    "example": {
+      "title": "A Treasurer and a Late Fee",
+      "body": [
+        "A neighbourhood association charges members to maintain a shared pump. When a family cannot pay on time, the treasurer can try to recover the money or find out whether the pump had been usable when the family needed it. The questions belong to different moments. One asks whether the family met its obligation. The other asks whether the association provided the service for which it charged. Now suppose a breakdown stopped the family from earning money that week. Asking when the failure began changes who has to answer for it."
+      ]
+    },
+    "check": {
+      "question": "What can we establish from Aśoka’s Rock Edict XIII?",
+      "options": [
+        {
+          "label": "Aśoka chose to express remorse in public and retained the power to punish in his account of rule.",
+          "correct": true,
+          "feedback": "Yes. We can read the ruler’s published position. How it was implemented calls for other evidence."
+        },
+        {
+          "label": "The conquest figures were checked by an independent census.",
+          "correct": false,
+          "feedback": "The numbers come from the ruler’s inscription. The text is not an independently audited count."
+        },
+        {
+          "label": "Aśoka permanently gave up every form of coercion.",
+          "correct": false,
+          "feedback": "The passage addressed to forest peoples expressly retains the possibility of punishment."
+        }
+      ]
+    }
+  },
+  "brahmins-birth-and-work": {
+    "example": {
+      "title": "The Names on a Shortlist",
+      "body": [
+        "Imagine a committee that chooses its chair by lottery. Anybody whose name reaches the shortlist has an equal chance in the draw. But the rules restrict the shortlist to property owners with a particular qualification. A tenant who knows how to solve the building’s plumbing problem never gets a ticket. It helps to read the Uttaramērūr record in two parts: what happens when the pot comes out, and what has to happen before any name can go into it."
+      ]
+    },
+    "check": {
+      "question": "What does the Vēḷvikuḍi charter directly record?",
+      "options": [
+        {
+          "label": "The king’s confirmation of a particular claim, and the boundaries of the land.",
+          "correct": true,
+          "feedback": "Yes. The charter gives a claim, the ruler’s decision and boundary details."
+        },
+        {
+          "label": "The occupation of every resident in the area.",
+          "correct": false,
+          "feedback": "It was made to record a grant. It does not tell us how all the people in the area worked."
+        },
+        {
+          "label": "Independent proof of every event in the grant’s story of the past.",
+          "correct": false,
+          "feedback": "The charter’s account of earlier events supports its case. It is not a separate witness to each event."
+        }
+      ]
+    }
+  },
+  "ani-and-asi": {
+    "example": {
+      "title": "An Old Family Photograph",
+      "body": [
+        "Suppose you find photographs of two households taken years apart, then recognise the same grandmother in both. The first photographs each described a household correctly; the connection changes what you know about how they formed. Genetic studies use different evidence, but new samples can change a model in a similar way."
+      ]
+    },
+    "check": {
+      "question": "Why does the 2019 model distinguish ASI from AASI?",
+      "options": [
+        {
+          "label": "ASI and AASI are two spellings of the same label.",
+          "correct": false,
+          "feedback": "AASI refers to a deeper inferred lineage. ASI is a later inferred population."
+        },
+        {
+          "label": "ASI included ancestry from a population related to the Indus Periphery as well as deeper South Asian ancestry.",
+          "correct": true,
+          "feedback": "The 2019 model treats ASI as already mixed."
+        },
+        {
+          "label": "One label identifies the language of the woman buried at Rakhigarhi.",
+          "correct": false,
+          "feedback": "An ancestry model cannot recover an individual’s language."
+        }
+      ]
+    }
   }
 }

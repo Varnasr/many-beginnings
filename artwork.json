@@ -463,6 +463,60 @@
       "A woman folds linen beside two lit candles at a window at dusk.",
       900,
       600
+    ],
+    "worship-before-temples": [
+      "art/worship-before-temples.webp",
+      "A fire burns in a low hearth at dusk beside three bowls.",
+      506,
+      335
+    ],
+    "keeladi-on-the-vaigai": [
+      "art/keeladi-on-the-vaigai.webp",
+      "Terracotta brick walls and pottery fragments are exposed in a trench overlooking a valley.",
+      506,
+      335
+    ],
+    "cooking-pots": [
+      "art/cooking-pots.webp",
+      "Three terracotta cooking pots sit on a ledge, including one blackened by use.",
+      506,
+      335
+    ],
+    "people-who-worked-iron": [
+      "art/people-who-worked-iron.webp",
+      "Slag and iron tools rest beside the mouth of a furnace.",
+      506,
+      335
+    ],
+    "cow-and-working-ox": [
+      "art/cow-and-working-ox.webp",
+      "Two humped oxen stand yoked in a field.",
+      506,
+      335
+    ],
+    "what-horses-were-for": [
+      "art/what-horses-were-for.webp",
+      "A stable worker with a basket of fodder attends to tethered horses.",
+      506,
+      335
+    ],
+    "what-a-king-owed": [
+      "art/what-a-king-owed.webp",
+      "A weathered edict stone stands in the foreground while people walk beneath a tree.",
+      506,
+      336
+    ],
+    "brahmins-birth-and-work": [
+      "art/brahmins-birth-and-work.webp",
+      "Palm-leaf bundles and folded records rest on a table overlooking cultivated fields.",
+      506,
+      336
+    ],
+    "ani-and-asi": [
+      "art/ani-and-asi.webp",
+      "Laboratory sample tubes stand in a row with bands of coloured light behind them.",
+      506,
+      336
     ]
   }
 }

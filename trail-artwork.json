@@ -28,5 +28,17 @@
     "A telescope, a drawing of a planet and a fossil sit by a night window.",
     900,
     600
+  ],
+  "pots-tools-and-animals": [
+    "art/trail-pots-tools-and-animals.webp",
+    "A potter shapes a vessel at a wheel in a workshop yard.",
+    636,
+    850
+  ],
+  "ritual-birth-and-rule": [
+    "art/trail-ritual-birth-and-rule.webp",
+    "A loop binds copper plates beside grains of rice and a clay seal.",
+    636,
+    850
   ]
 }

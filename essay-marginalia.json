@@ -2332,5 +2332,103 @@
       "tone": "implication",
       "note": "The first half is gone; remembering it is what lets the singer hear this as the middle."
     }
+  ],
+  "worship-before-temples": [
+    {
+      "tone": "evidence",
+      "note": "A disputed reading of one building cannot verify the same assumption about the next."
+    },
+    {
+      "tone": "implication",
+      "note": "What the donor promises and what the shepherd must supply are in the same account."
+    }
+  ],
+  "keeladi-on-the-vaigai": [
+    {
+      "tone": "distinction",
+      "note": "Ask what was sent to the laboratory before transferring its date to a sherd."
+    },
+    {
+      "tone": "evidence",
+      "note": "A round disc can suggest a game without preserving how it was played."
+    }
+  ],
+  "cooking-pots": [
+    {
+      "tone": "distinction",
+      "note": "The catalogue separates the place of manufacture from the identity of a possible owner."
+    },
+    {
+      "tone": "evidence",
+      "note": "Different archaeological traces can disagree without either being wrong."
+    }
+  ],
+  "people-who-worked-iron": [
+    {
+      "tone": "evidence",
+      "note": "The waste is evidence of production, even where its products travelled or decayed."
+    },
+    {
+      "tone": "distinction",
+      "note": "The published age belongs to charcoal; the relationship to a buried iron object is an archaeological argument."
+    }
+  ],
+  "cow-and-working-ox": [
+    {
+      "tone": "evidence",
+      "note": "A local animal could have pulled just the first part of a much longer journey."
+    },
+    {
+      "tone": "distinction",
+      "note": "Read the instruction and Yājñavalkya’s reply together."
+    }
+  ],
+  "what-horses-were-for": [
+    {
+      "tone": "distinction",
+      "note": "What kind of animal is it? What work did it do? Each question needs evidence of its own."
+    },
+    {
+      "tone": "implication",
+      "note": "The relay keeps the letter moving by letting its carriers stop."
+    }
+  ],
+  "what-a-king-owed": [
+    {
+      "tone": "distinction",
+      "note": "Whose duty is being discussed matters here. Kṛṣṇa is speaking to Arjuna about a particular fight."
+    },
+    {
+      "tone": "implication",
+      "note": "The story puts a failure of government before a failure of individual conduct."
+    },
+    {
+      "tone": "evidence",
+      "note": "What went into a public inscription is easier to know than what changed in practice."
+    }
+  ],
+  "brahmins-birth-and-work": [
+    {
+      "tone": "distinction",
+      "note": "The boy does something. The teacher says what that action reveals. Read the two statements separately."
+    },
+    {
+      "tone": "evidence",
+      "note": "A debate preserved in a text is evidence for an argument, not a count of the people who lived by it."
+    },
+    {
+      "tone": "implication",
+      "note": "Fair selection inside a shortlist can coexist with unfair access to the shortlist."
+    }
+  ],
+  "ani-and-asi": [
+    {
+      "tone": "distinction",
+      "note": "North and south are in the names. They are not boundaries on a map."
+    },
+    {
+      "tone": "evidence",
+      "note": "In the 2019 model, the formation of ASI includes ancestry related to people already on the Indus Periphery gradient."
+    }
   ]
 }

@@ -36,6 +36,7 @@ const rounds=[
   ['sarna-census-code','Sarna is missing from the main census table. Nearly fifty lakh people are counted by name in its appendix.']
  ]
 ];
+rounds.splice(1,0,...[[["cooking-pots", "A pot can travel far from where it was made. The food that passed through it leaves a different trail."], ["what-a-king-owed", "Read a king’s duties alongside the questions asked by the people left to mourn."], ["keeladi-on-the-vaigai", "At Keeladi, a date from charcoal and a date for writing are different claims."]], [["worship-before-temples", "A hearth, a hymn and a temple leave different evidence about worship."], ["people-who-worked-iron", "Start with a trace of ironworking, then ask how the skill and its rewards were shared."], ["ani-and-asi", "Where the two ancestry labels came from, and what ancient DNA changed."]], [["cow-and-working-ox", "Some evidence points towards a dairy. Other clues lead towards the field and the cart."], ["brahmins-birth-and-work", "A grant shows how land and learning could be tied to status. See where the records take us beyond the grant."], ["what-horses-were-for", "Look past the rider to the stable and the work that went into keeping a horse."]]]);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

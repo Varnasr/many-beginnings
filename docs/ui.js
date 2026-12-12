@@ -7,6 +7,15 @@ function show(){
  let words=normal(input.value).trim().split(/\s+/).filter(Boolean);
  results.replaceChildren();
  let hits=(window.notebookIndex||[]).filter(x=>words.every(w=>normal(x.title+' '+x.description+' '+x.terms).includes(w)));
+ if(words.length>0){
+  const query=words.join(' ');
+  const score=x=>{
+   const title=normal(x.title), desc=normal(x.description||''), alias=normal(x.aliases||'');
+   const aliasWords=alias.split(/[^a-z0-9]+/);
+   return (title.includes(query)?12:0)+words.reduce((n,w)=>n+(title.includes(w)?5:0)+(aliasWords.includes(w)?4:0)+(desc.includes(w)?2:0),0);
+  };
+  hits.sort((a,b)=>score(b)-score(a));
+ }
  if(!hits.length){results.textContent='No entries found.';return}
  const ul=d.createElement('ul');
  for(const x of hits){const li=d.createElement('li'), a=d.createElement('a'), small=d.createElement('small');a.href=new URL(x.url.replace(/^\//,''),base);a.append(x.title);small.textContent=x.description;a.append(small);li.append(a);ul.append(li)}
