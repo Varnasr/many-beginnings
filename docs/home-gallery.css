@@ -78,12 +78,14 @@
 .page-home .home-start .home-start-arrow{color:var(--accent)}
 .page-home main > .home-start a:focus-visible{outline-color:var(--plum)}
 .gallery-about{
-  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start;gap:clamp(1rem,3vw,3rem);
+  display:flow-root;
   padding:clamp(1.1rem,3vw,2.5rem);background:var(--field);border:1px solid var(--line);margin-block:clamp(2rem,5vw,4rem)
 }
 .gallery-about.container{width:min(1280px,calc(100% - 3rem))}
+.gallery-about-image{float:inline-start;width:55%;margin:0 clamp(1rem,3vw,3rem) .75rem 0}
 .gallery-about img{width:100%;height:auto;display:block}
-.gallery-about-copy{font:400 clamp(1.12rem,1.7vw,1.35rem)/1.55 var(--serif);max-width:67ch}
+.gallery-about-copy{font:400 clamp(1.12rem,1.7vw,1.35rem)/1.55 var(--serif)}
+.gallery-about-copy p{text-wrap:pretty}
 .gallery-about-copy p+p{margin-top:.9em}
 .dys .object-title,.dys .page-home .gallery-name #site-title{
   font-size:clamp(1.8rem,4vw,3.3rem)!important;line-height:1.24!important;letter-spacing:0;overflow-wrap:anywhere;
@@ -104,7 +106,8 @@
   .object-read{grid-column:1;margin-top:0;justify-self:start}
   .object-controls{grid-area:1/2;margin:0;gap:.3rem}
   .filmstrip{padding-top:.35rem;gap:.42rem}
-  .gallery-about.container{width:calc(100% - 1rem);padding:0;gap:0;grid-template-columns:minmax(0,1fr)}
+  .gallery-about.container{width:calc(100% - 1rem);padding:0}
+  .gallery-about-image{float:none;width:100%;margin:0}
   .gallery-about h2{padding:1rem 1rem 0}
   .gallery-about-copy{padding:1rem}
   .gallery-about img{width:100%}
