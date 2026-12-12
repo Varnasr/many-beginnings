@@ -141,3 +141,10 @@
 }
 
 .dys .page-home .gallery-name #site-title{font-family:var(--serif)!important}
+
+/* Notebook shortcuts have their own type, separate from primary navigation. */
+.gallery-links nav a{
+  font:650 clamp(.94rem,1.54vw,1.12rem)/1.35 Literata,Georgia,serif;
+  text-underline-offset:.2em;text-decoration-thickness:.07em;
+}
+.dys .gallery-links nav a{font-family:var(--serif)}
