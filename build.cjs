@@ -79,7 +79,7 @@ function pageSEO(dir,html){
 function save(dir,html){
  html=pageSEO(dir,html);
  if(dir.startsWith('essays/')) html=html.replace('</head>','<link rel="stylesheet" href="/essay-reader.css?v=3"></head>');
- html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-21');
+ html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-22');
  const p=path.join('docs',dir), base=dir ? '../'.repeat(dir.split('/').length) : './';
  fs.mkdirSync(p,{recursive:true});
  fs.writeFileSync(path.join(p,'index.html'),titleLabels(guided.affected(dir)?html.replace('style.css?v=reader-tools-16','style.css?v=reading-trails-17'):html).replace(/((?:href|src|value)=")\/(?=[^/"]|")/g,'$1'+base));
@@ -98,7 +98,13 @@ const intro='<p><em>Many Beginnings</em> is our notebook on Indian history, reli
 const introVersions='<p>A story can change when it is told in another language, or to people who ask different things of it. Put two tellings of Sita’s ordeal next to each other and you can see how much turns on who gets to speak and what they are allowed to say.</p>';
 const introMethod='<p class="notebook-method">A story can tell us what a poet thought a king owed his people. To find out when a city was built, we’d look for a different kind of evidence. <a href="/about/#how-we-read">How we read mythology, history and belief</a>.</p>';
 const foundingIntro='<p>We studied philosophy first. It taught us how to think, and to ask how we know what we think we know.</p><p>We love the idea of India, and to us India is syncretism. We find communal hatred and xenophobia neither Indian nor logical. They rest on untruths about our past and about who belongs here.</p><p>We started <em>Many Beginnings</em> because we believe one way back to the India we know and love is to engage honestly with scripture, history and philosophy, including what they have to tell us about caste and religion.</p>';
-const cover='<section class="notebook-entrance" aria-labelledby="site-title"><figure class="notebook-still"><img src="/leaf-manuscript.webp" alt="A stack of long palm leaves bound with cotton cord." width="1440" height="960" fetchpriority="high"></figure><div class="notebook-intro"><p class="notebook-eyebrow">A notebook on history, religion and philosophy</p><h1 id="site-title"><span>Many</span> <span class="hero-word">Beginnings</span></h1><div class="notebook-copy"><div class="notebook-welcome">'+intro+introVersions+'</div><div class="notebook-purpose">'+introMethod+foundingIntro+'</div></div><nav class="notebook-actions" aria-label="Start reading"><a href="#notebook">Browse subjects</a><a href="/map/">Reading map</a></nav></div></section>';
+const starterEssays=[
+ ['ancestry','What can one burial at Rakhigarhi tell us about migration?'],
+ ['karna-debt','What did Karna owe the friend who gave him a kingdom?'],
+ ['what-we-wear','Who got to decide what women and men could wear in public?']
+];
+const startHere='<section class="home-start" id="start-here" aria-labelledby="start-here-title"><h2 id="start-here-title">Start Here</h2><ul>'+starterEssays.map(([slug,hook])=>{const item=A[slug];const plate=artwork.essays[slug];return '<li><a href="'+link(slug)+'" aria-labelledby="start-'+slug+'"><img src="/'+e(plate[0])+'" alt="" width="'+plate[2]+'" height="'+plate[3]+'" decoding="async" loading="lazy"><span><strong id="start-'+slug+'">'+e(item.title)+'</strong><small>'+e(hook)+'</small></span><span class="home-start-arrow" aria-hidden="true">→</span></a></li>';}).join('')+'</ul></section>';
+const cover='<section class="notebook-entrance" aria-labelledby="site-title"><figure class="notebook-still"><img src="/leaf-manuscript.webp" alt="A stack of long palm leaves bound with cotton cord." width="1440" height="960" fetchpriority="high"></figure><div class="notebook-intro"><p class="notebook-eyebrow">A notebook on history, religion and philosophy</p><h1 id="site-title"><span>Many</span> <span class="hero-word">Beginnings</span></h1>'+startHere+'<div class="notebook-copy"><div class="notebook-welcome">'+intro+introVersions+'</div><div class="notebook-purpose">'+introMethod+foundingIntro+'</div></div><nav class="notebook-actions" aria-label="Start reading"><a href="#notebook">Browse subjects</a><a href="/map/">Reading map</a></nav></div></section>';
 const fgroup=s=>{for(const g of groups)if(g[3].includes(s))return g[1];return ''};
 const fdata=groups.flatMap(g=>g[3]).map(s=>({u:link(s),t:A[s].title,d:A[s].deck||'',g:titleText(fgroup(s))}));
 const fday=Math.floor((Date.now()+19800000)/864e5)%fdata.length, f0=fdata[fday];

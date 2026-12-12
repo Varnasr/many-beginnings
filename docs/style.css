@@ -1053,3 +1053,23 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
  .page-home #site-title > span { display: inline; }
  .page-home .notebook-actions { max-width: none; justify-content: center; }
 }
+
+/* Three suggested first essays, above the full notebook introduction. */
+.page-home .notebook-intro > .home-start{max-width:none;margin-block:.6rem 1.15rem;text-align:left;color:var(--cream)}
+.home-start h2{font:650 .82rem/1.35 var(--sans);letter-spacing:.08em;color:var(--gold);margin:0 0 .3rem}
+.home-start ul{display:grid;grid-template-columns:minmax(0,1fr);margin:0;padding:0;list-style:none;border-block:1px solid rgba(247,240,221,.31)}
+.home-start li{min-width:0}
+.home-start li+li{border-top:1px solid rgba(247,240,221,.24)}
+.home-start li>a{display:grid;grid-template-columns:2.85rem minmax(0,1fr) auto;gap:.6rem;align-items:center;min-height:54px;padding:.34rem 0;color:inherit;text-decoration:none}
+.home-start img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.home-start strong{display:block;font:650 1.03rem/1.18 var(--serif)}
+.home-start small{display:block;font:400 .76rem/1.32 var(--sans);color:rgba(247,240,221,.88);margin-top:.13rem}
+.home-start-arrow{color:var(--gold);font-size:1rem}
+.home-start a:hover strong,.home-start a:focus-visible strong{text-decoration:underline;text-underline-offset:.17em}
+.home-start a:focus-visible{outline-color:var(--gold);outline-offset:2px}
+@media(min-width:900px){
+ .page-home .notebook-intro > .home-start{margin-block:0 1.7rem}
+ .home-start ul{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:1.15rem}
+ .home-start li+li{border-top:0;border-inline-start:1px solid rgba(247,240,221,.24);padding-inline-start:1.05rem}
+ .home-start li>a{grid-template-columns:3.45rem minmax(0,1fr) auto;min-height:74px}
+}
