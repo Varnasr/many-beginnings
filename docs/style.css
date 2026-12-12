@@ -1084,3 +1084,15 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 
 /* Ritual, Food and Drink joins the subject map. */
 :root{--c6:#9a7350}.g6{color:#795338}.essay-hero.g6{--c:var(--c6)}.topic-6{--topic:var(--c6,var(--accent))}
+
+/* The homepage is a preview. Complete lists live on the subject pages. */
+@media(min-width:900px){
+ .page-home .notebook-index .notebook-section{
+  grid-template-columns:minmax(0,1fr) minmax(0,1.26fr);
+  gap:clamp(1.9rem,4vw,3.5rem);
+  padding-inline-end:clamp(.65rem,2vw,1.5rem)
+ }
+ .page-home .notebook-section .notebook-plate{margin-top:.9rem}
+ .page-home .notebook-section .notebook-plate img{aspect-ratio:auto var(--plate-ratio,3 / 2);object-fit:contain}
+ .page-home .notebook-section ul>li:last-child{border-bottom:1px solid var(--line)}
+}
