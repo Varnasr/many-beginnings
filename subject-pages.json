@@ -4,8 +4,8 @@
       "Who decides what can be cooked in a family kitchen, or what someone ought to wear after a death? These essays begin with meals, bangles and household rules. They follow the work that goes into ordinary things and ask how caste, marriage and widowhood affect who may use them, on what occasion and with whose permission.",
       "In The Bangles a Widow Takes Off, the ornament is still much the same object when a husband dies; what changes is what others expect his widow to do with it. Ambedkar on the Authority of Scripture asks where a custom gets the force to make such an expectation binding, and what it can cost to refuse. Whose Was the Property? follows a different question about things women received: whether they could decide what happened to them."
     ],
-    "start": "food-boundaries",
-    "startReason": "Start with a familiar distinction: eating a dish outside the house can be easier than bringing it into the kitchen.",
+    "start": "bangle",
+    "startReason": "Start with a bangle: the material seems familiar, but the evidence for what it meant varies with place and time.",
     "pair": {
       "from": "bangle",
       "to": "authority",
@@ -99,6 +99,23 @@
     "cross": {
       "slug": "justice-after-death",
       "reason": "Accounts of resurrection and judgment ask what has to endure for a person to answer for a life."
+    }
+  },
+  "ritual": {
+    "intro": [
+      "What makes something fit to eat, drink or offer? In a kitchen the answer can depend on who cooked the food and who is allowed to sit down. In a story or a ritual, it can depend on who is receiving the offering and what the occasion calls for.",
+      "The essays here move between the forest meals imagined in the Rāmāyaṇa, the drink pressed in Vedic hymns, the cup at a wedding or a shared supper, and what a trace of smoke can tell us. A recipe or a rule can say what someone wanted people to do. A charred residue or the record of a quarrel can answer a different question."
+    ],
+    "start": "food-boundaries",
+    "startReason": "Begin in the kitchen. The same food can be welcome at one meal and barred at another.",
+    "pair": {
+      "from": "what-was-in-the-soma-cup",
+      "to": "what-is-in-the-cup",
+      "reason": "Compare the drink made for a Vedic offering with a cup used for a blessing, a shared meal or a story about Paradise."
+    },
+    "cross": {
+      "slug": "menstruation-and-religion",
+      "reason": "Who stands at which threshold is another question rules about ritual ask."
     }
   }
 }

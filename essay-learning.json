@@ -1510,5 +1510,117 @@
         }
       ]
     }
+  },
+  "what-rama-ate": {
+    "example": {
+      "title": "A Line From a Message",
+      "body": [
+        "Imagine a friend texts that her brother isn’t eating meat and barely sleeps since he got bad news. If someone forwards just the first clause, it can sound like a statement of lifelong habit. The rest of the message tells you when she is speaking and why she brings food up at all. Those are the details to look for when one line of Hanumān’s speech gets passed around."
+      ]
+    },
+    "check": {
+      "question": "What in the episode after the Gaṅgā crossing makes hunting for food a strong reading?",
+      "options": [
+        {
+          "label": "Both brothers are hungry, kill game and carry away what is fit to use.",
+          "correct": true,
+          "feedback": "That sequence supports hunting for food, though the Sanskrit does not separately narrate either brother eating."
+        },
+        {
+          "label": "It describes Rāma and Lakṣmaṇa each eating his share of a cooked meal.",
+          "correct": false,
+          "feedback": "The scene takes the brothers to a tree for the night. It does not describe two people eating."
+        },
+        {
+          "label": "Hanumān says in that scene that Rāma had never eaten meat.",
+          "correct": false,
+          "feedback": "Hanumān speaks in a later scene in Laṅkā, in the context of Rāma’s grief."
+        }
+      ]
+    }
+  },
+  "what-was-in-the-soma-cup": {
+    "example": {
+      "title": "Two Meanings of Cider",
+      "body": [
+        "In a letter about lunch, a friend in the United States says she brought cider. In Britain another friend writes the same thing. One may mean cloudy apple juice and the other an alcoholic drink. The word gets you as far as the apple. If the difference matters, you need another detail about how the drink was made, served or labelled. An old translation that says ‘wine’ raises the same sort of question."
+      ]
+    },
+    "check": {
+      "question": "Which is the strongest reason to distinguish Vedic soma from a fermented drink?",
+      "options": [
+        {
+          "label": "The same tradition describes freshly pressed soma and separately gives evidence of making surā by fermentation.",
+          "correct": true,
+          "feedback": "The details of preparation and ritual use are stronger evidence than an English synonym or a report of how a drink felt."
+        },
+        {
+          "label": "Soma is addressed as a god, so nobody really drank it.",
+          "correct": false,
+          "feedback": "The same poetry can address Soma as a god and describe an extract prepared and drunk in ritual."
+        },
+        {
+          "label": "The identification of the earliest soma plant as ephedra has been proved.",
+          "correct": false,
+          "feedback": "Ephedra is one candidate. Later haoma practices and archaeological claims do not settle which plant the earliest Vedic poets meant."
+        }
+      ]
+    }
+  },
+  "what-is-in-the-cup": {
+    "example": {
+      "title": "The Unpoured Glass",
+      "body": [
+        "At a wedding, the host puts two pitchers on the table and tells guests which contains alcohol. A memoir might describe how the toast felt. A venue’s booking form might forbid alcoholic drinks. The memoir records one celebration; the form gives the venue’s rule. Neither says what every guest chose."
+      ]
+    },
+    "check": {
+      "question": "How can the Qurʾān describe wine in Paradise while instructing believers to avoid intoxicants?",
+      "options": [
+        {
+          "label": "The passages speak about different settings, and the drink passed round in Paradise is described as non-intoxicating.",
+          "correct": true,
+          "feedback": "The vision of Paradise imagines a drink without the effects named in the warning about intoxication."
+        },
+        {
+          "label": "The warning applies only to wine made from grapes.",
+          "correct": false,
+          "feedback": "A report in Ṣaḥīḥ Muslim applies khamr to all intoxicants; the ingredient is not the test in that report."
+        },
+        {
+          "label": "The description of Paradise makes the instruction about drinking optional.",
+          "correct": false,
+          "feedback": "The instruction in 5:90–91 remains distinct from what the text says about a cup in Paradise."
+        }
+      ]
+    }
+  },
+  "what-the-smoke-left-behind": {
+    "example": {
+      "title": "The Smell Left in a Hall",
+      "body": [
+        "At the end of a meeting in a hall you find a brass holder with a little ash in it. Someone recalls smelling incense. A photograph shows that the holder was near the doorway. To find out whether it was used to welcome a guest, to honour a deity or simply to scent the room, you would have to ask who put it there and what they did next. No single trace answers all those questions."
+      ]
+    },
+    "check": {
+      "question": "Which claim is best supported by the lavender found at Spoleto?",
+      "options": [
+        {
+          "label": "It was among the materials associated with the preserved body.",
+          "correct": true,
+          "feedback": "Yes. That is where the investigators examined plant remains. The find says nothing directly about what the funeral smelled like."
+        },
+        {
+          "label": "It was burned during every funeral in late medieval Spoleto.",
+          "correct": false,
+          "feedback": "The study examined the body of one venerated woman. It provides no evidence for that general practice."
+        },
+        {
+          "label": "It was used for precisely the same purpose as the incense on the altar at Arad.",
+          "correct": false,
+          "feedback": "The Arad deposits were on altars, and the Spoleto plants were found in embalming material. These contexts support different inferences."
+        }
+      ]
+    }
   }
 }

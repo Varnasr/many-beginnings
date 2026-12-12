@@ -35,6 +35,12 @@
       "A trace of smoke from a clay lamp next to a bowl of water.",
       1440,
       960
+    ],
+    "ritual": [
+      "art/subject-ritual.webp",
+      "A clay cup, grain in a wooden bowl, and a thread of smoke on a worn stone surface.",
+      860,
+      484
     ]
   },
   "essays": {
@@ -361,6 +367,30 @@
       "An illustrated open Ethiopian manuscript on a wooden rest, with indistinct writing.",
       860,
       573
+    ],
+    "what-rama-ate": [
+      "art/what-rama-ate.webp",
+      "A cooking fire and forest fruit at dusk in an imagined setting for the Rāmāyaṇa’s years of exile.",
+      860,
+      573
+    ],
+    "what-was-in-the-soma-cup": [
+      "art/what-was-in-the-soma-cup.webp",
+      "An imagined pressing scene with rounded stones, wool and a plain wooden vessel.",
+      860,
+      573
+    ],
+    "what-is-in-the-cup": [
+      "art/what-is-in-the-cup.webp",
+      "An editorial illustration of stone jars and a cup, inspired by the Gospel story of the wedding at Cana.",
+      860,
+      573
+    ],
+    "what-the-smoke-left-behind": [
+      "art/what-the-smoke-left-behind.webp",
+      "Illustration of two small stone altars with darkened tops, inspired by the excavated altars at Arad.",
+      860,
+      484
     ]
   }
 }

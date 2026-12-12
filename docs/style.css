@@ -1081,3 +1081,6 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
   letter-spacing:.065em;
   text-transform:none;
 }
+
+/* Ritual, Food and Drink joins the subject map. */
+:root{--c6:#9a7350}.g6{color:#795338}.essay-hero.g6{--c:var(--c6)}.topic-6{--topic:var(--c6,var(--accent))}

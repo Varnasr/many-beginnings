@@ -2122,5 +2122,61 @@
       "tone": "implication",
       "note": "Constantine says how to make the copies. The question of their contents remains open."
     }
+  ],
+  "what-rama-ate": [
+    {
+      "tone": "evidence",
+      "note": "The participle means taking. A translator can make the likely purpose explicit, but the word does not itself describe a bite."
+    },
+    {
+      "tone": "distinction",
+      "note": "Look at what happens after the antelope is cooked. The next action described is an offering."
+    },
+    {
+      "tone": "implication",
+      "note": "Read the next lines about sleep and grief before treating one sentence as a lifelong dietary rule."
+    }
+  ],
+  "what-was-in-the-soma-cup": [
+    {
+      "tone": "distinction",
+      "note": "Watch what happens between the stones and the cup. The technique gives firmer evidence than the way a hymn praises the drink."
+    },
+    {
+      "tone": "implication",
+      "note": "The ritual commentator explicitly relates the order of the cups to whose obedience is expected. Read that as a claim to power."
+    },
+    {
+      "tone": "evidence",
+      "note": "A vessel’s shape is one piece of evidence. Identifying impressions or traces requires a different kind of test."
+    }
+  ],
+  "what-is-in-the-cup": [
+    {
+      "tone": "implication",
+      "note": "Paul puts the hungry guest at the centre of the dispute."
+    },
+    {
+      "tone": "distinction",
+      "note": "A promised delight does not necessarily have the effects of the earthly drink it resembles."
+    },
+    {
+      "tone": "evidence",
+      "note": "The householder is told what not to encourage, as well as what not to consume."
+    }
+  ],
+  "what-the-smoke-left-behind": [
+    {
+      "tone": "evidence",
+      "note": "The chemical trace speaks for what was there. It cannot speak for the people in the room."
+    },
+    {
+      "tone": "distinction",
+      "note": "Notice where the plant was found before imagining how its scent entered the room."
+    },
+    {
+      "tone": "implication",
+      "note": "Two communities can have the same aromatic and put it to very different work."
+    }
   ]
 }
