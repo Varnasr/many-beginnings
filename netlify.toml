@@ -1,6 +1,6 @@
 [build]
   publish = "docs"
-  command = "node build.cjs && python -m pip install -r scripts/social-requirements.txt && python scripts/make-social-images.py && node scripts/check-site.cjs"
+  command = "node build.cjs && python -m pip install -r scripts/social-requirements.txt && python scripts/make-study-notes.py --deepened && python scripts/make-social-images.py && node scripts/check-site.cjs"
 
 [[headers]]
   for = "/*"

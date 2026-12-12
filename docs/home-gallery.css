@@ -123,10 +123,16 @@
   .page-home .gallery-name #site-title{font-size:clamp(2.05rem,9.6vw,3.4rem)!important;letter-spacing:-.032em}
   .gallery-name h1 em{font-style:normal}
   .gallery-name p{font-size:.87rem;line-height:1.32}
-  .gallery-subtitle-prefix,.gallery-label-wide,.gallery-domain{display:none}
+  .gallery-subtitle-prefix,.gallery-label-wide{display:none}
   .gallery-label-compact{display:inline}
   .gallery-links{margin-top:0}
   .gallery-links nav{gap:0 1.12rem}
   .gallery-links nav a{font-weight:600}
   .page-home .notebook-index{padding-bottom:.3rem}
+}
+
+/* Put the address beside the site's name, not in the navigation block. */
+.gallery-name .gallery-domain{
+  color:var(--gallery-accent);font:680 clamp(1.1rem,2vw,1.45rem)/1.2 var(--sans);
+  letter-spacing:.012em;margin:.17rem 0 .24rem;
 }

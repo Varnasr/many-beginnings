@@ -7,6 +7,7 @@ from html import escape, unescape
 import json
 from pathlib import Path
 import re
+import subprocess
 import tempfile
 import unicodedata
 
@@ -214,8 +215,13 @@ def main():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--out",type=Path,default=ROOT/"docs/notes")
     cli.add_argument("--essay",help="Render only the supplied essay slug")
+    cli.add_argument("--deepened", action="store_true", help="Render essays with editorial revisions")
     args=cli.parse_args()
-    essays=load("essays.json")+[load("essay-additions/"+p.name) for p in sorted((ROOT/"essay-additions").glob("*.json"))]
+    essays=json.loads(subprocess.check_output(
+        ["node", "-e", "process.stdout.write(JSON.stringify(require('./all-essays.cjs')))"],
+        cwd=ROOT, text=True))
+    if args.deepened:
+        essays=[e for e in essays if e.get("depthRevision")]
     if args.essay:
         essays=[e for e in essays if e["slug"]==args.essay]
         if not essays:

@@ -164,3 +164,13 @@ for (const [,,, , , , source, , slug] of require('../timeline-additions.cjs')) {
   assert.match(source, /^https:\/\//, 'Timeline source needs a public HTTPS URL');
 }
 assert.ok(timeline.includes('aria-label="Reading Trails">Trails'), 'Reading Trails missing from primary navigation');
+
+for (const essay of essays.filter(x=>x.depthRevision)) {
+  const page = fs.readFileSync(path.join(root,'essays',essay.slug,'index.html'),'utf8');
+  const hosted = require('../narration-assets/hosted.json');
+  const oldVoice = ['female','male'].some(voice=>{
+    const file=essay.slug+'-'+voice+'.mp3';
+    return fs.existsSync(path.join(root,'audio',file)) || (hosted[file] && hosted[file].textRevision!==essay.depthRevision);
+  });
+  assert.equal(page.includes('class="audio-edition"'), oldVoice, 'Recording note must only accompany a playable earlier recording: '+essay.slug);
+}
