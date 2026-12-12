@@ -34,3 +34,36 @@
  .timeline-jump{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.1rem .8rem}
  .timeline-jump a{font-size:.83rem}
 }
+
+.lexicon .lexicon-filter{margin-block:1.15rem .75rem;max-width:27rem}
+.lexicon-filter label{display:block;font:650 .94rem/1.4 var(--sans);margin-bottom:.35rem}
+.lexicon-filter input{
+  width:100%;min-height:44px;font:inherit;padding:.48rem .6rem;
+  background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px
+}
+.lexicon .lexicon-filter [role="status"]{margin:.3rem 0 0;color:var(--muted);font-size:.86rem}
+.lexicon [hidden]{display:none!important}
+
+/* Readable labels in both explicit Dark and device-driven dark mode. */
+.map-page .net-wrap{background:var(--field);border-color:var(--line)}
+.map-page .net-nodes a text{fill:var(--ink);stroke:var(--field);stroke-width:3px;font-size:12px}
+.map-page .net-nodes a circle{stroke:var(--ink);stroke-width:1.35px}
+.map-page .net-edges line{stroke:var(--muted);stroke-opacity:.36}
+.map-page .net.dim .net-nodes a{opacity:.45}
+.map-page .net.dim .net-nodes a.on{opacity:1}
+.map-page .net.dim .net-edges line{stroke-opacity:.11}
+.map-page .net.dim .net-edges line.on{stroke-opacity:.84}
+.map-page .net-legend li{color:var(--ink)}
+.map-page .g0{--map-dot:light-dark(#a2402a,#ffab97)}
+.map-page .g1{--map-dot:light-dark(#1f3a5f,#a9cbfb)}
+.map-page .g2{--map-dot:light-dark(#7a5a12,#f7d87e)}
+.map-page .g3{--map-dot:light-dark(#2d6a5a,#8bd4bb)}
+.map-page .g4{--map-dot:light-dark(#6b3f7a,#e4abea)}
+.map-page .g5{--map-dot:light-dark(#345686,#9fc6ee)}
+.map-page .g6{--map-dot:light-dark(#795338,#eabd94)}
+.map-page .g7{--map-dot:light-dark(#516781,#c1cadd)}
+.map-page .net-legend i{background:currentColor;background:var(--map-dot,currentColor)}
+.map-page .net-nodes a circle{fill:var(--map-dot,currentColor)}
+.map-page .net-nodes a:focus-visible circle{stroke-width:3px;stroke:var(--plum)}
+.map-page .compact-subject{color:var(--ink)}
+.map-page .compact-subject .subject-dot{background:var(--map-dot,var(--accent))}

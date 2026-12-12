@@ -18,11 +18,61 @@
     "jain-many-sidedness"
   ],
   [
+    "apta",
+    "Āpta",
+    "A trustworthy informant in Nyāya. Vātsyāyana asks whether the person knows the matter correctly, intends to communicate what they know and can express it. Someone may meet those conditions on one subject and not on another.",
+    "pramana"
+  ],
+  [
+    "arahant",
+    "Arahant",
+    "In Pāli texts, a person who has attained liberation. Naming a Buddha as an arahant does not erase the distinction between the founder of a path and a disciple who follows it.",
+    "women-and-buddhahood"
+  ],
+  [
+    "arthapatti",
+    "Arthāpatti",
+    "Postulation: supplying a fact that would make two things already known fit together. The familiar example is someone who maintains his weight without eating during the day, and is presumed to eat at night. Mīmāṃsā gives this reasoning its own place among the means of knowledge; Nyāya treats it as inference.",
+    "pramana"
+  ],
+  [
     "atman",
     "Ātman",
     "Self. The word carries different meanings in different texts. Some Upaniṣadic passages ask what persists through waking, dreaming and sleep; Buddhist arguments raise different questions about what we call a self.",
     "brahman-and-vedanta",
     "self"
+  ],
+  [
+    "avasarpini",
+    "Avasarpiṇī",
+    "The descending half of the Jain wheel of time, composed of six ages of changing conditions. Utsarpiṇī, the ascending half, goes through the same ages in reverse order. These ages are not all the same length.",
+    "the-hour-before-sunset"
+  ],
+  [
+    "avidya",
+    "Avidyā",
+    "Ignorance or misapprehension. For Śaṅkara, it helps explain why we take features of body and mind to belong to the deepest self. It is a mistake about what we are, rather than a simple lack of information.",
+    "brahman-and-vedanta"
+  ],
+  [
+    "baha",
+    "Baha",
+    "A flower festival in Santal communities. In accounts from Jharkhand, the priest offers spring flowers in the Jaher, the sacred grove, and flowers later reach homes and dancers. Details can vary between villages.",
+    "santal-jaher-than"
+  ],
+  [
+    "bodhisattva",
+    "Bodhisattva",
+    "Someone on the path to Buddhahood. In many Mahāyāna accounts this path is undertaken for the sake of other beings. Pāli texts also use the term, in its Pāli form bodhisatta, for the Buddha before his awakening.",
+    "women-and-buddhahood",
+    "nichiren"
+  ],
+  [
+    "brahma-deity",
+    "Brahmā",
+    "A creator deity in Hindu traditions. The long final ā distinguishes the name from brahma, a form of the philosophical noun Brahman. English spellings often leave out the mark.",
+    "neti-neti",
+    "brahman-and-vedanta"
   ],
   [
     "brahman",
@@ -31,10 +81,47 @@
     "brahman-and-vedanta"
   ],
   [
+    "brahmana",
+    "Brāhmaṇa",
+    "A class of Vedic texts that discuss and explain ritual, as in the title Śatapatha Brāhmaṇa. The same Sanskrit word can also name a Brahmin or, in some editions, a numbered section of a text.",
+    "neti-neti"
+  ],
+  [
+    "brahmavadini",
+    "Brahmavādinī",
+    "A woman who speaks or discourses about Brahman. One telling of the Bṛhadāraṇyaka Upaniṣad’s dialogue calls Maitreyī this. The description tells us how that telling presents her, rather than what educational opportunities were available to all women.",
+    "neti-neti"
+  ],
+  [
+    "canon",
+    "Canon",
+    "A collection of writings recognised as scripture by a particular community. Christian churches differ over which books belong in the Bible. In records of church councils, a canon can instead mean a rule, such as one dealing with bishops or church discipline.",
+    "the-books-ethiopia-kept"
+  ],
+  [
+    "colophon",
+    "Colophon",
+    "A note at the end of a manuscript that may name the scribe or patron, or say when the copying was finished. A dated colophon tells us about the making of that copy; it need not date the composition of the work.",
+    "itihasa",
+    "nichiren"
+  ],
+  [
     "dakhani",
     "Dakhani",
     "A language used in the Deccan, with a long written and oral life. One of the essays reads Sufi verse for grinding and spinning, practices through which women could encounter and pass on religious ideas.",
     "islam-dakhani-deccan"
+  ],
+  [
+    "dargah",
+    "Dargah",
+    "A shrine at the tomb of a revered Muslim figure, often a Sufi teacher, and sometimes the larger complex that surrounds it. The tomb, mosque and places for listening can have different purposes and rules of access.",
+    "listening-at-nizamuddin"
+  ],
+  [
+    "dhamma-ashoka",
+    "Dhamma",
+    "The Prakrit counterpart to Sanskrit dharma. In Aśoka’s edicts it names ethical conduct he promoted through measures such as restraint in killing and respect across religious communities. His use in public inscriptions needs to be read alongside, rather than collapsed into, his personal Buddhism.",
+    "ashoka-after-kalinga"
   ],
   [
     "dharma",
@@ -44,16 +131,85 @@
     "four-aims"
   ],
   [
+    "digambara",
+    "Digambara",
+    "One of the major Jain traditions. The name means ‘sky-clad’ and refers to the ideal of nudity for fully renounced monks. Digambara traditions have orders of clothed nuns; their classical scholars dispute that liberation is possible while living in a female body.",
+    "menstruation-and-religion",
+    "death-and-rebirth"
+  ],
+  [
     "dvaita",
     "Dvaita",
     "Duality. Madhva’s Vedānta holds that God and individual selves are really distinct. The distinction remains even in liberation.",
     "brahman-and-vedanta"
   ],
   [
+    "endogamy",
+    "Endogamy",
+    "Marriage within a defined group. Ambedkar uses the term to analyse how caste boundaries are maintained, even when other rules require marrying outside a narrower unit such as a gotra.",
+    "caste-and-cosmic-body",
+    "what-manu-made-sacred"
+  ],
+  [
+    "eruv",
+    "Eruv",
+    "A rabbinic arrangement that, in one use of the term, allows carrying on Shabbat within a specified shared area. The Mishnah mentions checking it before nightfall.",
+    "the-hour-before-sunset"
+  ],
+  [
+    "exogamy",
+    "Exogamy",
+    "Marriage outside a specified group. A rule requiring a spouse from another gotra can operate alongside caste endogamy: people must look outside one circle while remaining within another.",
+    "caste-and-cosmic-body"
+  ],
+  [
+    "gayatri-metre",
+    "Gāyatrī",
+    "A Vedic verse metre normally made up of three lines of eight syllables. The term names a pattern; calling a verse gāyatrī does not by itself identify which words it contains or how it was sung.",
+    "when-verse-became-song"
+  ],
+  [
+    "geez",
+    "Geʿez",
+    "A classical language of the Horn of Africa, used in Ethiopian Christian worship and literature. A Geʿez manuscript can preserve a translation of a work composed in another language, as with the Ethiopian witnesses to Enoch and Jubilees.",
+    "the-books-ethiopia-kept"
+  ],
+  [
+    "gotra",
+    "Gotra",
+    "A lineage or clan designation. In the marriage rules Ambedkar discusses, a person must marry outside their gotra. That does not release them from rules about marrying within their caste.",
+    "caste-and-cosmic-body"
+  ],
+  [
+    "guru-granth-sahib",
+    "Guru Granth Sahib",
+    "The Sikh scripture revered as Guru. It contains compositions of Sikh Gurus alongside works attributed to figures such as Kabir and Namdev. Guru Arjan’s compilation of the Ādi Granth in 1604 was a major stage in its textual history.",
+    "singing-kabir",
+    "langar-and-caste"
+  ],
+  [
     "halakha",
     "Halakha",
     "Jewish law and practice as worked out through texts, interpretation and decisions. The Oven of Akhnai story asks how a decision is made when even a heavenly voice seems to disagree.",
     "rabbinic-disagreement"
+  ],
+  [
+    "haplogroup",
+    "Haplogroup",
+    "A genetic lineage defined by shared variants. A Y-chromosome haplogroup traces one paternal line and a mitochondrial haplogroup one maternal line. Neither describes all the ancestors a person has.",
+    "madurai-haplogroups"
+  ],
+  [
+    "hinayana",
+    "Hīnayāna",
+    "A disparaging word meaning ‘inferior vehicle’, used in some Mahāyāna polemics. It is not the name of a single Buddhist school, and it should not be used as a neutral name for Theravāda.",
+    "women-and-buddhahood"
+  ],
+  [
+    "ijtihad",
+    "Ijtihād",
+    "The disciplined effort to reach a judgment on a question of Islamic law. Al-Shāfiʿī illustrates the work of reasoning from indications with a person trying to find the direction of prayer from afar. Jurists have differed about what methods and authorities it permits.",
+    "islamic-legal-reasoning"
   ],
   [
     "itihasa",
@@ -68,10 +224,22 @@
     "santal-jaher-than"
   ],
   [
+    "jati",
+    "Jāti",
+    "In histories of caste, a named social group, often associated with rules about marriage. Jātis are numerous and have local histories. They cannot simply be read off the four categories of varṇa.",
+    "caste-and-cosmic-body"
+  ],
+  [
     "jiva",
     "Jīva",
     "A living being or soul. In Jain thought a jīva is conscious and can be bound by karma; discipline and knowledge are part of the work of release.",
     "jain-vows"
+  ],
+  [
+    "kala",
+    "Kāla",
+    "Time. In Atharvaveda 19.53 it appears as an unaging horse whose wheels are all beings. The hymn also places the Sun and the creator Prajāpati within its account of time.",
+    "the-hour-before-sunset"
   ],
   [
     "karma",
@@ -81,11 +249,73 @@
     "jain-vows"
   ],
   [
+    "langar",
+    "Langar",
+    "In a Sikh setting, the community kitchen and the shared meal it serves. Sikh teaching makes the meal open to all and a practice of service across social divisions. Studies of particular gurdwaras show where caste restrictions have persisted despite that teaching.",
+    "langar-and-caste"
+  ],
+  [
+    "lokasamgraha",
+    "Lokasaṃgraha",
+    "Holding the world together. In Bhagavad Gītā 3.20–26, Kṛṣṇa asks Arjuna to consider what his actions will do for others, including the example his conduct gives them.",
+    "four-aims"
+  ],
+  [
+    "mahayana",
+    "Mahāyāna",
+    "Literally ‘great vehicle’, a family of Buddhist traditions with scriptures that give particular weight to the bodhisattva’s path to Buddhahood. Mahāyāna texts do not all explain that path, or women’s access to it, in the same way.",
+    "women-and-buddhahood",
+    "nichiren"
+  ],
+  [
+    "manusmriti",
+    "Manusmṛti",
+    "A Sanskrit Dharmaśāstra text attributed to Manu. It sets out rules on conduct, rank and family life. Ambedkar and other delegates publicly rejected its authority at Mahad in 1927.",
+    "what-manu-made-sacred"
+  ],
+  [
+    "maya",
+    "Māyā",
+    "A term used in different ways in Sanskrit philosophy, often translated as illusion or appearance. In discussing Advaita, it should not be taken to mean that ordinary experience is merely a hallucination or that one everyday judgement is as good as another.",
+    "brahman-and-vedanta"
+  ],
+  [
+    "meqabyan",
+    "Meqabyan",
+    "The name of Ethiopian biblical books sometimes called ‘Maccabees’ in English. They are distinct works from the Greek books of Maccabees. Some Ethiopian lists combine the second and third books of Meqabyan under a single entry.",
+    "the-books-ethiopia-kept"
+  ],
+  [
+    "mishnah",
+    "Mishnah",
+    "An early collection of rabbinic teachings arranged by subject, compiled around 200 CE. It preserves differing rulings, including the disagreement over whether the Oven of Akhnai could become ritually impure.",
+    "rabbinic-disagreement",
+    "the-hour-before-sunset"
+  ],
+  [
+    "mitaksara",
+    "Mitākṣarā",
+    "Vijñāneśvara’s commentary on the Yājñavalkya Smṛti and a major source for a school of Hindu law. It belongs to the history of debates over women’s property and inheritance; modern statutes and judgments cannot be read straight out of the commentary.",
+    "womens-property"
+  ],
+  [
     "moksha",
     "Mokṣa",
     "Release from the cycle of birth and death, also called mukti in many texts. Indian traditions differ about what is released and what knowledge or practice can bring release.",
     "four-aims",
     "death-and-rebirth"
+  ],
+  [
+    "naeke",
+    "Naeke",
+    "A Santal village priest, also written naiyke or nayke. In the example from Rasunchopa, the naeke makes offerings at the Jaher on behalf of the village. The manjhi is a distinct office, the village head.",
+    "santal-jaher-than"
+  ],
+  [
+    "neti-neti",
+    "Neti Neti",
+    "A repeated negation in the Bṛhadāraṇyaka Upaniṣad, often rendered “not this, not that”. Śaṅkara and Rāmānuja differ over what is being denied.",
+    "neti-neti"
   ],
   [
     "nirvana",
@@ -94,10 +324,22 @@
     "nirvana-and-emptiness"
   ],
   [
+    "pahan",
+    "Pahan",
+    "A village ritual officer among Oraon and some other Adivasi communities. In the account from Lodhma, the pahan has duties at the sacred grove during the sal-flower festival and works alongside other village officers. The role varies by place.",
+    "sarna-sacred-grove"
+  ],
+  [
     "palaeochannel",
     "Palaeochannel",
     "The remains of a former river channel. Its shape can show where water once flowed. Sediment and dating are needed to tell what kind of river occupied it and when.",
     "sarasvati-river"
+  ],
+  [
+    "pangat",
+    "Pangat",
+    "The row in which people sit to eat langar. The arrangement puts diners side by side, without a place set aside for rank or caste. It describes the seating for the meal; sangat names the congregation.",
+    "langar-and-caste"
   ],
   [
     "pramana",
@@ -118,10 +360,40 @@
     "four-aims"
   ],
   [
+    "purvarcika",
+    "Pūrvārcika",
+    "The first collection of verses in the Kauthuma transmission of the Sāmaveda. Its opening verse also appears in the Ṛgveda. The words of a verse in the collection do not, by themselves, give the melody used to sing it.",
+    "when-verse-became-song"
+  ],
+  [
+    "qawwali",
+    "Qawwali",
+    "A genre of sung poetry closely associated with South Asian Sufi gatherings. Singers may repeat a line in response to listeners or to sustain attention to the words. Qawwali is heard beyond shrines, and not every shrine gathering includes it.",
+    "listening-at-nizamuddin"
+  ],
+  [
     "qibla",
     "Qibla",
     "The direction Muslims face for ritual prayer, towards the Kaaba in Mecca. Working out which way to face from another place has involved practical observation, legal reasoning and, in some settings, mathematical calculation.",
     "islamic-legal-reasoning"
+  ],
+  [
+    "qiyas",
+    "Qiyās",
+    "Legal reasoning by analogy. A jurist relates a new case to one addressed in an authoritative source and asks whether the relevant basis for its ruling applies to both. Some jurists, notably the Ẓāhirī writer Ibn Ḥazm, disputed the use of legal analogy.",
+    "islamic-legal-reasoning"
+  ],
+  [
+    "radiocarbon-dating",
+    "Radiocarbon Dating",
+    "Estimating the age of once-living material from its remaining carbon-14. A date for charcoal found in a town can help establish when the settlement was inhabited, but does not directly date a person buried nearby.",
+    "ancestry"
+  ],
+  [
+    "rtucarya",
+    "Ṛtucaryā",
+    "Seasonal regimen. Classical Ayurvedic works recommend changes in diet and daily habits as seasons shift. Their account explains what the texts considered good conduct in a season, rather than supplying medical advice for every climate or person.",
+    "when-the-season-changes"
   ],
   [
     "saman",
@@ -144,6 +416,12 @@
     "the-name-hinduism"
   ],
   [
+    "sangat",
+    "Sangat",
+    "A congregation or gathered community. In Sikh usage it often means those who have come together for worship. The term names the gathering rather than the meal or the row of diners.",
+    "langar-and-caste"
+  ],
+  [
     "sarasvati",
     "Sarasvatī",
     "A river praised in Vedic hymns and the name of the later goddess associated with speech and learning. The literary references do not by themselves identify one ancient river channel.",
@@ -156,10 +434,29 @@
     "sarna-sacred-grove"
   ],
   [
+    "shabbat",
+    "Shabbat",
+    "The Jewish Sabbath, a weekly period of rest from Friday evening to Saturday night. Exodus 16 explains the double gathering of manna before the seventh day; the Mishnah discusses what a household can do as daylight fades.",
+    "the-hour-before-sunset",
+    "what-is-in-the-cup"
+  ],
+  [
     "shloka",
     "Śloka",
     "A verse form common in the Sanskrit epics, usually divided into four units of eight syllables. The metre gives the verse a pattern even when it is spoken rather than sung.",
     "when-verse-became-song"
+  ],
+  [
+    "soma",
+    "Soma",
+    "In Vedic texts, a plant from which juice is pressed for ritual, the offering that results, and a deity addressed in hymns. The plant’s precise identification remains disputed. The word should not simply be read as another name for surā.",
+    "what-was-in-the-soma-cup"
+  ],
+  [
+    "sruti",
+    "Śruti",
+    "Literally ‘what is heard’. In Brahmanical classifications, the Vedic corpus, including the Upaniṣads, is śruti. Vedānta schools grant this material authority but disagree over what its passages establish.",
+    "brahman-and-vedanta"
   ],
   [
     "stridhana",
@@ -174,10 +471,61 @@
     "nirvana-and-emptiness"
   ],
   [
+    "sura",
+    "Surā",
+    "A fermented drink discussed in early Sanskrit texts. The Śatapatha Brāhmaṇa distinguishes it from soma even in a ritual where both appear. That distinction does not tell us how either term was used on every later occasion.",
+    "what-was-in-the-soma-cup"
+  ],
+  [
+    "svetambara",
+    "Śvetāmbara",
+    "One of the major Jain traditions. The name means ‘white-clad’, referring to ascetic clothing. Śvetāmbara scholars have argued that liberation is possible in a female body. That doctrinal position does not settle the rules for women at every shrine or in every community.",
+    "menstruation-and-religion",
+    "jain-many-sidedness"
+  ],
+  [
+    "syadvada",
+    "Syādvāda",
+    "A Jain method of saying in what respect a statement holds. A pot can be new in its shape although its clay was already there. Adding the relevant respect can make a claim more precise; it need not signal that a speaker is guessing.",
+    "jain-many-sidedness"
+  ],
+  [
+    "syriac",
+    "Syriac",
+    "A form of Aramaic used in Christian writing and worship. In Kerala some churches follow East Syriac liturgical traditions and others West Syriac ones. Worship in Syriac does not tell us which language a congregation spoke at home.",
+    "syriac-kerala"
+  ],
+  [
+    "talmud",
+    "Talmud",
+    "A collection of rabbinic discussion organised around the Mishnah. The Babylonian and Jerusalem Talmuds contain different bodies of discussion. The story of the heavenly voice in the Oven of Akhnai dispute is in the Babylonian Talmud.",
+    "rabbinic-disagreement",
+    "menstruation-and-religion"
+  ],
+  [
+    "tanakh",
+    "Tanakh",
+    "The Hebrew Bible in Jewish tradition. The name combines the initials of Torah (Teaching), Nevi’im (Prophets) and Ketuvim (Writings). Daniel is in the Writings; Christian Bibles arrange the book differently.",
+    "justice-after-death"
+  ],
+  [
+    "theravada",
+    "Theravāda",
+    "A living Buddhist tradition that preserves the Pāli canon. It should not be used as a synonym for Hīnayāna, or as a label for every early Buddhist school. Its canonical discourses include accounts of women attaining arahantship.",
+    "women-and-buddhahood"
+  ],
+  [
     "tzedakah",
     "Tzedakah",
     "An obligation of giving in Jewish tradition, from a word associated with justice or righteousness. The essay on leaving part of a harvest discusses related duties without treating every way of giving as the same practice.",
     "what-you-leave-in-the-field"
+  ],
+  [
+    "upanisad",
+    "Upaniṣad",
+    "One of a group of texts transmitted within and alongside Vedic traditions, often concerned with the self, knowledge and release. Their arguments take different forms, including dialogues, stories and instruction; their teachings do not reduce to a single doctrine.",
+    "neti-neti",
+    "brahman-and-vedanta"
   ],
   [
     "varna",
@@ -186,27 +534,21 @@
     "caste-and-cosmic-body"
   ],
   [
+    "varnasamkara",
+    "Varṇasaṅkara",
+    "Mixing of varṇas. In the Gītā’s opening chapter, Arjuna predicts it as a consequence of war destroying family norms. The passage records his fear about lineage and women’s conduct; it is not a neutral description of people from different groups forming relationships.",
+    "texts-in-context"
+  ],
+  [
     "vedanta",
     "Vedānta",
     "A family of schools that read the Upaniṣads, Bhagavad Gītā and Brahma Sūtras. Advaita and Dvaita disagree on the relation between Brahman and individual selves.",
     "brahman-and-vedanta"
   ],
   [
-    "manusmriti",
-    "Manusmṛti",
-    "A Sanskrit Dharmaśāstra text attributed to Manu. It sets out rules on conduct, rank and family life. Ambedkar and other delegates publicly rejected its authority at Mahad in 1927.",
-    "what-manu-made-sacred"
-  ],
-  [
-    "neti-neti",
-    "Neti Neti",
-    "A repeated negation in the Bṛhadāraṇyaka Upaniṣad, often rendered “not this, not that”. Śaṅkara and Rāmānuja differ over what is being denied.",
-    "neti-neti"
-  ],
-  [
-    "arahant",
-    "Arahant",
-    "In Pāli texts, a person who has attained liberation. Naming a Buddha as an arahant does not erase the distinction between the founder of a path and a disciple who follows it.",
-    "women-and-buddhahood"
+    "vyavaharika",
+    "Vyāvahārika",
+    "The conventional or empirical order in Advaita Vedānta, where ordinary distinctions and standards of evidence apply. It is distinguished from the ultimate, pāramārthika order. A rope mistaken for a snake remains an error in ordinary experience.",
+    "brahman-and-vedanta"
   ]
 ]
