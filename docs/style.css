@@ -1094,3 +1094,8 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
  .page-home .notebook-section .notebook-plate img{aspect-ratio:auto var(--plate-ratio,3 / 2);object-fit:contain}
  .page-home .notebook-section ul>li:last-child{border-bottom:1px solid var(--line)}
 }
+
+/* The science shelf uses the existing slate-blue family. */
+:root{--c7:#516781}.g7{color:var(--c7)}.essay-hero.g7{--c:var(--c7)}.topic-7{--topic:var(--c7,var(--accent))}
+
+.page-home #science{--c:var(--c7)}

@@ -41,6 +41,12 @@
       "A clay cup, grain in a wooden bowl, and a thread of smoke on a worn stone surface.",
       860,
       484
+    ],
+    "science": [
+      "art/subject-science.webp",
+      "A brass telescope and a notebook lie near a window open to the night sky.",
+      900,
+      600
     ]
   },
   "essays": {
@@ -409,6 +415,48 @@
       "Illustrated diptych: Sītā stands beside a river while Yaśodharā watches a riderless horse from a palace window.",
       960,
       640
+    ],
+    "langar-and-caste": [
+      "art/langar-and-caste.webp",
+      "A volunteer ladles food onto a steel plate in a row of seated diners.",
+      900,
+      600
+    ],
+    "singing-kabir": [
+      "art/singing-kabir.webp",
+      "A musician plays a long-necked string instrument while another person listens.",
+      900,
+      600
+    ],
+    "listening-at-nizamuddin": [
+      "art/listening-at-nizamuddin.webp",
+      "A musician plays a harmonium beside listeners in a lamplit shrine courtyard.",
+      900,
+      600
+    ],
+    "sarna-census-code": [
+      "art/sarna-census-code.webp",
+      "A person writes on a clipboard while speaking with someone in a courtyard.",
+      900,
+      600
+    ],
+    "galileo-moving-earth": [
+      "art/galileo-moving-earth.webp",
+      "An early spyglass, a candle and a sheet of ink dots sit beside an open window.",
+      900,
+      600
+    ],
+    "light-before-the-sun": [
+      "art/light-before-the-sun.webp",
+      "The Earth rises over the grey Moon, viewed through a spacecraft window.",
+      900,
+      600
+    ],
+    "leviathan-dragon-bones": [
+      "art/leviathan-dragon-bones.webp",
+      "A painted sea serpent on paper is set beside a fossil in stone.",
+      900,
+      600
     ]
   }
 }

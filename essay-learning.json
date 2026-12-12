@@ -1706,5 +1706,202 @@
         }
       ]
     }
+  },
+  "langar-and-caste": {
+    "example": {
+      "title": "Who Gets to Serve at the Community Meal?",
+      "body": [
+        "Imagine a community meal advertised as open to everyone. The organisers ask everyone to line up for the same food, but only members of certain families can cook or serve. Someone who attends can see the shared meal; someone who volunteers learns about the other rule. Ask both of them before saying whether the event is open on equal terms. This is an analogy, not evidence about any gurdwara."
+      ]
+    },
+    "check": {
+      "question": "What does the Gurdaspur account in Jodhka’s study show?",
+      "options": [
+        {
+          "label": "A person could attend the gurdwara and still be excluded from sitting or serving alongside others.",
+          "correct": true,
+          "feedback": "Yes. Access to worship did not guarantee equal participation in the meal."
+        },
+        {
+          "label": "The Sikh Rehat Maryada requires separate rows by caste.",
+          "correct": false,
+          "feedback": "No. Article XXI forbids discrimination on caste grounds when arranging the rows."
+        },
+        {
+          "label": "Every gurdwara in Punjab enforced the same rules on seating.",
+          "correct": false,
+          "feedback": "No. The study documents particular places and cannot estimate how every gurdwara behaved."
+        }
+      ]
+    }
+  },
+  "singing-kabir": {
+    "example": {
+      "title": "One Song, Three Settings",
+      "body": [
+        "Imagine a neighbour who knows a song from her family. She sings all its verses at home. When her daughter prints it for a school event, she selects two verses to fit the programme. A recording from the event circulates with only the refrain. Each is evidence of a real use of the song. To learn which verses the neighbour actually sang at home, you need evidence of her performance. Even that cannot tell you who composed the first version. Now add a second question: who had the chance to sing at home, and who was invited onto the school stage? This is an analogy, not evidence about Kabir."
+      ]
+    },
+    "check": {
+      "question": "What does the record of the Dewas gathering add that a manuscript of a Kabir poem cannot supply on its own?",
+      "options": [
+        {
+          "label": "Proof of the exact words Kabir first composed.",
+          "correct": false,
+          "feedback": "The tape documents a modern gathering. It cannot recover an original performance from five centuries earlier."
+        },
+        {
+          "label": "Evidence of how particular listeners discussed a song and what they proposed doing about caste discrimination.",
+          "correct": true,
+          "feedback": "The transcript takes us from the performance to the argument that followed it."
+        },
+        {
+          "label": "Evidence that the Kabir Panth and the Eklavya forum selected songs in exactly the same way.",
+          "correct": false,
+          "feedback": "Participants noticed differences in the songs emphasised in those settings."
+        }
+      ]
+    }
+  },
+  "listening-at-nizamuddin": {
+    "example": {
+      "title": "Who Can Ask for Another Verse?",
+      "body": [
+        "Think of the same song at a friend’s house and at a performance in a hall. At the house, someone can ask for a verse again and the singer can see who recognised it. In the hall, a programme and a microphone change who can be heard, but someone may still call out. This comparison is about the effect of the room on the exchange, not an equivalence between a concert and a religious assembly."
+      ]
+    },
+    "check": {
+      "question": "What does the comparison between Chilla Sharif and Urs Mahal establish?",
+      "options": [
+        {
+          "label": "The setting changes how singers and listeners can respond to one another.",
+          "correct": true,
+          "feedback": "Both gatherings left some room for listeners to influence the performance."
+        },
+        {
+          "label": "Public qawwali is always secular.",
+          "correct": false,
+          "feedback": "The public programme included explicitly devotional songs."
+        },
+        {
+          "label": "The length of a song is fixed by tradition.",
+          "correct": false,
+          "feedback": "One public performance continued beyond its planned time."
+        }
+      ]
+    }
+  },
+  "sarna-census-code": {
+    "example": {
+      "title": "Home Language on a School Form",
+      "body": [
+        "Suppose a school form gives Hindi and English their own fields and has a space to write another home language. Families write Kurukh. The school keeps those responses, but its annual report shows only Hindi, English and Other. If you want to plan a Kurukh reading club, you need the individual language tally. This example illustrates how grouping works; it is not evidence about how the census treated any language."
+      ]
+    },
+    "check": {
+      "question": "Where can you verify that 2011 Census returns were published by name for Sarna?",
+      "options": [
+        {
+          "label": "The C-01 Appendix under Other Religions and Persuasions.",
+          "correct": true,
+          "feedback": "Yes. It breaks down the main table’s combined category and lists Sarna separately."
+        },
+        {
+          "label": "The six numbers printed in the household schedule’s religion box.",
+          "correct": false,
+          "feedback": "Those numbers describe how some answers were recorded in the field; they do not list all answers later published by name."
+        },
+        {
+          "label": "The state’s list of Scheduled Tribes.",
+          "correct": false,
+          "feedback": "That list identifies communities for constitutional purposes. It does not record the religion someone reports in the census."
+        }
+      ]
+    }
+  },
+  "galileo-moving-earth": {
+    "example": {
+      "title": "Which Train Is Moving?",
+      "body": [
+        "You are sitting by the window at a station. The train alongside starts to fill the window in a different way, and for a second you cannot tell whether you have pulled away or it has.",
+        "Look past it to a pillar on the platform and the uncertainty clears. The shifting train was a real observation; it took another reference point to tell you what was moving."
+      ]
+    },
+    "check": {
+      "question": "Why didn’t the phases of Venus settle whether Earth went around the Sun?",
+      "options": [
+        {
+          "label": "The same phases could appear in both Copernicus’s and Tycho’s models.",
+          "correct": true,
+          "feedback": "In both, Venus goes around the Sun. The models disagree about whether Earth does."
+        },
+        {
+          "label": "Galileo could see only a crescent Venus.",
+          "correct": false,
+          "feedback": "The near-round phase was part of the evidence against the traditional Ptolemaic arrangement."
+        },
+        {
+          "label": "The phases showed that Earth is spherical and nothing more.",
+          "correct": false,
+          "feedback": "Earth’s curvature is a different question. A lunar eclipse shadow is relevant to that question."
+        }
+      ]
+    }
+  },
+  "light-before-the-sun": {
+    "example": {
+      "title": "The Date on a Family Photograph",
+      "body": [
+        "A family keeps a photograph of an old courtyard. A relative says that was where everyone first lived together. The processing date on the back can help tell you when the print was made. It cannot tell you when the family began to think of the courtyard as home. You would need different evidence to settle whether the print predates the move, and you would need to listen to people’s memories to understand why that particular photograph mattered."
+      ]
+    },
+    "check": {
+      "question": "Why doesn’t the fact that the cosmic microwave background predates the Sun show that Genesis 1 describes the same event?",
+      "options": [
+        {
+          "label": "A physical model and measurements date the background, while Genesis names and separates light and darkness.",
+          "correct": true,
+          "feedback": "Yes. A resemblance in order does not identify the two events. The background dates to a period when existing light could travel freely."
+        },
+        {
+          "label": "Astronomers think the cosmic microwave background was emitted by the Sun.",
+          "correct": false,
+          "feedback": "No. The radiation dates to long before there were stars."
+        },
+        {
+          "label": "Genesis puts the Sun on the first day.",
+          "correct": false,
+          "feedback": "No. The lights that govern day and night appear on the fourth day. The story names day and night on the first."
+        }
+      ]
+    }
+  },
+  "leviathan-dragon-bones": {
+    "example": {
+      "title": "The Fossil in the Shop",
+      "body": [
+        "Suppose a shop has a stone with a spiral in it and calls it a snake stone. We can investigate what made the spiral and also ask where the shop got the name. Identifying the stone will not, on its own, tell us when or why people began using that name."
+      ]
+    },
+    "check": {
+      "question": "What does the evidence for historical Chinese dragon bones establish?",
+      "options": [
+        {
+          "label": "People collected actual fossils under that name.",
+          "correct": true,
+          "feedback": "The material included fossils of mammals such as horses."
+        },
+        {
+          "label": "People encountered living non-bird dinosaurs.",
+          "correct": false,
+          "feedback": "The fossil record rules out that overlap in time."
+        },
+        {
+          "label": "One fossil discovery originated every dragon story.",
+          "correct": false,
+          "feedback": "Tracing any one story to a fossil requires its own evidence."
+        }
+      ]
+    }
   }
 }

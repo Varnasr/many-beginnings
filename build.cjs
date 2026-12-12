@@ -25,7 +25,7 @@ const essayArt=slug=>'<figure class="essay-lead-art">'+plateImg(artwork.essays[s
 const traditions=require('./traditions.json').filter(t=>t.essays.some(k=>A[k]));
 const traditionUrl=id=>'/traditions/'+id+'/';
 
-const themes=['Reading the past','Gender, caste & power','History & myth','Buddhism & practice','Ways of knowing','Origins','Religion and public life','Death and liberation'];
+const themes=['Reading the past','Gender, caste & power','History & myth','Buddhism & practice','Ways of knowing','Origins','Religion and public life','Death and liberation','Science and Scripture'];
 const desc=['Archaeology, ancient DNA and ways of reading historical sources.','Marriage, kinship, work and the authority to make rules.','Epics and the people who tell them.','Chanting and reading the Lotus Sutra.','Perception, inference and testimony.','Creation in the Ṛgveda and the Dao De Jing.','Readings on religious kinship, communalism and political identity.','Rebirth, liberation and what different traditions mean by a self.'];
 const e=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const link=(slug)=>'/essays/'+slug+'/';
@@ -87,7 +87,7 @@ function pageSEO(dir,html){
 function save(dir,html){
  html=pageSEO(dir,html);
  if(dir.startsWith('essays/')) html=html.replace('</head>','<link rel="stylesheet" href="/essay-reader.css?v=3"></head>');
- html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-25-full-art');
+ html=html.replace('style.css?v=reader-tools-16','style.css?v=notebook-margins-26-science');
  const p=path.join('docs',dir), base=dir ? '../'.repeat(dir.split('/').length) : './';
  fs.mkdirSync(p,{recursive:true});
  fs.writeFileSync(path.join(p,'index.html'),titleLabels(guided.affected(dir)?html.replace('style.css?v=reader-tools-16','style.css?v=reading-trails-17'):html).replace(/((?:href|src|value)=")\/(?=[^/"]|")/g,'$1'+base));
@@ -100,7 +100,8 @@ const groups=[
  ['thought','Practice and knowledge','From chanting the Lotus Sutra to asking what can count as evidence.',['nichiren','pramana','self']],
  ['religion','Religion and public life','Shared figures, religious rules and disputes over who belongs.',['mary-in-two-scriptures','sanatan-dharma','the-name-hinduism','justice-after-death','what-you-leave-in-the-field']],
  ['liberation','Death and liberation','Rebirth, nirvāṇa, mokṣa and the aims of a life.',['death-and-rebirth','nirvana-and-emptiness','brahman-and-vedanta','four-aims']],
- ['ritual','Ritual, food and drink','Meals, offerings, incense and the rules around them.',['food-boundaries']]
+ ['ritual','Ritual, food and drink','Meals, offerings, incense and the rules around them.',['food-boundaries']],
+ ['science','Science and Scripture','The moving Earth, the first light and the stories people tell about fossils.',[]]
 ];
 for(const x of E){if(!x.homeSubject)continue;const group=groups.find(g=>g[0]===x.homeSubject);if(!group)throw Error('Unknown home subject: '+x.slug);if(!group[3].includes(x.slug))group[3].push(x.slug);}
 const intro='<p><em>Many Beginnings</em> is our notebook on Indian history, religion and philosophy. We love an India shaped by people borrowing from and arguing with one another. We started this site because false claims about our past are used to decide who belongs here, and we wanted a place to examine those claims.</p><p>You don’t need to have read the epics or studied philosophy. An essay might begin with a question Draupadi asks in the dice hall, or with an order Ashoka had carved into rock. You can go back to the text or the inscription and see what you make of it.</p>';

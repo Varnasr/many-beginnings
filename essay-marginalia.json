@@ -2220,5 +2220,103 @@
       "tone": "implication",
       "note": "Notice whose account of the family’s pain prompts a new rule, and whose is absent."
     }
+  ],
+  "langar-and-caste": [
+    {
+      "tone": "evidence",
+      "note": "A hymn can preserve a woman’s name while leaving other people’s work unrecorded."
+    },
+    {
+      "tone": "distinction",
+      "note": "Entry, sitting together and serving are separate tests of access."
+    },
+    {
+      "tone": "implication",
+      "note": "The women report how the food was served. Counting plates would count everyone alike."
+    }
+  ],
+  "singing-kabir": [
+    {
+      "tone": "implication",
+      "note": "Leaving out the songs of praise was itself a decision about how to present Kabir."
+    },
+    {
+      "tone": "distinction",
+      "note": "A date on a copy tells us when this version was written down, not when it first circulated."
+    },
+    {
+      "tone": "evidence",
+      "note": "This is a collection of recovered questionnaires, not a census of everyone who sang Kabir."
+    }
+  ],
+  "listening-at-nizamuddin": [
+    {
+      "tone": "evidence",
+      "note": "The offer of another song comes from an observed exchange, not a legend about the shrine."
+    },
+    {
+      "tone": "implication",
+      "note": "The chairs, microphone and allotted time change what a singer can notice."
+    },
+    {
+      "tone": "distinction",
+      "note": "A person could pray in the courtyard and still be denied entry to the grave chamber."
+    }
+  ],
+  "sarna-census-code": [
+    {
+      "tone": "evidence",
+      "note": "Both files are official. Use the appendix to see what the headline table combines."
+    },
+    {
+      "tone": "distinction",
+      "note": "A printed code, a processing code and a named entry in a table are different things."
+    },
+    {
+      "tone": "implication",
+      "note": "Read old counts against the rules used to create them, especially when the names change."
+    }
+  ],
+  "galileo-moving-earth": [
+    {
+      "tone": "evidence",
+      "note": "Tracking the lights across several nights was what turned a row of dots into evidence of orbit."
+    },
+    {
+      "tone": "distinction",
+      "note": "An observation can rule out one account while leaving two others possible."
+    },
+    {
+      "tone": "implication",
+      "note": "Read the sentence itself. It names the claims for which he was punished."
+    }
+  ],
+  "light-before-the-sun": [
+    {
+      "tone": "distinction",
+      "note": "Day and night are named in verse 5. The lights are assigned their work in verses 14–18."
+    },
+    {
+      "tone": "evidence",
+      "note": "This is the earliest light we can still observe directly, not the first light that ever existed."
+    },
+    {
+      "tone": "implication",
+      "note": "A sequence usually found at an end appears inside a chromosome. Its position is part of the evidence."
+    }
+  ],
+  "leviathan-dragon-bones": [
+    {
+      "tone": "evidence",
+      "note": "Job presents the creature through questions about what a person can make it do."
+    },
+    {
+      "tone": "distinction",
+      "note": "A documented name for fossil material is not a history of the origin of dragons."
+    },
+    {
+      "tone": "implication",
+      "note": "Humans could find far older bones. The dates rule out seeing those animals alive."
+    }
   ]
 }

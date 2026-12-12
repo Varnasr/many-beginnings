@@ -1,0 +1,112 @@
+{
+  "slug": "sarna-census-code",
+  "short": "Sarna and the Census",
+  "title": "Why Sarna Wants a Census Code",
+  "deck": "Millions of people were counted under Sarna in 2011. To find them by name, you had to turn past the main table.",
+  "homeSubject": "religion",
+  "tag": "Religion and public life",
+  "body": [
+    "On 11 November 2020, the Jharkhand Assembly sat in a special session to ask the Union government for a change to the census. It wanted a separate religion code called Sarna Adivasi Dharam. Four months later, Vijay Kumar Hansdak, the member of Parliament for Rajmahal, put that request into the Lok Sabha record. Jharkhand could make the request; it could not add a category to the national census on its own. The resolution was asking the people who designed the form to make room for a name that people were already using. [1]",
+    "To see the problem, open two files from the 2011 census. In the main table on religion, look for a column called Sarna. There is none. Now open the appendix and find the row by that name. It contains the returns of <mark>4,957,467 people across India</mark>, just under fifty lakh. Both files come from the same census. How a name can be present in one and absent from the other is the story behind the resolution. [2–4]",
+    "## What the Enumerator Was Asked to Write",
+    "Question 7 in the 2011 household schedule asked for religion. There was room to write the name in full and a box for a number. Six religions had numbers printed on the schedule: Hindu, Muslim, Christian, Sikh, Buddhist and Jain. For a religion outside that list, the enumerator was to write the name and leave the number box empty. The training material also told enumerators to record the answer for each household member, rather than assuming everybody followed the religion of the head of the household. A person could be entered as having no religion if that was the answer given. [5–6]",
+    "In other words, a respondent could say Sarna. The paperwork provided a place to write it. The difference came later. The Registrar General’s office explains that it assigns numeric codes to names during data processing, including names without a preprinted number. Staff classify the returns for publication. In the main table the six religions appear separately, followed by Other Religions and Persuasions and Religion Not Stated. Sarna is a named entry in the appendix that breaks down the former category. That appendix specifies a publication threshold: it gives separate entries for returns in that category with more than one hundred people nationally. [2–3, 6]",
+    "A demand for a “code” can therefore refer to different decisions. Does the name appear among the choices at the point of collection? Can it be identified when the data are processed? Where will the public see the count? The 2011 system could distinguish Sarna in a spreadsheet without giving it a place beside the six named religions in the first table a reader sees. If someone copies that table into a newspaper graphic, the Sarna count will only reach the graphic as part of “Other”. <mark>The act of putting the name on the form and the act of printing it in the table are separate decisions.</mark> A new entry at one stage need not automatically change the other.",
+    "One detail makes the distinction sharper. The appendix includes Parsi and Zoroastrian returns and Jewish returns, as well as names such as Sarna. The grouping brings together traditions whose histories have little in common. It serves a purpose for someone setting the width of a national table. It is a poor starting point if you want to understand the people it contains. Equally, a national threshold can determine whether a small return appears as a named row regardless of how important that return is in a particular district. Before treating an unlisted name as evidence of an absent community, look at the rules for what could get a row. [3]",
+    "## When a Tribe’s Name Went in the Religion Column",
+    "This problem has a history older than the number box. In the 1931 census report for the Central India Agency, superintendent C. S. Venkatachar printed instructions for filling in column four, the space for religion. If people belonging to communities the administration classified as aboriginal did not give a religion such as Hindu, Muslim or Christian, enumerators were instructed to enter a community name. The instructions gave Bhil, Gond and Korku as examples. The report explains that such an answer would be counted under the heading “Tribal”. [7]",
+    "The instructions are revealing because the report also took pride in being able to assign everyone to a definite religious group. It even acknowledged that some people’s practices crossed the lines in the table. Venkatachar referred to the Naytas of Malwa as an example of people sharing Muslim and Hindu beliefs. A reader can see both parts of the operation on adjacent pages: the officer describes overlapping practices, then puts people into a scheme that needs distinct headings. What looks like a simple list at the end of the exercise has already absorbed many decisions about what a respondent’s words are supposed to mean. [7]",
+    "There is no reason to read the old “Tribal” heading as an early spelling of Sarna. It was an administrative grouping across named communities. Nor was every colonial census column organised the same way. The 1951 Rajasthan report looked back at changing usage, from “Animism” in 1901 to “Tribal religion” in 1931 and a focus on community in 1941. It then describes a question asking for each individual’s religion in 1951. These records show the vocabulary changing. They do not give us <mark>one continuous statistical series measuring a single faith</mark> through all those years. [7–8]",
+    "## Who Gets to Speak for a Grove?",
+    "Radhika Borde’s fieldwork describes an occasion in 2019 when Adivasi representatives from several states gathered for a dharna in Delhi. Women from Jharkhand took the microphone. Borde gives one of them the pseudonym Phulmani Oraon and reports her insisting that Adivasis could come to Delhi themselves and press the government to hear them. Borde places that speech alongside the women’s participation in Sarna Prarthana Sabhas, prayer gatherings at sacred sites. Some participants, she reports, understood the confidence to speak publicly as a power given to them by Sarna Mata. The campaign had a public language of recognition, but the women did not necessarily come to that language through a party office or a census manual. [4]",
+    "There is another account to read alongside hers. In Lodhma, Mukul Bara records Kishun Oraon’s account of why one particular grove matters. Its sal trees are connected with Chala Pachcho, also called Sarna Burhia. The village priest’s spring observance concerns the well-being of the village, its crops and its animals. A census answer cannot tell us who has the authority to lead that observance, who contests the rules of entry, or what would be lost if the grove itself were damaged. It gives one part of the account that a household can supply in a single line. To learn what the answer means to people in Lodhma, someone has to go beyond the line. [9]",
+    "Even within the area covered by the movement, a shared language of sacred groves need not produce a single name. Marine Carrin writes about a Santal movement in Mayurbhanj called Sarna Dhorom, which she traces to a disciple of Raghunath Murmu. She describes it in connection with Santali writing and village theatre, and names the Santal grove as a <em>jaher</em>. The census appendix also lists Sari Dharma, Doni Polo or Sidonyi Polo, Khasi and other returns separately. These records leave room for people to organise together without assuming that the name one movement chooses will be the name everybody wants entered. [3, 10]",
+    "## What a New Entry Would Change",
+    "The 2011 census asked about religion and Scheduled Tribe status in different questions. The schedule allowed a person recorded as Scheduled Tribe to be of any religion. The Constitution provides a separate mechanism for specifying which communities are Scheduled Tribes in relation to a state or Union territory. A religion response is therefore not itself a claim to be added to that list. The census already publishes tables, including ST-14, that let readers examine religion returns within the population enumerated as Scheduled Tribe. Those tables answer a different question from “How many people in India gave Sarna as their religion?” [5, 11–12]",
+    "Keeping those questions apart also helps when someone quotes a change in the proportion of the population recorded as Scheduled Tribe as evidence for a change in religious belief. One figure has a legal community category in the numerator; the other has a reported religion. Even comparisons of religion returns between two censuses need care. People may start to give a different name for practices they retain, or keep a name while the practices change. Migration and changes in geographic boundaries can also alter a state or district count. A comparison needs a common boundary and a close look at which answers each table puts together.",
+    "In March 2026, the Home Ministry told the Lok Sabha that enumerators for Census 2027 would record religions as stated by respondents. It did not announce a separate Sarna category in that reply. The August 2026 Gazette notification of topics for population enumeration lists religion; it does not set out the religion codes or promise how separate returns will appear in publication. To judge what has changed, we need to see both what people can enter and the table that eventually comes out. [12–13]",
+    "The old appendix is a useful place to start. The next time a table appears to say that only six religions were counted, find the seventh heading and follow it to the names inside. Then ask who would have to do that extra work to see themselves in the record."
+  ],
+  "sources": [
+    [
+      "Lok Sabha debates, 18 March 2021, Vijay Kumar Hansdak’s statement on the Jharkhand resolution",
+      "https://sansad.in/getFile/debatestextmk/17/V/18.03.2021.pdf?source=loksabhadocs#page=111"
+    ],
+    [
+      "Census of India 2011, C-01 main population-by-religion table",
+      "https://censusindia.mha.gov.in/nada/index.php/catalog/11361"
+    ],
+    [
+      "Census of India 2011, C-01 Appendix, details of Other Religions and Persuasions",
+      "https://censusindia.mha.gov.in/nada/index.php/catalog/11398"
+    ],
+    [
+      "Radhika Borde, New Roles for Indigenous Women in an Indian Eco-Religious Movement, Religions 10, no. 10 (2019), §§4.2–4.4",
+      "https://www.mdpi.com/2077-1444/10/10/554"
+    ],
+    [
+      "Office of the Registrar General, 2011 Household Schedule, questions 7–8",
+      "https://censusindia.gov.in/nada/index.php/catalog/1366/download/4478/Pesreport.pdf#page=95"
+    ],
+    [
+      "Office of the Registrar General, Social Studies Division, §§1.2–1.2.1, collection, processing and publication of religion returns",
+      "https://censusindia.gov.in/census.website/sites/default/files/2022-05/SSDIV-ENG.pdf#page=3"
+    ],
+    [
+      "C. S. Venkatachar, Census of India, 1931, vol. XX, Central India Agency, Part I (1933), Religion, pp. 190–192",
+      "https://ignca.gov.in/Asi_data/31129.pdf#page=238"
+    ],
+    [
+      "Census of India, 1951, Rajasthan, vol. X, Part I-C, account of changes to religious classification",
+      "https://censusindia.gov.in/nada/index.php/catalog/28235/download/31417/23769_1951_APP.pdf#page=140"
+    ],
+    [
+      "Mukul Bara, Ethnographic Study of Oraon Tribe of Lodhma Village, Jharkhand (2023), interview with Kishun Oraon",
+      "https://www.iosrjournals.org/iosr-jhss/papers/Vol.28-Issue4/Ser-1/F2804013654.pdf#page=8"
+    ],
+    [
+      "Marine Carrin, Santal Indigenous Knowledge, Cultural Heritage, and the Politics of Representation, Modern Asian Studies 56, no. 5 (2022), pp. 1438–1463",
+      "https://doi.org/10.1017/S0026749X2100024X"
+    ],
+    [
+      "Constitution of India, Article 342, Scheduled Tribes",
+      "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=422"
+    ],
+    [
+      "Ministry of Home Affairs, Lok Sabha unstarred question 2763, 10 March 2026, pp. 1–2",
+      "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2026-pdfs/LS10032026/2763.pdf#page=2"
+    ],
+    [
+      "Gazette of India, S.O. 4505(E), 14 August 2026, topics for the 2027 population enumeration",
+      "https://egazette.gov.in/WriteReadData/2026/275454.pdf#page=3"
+    ]
+  ],
+  "links": [
+    "sarna-sacred-grove",
+    "santal-jaher-than",
+    "the-name-hinduism"
+  ],
+  "diagram": {
+    "kind": "layers",
+    "title": "Where One Answer Goes",
+    "caption": "The 2011 census could record a religion by name while grouping its count in the main table.",
+    "items": [
+      {
+        "label": "Household",
+        "text": "The religion reported for a person is Sarna."
+      },
+      {
+        "label": "Schedule",
+        "text": "The enumerator writes Sarna in full. There is no corresponding preprinted number."
+      },
+      {
+        "label": "Processing",
+        "text": "The census office codes and classifies the written response."
+      },
+      {
+        "label": "Publication",
+        "text": "Main C-01 includes it under Other Religions and Persuasions. The C-01 Appendix lists Sarna by name."
+      }
+    ]
+  }
+}

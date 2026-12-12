@@ -1,42 +1,282 @@
 [
- ["The First Indians", [
-  ["Nature Education","Genetic Mutation","https://www.nature.com/scitable/topicpage/genetic-mutation-1127/"],
-  ["National Human Genome Research Institute","Human Genomic Variation","https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation"],
-  ["Nature Education","Human Evolutionary Tree","https://www.nature.com/scitable/topicpage/human-evolutionary-tree-417/"],
-  ["Rebecca L. Cann, Mark Stoneking and Allan C. Wilson","Mitochondrial DNA and human evolution (1987)","https://www.nature.com/articles/325031a0"],
-  ["Romila Thapar","Early India: From the Origins to AD 1300, pp. 69–79","https://www.penguin.co.in/book/the-penguin-history-of-early-india/"],
-  ["Stephen Oppenheimer","Out-of-Africa, the peopling of continents and islands: tracing uniparental gene trees across the map (2012)","https://doi.org/10.1098/rstb.2011.0306"],
-  ["Vincent Macaulay et al.","Single, rapid coastal settlement of Asia revealed by analysis of complete mitochondrial genomes (2005)","https://pubmed.ncbi.nlm.nih.gov/15890885/"]
- ]],
- ["The Harappan Civilisation",[
-  ["Irfan Habib","The Indus Civilization, pp. 9–62","https://cup.columbia.edu/book/a-peoples-history-of-india-2/9789382381532/"],
-  ["Romila Thapar","Early India, pp. 79–88","https://www.penguin.co.in/book/the-penguin-history-of-early-india/"],
-  ["R. C. Majumdar","Ancient India, pp. 20–27","https://www.motilalbanarsidass.com/products/ancient-india-r-c-majumdar"],
-  ["R. S. Sharma","India’s Ancient Past, pp. 74–93","https://academic.oup.com/book/27690"],
-  ["Jawaharlal Nehru","The Discovery of India, pp. 64–69","https://www.penguin.co.in/book/the-discovery-of-india/"],
-  ["Sharri R. Clark","Representing the Indus Body: Sex, Gender, Sexuality, and the Anthropomorphic Terracotta Figurines from Harappa (2003)","https://muse.jhu.edu/pub/5/article/48015"],
-  ["Shereen Ratnagar","A critical view of Marshall’s Mother Goddess at Mohenjo-Daro (2016)","https://journals.sagepub.com/doi/abs/10.1177/2348448916665714"],
-  ["Jacek Wankowski","The distribution and role of Harappan ‘headdress’ figurines and Harappan socio-political organisation (discussion paper)","https://www.harappa.com/content/distribution-and-role-harappan-%E2%80%98headdress%E2%80%99-figurines-and-harappan-socio-political"],
-  ["J. Mark Kenoyer","Changing Perspectives of the Indus Civilization: New Discoveries and Challenges","https://www.harappa.com/content/changing-perspectives-indus-civilization-new-discoveries-and-challenges"],
-  ["J. Mark Kenoyer","The Harappan State: Was It or Wasn’t It?","https://www.harappa.com/content/harappan-state-was-it-or-wasnt-it"],
-  ["Asko Parpola","Deciphering the Indus Script (proposed readings)","https://researchportal.helsinki.fi/en/publications/deciphering-the-indus-script/"],
-  ["Iravatham Mahadevan","Dravidian Proof of the Indus Script via the Rig Veda: A Case Study (proposed reading)","https://www.harappa.com/sites/default/files/pdf/dravidian-indus.pdf"],
-  ["B. B. Lal","The Earliest Civilization of South Asia: Rise, Maturity and Decline, appendix","https://www.aryanbooks.com/details.php?prod_id=322&title="],
-  ["R. S. Sharma","Was the Harappan Culture Vedic?","https://journals.sagepub.com/doi/10.1177/037698360503200201"]
- ]],
- ["Coming of the Aryans",[
-  ["David Reich","Who We Are and How We Got Here, ‘The Collision That Formed India’, pp. 122–140","https://india.oup.com/product/who-we-are-and-how-we-got-here-9780198831440/"],
-  ["David Reich et al.","Reconstructing Indian population history (2009)","https://www.nature.com/articles/nature08365"],
-  ["Vagheesh M. Narasimhan et al.","The formation of human populations in South and Central Asia (2019)","https://pubmed.ncbi.nlm.nih.gov/31488661/"],
-  ["Vasant Shinde et al.","An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers (2019)","https://pubmed.ncbi.nlm.nih.gov/31495572/"],
-  ["R. S. Sharma","India’s Ancient Past, chapters 11–12","https://academic.oup.com/book/27690"],
-  ["Srinath Perur","The origins of Indians: What our genes are telling us","https://fountainink.in/reportage/the-origins-of-indians"]
- ]],
- ["The Vedic Age",[
-  ["Uma Chakravarti","Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State (1993)","https://www.jstor.org/stable/4399556"],
-  ["Irfan Habib and Vijay Kumar Thakur","The Vedic Age and the Coming of Iron, c. 1500–700 BC","https://cup.columbia.edu/book/a-peoples-history-of-india-3/9789382381716/"],
-  ["Romila Thapar","Early India, pp. 98–136","https://www.penguin.co.in/book/the-penguin-history-of-early-india/"],
-  ["R. C. Majumdar","Ancient India, pp. 33–78","https://www.motilalbanarsidass.com/products/ancient-india-r-c-majumdar"],
-  ["R. S. Sharma","India’s Ancient Past, the early and later Vedic chapters","https://academic.oup.com/book/27690"]
- ]]
+  [
+    "The First Indians",
+    [
+      [
+        "Nature Education",
+        "Genetic Mutation",
+        "https://www.nature.com/scitable/topicpage/genetic-mutation-1127/"
+      ],
+      [
+        "National Human Genome Research Institute",
+        "Human Genomic Variation",
+        "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation"
+      ],
+      [
+        "Nature Education",
+        "Human Evolutionary Tree",
+        "https://www.nature.com/scitable/topicpage/human-evolutionary-tree-417/"
+      ],
+      [
+        "Rebecca L. Cann, Mark Stoneking and Allan C. Wilson",
+        "Mitochondrial DNA and human evolution (1987)",
+        "https://www.nature.com/articles/325031a0"
+      ],
+      [
+        "Romila Thapar",
+        "Early India: From the Origins to AD 1300, pp. 69–79",
+        "https://www.penguin.co.in/book/the-penguin-history-of-early-india/"
+      ],
+      [
+        "Stephen Oppenheimer",
+        "Out-of-Africa, the peopling of continents and islands: tracing uniparental gene trees across the map (2012)",
+        "https://doi.org/10.1098/rstb.2011.0306"
+      ],
+      [
+        "Vincent Macaulay et al.",
+        "Single, rapid coastal settlement of Asia revealed by analysis of complete mitochondrial genomes (2005)",
+        "https://pubmed.ncbi.nlm.nih.gov/15890885/"
+      ]
+    ]
+  ],
+  [
+    "The Harappan Civilisation",
+    [
+      [
+        "Irfan Habib",
+        "The Indus Civilization, pp. 9–62",
+        "https://cup.columbia.edu/book/a-peoples-history-of-india-2/9789382381532/"
+      ],
+      [
+        "Romila Thapar",
+        "Early India, pp. 79–88",
+        "https://www.penguin.co.in/book/the-penguin-history-of-early-india/"
+      ],
+      [
+        "R. C. Majumdar",
+        "Ancient India, pp. 20–27",
+        "https://www.motilalbanarsidass.com/products/ancient-india-r-c-majumdar"
+      ],
+      [
+        "R. S. Sharma",
+        "India’s Ancient Past, pp. 74–93",
+        "https://academic.oup.com/book/27690"
+      ],
+      [
+        "Jawaharlal Nehru",
+        "The Discovery of India, pp. 64–69",
+        "https://www.penguin.co.in/book/the-discovery-of-india/"
+      ],
+      [
+        "Sharri R. Clark",
+        "Representing the Indus Body: Sex, Gender, Sexuality, and the Anthropomorphic Terracotta Figurines from Harappa (2003)",
+        "https://muse.jhu.edu/pub/5/article/48015"
+      ],
+      [
+        "Shereen Ratnagar",
+        "A critical view of Marshall’s Mother Goddess at Mohenjo-Daro (2016)",
+        "https://journals.sagepub.com/doi/abs/10.1177/2348448916665714"
+      ],
+      [
+        "Jacek Wankowski",
+        "The distribution and role of Harappan ‘headdress’ figurines and Harappan socio-political organisation (discussion paper)",
+        "https://www.harappa.com/content/distribution-and-role-harappan-%E2%80%98headdress%E2%80%99-figurines-and-harappan-socio-political"
+      ],
+      [
+        "J. Mark Kenoyer",
+        "Changing Perspectives of the Indus Civilization: New Discoveries and Challenges",
+        "https://www.harappa.com/content/changing-perspectives-indus-civilization-new-discoveries-and-challenges"
+      ],
+      [
+        "J. Mark Kenoyer",
+        "The Harappan State: Was It or Wasn’t It?",
+        "https://www.harappa.com/content/harappan-state-was-it-or-wasnt-it"
+      ],
+      [
+        "Asko Parpola",
+        "Deciphering the Indus Script (proposed readings)",
+        "https://researchportal.helsinki.fi/en/publications/deciphering-the-indus-script/"
+      ],
+      [
+        "Iravatham Mahadevan",
+        "Dravidian Proof of the Indus Script via the Rig Veda: A Case Study (proposed reading)",
+        "https://www.harappa.com/sites/default/files/pdf/dravidian-indus.pdf"
+      ],
+      [
+        "B. B. Lal",
+        "The Earliest Civilization of South Asia: Rise, Maturity and Decline, appendix",
+        "https://www.aryanbooks.com/details.php?prod_id=322&title="
+      ],
+      [
+        "R. S. Sharma",
+        "Was the Harappan Culture Vedic?",
+        "https://journals.sagepub.com/doi/10.1177/037698360503200201"
+      ]
+    ]
+  ],
+  [
+    "Coming of the Aryans",
+    [
+      [
+        "David Reich",
+        "Who We Are and How We Got Here, ‘The Collision That Formed India’, pp. 122–140",
+        "https://india.oup.com/product/who-we-are-and-how-we-got-here-9780198831440/"
+      ],
+      [
+        "David Reich et al.",
+        "Reconstructing Indian population history (2009)",
+        "https://www.nature.com/articles/nature08365"
+      ],
+      [
+        "Vagheesh M. Narasimhan et al.",
+        "The formation of human populations in South and Central Asia (2019)",
+        "https://pubmed.ncbi.nlm.nih.gov/31488661/"
+      ],
+      [
+        "Vasant Shinde et al.",
+        "An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers (2019)",
+        "https://pubmed.ncbi.nlm.nih.gov/31495572/"
+      ],
+      [
+        "R. S. Sharma",
+        "India’s Ancient Past, chapters 11–12",
+        "https://academic.oup.com/book/27690"
+      ],
+      [
+        "Srinath Perur",
+        "The origins of Indians: What our genes are telling us",
+        "https://fountainink.in/reportage/the-origins-of-indians"
+      ]
+    ]
+  ],
+  [
+    "The Vedic Age",
+    [
+      [
+        "Uma Chakravarti",
+        "Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State (1993)",
+        "https://www.jstor.org/stable/4399556"
+      ],
+      [
+        "Irfan Habib and Vijay Kumar Thakur",
+        "The Vedic Age and the Coming of Iron, c. 1500–700 BC",
+        "https://cup.columbia.edu/book/a-peoples-history-of-india-3/9789382381716/"
+      ],
+      [
+        "Romila Thapar",
+        "Early India, pp. 98–136",
+        "https://www.penguin.co.in/book/the-penguin-history-of-early-india/"
+      ],
+      [
+        "R. C. Majumdar",
+        "Ancient India, pp. 33–78",
+        "https://www.motilalbanarsidass.com/products/ancient-india-r-c-majumdar"
+      ],
+      [
+        "R. S. Sharma",
+        "India’s Ancient Past, the early and later Vedic chapters",
+        "https://academic.oup.com/book/27690"
+      ]
+    ]
+  ],
+  [
+    "Sikh Texts, Kabir and Shrine Life",
+    [
+      [
+        "Guru Granth Sahib",
+        "Guru Granth Sahib, ang 967, Rāmkalī kī Vār by Satta and Balwand, stanza 3; Sant Singh Khalsa translation alongside Gurmukhi",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=KeertanPage&K=967&L=13&id=41568"
+      ],
+      [
+        "Guru Granth Sahib",
+        "Guru Granth Sahib, ang 967, Manmohan Singh translation for comparison",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=967&g=1&h=1&k=2&p=0&r=0&t=2"
+      ],
+      [
+        "Linda Hess",
+        "Linda Hess, ‘A Scorching Fire, a Cool Pool’, Bodies of Song (2015), pp. 258–265 and pp. 292–295.",
+        "https://eklavya.in/pdfs/kabir_initiative/Kabir-Bodies_of_Song-Linda_Hess-%282015%29Chapter-6.pdf#page=23"
+      ],
+      [
+        "Guru Granth Sahib",
+        "Guru Granth Sahib, ang 324, Gauṛī, Kabir, hymn ending 4.7; Gurmukhi and Sant Singh Khalsa’s translation.",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=324&g=1&h=1&k=0&p=0&r=1&t=1"
+      ],
+      [
+        "Mikko Viitamäki",
+        "Mikko Viitamäki, Meditative Practice, Aesthetics and Entertainment: Music in an Indian Sufi Shrine, in Michel Boivin and Rémy Delage, eds., Devotional Islam in Contemporary South Asia (Routledge, 2016), especially pp. 107–115.",
+        "https://researchportal.helsinki.fi/en/publications/meditative-practice-aesthetics-and-entertainment-music-in-an-indi/"
+      ],
+      [
+        "Archnet",
+        "Archnet, Nizam-ud-Din Auliya Shrine Complex, architectural survey and archive.",
+        "https://www.archnet.org/sites/1580"
+      ]
+    ]
+  ],
+  [
+    "Sarna and the Census",
+    [
+      [
+        "Census of India 2011",
+        "Census of India 2011, C-01 main population-by-religion table",
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/11361"
+      ],
+      [
+        "Census of India 2011",
+        "Census of India 2011, C-01 Appendix, details of Other Religions and Persuasions",
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/11398"
+      ],
+      [
+        "Radhika Borde",
+        "Radhika Borde, New Roles for Indigenous Women in an Indian Eco-Religious Movement, Religions 10, no. 10 (2019), §§4.2–4.4",
+        "https://www.mdpi.com/2077-1444/10/10/554"
+      ],
+      [
+        "Office of the Registrar General",
+        "Office of the Registrar General, 2011 Household Schedule, questions 7–8",
+        "https://censusindia.gov.in/nada/index.php/catalog/1366/download/4478/Pesreport.pdf#page=95"
+      ],
+      [
+        "Office of the Registrar General",
+        "Office of the Registrar General, Social Studies Division, §§1.2–1.2.1, collection, processing and publication of religion returns",
+        "https://censusindia.gov.in/census.website/sites/default/files/2022-05/SSDIV-ENG.pdf#page=3"
+      ]
+    ]
+  ],
+  [
+    "Science and Scripture",
+    [
+      [
+        "Galileo Galilei",
+        "Galileo Galilei, Sidereus Nuncius (1610), Jupiter observations for 7–13 January, trans. Edward Stafford Carlos",
+        "https://sidereusnuncius.org/"
+      ],
+      [
+        "Aristotle",
+        "Aristotle, On the Heavens, II.13–14, especially II.14 on the eclipse and stars, trans. J. L. Stocks",
+        "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+      ],
+      [
+        "NASA",
+        "NASA, Apollo 8: Christmas at the Moon, mission account and Christmas Eve broadcast",
+        "https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon/"
+      ],
+      [
+        "Genesis 1",
+        "Genesis 1, Hebrew and Revised JPS translation (2023), verses 1–5, 11–19 and 24–31",
+        "https://www.sefaria.org/Genesis.1"
+      ],
+      [
+        "Job 40:25–41:26",
+        "Job 40:25–41:26, Hebrew and Revised JPS translation. The cited verses are numbered differently in some editions.",
+        "https://www.sefaria.org/Job.40.25-41.26"
+      ],
+      [
+        "Job 38–39",
+        "Job 38–39, the beginning of the speech from the storm",
+        "https://www.sefaria.org/Job.38-39"
+      ]
+    ]
+  ]
 ]

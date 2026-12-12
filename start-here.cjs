@@ -29,6 +29,11 @@ const rounds=[
   ['when-verse-became-song','Listen to three ways of singing the same invitation to Agni.'],
   ['what-you-leave-in-the-field','The Torah tells a landowner to leave part of the crop for others to gather.'],
   ['cochin-copper-plates','The Cochin plates name the recipient of a royal grant and the privileges he was given.']
+ ] ,
+ [
+  ['langar-and-caste','The hymn remembers Khivi and the kheer. The village study asks who got to sit in the row.'],
+  ['galileo-moving-earth','On the first night Galileo saw three lights beside Jupiter. The next night they had moved.'],
+  ['sarna-census-code','Sarna is missing from the main census table. Nearly fifty lakh people are counted by name in its appendix.']
  ]
 ];
 // Midnight Monday, 7 December 2026, India Standard Time.

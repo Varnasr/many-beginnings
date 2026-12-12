@@ -229,6 +229,26 @@
     "bytes": 3781796,
     "sha256": "3d08c13d1b239b7e99eb54d3e4071a2fd97e190a1f93f6cf404e4ed78cc88928"
   },
+  "langar-and-caste-female.mp3": {
+    "key": "langar-and-caste-female-4cf15ee47ca09ab3.mp3",
+    "bytes": 2550476,
+    "sha256": "4cf15ee47ca09ab354cead855aee85edba0ff863451bc3709aaa79c84cde3e1d"
+  },
+  "langar-and-caste-male.mp3": {
+    "key": "langar-and-caste-male-9bc86a76d14e5b8d.mp3",
+    "bytes": 2950076,
+    "sha256": "9bc86a76d14e5b8da4c05776f37a20990011be9ad89c56e19d99b57b9849b39f"
+  },
+  "listening-at-nizamuddin-female.mp3": {
+    "key": "listening-at-nizamuddin-female-60b91d9aceccb522.mp3",
+    "bytes": 2857316,
+    "sha256": "60b91d9aceccb5220cf4a4757915e559466b324f838aaddfc87673ad0e00dc9a"
+  },
+  "listening-at-nizamuddin-male.mp3": {
+    "key": "listening-at-nizamuddin-male-a5a06162993b3818.mp3",
+    "bytes": 3260516,
+    "sha256": "a5a06162993b3818eca3010078872bccef95c161ba23ffcb91b17b34b158d20a"
+  },
   "madurai-haplogroups-female.mp3": {
     "key": "madurai-haplogroups-female-9211ddecfa7c7ee3.mp3",
     "bytes": 2697956,
@@ -369,6 +389,16 @@
     "bytes": 2993636,
     "sha256": "eb26d1f1a9280309d95a487c4d178f1e3c98d71e5c111b138cfabede06763c07"
   },
+  "sarna-census-code-female.mp3": {
+    "key": "sarna-census-code-female-4b4188a7a5a6f504.mp3",
+    "bytes": 2741996,
+    "sha256": "4b4188a7a5a6f504023148726db882271979b6d4adce2c203b379dd1478b8ca9"
+  },
+  "sarna-census-code-male.mp3": {
+    "key": "sarna-census-code-male-b7a4d040f6faf31d.mp3",
+    "bytes": 3150236,
+    "sha256": "b7a4d040f6faf31d8a3029f0b5c56e0f48e378c192d7784c1cbfdbfcb94bdc59"
+  },
   "sarna-sacred-grove-female.mp3": {
     "key": "sarna-sacred-grove-female-9a16394ee45a8484.mp3",
     "bytes": 3340076,
@@ -388,6 +418,16 @@
     "key": "self-male-aff9387045c9f896.mp3",
     "bytes": 3889916,
     "sha256": "aff9387045c9f896fed937f57b64307c6cbfc18a7295f1f3cff58e4aba4c1416"
+  },
+  "singing-kabir-female.mp3": {
+    "key": "singing-kabir-female-50446d067dc44f9d.mp3",
+    "bytes": 2606156,
+    "sha256": "50446d067dc44f9daa99c82b8db086c973eca492a2e7fc102242061d81078f3a"
+  },
+  "singing-kabir-male.mp3": {
+    "key": "singing-kabir-male-786fbd6ca64b9e0d.mp3",
+    "bytes": 3011276,
+    "sha256": "786fbd6ca64b9e0d26e3b28bb3ddf55e81ca25f63ac63384d6851117b34579ae"
   },
   "sita-two-ordeals-female.mp3": {
     "key": "sita-two-ordeals-female-847ab2994dd34b72.mp3",

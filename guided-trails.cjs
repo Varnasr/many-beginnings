@@ -126,17 +126,45 @@ const guides = [
       "Follow the name Sarasvatī from hymn to pilgrimage",
       "#where-balarama-goes-to-bathe"
     ]
-  }
+  },
+{
+  "id": "science-and-scripture",
+  "topic": 7,
+  "image": "art/subject-science.webp",
+  "label": "Science and Scripture",
+  "title": "Science and Scripture",
+  "intro": "Follow a set of marks Galileo made beside Jupiter, a reading from Apollo 8 and an argument about dragon bones. At each stop, ask what the evidence can distinguish.",
+  "stops": [
+    [
+      "galileo-moving-earth",
+      "A curved shadow, a pendulum and a shifting star answer different questions about Earth."
+    ],
+    [
+      "light-before-the-sun",
+      "Read what happens on the first and fourth days of Genesis, then see what a microwave measurement can date."
+    ],
+    [
+      "leviathan-dragon-bones",
+      "Compare the creature in Job with records of fossil bones and a test of the dinosaur-griffin hypothesis."
+    ]
+  ],
+  "prompt": "Which claims can you check against a physical record? Which depend on how a text or story was passed on?",
+  "extra": [
+    "origins",
+    "Read a Vedic hymn on beginnings",
+    "#before-the-distinction-is-available"
+  ]
+}
 ];
 
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Trails';
-  const desc = 'Four routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
+  const desc = 'Reading routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
   const heading = g => titleText(g.title);
   const trailImage = g => {
     const [width,height] = g.image === 'art/who-gets-to-leave.webp' ? [960,640]
-      : g.image === 'art/when-verse-became-song.webp' ? [560,400] : [1440,960];
+      : g.image === 'art/when-verse-became-song.webp' ? [560,400] : g.image === 'art/subject-science.webp' ? [900,600] : [1440,960];
     return '<img src="/' + g.image + '" width="' + width + '" height="' + height + '" alt="">';
   };
   const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';

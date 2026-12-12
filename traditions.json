@@ -58,7 +58,8 @@
     "intro": "Start with a named community and place. The essays keep Sarna and the Santal Jaher distinct and ask who looks after a sacred place, who conducts a rite and how people name their own practice.",
     "essays": [
       "sarna-sacred-grove",
-      "santal-jaher-than"
+      "santal-jaher-than",
+      "sarna-census-code"
     ],
     "related": []
   },
@@ -70,7 +71,9 @@
       "syriac-kerala",
       "naga-baptist-christianity",
       "carpenter-from-nazareth",
-      "the-books-ethiopia-kept"
+      "the-books-ethiopia-kept",
+      "galileo-moving-earth",
+      "light-before-the-sun"
     ],
     "related": [
       "mary-in-two-scriptures",
@@ -83,7 +86,9 @@
     "intro": "The records of a community in Kerala and a rabbinic argument about law call for different ways of reading. Start with an object or a passage and ask how an obligation becomes binding.",
     "essays": [
       "cochin-copper-plates",
-      "rabbinic-disagreement"
+      "rabbinic-disagreement",
+      "light-before-the-sun",
+      "leviathan-dragon-bones"
     ],
     "related": [
       "what-you-leave-in-the-field",
@@ -96,7 +101,8 @@
     "intro": "A legal argument and a devotional text ask different things of their readers. Follow the sources jurists use to answer a new question, then see what a vernacular tradition can tell us about its own audience.",
     "essays": [
       "islamic-legal-reasoning",
-      "islam-dakhani-deccan"
+      "islam-dakhani-deccan",
+      "listening-at-nizamuddin"
     ],
     "related": [
       "mary-in-two-scriptures",
@@ -116,6 +122,20 @@
       "justice-after-death",
       "historian-frame",
       "cochin-copper-plates"
+    ]
+  },
+  {
+    "id": "sikh",
+    "name": "Sikh Traditions",
+    "intro": "Begin with the meal served in a gurdwara. Read a hymn that remembers Mata Khivi, a Sikh code that sets out who may eat in the row, and accounts from worshippers. Then follow Kabir’s verses from the Guru Granth Sahib into a gathering in Dewas.",
+    "essays": [
+      "langar-and-caste",
+      "singing-kabir",
+      "what-you-leave-in-the-field"
+    ],
+    "related": [
+      "authority",
+      "listening-at-nizamuddin"
     ]
   }
 ]

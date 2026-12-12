@@ -117,5 +117,22 @@
       "slug": "menstruation-and-religion",
       "reason": "Who stands at which threshold is another question rules about ritual ask."
     }
+  },
+  "science": {
+    "intro": [
+      "Galileo draws the lights beside Jupiter. Three astronauts read Genesis from lunar orbit. In Job, God asks a man if he can catch a creature with a fishhook. Each essay starts by asking what somebody saw, wrote or measured.",
+      "Read the essays together to compare how a telescope, a biblical commentary and a fossil can change a question, and why each leaves some questions open."
+    ],
+    "start": "galileo-moving-earth",
+    "startReason": "Begin with three marks beside Jupiter. Follow the difference between seeing something new and deciding what it proves.",
+    "pair": {
+      "from": "light-before-the-sun",
+      "to": "leviathan-dragon-bones",
+      "reason": "Compare two familiar biblical images with the observations people propose as their scientific counterparts."
+    },
+    "cross": {
+      "slug": "origins",
+      "reason": "Read a Vedic hymn and a Daoist text that pose their own questions about beginnings."
+    }
   }
 }
