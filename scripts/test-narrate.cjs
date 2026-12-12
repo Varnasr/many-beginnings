@@ -19,3 +19,13 @@ test('native-script pronunciations do not alter surrounding English or the print
  const e=essays.find(e=>e.slug==='karna-debt');
  assert.ok(chunks(e,2300,true).join(' ').length<chunks(e).join(' ').length);
 });
+
+test('spoken references expand Roman chapters and Arabic verse numbers without changing the essay',()=>{
+ assert.equal(spoken('Manu IX.172 and IX.173 (IX.158–160). [10]'),
+   'मनु chapter nine, verse one hundred and seventy-two and chapter nine, verse one hundred and seventy-three (chapter nine, verses one hundred and fifty-eight to one hundred and sixty).');
+ assert.equal(spoken('section CXLVI and Book IV. I will read.'),'section one hundred and forty-six and Book four. I will read.');
+ assert.equal(spoken('Adhiratha and Krishna.'),'अधिरथा and कृष्णा.');
+ const e=essays.find(e=>e.slug==='karna-debt');
+ assert.ok(e.body.some(p=>p.includes('IX.172')));
+ assert.ok(!chunks(e).some(p=>/\bIX\.\d/.test(p)));
+});

@@ -18,3 +18,5 @@ for (const { file, count, bytes, sha256 } of entries) {
   fs.mkdirSync(output, { recursive: true });
   fs.writeFileSync(path.join(output, file), audio);
 }
+
+module.exports = Object.fromEntries(entries.map(({ file, sha256 }) => [file, sha256.slice(0, 12)]));

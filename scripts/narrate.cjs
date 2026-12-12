@@ -7,7 +7,32 @@ const pronunciation=require('../narration-pronunciation.json');
 const normalized=Object.fromEntries(Object.entries(pronunciation).map(([k,v])=>[k.toLowerCase(),v]));
 const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const pronRe=new RegExp('(?<![\\p{L}\\p{M}])('+Object.keys(normalized).sort((a,b)=>b.length-a.length).map(escapeRegex).join('|')+')(?![\\p{L}\\p{M}])','giu');
-function spoken(text) { return plain(text).replace(pronRe,m=>normalized[m.toLowerCase()]||m); }
+function romanValue(text) {
+ if(!text||!/^M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/.test(text))return null;
+ const digits={I:1,V:5,X:10,L:50,C:100,D:500,M:1000};
+ return [...text].reduce((n,d,i)=>n+(digits[d]<digits[text[i+1]]?-digits[d]:digits[d]),0);
+}
+function cardinal(number) {
+ const low=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+ const tens=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+ if(!Number.isInteger(number)||number<0||number>9999)return String(number);
+ if(number<20)return low[number];
+ if(number<100)return tens[Math.floor(number/10)]+(number%10?'-'+low[number%10]:'');
+ const base=number<1000?100:1000;
+ const remainder=number%base;
+ return cardinal(Math.floor(number/base))+(base===100?' hundred':' thousand')+(remainder?(remainder<100?' and ':' ')+cardinal(remainder):'');
+}
+function spokenReferences(text) {
+ return text.replace(/\b([IVXLCDM]{1,12})\.(\d{1,4})(?:\s*[–—-]\s*(\d{1,4}))?\b/g,(match,roman,first,last)=>{
+  const chapter=romanValue(roman);if(!chapter)return match;
+  return 'chapter '+cardinal(chapter)+', verse'+(last?'s ':' ')+cardinal(Number(first))+(last?' to '+cardinal(Number(last)):'');
+ }).replace(/\b(chapter|section|book|volume|part)\s+([IVXLCDM]{1,12})\b/gi,(match,label,roman)=>{
+  // Uppercase only: never expand ordinary words or a bare personal pronoun.
+  if(roman!==roman.toUpperCase())return match;
+  const value=romanValue(roman);return value?label+' '+cardinal(value):match;
+ });
+}
+function spoken(text) { return spokenReferences(plain(text)).replace(pronRe,m=>normalized[m.toLowerCase()]||m); }
 
 const segmenter=new Intl.Segmenter('en-IN',{granularity:'sentence'});
 function plain(text){

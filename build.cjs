@@ -1,5 +1,5 @@
 const fs=require('node:fs'), path=require('node:path');
-require('./scripts/assemble-audio.cjs');
+const audioRevisions=require('./scripts/assemble-audio.cjs');
 const E=require('./all-essays.cjs'), N=require('./listening-notes.json');
 const learning=require('./essay-learning.json');
 const A=Object.fromEntries(E.map(x=>[x.slug,x]));
@@ -336,7 +336,7 @@ return '<aside class="takeaways"><p class="eyebrow">Key takeaways</p><ul>'+m.tak
 const essayDownloads=x=>{
  const pdf='notes/'+x.slug+'.pdf';
  if(!fs.existsSync('docs/'+pdf))throw Error('Missing study PDF: '+x.slug);
- const versions=[['male','Girish · Documentary'],['female','Simran · Documentary']].map(([id,label])=>['audio/'+x.slug+'-'+id+'.mp3',label]).filter(([src])=>fs.existsSync('docs/'+src));
+ const versions=[['male','Girish · Documentary'],['female','Simran · Documentary']].map(([id,label])=>['audio/'+x.slug+'-'+id+'.mp3',label]).filter(([src])=>fs.existsSync('docs/'+src)).map(([src,label])=>{const rev=audioRevisions[path.basename(src)];return [rev?src+'?v='+rev:src,label];});
  const voiceSelect=versions.length<2?'':'<label>Narrator <select>'+versions.map(([src,label])=>'<option value="/'+src+'">'+e(label)+'</option>').join('')+'</select></label>';
  const audio=versions.length?'<details class="essay-listen" id="listen" data-recorded-voices><summary>Listen</summary><p>Indian English narration generated with Sarvam. Choose a voice below.</p>'+voiceSelect+'<audio controls preload="none" src="/'+versions[0][0]+'" aria-label="Essay narration"></audio></details>':'';
  return '<div class="essay-resources" aria-label="Study options"><a class="essay-pdf" href="/'+pdf+'" download>Download Study Notes <span>PDF</span></a>'+audio+'</div>';
