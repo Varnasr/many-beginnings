@@ -1,0 +1,112 @@
+/* Homepage only. Leave the reading experience and its settings alone. */
+.page-home .gallery-entrance {
+  --gallery-ink:#fff9ff;
+  --gallery-soft:#eadfeb;
+  --gallery-accent:#f1c3ff;
+  --gallery-line:#826d85;
+  background:#18121f;
+  color:var(--gallery-ink);
+}
+.page-home .header{
+  --forest:#18121f;
+  --gold:#f1c3ff;
+  --cream:#fff9ff;
+  border-bottom:1px solid #564459!important;
+}
+.gallery-mast.container,.exhibit.container{
+  width:min(1280px,calc(100% - clamp(2rem,8vw,8rem)));
+}
+.gallery-mast{
+  display:flex;justify-content:space-between;align-items:end;gap:.65rem 1.5rem;
+  padding-block:clamp(1rem,2.1vw,2.1rem) clamp(.9rem,1.5vw,1.5rem)
+}
+.gallery-name{min-width:0}
+.page-home .gallery-name #site-title{
+  font:400 clamp(2.55rem,5.1vw,5.2rem)/1.08 var(--serif)!important;
+  color:var(--gallery-ink)!important;text-align:left;letter-spacing:-.048em;
+  margin:0;padding-bottom:.08em;
+}
+.gallery-name h1 em{color:var(--gallery-accent)}
+.gallery-name p,.gallery-domain{font-size:.93rem;color:var(--gallery-soft);margin-top:.14rem}
+.gallery-links{text-align:right}
+.gallery-links nav{justify-content:flex-end;gap:.15rem 1rem;flex-wrap:wrap}
+.gallery-links nav a,.object-read{color:var(--gallery-accent);text-decoration:underline;text-underline-offset:.22em}
+.gallery-entrance :is(a,button):focus-visible{outline-color:var(--gallery-accent);outline-offset:3px}
+.exhibit{
+  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.86fr);
+  grid-template-areas:"picture caption" "film film";
+  gap:0 clamp(1.4rem,4vw,4.2rem);padding-bottom:clamp(1.15rem,2.1vw,2rem)
+}
+.object-picture{
+  grid-area:picture;display:block;background:#211929;
+  height:clamp(17rem,34vw,36rem);min-width:0;
+}
+.object-picture img{display:block;width:100%;height:100%;object-fit:contain}
+.object-caption{grid-area:caption;align-self:center;min-width:0;border-top:1px solid var(--gallery-line);padding-top:1rem}
+.object-subject{color:var(--gallery-accent);font-size:.91rem;letter-spacing:.035em}
+.object-title{
+  font:400 clamp(2.4rem,4.65vw,5.25rem)/1.04 var(--serif);letter-spacing:-.045em;
+  margin:.48rem 0 .7rem;overflow-wrap:anywhere;text-wrap:balance
+}
+.object-title a{text-decoration:none;color:inherit}
+.object-title a:hover{text-decoration:underline;text-decoration-color:var(--gallery-accent);text-decoration-thickness:.045em}
+.object-deck{font:400 clamp(1.09rem,1.5vw,1.42rem)/1.4 var(--serif);max-width:36ch;color:var(--gallery-soft)}
+.object-read{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;margin-top:.35rem;font-weight:650}
+.object-controls{display:flex;align-items:center;gap:.65rem;margin-top:clamp(.7rem,2vw,1.8rem)}
+.object-controls button{
+  display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--gallery-line);
+  font:400 1.7rem/.85 var(--sans);background:#211929;color:var(--gallery-ink);padding:0 0 .15rem
+}
+.object-controls button:hover{background:var(--gallery-accent);color:#18121f}
+.object-position{font-size:.83rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.filmstrip{
+  grid-area:film;display:flex;align-items:center;gap:.55rem;max-width:100%;min-width:0;
+  padding:.8rem 4px .45rem;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ad9bb1 transparent
+}
+.film-frame{flex:0 0 clamp(3.9rem,5.5vw,5.7rem);height:clamp(2.78rem,3.8vw,3.85rem);padding:.18rem;background:#211929;border:1px solid var(--gallery-line);opacity:.8;border-radius:0}
+.film-frame[aria-pressed="true"]{opacity:1;border:2px solid var(--gallery-accent)}
+.film-frame:is(:hover,:focus-visible){opacity:1}
+.film-frame img{display:block;width:100%;height:100%;object-fit:contain}
+.gallery-entrance [hidden]{display:none}
+.page-home main > .home-start{width:min(1150px,calc(100% - 4.5rem));margin:clamp(2.1rem,5vw,4.4rem) auto}
+.page-home main > .home-start h2,.gallery-about h2{font:400 clamp(2rem,3.6vw,3.3rem)/1.1 var(--serif);letter-spacing:-.035em;color:var(--ink);margin-bottom:.65rem}
+.page-home main > .home-start ul{border-color:var(--line)}
+.page-home main > .home-start li+li{border-color:var(--line)}
+.page-home main > .home-start li>a{grid-template-columns:minmax(3rem,1fr) minmax(0,1.2fr) auto;padding-block:.72rem}
+.page-home main > .home-start img{object-fit:contain}
+.page-home main > .home-start small{color:var(--muted)}
+.page-home .home-start .home-start-arrow{color:var(--accent)}
+.page-home main > .home-start a:focus-visible{outline-color:var(--plum)}
+.gallery-about{
+  display:grid;grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr);align-items:start;gap:clamp(1rem,4vw,4rem);
+  padding:clamp(1.1rem,3vw,2.5rem);background:var(--field);border:1px solid var(--line);margin-block:clamp(2rem,5vw,4rem)
+}
+.gallery-about img{width:100%;height:auto;display:block}
+.gallery-about-copy{font:400 clamp(1.12rem,1.7vw,1.35rem)/1.55 var(--serif);max-width:67ch}
+.gallery-about-copy p+p{margin-top:.9em}
+.dys .object-title,.dys .page-home .gallery-name #site-title{
+  font-size:clamp(1.8rem,4vw,3.3rem)!important;line-height:1.24!important;letter-spacing:0;overflow-wrap:anywhere;
+}
+@media(max-width:720px){
+  .gallery-mast{display:block}
+  .page-home .gallery-name #site-title{font-size:clamp(2.2rem,9.4vw,3.7rem)!important}
+  .gallery-links{display:flex;align-items:center;flex-wrap:wrap-reverse;gap:.25rem .8rem;text-align:left;margin-top:.35rem}
+  .gallery-links nav{justify-content:flex-start;gap:0 .9rem}
+  .gallery-links nav a,.gallery-domain{font-size:.8rem}
+  .gallery-links nav a{min-height:44px}
+  .exhibit{grid-template-columns:minmax(0,1fr);grid-template-areas:"picture" "caption" "film"}
+  .object-picture{height:auto;aspect-ratio:1.5}
+  .object-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.14rem .4rem;border:0;padding-top:.6rem}
+  .object-subject{align-self:center;grid-area:1/1;font-size:.83rem;letter-spacing:0}
+  .object-title{grid-column:1/-1;grid-row:2;font-size:clamp(2rem,8.1vw,3.4rem);margin:.07rem 0 .12rem;text-wrap:initial}
+  .object-deck{grid-column:1/-1;max-width:none}
+  .object-read{grid-column:1;margin-top:0;justify-self:start}
+  .object-controls{grid-area:1/2;margin:0;gap:.3rem}
+  .filmstrip{padding-top:.35rem;gap:.42rem}
+  .gallery-about{grid-template-columns:minmax(0,1fr)}
+  .gallery-about img{width:min(100%,20rem)}
+  .page-home main > .home-start{width:calc(100% - 2rem)}
+  .page-home main > .home-start li>a{grid-template-columns:4rem minmax(0,1fr) auto}
+  .dys .object-caption{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem}
+  .dys .object-subject{align-self:flex-start}
+}

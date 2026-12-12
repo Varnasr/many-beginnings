@@ -140,3 +140,19 @@ for(const route of entries){
  for(const [,id] of nav.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),'Broken section link '+route+'#'+id);
  assert.ok(html.includes('data-copy=')&&html.includes(url),'Essay shares are missing '+url);
 }
+
+// The homepage gallery is an additional way in, not a second essay catalogue.
+const galleryHome = fs.readFileSync(path.join(root,'index.html'),'utf8');
+const galleryMeta = galleryHome.match(/<script type="application\/json">([^<]+)<\/script>/);
+assert.ok(galleryMeta, 'Missing homepage Object Gallery');
+const galleryEntries = JSON.parse(galleryMeta[1]);
+assert.equal(galleryEntries.length, 7, 'Unexpected Object Gallery selection');
+for (const entry of galleryEntries) {
+  const slug = entry.url.match(/^\/essays\/([^/]+)\/$/)?.[1];
+  assert.ok(slugs.has(slug), 'Gallery link does not lead to a published essay: ' + entry.url);
+  assert.equal(entry.title, essays.find(essay => essay.slug === slug).title);
+  assert.ok(entry.art[1] && fs.existsSync(path.join(root,entry.art[0])), 'Missing gallery art or alt text: ' + slug);
+}
+for (const marker of ['id="start-here"', 'id="notebook"', 'id="about-the-notebook"', 'data-featured', 'id="searchDialog"', 'guided-home', 'traditions-strip']) {
+  assert.ok(galleryHome.includes(marker), 'Homepage lost entry point: ' + marker);
+}
