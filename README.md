@@ -2,7 +2,7 @@
 
 Many Beginnings is Varna Sri Raman’s notebook on history, religion and philosophy, published by ImpactMojo. The essays read scripture, argument and historical evidence with particular attention to caste and gender.
 
-[Read the site](https://varnasr.github.io/many-beginnings/) · [Reading Room](https://varnasr.github.io/many-beginnings/reading/) · [Editorial Standard and Sources](https://varnasr.github.io/many-beginnings/editorial/) · [Corrections](https://varnasr.github.io/many-beginnings/corrections/) · [Support](https://varnasr.github.io/many-beginnings/support/)
+[Read the site](https://manyroots.in/) · [Reading Room](https://manyroots.in/reading/) · [Editorial Standard and Sources](https://manyroots.in/editorial/) · [Corrections](https://manyroots.in/corrections/) · [Support](https://manyroots.in/support/)
 
 ## Build and preview
 
@@ -22,7 +22,7 @@ Open `http://localhost:8000/` in a browser. Use the server rather than opening a
 
 | If you are changing… | Edit |
 | --- | --- |
-| Essay prose, citations or related readings | [essays.json](essays.json). See the [essay format](wiki/Authoring.md). |
+| Essay prose, citations or related readings | [essays.json](essays.json) and individual entries in [essay-additions](essay-additions). See the [essay format](wiki/Authoring.md). |
 | Essay features such as supplementary material and related displays | [essay-extras.json](essay-extras.json) and the corresponding rendering in [build.cjs](build.cjs). |
 | Public bibliography or listening notes | [reading-sources.json](reading-sources.json) or [listening-notes.json](listening-notes.json). |
 | Read by Tradition | [traditions.json](traditions.json) separates standalone essays and related readings. |
@@ -54,3 +54,7 @@ Indian-English narration is prerecorded and reviewed. The preview workflow rende
 ### Optional Traffic Counts
 
 Traffic analytics are off by default. To enable [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/get-started/) on the main domain, create a site in that account and put just its public beacon token and hostname in `web-analytics.json`. Do not put a Cloudflare API credential there. Rebuild and check the provider's incoming traffic. No beacon is added without a token; the configured beacon only runs on the specified hostname. Reader notes and self-checks do not send data.
+
+## Site Addresses and Previews
+
+Many Roots is the public address. Build metadata and the sitemap with `node build.cjs`. Generate the social JPEGs with `python -m pip install -r scripts/social-requirements.txt` and `python scripts/make-social-images.py`. Netlify runs both during deployment. GitHub Pages publishes compatibility redirects instead of a second site. The notes transfer page is deliberately available at old origins so readers can export browser-only notes; it is not indexed.

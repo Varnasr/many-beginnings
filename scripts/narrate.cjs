@@ -1,6 +1,6 @@
 const fs=require('node:fs'), path=require('node:path'), os=require('node:os');
 const {spawnSync}=require('node:child_process');
-const essays=require('../essays.json');
+const essays=require('../all-essays.cjs');
 const model='bulbul:v4-flash';
 const voices={male:'girish_en_documentary',female:'simran_en_narration'};
 const pronunciation=require('../narration-pronunciation.json');

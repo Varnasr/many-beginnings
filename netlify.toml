@@ -1,6 +1,6 @@
 [build]
   publish = "docs"
-  # docs/ is pre-built and committed; no build step needed.
+  command = "node build.cjs && python -m pip install -r scripts/social-requirements.txt && python scripts/make-social-images.py && node scripts/check-site.cjs"
 
 [[headers]]
   for = "/*"
@@ -16,3 +16,40 @@
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
+
+# Keep old deep links, and one page that can still read old-domain local notes.
+[[redirects]]
+  from = "https://beginnings.impactmojo.in/move-notes/"
+  to = "/move-notes/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://beginnings.impactmojo.in/move-notes/transfer.js"
+  to = "/move-notes/transfer.js"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://beginnings.impactmojo.in/*"
+  to = "https://manyroots.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://manybeginning.netlify.app/move-notes/"
+  to = "/move-notes/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://manybeginning.netlify.app/move-notes/transfer.js"
+  to = "/move-notes/transfer.js"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://manybeginning.netlify.app/*"
+  to = "https://manyroots.in/:splat"
+  status = 301
+  force = true

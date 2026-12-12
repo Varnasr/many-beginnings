@@ -2,7 +2,7 @@
 
 ## Essay record
 
-Edit `essays.json`. Each record contains:
+Edit `essays.json` for existing essays or add a single essay record to `essay-additions/<slug>.json`. Each record contains:
 
 | Field | Use |
 | --- | --- |

@@ -6,7 +6,7 @@
   const applause=document.querySelector('[data-applause]');
   if(applause&&globalThis.crypto?.getRandomValues){
     const button=applause.querySelector('button'), status=applause.querySelector('[role=status]');
-    const endpoint='https://beginnings.impactmojo.in/.netlify/functions/applause';
+    const endpoint='https://manyroots.in/.netlify/functions/applause';
     const storage='mb-applause-v1:'+slug;
     let value={token:'',clapped:false};
     try{

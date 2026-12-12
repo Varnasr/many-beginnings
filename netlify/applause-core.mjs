@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 
-const origins = new Set(['https://beginnings.impactmojo.in','https://varnasr.github.io']);
+const origins = new Set(['https://manyroots.in','https://beginnings.impactmojo.in','https://varnasr.github.io']);
 const tokenPattern = /^[a-f0-9]{32}$/;
 const maxReaders = 24000;
 const bodyLimit = 512;

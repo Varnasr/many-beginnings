@@ -1286,5 +1286,33 @@
     }
    ]
   }
+ },
+ "sugar-in-the-milk": {
+  "example": {
+   "title": "A Story in the Family Group",
+   "body": [
+    "Suppose a family has told the same story for years about why a grandmother left her village. Later, a letter turns up that tells you where she lived and when she wrote home. It may sit quite easily with the family story while leaving the reason she moved unresolved. As with the milk story and the record of a sacred fire at Navsari, putting the sources together is easier once you know what each can answer."
+   ]
+  },
+  "check": {
+   "question": "Which find speaks most directly to Zoroastrian religious practice at medieval Sanjan?",
+   "options": [
+    {
+     "label": "A fragment of glazed pottery made in West Asia.",
+     "correct": false,
+     "feedback": "The pot indicates connections across the sea. A pot can be passed between people of different faiths."
+    },
+    {
+     "label": "The remains of the excavated dakhma.",
+     "correct": true,
+     "feedback": "The structure is associated with Zoroastrian funerary practice. It does not tell us when the first refugees landed."
+    },
+    {
+     "label": "The bowl of milk in the widely told story.",
+     "correct": false,
+     "feedback": "The bowl belongs to a remembered story about hospitality. No bowl associated with the encounter has been identified."
+    }
+   ]
+  }
  }
 }

@@ -2,8 +2,8 @@ const test=require('node:test'),assert=require('node:assert/strict');
 const slugs=new Set(['a']);
 const api=()=>import('../netlify/applause-core.mjs');
 const token='a'.repeat(32), second='b'.repeat(32);
-function request(action,session=token,origin='https://beginnings.impactmojo.in',slug='a'){
- return new Request('https://beginnings.impactmojo.in/.netlify/functions/applause',{method:'POST',headers:{origin,'Content-Type':'application/json'},body:JSON.stringify({action,token:session,slug})});
+function request(action,session=token,origin='https://manyroots.in',slug='a'){
+ return new Request('https://manyroots.in/.netlify/functions/applause',{method:'POST',headers:{origin,'Content-Type':'application/json'},body:JSON.stringify({action,token:session,slug})});
 }
 function memory(){
  let current=null, version=0;

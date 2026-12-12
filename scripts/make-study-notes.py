@@ -20,7 +20,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://beginnings.impactmojo.in"
+SITE = "https://manyroots.in"
 BLUE = colors.HexColor("#244962")
 INK = colors.HexColor("#222a2f")
 MUTED = colors.HexColor("#586673")
@@ -215,7 +215,7 @@ def main():
     cli.add_argument("--out",type=Path,default=ROOT/"docs/notes")
     cli.add_argument("--essay",help="Render only the supplied essay slug")
     args=cli.parse_args()
-    essays=load("essays.json")
+    essays=load("essays.json")+[load("essay-additions/"+p.name) for p in sorted((ROOT/"essay-additions").glob("*.json"))]
     if args.essay:
         essays=[e for e in essays if e["slug"]==args.essay]
         if not essays:

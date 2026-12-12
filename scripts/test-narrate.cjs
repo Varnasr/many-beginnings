@@ -1,6 +1,6 @@
 const test=require('node:test'), assert=require('node:assert/strict');
 const {spoken,chunks,voices}=require('./narrate.cjs');
-const essays=require('../essays.json');
+const essays=require('../all-essays.cjs');
 test('all essays split on sentence boundaries and exclude markup and references',()=>{
  for(const e of essays){
    const parts=chunks(e);

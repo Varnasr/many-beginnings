@@ -23,10 +23,11 @@ jobs:
           node scripts/check-site.cjs
           test -s docs/index.html
           test -s docs/search-index.js
-      - name: Upload only the built site
+          node scripts/build-pages-redirects.cjs
+      - name: Upload the old-address redirects
         uses: actions/upload-pages-artifact@v4
         with:
-          path: docs
+          path: pages-redirects
   deploy:
     needs: build
     runs-on: ubuntu-latest

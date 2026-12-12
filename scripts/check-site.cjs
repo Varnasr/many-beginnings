@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..', 'docs');
-const essays = require('../essays.json');
+const essays = require('../all-essays.cjs');
 const extras = require('../essay-extras.json');
 const marginalia = require('../essay-marginalia.json');
 const analytics = require('../web-analytics.json');
@@ -117,3 +117,26 @@ for (const t of guides) {
  assert.ok(fs.readFileSync(path.join(root,'essays',extra,'index.html'),'utf8').includes('id="'+anchor.slice(1)+'"'));
 }
 console.log('Checked ' + entries.length + ' routes, their footers, citation targets and reader-help search entries.');
+
+// Search crawlers and social scrapers should read useful metadata without JS.
+const origin='https://manyroots.in';
+const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+assert.deepEqual(new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])),new Set(entries.map(e=>origin+'/'+(e?e+'/':''))));
+assert.match(fs.readFileSync(path.join(root,'robots.txt'),'utf8'),/Sitemap: https:\/\/manyroots\.in\/sitemap\.xml/);
+for(const route of entries){
+ const html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
+ const url=origin+'/'+(route?route+'/':'');
+ assert.ok(html.includes('rel="canonical" href="'+url+'"')&&html.includes('property="og:url" content="'+url+'"'),route+' has incorrect canonical or OG URL');
+ const og=html.match(/property="og:image" content="https:\/\/manyroots\.in\/(social\/[a-z0-9-]+\.jpg)"/)?.[1];
+ assert.ok(og,route+' has no social JPEG');
+ if(fs.existsSync(path.join(root,'social')))assert.ok(fs.statSync(path.join(root,og)).size>1000,route+' has no rendered social JPEG');
+ if(!route.startsWith('essays/'))continue;
+ const jsonLD=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+ assert.equal(jsonLD['@type'],'Article');
+ assert.equal(jsonLD.mainEntityOfPage,url);
+ const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(ids.length,new Set(ids).size,'Duplicate HTML id in '+route);
+ const nav=html.match(/<nav class="essay-sections"[\s\S]*?<\/nav>/)[0];
+ for(const [,id] of nav.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),'Broken section link '+route+'#'+id);
+ assert.ok(html.includes('data-copy=')&&html.includes(url),'Essay shares are missing '+url);
+}
