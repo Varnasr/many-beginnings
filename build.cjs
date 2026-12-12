@@ -142,11 +142,10 @@ const index='<section class="notebook-index container" id="notebook"><header><h2
  return '<section class="notebook-section'+(plate?' has-plate':'')+'" id="'+id+'" aria-labelledby="'+id+'-title"><header><h3 id="'+id+'-title"><a class="subject-title-link" href="'+url+'">'+e(title)+'</a></h3><p>'+e(note)+'</p><a class="subject-more" href="'+url+'" aria-label="See all '+items.length+' essays in '+e(titleText(title))+'">See all '+items.length+' essays</a>'+(plate?'<figure class="notebook-plate" style="--plate-ratio:'+plate[2]+' / '+plate[3]+'">'+plateImg(plate)+'</figure>':'')+'</header><ul>'+items.slice(0,4).map((s,i)=>'<li'+(i>=2?' class="home-extra"':'')+'><a href="'+link(s)+'"><strong>'+e(A[s].title)+'</strong><small>'+e(A[s].deck)+'</small></a></li>').join('')+'</ul></section>';
 }).join('')+'</section>';
 
-const more='<section class="notebook-more"><div class="container"><div><h2>Keep Reading</h2><p>Use the reading map to find related essays, or go to the Reading Room for the books and texts they cite.</p></div><a href="/map/">See the reading map</a><a href="/timeline/">Explore the timeline</a><a href="/reading/">Visit the reading room</a><a href="/lexicon/">Look Up a Term</a></div></section>';
 const traditionStrip='<section class="container traditions-strip" aria-labelledby="traditions-strip-title"><div><h2 id="traditions-strip-title">Read by Tradition</h2><p>Start with one tradition, then follow its links to other essays.</p></div><a href="/traditions/">Browse traditions</a></section>';
 const guided=require('./guided-trails.cjs').render({e,link,A,save,shell,titleText});
 guided.savePages();
-save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+index+aboutNotebook+more,'home'));
+save('',shell('Many Beginnings | History, Religion and Philosophy','A notebook by ImpactMojo on Indian history, religion, philosophy, caste and gender, with essays and a reading map.',objectGallery+startHere+traditionStrip+guided.home+featured+index+aboutNotebook,'home'));
 const trail=(name,note,slugs)=>'<section class="trail"><h2>'+e(name)+'</h2><p>'+e(note)+'</p><ol>'+slugs.map(k=>'<li><a href="'+link(k)+'">'+e(A[k].title)+'</a></li>').join('')+'</ol></section>';
 const trails=[
 ['Archaeology and ancient texts','Read Dholavira’s ruins alongside a burial, a hymn and an argument about evidence.',['harappan-city','ancestry','vedic-evidence','pramana']],
