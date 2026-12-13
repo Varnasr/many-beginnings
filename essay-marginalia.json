@@ -2800,5 +2800,25 @@
       "tone": "distinction",
       "note": "The Buddhist discourse denies that the same consciousness travels unchanged. It still gives conditions for how consciousness arises."
     }
+  ],
+  "kant-on-promises": [
+    {
+      "tone": "distinction",
+      "note": "The difference between using a service and manipulating a person concerns what they can understand and choose."
+    },
+    {
+      "tone": "implication",
+      "note": "The lender’s freedom to refuse is part of what the deceptive promise takes out of the transaction."
+    }
+  ],
+  "leibniz-why-anything-at-all": [
+    {
+      "tone": "distinction",
+      "note": "An endless past would do away with a first date, not with the question Leibniz poses."
+    },
+    {
+      "tone": "implication",
+      "note": "Leibniz thinks different perspectives belong to one world. The example does not itself prove the proposed harmony."
+    }
   ]
 }

@@ -4,6 +4,7 @@ const {questions}=require('./reading-map.cjs');
 // Attach reviewed published essays to these lines. A missing optional essay is
 // not rendered or counted; any other missing route target is a build error.
 const schools=[
+ ['modern-european','Modern European Philosophy','Read particular arguments about explanation and obligation. These authors do not form a single school.',[]],
  ['rationalism','Indian Rationalism','Read arguments about public reason through the institutions and people that put them to work.',[],['indian-rationalists']],
  ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya-smoke-hill']],
  ['upanishads','Upaniṣadic Inquiry','Read individual dialogues, then follow their interpreters.',['neti-neti','texts-in-context','vedic-evidence']],
@@ -50,6 +51,7 @@ const relationTypes={
  editorial:['Reading comparison','We suggest reading these together; the connection does not imply descent or influence.'],
 };
 const connections=[
+ ['moral-judgment-and-promises','can-everyone-be-wrong','kant-on-promises','editorial','The morality essay asks what would make a judgment true. Kant’s promise case asks which principle can guide the act. Read them together without treating the questions as interchangeable.','Kant, Groundwork of the Metaphysics of Morals, 4:421–422','https://web.stanford.edu/~jsabol/certainty/readings/kant_groundwork.pdf'],
  ['ajivika-records','ajivika-name-in-stone','early-sceptics-king','documented','The same Buddhist discourse attributes distinct answers to Makkhali Gosāla, Ajita Kesakambala and Sañjaya. Its account is not a transcript from their communities.','Sāmaññaphala Sutta, DN 2','https://www.dhammatalks.org/suttas/DN/DN02.html'],
  ['two-arguments-from-smoke','when-smoke-is-evidence','navya-nyaya-smoke-hill','editorial','Both readings use smoke to ask what connects a sign to a conclusion. This comparison does not claim that Annambhaṭṭa borrowed a particular argument from Dharmakīrti.','Dharmakīrti, Nyāyabindu, chapter 2','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-nyAyabindu.htm'],
  ['mirror-and-elephant','kashmir-shaiva-recognition','the-elephant-that-wasnt-there','editorial','One image distinguishes a reflected city from its mirror; the other asks what it means for an elephant to appear without being there. Read the texts before treating their accounts of consciousness as equivalent.','Kṣemarāja, Pratyabhijñāhṛdaya 2 and commentary','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kSemarAja-pratyabhijJAhRdaya.htm'],

@@ -3163,5 +3163,61 @@
         }
       ]
     }
+  },
+  "kant-on-promises": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A tutor promises to refund an advance knowing that they will not return it. Compare that with a tutor who intends to refund it and is later unable to do so. The similar outcomes conceal different decisions at the time of the promise."
+      ]
+    },
+    "check": {
+      "question": "Why does Kant say a deceptive promise depends on other people keeping their commitments?",
+      "options": [
+        {
+          "label": "It would be harder to win trust if assurances were understood as devices for getting money.",
+          "correct": true,
+          "feedback": "The false promise gets its force from an expectation of genuine commitments."
+        },
+        {
+          "label": "The deception becomes true once enough people repeat it.",
+          "correct": false,
+          "feedback": "Collective repetition does not make an assurance sincere."
+        },
+        {
+          "label": "A person who does not repay necessarily meant to lie when borrowing.",
+          "correct": false,
+          "feedback": "Failure to repay and deliberately misleading someone at the start are different acts."
+        }
+      ]
+    }
+  },
+  "leibniz-why-anything-at-all": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A librarian traces an old edition to the bookseller who sold it. That explanation answers how this copy arrived. The separate question of why the publisher decided to print the book requires different evidence."
+      ]
+    },
+    "check": {
+      "question": "Suppose each geometry book was copied from a previous one. What is Leibniz still asking?",
+      "options": [
+        {
+          "label": "Which volume must have been the first in the endless series.",
+          "correct": false,
+          "feedback": "The example grants that there need not have been a first volume."
+        },
+        {
+          "label": "Who wrote the only correct theorem in the series.",
+          "correct": false,
+          "feedback": "The example is about explanation, not the truth of a theorem."
+        },
+        {
+          "label": "Why the series exists at all and why it is this series.",
+          "correct": true,
+          "feedback": "Explaining one link after another is different from supplying the kind of reason Leibniz asks for."
+        }
+      ]
+    }
   }
 }
