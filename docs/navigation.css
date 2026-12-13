@@ -1,3 +1,13 @@
+/* Navigation type is separate from the reading and accessibility fonts. */
+@font-face{
+  font-family:Inter;src:url("fonts/inter-navigation.woff2") format("woff2");
+  font-weight:100 900;font-style:normal;font-display:swap;
+}
+:root{--nav-type:Inter,system-ui,sans-serif}
+.header .head nav[aria-label="Primary"] a{
+  font-family:var(--nav-type);font-weight:550;
+}
+
 /* Keep all primary destinations visible, including on a narrow phone. */
 .nav-compact{display:none}
 @media(max-width:1000px){

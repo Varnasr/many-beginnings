@@ -27,7 +27,7 @@
   margin:0;padding-bottom:.08em;
 }
 .gallery-name h1 em{color:var(--gallery-accent);font-style:normal}
-.gallery-name p,.gallery-domain{font-size:.93rem;color:var(--gallery-soft);margin-top:.14rem}
+.gallery-name p{font-size:.93rem;color:var(--gallery-soft);margin-top:.14rem}
 .gallery-links{text-align:right}
 .gallery-links nav{justify-content:flex-end;gap:.15rem 1rem;flex-wrap:wrap}
 .gallery-links nav a,.object-read{color:var(--gallery-accent);text-decoration:underline;text-underline-offset:.22em}
@@ -95,7 +95,7 @@
   .page-home .gallery-name #site-title{font-size:clamp(1.79rem,8.15vw,3.35rem)!important}
   .gallery-links{display:flex;align-items:center;flex-wrap:wrap-reverse;gap:.25rem .8rem;text-align:left;margin-top:.35rem}
   .gallery-links nav{justify-content:flex-start;gap:0 .9rem}
-  .gallery-links nav a,.gallery-domain{font-size:.8rem}
+  .gallery-links nav a{font-size:.8rem}
   .gallery-links nav a{min-height:44px}
   .exhibit{grid-template-columns:minmax(0,1fr);grid-template-areas:"picture" "caption" "film"}
   .object-picture{height:auto;aspect-ratio:1.5}
@@ -129,7 +129,7 @@
   .page-home .gallery-name #site-title{letter-spacing:-.038em}
   .gallery-name h1 em{font-style:normal}
   .gallery-name p{font-size:.87rem;line-height:1.32}
-  .gallery-subtitle-prefix,.gallery-label-wide{display:none}
+  .gallery-label-wide{display:none}
   .gallery-label-compact{display:inline}
   .gallery-links{margin-top:0}
   .gallery-links nav{gap:0 1.12rem}
@@ -138,16 +138,23 @@
 }
 
 /* Put the address beside the site's name, not in the navigation block. */
-.gallery-name .gallery-domain{
-  color:var(--gallery-accent);font:680 clamp(1.1rem,2vw,1.45rem)/1.2 var(--sans);
-  letter-spacing:.012em;margin:.17rem 0 .24rem;
+.gallery-name .gallery-subtitle{
+  color:var(--gallery-accent);
+  font:italic 550 clamp(1.45rem,2.55vw,2.15rem)/1.05 "EB Garamond",Georgia,serif;
+  margin:.27rem 0 0;
+}
+.gallery-name .gallery-description{
+  margin:.78rem 0 0;line-height:1.42;
+}
+@media(max-width:600px){
+  .gallery-name .gallery-description{margin-top:.57rem}
 }
 
 .dys .page-home .gallery-name #site-title{font-family:var(--serif)!important}
 
 /* Notebook shortcuts have their own type, separate from primary navigation. */
 .gallery-links nav a{
-  font:650 clamp(.94rem,1.54vw,1.12rem)/1.35 Literata,Georgia,serif;
+  font:580 clamp(.91rem,1.4vw,1.04rem)/1.38 var(--nav-type,system-ui,sans-serif);
   text-underline-offset:.2em;text-decoration-thickness:.07em;
 }
 .dys .gallery-links nav a{font-family:var(--serif)}
