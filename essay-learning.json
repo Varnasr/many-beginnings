@@ -3107,5 +3107,61 @@
         }
       ]
     }
+  },
+  "can-everyone-be-wrong": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A public tap is moved. The vote and the distance to the next tap are facts you can establish separately. Ask whose route gets longer and what reason was given for assigning that burden to them."
+      ]
+    },
+    "check": {
+      "question": "A rule has unanimous support from those who were invited to vote on it. What can you conclude?",
+      "options": [
+        {
+          "label": "The rule is just because nobody who voted objected.",
+          "correct": false,
+          "feedback": "Agreement records a result. It cannot answer whether absent people bear unfair costs."
+        },
+        {
+          "label": "You know what the voters agreed to; fairness still needs a reason.",
+          "correct": true,
+          "feedback": "A vote and a justification answer different questions."
+        },
+        {
+          "label": "Because some people were excluded, the vote itself did not happen.",
+          "correct": false,
+          "feedback": "An exclusion can change what the vote represents without making the event fictitious."
+        }
+      ]
+    }
+  },
+  "atma-and-the-soul": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "You listen to an old recording and recognise a friend’s laugh even though both of you have changed. Recognising the person across time is one claim. Showing what survives death would require a different argument."
+      ]
+    },
+    "check": {
+      "question": "What is the difference between ātmā and ātman in the Sanskrit example?",
+      "options": [
+        {
+          "label": "Ātmā and ātman are the respective Jain and Buddhist names for one doctrine.",
+          "correct": false,
+          "feedback": "They are grammatical forms of one Sanskrit word, not labels for Jain and Buddhist teachings."
+        },
+        {
+          "label": "One means the body, while the other always means an eternal soul.",
+          "correct": false,
+          "feedback": "Neither grammatical form fixes a doctrine by itself."
+        },
+        {
+          "label": "Ātmā is the nominative singular; ātman is the stem used as a dictionary form.",
+          "correct": true,
+          "feedback": "The grammar does not create two concepts, though authors can disagree about the self."
+        }
+      ]
+    }
   }
 }

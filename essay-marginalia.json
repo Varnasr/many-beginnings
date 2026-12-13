@@ -2780,5 +2780,25 @@
       "tone": "distinction",
       "note": "Presence and absence require different observations; both can be part of an inference."
     }
+  ],
+  "can-everyone-be-wrong": [
+    {
+      "tone": "implication",
+      "note": "Separate the finding that people agreed from the claim that their agreement made the action right."
+    },
+    {
+      "tone": "evidence",
+      "note": "To say what a community thinks, first look at who had a chance to speak and who could afford to dissent."
+    }
+  ],
+  "atma-and-the-soul": [
+    {
+      "tone": "implication",
+      "note": "Yājñavalkya’s reply asks who could be the knower when nothing is separate from what is known."
+    },
+    {
+      "tone": "distinction",
+      "note": "The Buddhist discourse denies that the same consciousness travels unchanged. It still gives conditions for how consciousness arises."
+    }
   ]
 }

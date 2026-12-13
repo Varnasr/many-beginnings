@@ -1,9 +1,9 @@
 'use strict';
 // A second shelf on each short guide. These are optional readings, not extra steps.
 const guideReadings={
- 'women-and-power':['menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
+ 'women-and-power':['can-everyone-be-wrong','menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
  'ancient-evidence':['ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
- 'duty-and-departure':['brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
+ 'duty-and-departure':['atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
  'texts-on-the-move':['itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
  'science-and-scripture':['carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
  'ritual-birth-and-rule':['authority','karna-debt','food-boundaries','sanatan-dharma','caste-and-cosmic-body','the-name-hinduism','jain-many-sidedness','langar-and-caste','what-rama-ate','the-hour-before-sunset','when-the-season-changes','what-the-smoke-left-behind','what-did-they-mean-by-bhang','what-was-in-the-soma-cup','what-is-in-the-cup'],
@@ -11,6 +11,7 @@ const guideReadings={
  'religion-across-borders':['sarna-sacred-grove','santal-jaher-than','cochin-copper-plates','naga-baptist-christianity','islamic-legal-reasoning','rabbinic-disagreement','carpenter-from-nazareth','sarna-census-code','sugar-in-the-milk'],
 };
 const termRefs={
+ 'atman':['atma-and-the-soul'],
  'oral-tradition':['vedic-evidence','beyond-the-sanskrit-epics'],
  'renunciation':['who-gets-to-leave'],
  'caste':['authority'],
@@ -28,6 +29,8 @@ const termRefs={
  'pramana':['early-sceptics-king','when-smoke-is-evidence'],
 };
 const additions=[
+ ['metaethics','Metaethics','Inquiry into what moral judgments mean, what might make them true, and how we could know whether they are true. It is distinct from deciding what to do in a particular case.','can-everyone-be-wrong'],
+
  ['naga-baptist','Naga Baptist Christianity','Baptist congregations took root among diverse Naga communities. Local pastors, translators and congregations shaped these churches; the history is not simply that of foreign missions.','naga-baptist-christianity'],
  ['asanas','Āsana','A posture or seat. A stable seat in one text and an extensive repertoire of postures in a modern school need not play the same part in yoga.','when-yoga-went-on-film','patanjali-eight-limbs'],
  ['bhang','Bhang','A preparation made from cannabis. Its history includes ritual, medicine and everyday use. The presence of one use does not establish another.','what-did-they-mean-by-bhang'],
