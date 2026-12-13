@@ -107,8 +107,6 @@
 /* Keep legal links in the footer, not behind a disclosure. */
 body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-size:.95rem}
 .footer-compact .footer-inner{display:block}
-.footer-compact .foot-signature{display:flex;align-items:baseline;flex-wrap:wrap;gap:.1rem .7rem;margin:0 0 .21rem;font-size:1.1rem;font-weight:600}
-.footer-compact .foot-signature span{display:inline;font:400 .91rem/1.2 var(--sans);letter-spacing:0}
 .footer-compact .foot-inline{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 .95rem;margin:0}
 .footer-compact .foot-inline a{display:inline-flex;min-height:2.05rem;align-items:center;font-family:var(--sans);color:inherit;white-space:nowrap}
 .footer-compact .foot-policy{border-top:1px solid #f7f0dd33;margin-top:.38rem;padding-top:.29rem}
@@ -119,3 +117,16 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
   .footer-compact .foot-inline{column-gap:.75rem}
   .footer-compact .foot-inline a{min-height:2.25rem;font-size:.93rem}
 }
+
+.footer-compact .foot-first{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin-bottom:.22rem}
+.footer-compact .foot-first p{margin:0}
+.footer-compact .foot-support{
+  display:inline-flex;min-height:2.75rem;align-items:center;justify-content:center;
+  padding:.32rem .94rem;background:#edbe7f;color:#21170f!important;font-weight:700;
+  border-radius:.22rem;text-decoration:none;
+}
+.footer-compact .foot-support:hover{background:#f8d09b;text-decoration:underline}
+.footer-compact .foot-related{align-items:baseline}
+.footer-compact .foot-related span{display:inline;font:400 .95rem/1.25 var(--sans);letter-spacing:0}
+.footer-compact .foot-related a{text-decoration:underline;text-underline-offset:.18em}
+.footer-compact :is(a,button):focus-visible{outline:2px solid #edbe7f;outline-offset:3px}
