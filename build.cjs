@@ -11,7 +11,7 @@ const E=require('./all-essays.cjs'), N=require('./listening-notes.json');
 fs.writeFileSync('netlify/essay-rating-slugs.json',JSON.stringify(E.map(x=>x.slug))+'\n');
 const learning=require('./essay-learning.json');
 const A=Object.fromEntries(E.map(x=>[x.slug,x]));
-const lexicon=[...require('./lexicon.json')].sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'}));
+const lexicon=require('./discovery-links.cjs').extendLexicon(require('./lexicon.json'),A).sort((a,b)=>a[1].localeCompare(b[1],'en',{sensitivity:'base'}));
 const artwork=require('./artwork.json');
 const feedback=require('./feedback.cjs');
 const trailArtwork=require('./trail-artwork.json');
@@ -125,7 +125,26 @@ const introVersions='<p>A story can change when it is told in another language, 
 const introMethod='<p class="notebook-method">A story can tell us what a poet thought a king owed his people. To find out when a city was built, we’d look for a different kind of evidence. <a href="/about/#how-we-read">How we read mythology, history and belief</a>.</p>';
 const foundingIntro='<p>We studied philosophy first. It taught us how to think, and to ask how we know what we think we know.</p><p>We love the idea of India, and to us India is syncretism. We find communal hatred and xenophobia neither Indian nor logical. They rest on untruths about our past and about who belongs here.</p><p>We started <em>Many Beginnings</em> because we believe one way back to the India we know and love is to engage honestly with scripture, history and philosophy, including what they have to tell us about caste and religion.</p>';
 const starters=require('./start-here.cjs');
-const starterRound=starters.indexAt();
+const rotation=[...starters.rounds];
+const inRotation=new Set(rotation.flat().map(([slug])=>slug));
+const unseen=groups.map(g=>g[3].filter(slug=>!inRotation.has(slug)).map(slug=>{
+ const x=A[slug];return [slug,x.deck];
+}));
+const queued=new Set();const editorialQueue=[];
+while(unseen.some(q=>q.length)){
+ for(const q of unseen)while(q.length){
+  const row=q.shift();if(queued.has(row[0]))continue;
+  queued.add(row[0]);editorialQueue.push(row);break;
+ }
+}
+for(const x of E)if(!queued.has(x.slug)&&!inRotation.has(x.slug))editorialQueue.push([x.slug,x.deck]);
+for(let i=0;i<editorialQueue.length;i+=3){
+ const read=editorialQueue.slice(i,i+3);
+ while(read.length<3)read.push(rotation[0].find(([s])=>!read.some(([r])=>r===s)));
+ rotation.push(read);
+}
+const weeks=Math.floor((Date.now()-starters.epoch)/starters.week);
+const starterRound=((weeks%rotation.length)+rotation.length)%rotation.length;
 function starterLinks(round){
  return round.map(([slug,hook])=>{
   const item=A[slug],plate=artwork.essays[slug];
@@ -133,7 +152,7 @@ function starterLinks(round){
   return '<li><a href="'+link(slug)+'" aria-labelledby="start-'+slug+'"><img src="/'+e(plate[0])+'" alt="" width="'+plate[2]+'" height="'+plate[3]+'" decoding="async" loading="lazy"><span><strong id="start-'+slug+'">'+e(item.title)+'</strong><small>'+e(hook)+'</small></span><span class="home-start-arrow" aria-hidden="true">→</span></a></li>';
  }).join('');
 }
-const startHere='<section class="home-start" id="start-here" aria-labelledby="start-here-title"><h2 id="start-here-title">Start Here</h2><p class="home-question-route"><a href="/map/#start-with-a-question">Start With a Question</a></p><ul data-starter-round="'+starterRound+'" data-starter-epoch="'+starters.epoch+'" data-starter-week="'+starters.week+'">'+starterLinks(starters.rounds[starterRound])+'</ul>'+starters.rounds.map((round,i)=>'<template data-start-here-round="'+i+'">'+starterLinks(round)+'</template>').join('')+'</section><script defer src="/start-here.js?v=2"></script>';
+const startHere='<section class="home-start" id="start-here" aria-labelledby="start-here-title"><h2 id="start-here-title">Start Here</h2><p class="home-question-route"><a href="/map/#start-with-a-question">Start With a Question</a></p><ul data-starter-round="'+starterRound+'" data-starter-epoch="'+starters.epoch+'" data-starter-week="'+starters.week+'">'+starterLinks(rotation[starterRound])+'</ul>'+rotation.map((round,i)=>'<template data-start-here-round="'+i+'">'+starterLinks(round)+'</template>').join('')+'</section><script defer src="/start-here.js?v=2"></script>';
 const aboutNotebook='<section class="gallery-about container" id="about-the-notebook" aria-labelledby="gallery-about-title"><h2 id="gallery-about-title">About the Notebook</h2><figure class="gallery-about-image"><img src="/leaf-manuscript.webp" alt="A stack of long palm leaves bound with cotton cord." width="1440" height="960" decoding="async" loading="lazy"></figure><div class="gallery-about-copy">'+intro+introVersions+introMethod+foundingIntro+'</div></section>';
 const fgroup=s=>{for(const g of groups)if(g[3].includes(s))return g[1];return ''};
 const objectGallery=require('./home-gallery.cjs')({e,A,artwork,link,fgroup,titleText});
@@ -199,7 +218,7 @@ for(const [i,t] of traditions.entries()){
 const gof=s=>{for(let i=0;i<groups.length;i++)if(groups[i][3].includes(s))return i;return 0};
 const atlas=require('./unified-map.cjs');
 const atlasModel=require('./unified-map-data.cjs').model({E,groups});
-save('map',shell('Reading Map | Many Beginnings','Follow essays through named schools or shared questions.','<section class="container index inner map-page"><header class="sectionTop map-intro"><h1>Reading Map</h1><p>An atlas of philosophical schools and the questions their texts leave us.</p><p class="map-shortcuts"><a href="#start-with-a-question">Explore a Question</a><a href="#compact-map-heading">Essay Index</a><a href="#reading-routes">Reading Guides</a></p></header>'+atlas.render({e,link,E,groups,trails})+'<div class="sectionTop routes-head" id="reading-routes"><h2>Reading Guides</h2><p>Read a few essays together on a subject, such as women and power or science and scripture.</p><p><a href="/trails/">Browse the Reading Guides</a></p></div></section>','map'));
+save('map',shell('Reading Map | Many Beginnings','Follow essays through named schools or shared questions.','<section class="container index inner map-page"><header class="sectionTop map-intro"><h1>Reading Map</h1><p>An atlas of philosophical schools and the questions their texts leave us.</p><p class="map-shortcuts"><a href="#start-with-a-question">Explore a Question</a><a href="#how-we-know">Atlas Preview</a><a href="#compact-map-heading">Essay Index</a><a href="#reading-routes">Reading Guides</a></p></header>'+atlas.render({e,link,E,groups,trails})+'<div class="sectionTop routes-head" id="reading-routes"><h2>Reading Guides</h2><p>Read a few essays together on a subject, such as women and power or science and scripture.</p><p><a href="/trails/">Browse the Reading Guides</a></p></div></section>','map'));
 
 const dates=[
  ['c. 2600–1900 BCE','Archaeology','The Mature Harappan phase','This dates a phase of urban settlement and material remains. It does not identify the language of the signs or the ancestry of every resident.',link('indus-signs'),'Read about the signs'],
@@ -341,6 +360,11 @@ readingThemes.push(['smoking-and-social-life','Smoking and Social Life',essayRea
 readingThemes.push(['yoga-and-its-texts','Yoga and Its Texts',[
  ...essayReadings('patanjali-eight-limbs',[1,2]),...essayReadings('yoga-in-the-gita',[1,2]),...essayReadings('the-goddess-in-the-yoga-manuscript',[1,2,5]),...essayReadings('when-yoga-went-on-film',[1,3,4,6])
 ]],['materialism-ritual-and-liberation','Materialism, Ritual and Liberation',[
+ ['','Dīgha Nikāya 2, Fruits of the Contemplative Life','https://www.dhammatalks.org/suttas/DN/DN02.html','The king’s account puts sharply different answers side by side. Read it as a Buddhist text, not as a record from each school.'],
+ ['','Dharmakīrti, Nyāyabindu','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-nyAyabindu.htm','Chapters on perception and inference in the Sanskrit text.'],
+ ['','Kṣemarāja, Pratyabhijñāhṛdaya','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kSemarAja-pratyabhijJAhRdaya.htm','Read the mirror image in the commentary on sūtra 2.'],
+ ['','Shalu Nigam on scientific temper and humanism','https://countercurrents.org/2026/12/the-philosophical-crux-of-developing-the-scientific-temper-and-humanism-in-india/','An interpretation of M.N. Roy as an intellectual antecedent; it does not establish that Roy supplied the constitutional wording.'],
+
  ...essayReadings('carvaka-lokayata',[1,5,6]),...essayReadings('mimamsa-milking-vessel',[1,2,4]),...essayReadings('samkhya-dancer',[1,2]),...essayReadings('ambedkar-navayana',[1,2,3]),
  ['','Darshana Map','https://darshanamap.com/','An interactive map of Indian philosophy. Use it to find schools and thinkers; check the linked readings before relying on dates or classifications.']
 ]]);
@@ -402,7 +426,7 @@ const wc=x=>x.body.filter(t=>!t.startsWith('## ')).join(' ').replace(/<[^>]+>|\[
 const WA='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.900 11.900 0 0 0 4.600 4.100c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.2-.2-.5-.3z"/></svg>';
 function boxes(x){const m=X[x.slug];if(!m)return '';const url=siteOrigin+link(x.slug);const txt=x.title+': '+m.summary;
 return '<aside class="takeaways"><p class="eyebrow">Key takeaways</p><ul>'+m.takeaways.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul></aside><aside class="inbrief"><p class="eyebrow">In brief · shareable summary</p><p class="inbrief-text">'+e(m.summary)+'</p><p class="share"><a class="share-wa" data-wa="'+e(txt)+'" href="https://wa.me/?text='+encodeURIComponent(txt+' '+url)+'" rel="noopener">'+WA+'Share on WhatsApp</a><button type="button" class="copy-sum" data-copy="'+e(txt+' '+url)+'">Copy summary</button></p></aside>';}
-const narrationPending=new Set(['patanjali-eight-limbs','yoga-in-the-gita','the-goddess-in-the-yoga-manuscript','when-yoga-went-on-film','samkhya-dancer','mimamsa-milking-vessel','carvaka-lokayata','ambedkar-navayana','vaisesika-white-cow','navya-nyaya-smoke-hill','ramanuja-and-qualified-nonduality','traditions-of-smoking',...["herders-and-farmers", "who-did-the-work", "who-got-the-water", "who-cleaned-the-streets", "the-salt-road", "a-night-on-the-road", "confucius-family-and-public-life", "daoism-and-wu-wei", "chinese-travellers-in-india", "ramayana-around-the-world", "ramayana-in-southeast-asia", "buddhism-around-the-world", "shrines-and-temples-in-japan", "religions-of-russia"],...["worship-before-temples", "keeladi-on-the-vaigai", "cooking-pots", "people-who-worked-iron", "cow-and-working-ox", "what-horses-were-for", "what-a-king-owed", "brahmins-birth-and-work", "ani-and-asi"],'galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones','the-hour-before-sunset']);
+const narrationPending=new Set(['ajivika-name-in-stone','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','kashmir-shaiva-recognition','lingayat-vachanas','indian-rationalists','patanjali-eight-limbs','yoga-in-the-gita','the-goddess-in-the-yoga-manuscript','when-yoga-went-on-film','samkhya-dancer','mimamsa-milking-vessel','carvaka-lokayata','ambedkar-navayana','vaisesika-white-cow','navya-nyaya-smoke-hill','ramanuja-and-qualified-nonduality','traditions-of-smoking',...["herders-and-farmers", "who-did-the-work", "who-got-the-water", "who-cleaned-the-streets", "the-salt-road", "a-night-on-the-road", "confucius-family-and-public-life", "daoism-and-wu-wei", "chinese-travellers-in-india", "ramayana-around-the-world", "ramayana-in-southeast-asia", "buddhism-around-the-world", "shrines-and-temples-in-japan", "religions-of-russia"],...["worship-before-temples", "keeladi-on-the-vaigai", "cooking-pots", "people-who-worked-iron", "cow-and-working-ox", "what-horses-were-for", "what-a-king-owed", "brahmins-birth-and-work", "ani-and-asi"],'galileo-moving-earth','light-before-the-sun','leviathan-dragon-bones','the-hour-before-sunset']);
 const essayDownloads=x=>{
  const pdf='notes/'+x.slug+'.pdf';
  if(!fs.existsSync('docs/'+pdf))throw Error('Missing study PDF: '+x.slug);

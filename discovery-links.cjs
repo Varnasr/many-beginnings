@@ -1,0 +1,50 @@
+'use strict';
+// A second shelf on each short guide. These are optional readings, not extra steps.
+const guideReadings={
+ 'women-and-power':['menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
+ 'ancient-evidence':['ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
+ 'duty-and-departure':['brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
+ 'texts-on-the-move':['itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
+ 'science-and-scripture':['carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
+ 'ritual-birth-and-rule':['authority','karna-debt','food-boundaries','sanatan-dharma','caste-and-cosmic-body','the-name-hinduism','jain-many-sidedness','langar-and-caste','what-rama-ate','the-hour-before-sunset','when-the-season-changes','what-the-smoke-left-behind','what-did-they-mean-by-bhang','what-was-in-the-soma-cup','what-is-in-the-cup'],
+ 'fields-roads-and-water':['what-you-leave-in-the-field'],
+ 'religion-across-borders':['sarna-sacred-grove','santal-jaher-than','cochin-copper-plates','naga-baptist-christianity','islamic-legal-reasoning','rabbinic-disagreement','carpenter-from-nazareth','sarna-census-code','sugar-in-the-milk'],
+};
+const termRefs={
+ 'oral-tradition':['vedic-evidence','beyond-the-sanskrit-epics'],
+ 'renunciation':['who-gets-to-leave'],
+ 'caste':['authority'],
+ 'common-ancestor':['harappans-and-indo-aryans','ani-and-asi'],
+ 'shunyata':['what-is-emptiness'],
+ 'sruti':['worship-before-temples'],
+ 'critical-edition':['historian-frame','draupadi-dice-hall'],
+ 'purana':['origins'],
+ 'canon':['mary-in-two-scriptures','carpenter-from-nazareth'],
+ 'dharma':['karna-debt','what-a-king-owed'],
+ 'ritual-purity':['food-boundaries','what-we-wear'],
+ 'brahmin':['brahmins-birth-and-work'],
+ 'archaeological-context':['cooking-pots','people-who-worked-iron','what-horses-were-for','keeladi-on-the-vaigai'],
+ 'bidi':['what-the-smoke-left-behind'],
+ 'pramana':['early-sceptics-king','when-smoke-is-evidence'],
+};
+const additions=[
+ ['naga-baptist','Naga Baptist Christianity','Baptist congregations took root among diverse Naga communities. Local pastors, translators and congregations shaped these churches; the history is not simply that of foreign missions.','naga-baptist-christianity'],
+ ['asanas','Āsana','A posture or seat. A stable seat in one text and an extensive repertoire of postures in a modern school need not play the same part in yoga.','when-yoga-went-on-film','patanjali-eight-limbs'],
+ ['bhang','Bhang','A preparation made from cannabis. Its history includes ritual, medicine and everyday use. The presence of one use does not establish another.','what-did-they-mean-by-bhang'],
+ ['ajivika','Ājīvika','An ascetic community named in Mauryan inscriptions and in Buddhist and Jain texts. The inscriptions attest to patronage more directly than they tell us about doctrine.','ajivika-name-in-stone'],
+ ['jayarasi','Jayarāśi Bhaṭṭa','Author of a Sanskrit treatise that puts proposed definitions of reliable knowledge under pressure. His relationship to Cārvāka is debated.','early-sceptics-king'],
+ ['yogacara','Yogācāra','A family of Buddhist teachings about practice and experience. Its texts ask how what appears to us is shaped by the processes of cognition.','the-elephant-that-wasnt-there'],
+ ['triple-character','Triple Character of a Reason','In Buddhist logic, a proposed reason must be present in the case at issue, be found in relevant similar cases, and be absent where the conclusion does not apply.','when-smoke-is-evidence'],
+ ['pratyabhijna','Pratyabhijñā','Recognition. In a Kashmir Śaiva tradition associated with Utpaladeva, liberation is understood through recognition of one’s identity with Śiva.','kashmir-shaiva-recognition'],
+ ['vacana','Vachana (Vacana)','A short Kannada devotional utterance. Poems attributed to Basavaṇṇa, Mahādēvi and others circulated through communities and manuscript collections.','lingayat-vachanas'],
+ ['scientific-temper','Scientific Temper','A disposition to test claims and revise judgments in light of evidence. Article 51A(h) of the Indian Constitution names it alongside humanism and the spirit of inquiry and reform.','indian-rationalists'],
+];
+function extendLexicon(terms, A) {
+ const rows=terms.map(([id,...rest])=>[id,...rest,...(termRefs[id]||[]).filter(s=>A[s]&&!rest.slice(2).includes(s))]);
+ const known=new Set(rows.map(x=>x[0]));
+ for(const [id,name,definition,...refs] of additions){
+  const live=refs.filter(r=>A[r]);if(live.length&&!known.has(id))rows.push([id,name,definition,...live]);
+ }
+ return rows;
+}
+module.exports={guideReadings,extendLexicon};

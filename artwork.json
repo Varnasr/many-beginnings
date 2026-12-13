@@ -673,6 +673,48 @@
       "An earthen cup of water sits on a wooden surface beside coarse salt.",
       900,
       600
+    ],
+    "ajivika-name-in-stone": [
+      "art/ajivika-name-in-stone.webp",
+      "Faint incisions in a grey granite surface, with a chisel and folded cloth below.",
+      900,
+      600
+    ],
+    "early-sceptics-king": [
+      "art/early-sceptics-king.webp",
+      "An oil lamp and the edge of a seat in a shadowed royal assembly.",
+      900,
+      600
+    ],
+    "indian-rationalists": [
+      "art/indian-rationalists.webp",
+      "A microphone and newspaper at a table in front of a public audience.",
+      900,
+      600
+    ],
+    "kashmir-shaiva-recognition": [
+      "art/kashmir-shaiva-recognition.webp",
+      "Hands hold a bronze mirror beside leaves at a latticed window.",
+      900,
+      600
+    ],
+    "lingayat-vachanas": [
+      "art/lingayat-vachanas.webp",
+      "A tied manuscript and the worn tools of a stone workshop.",
+      900,
+      600
+    ],
+    "the-elephant-that-wasnt-there": [
+      "art/the-elephant-that-wasnt-there.webp",
+      "A wooden elephant throws an outsized shadow onto a suspended cloth.",
+      900,
+      600
+    ],
+    "when-smoke-is-evidence": [
+      "art/when-smoke-is-evidence.webp",
+      "A faint thread of smoke rises behind a distant rocky ridge.",
+      900,
+      600
     ]
   }
 }

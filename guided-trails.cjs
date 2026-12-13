@@ -1,3 +1,4 @@
+const {guideReadings}=require('./discovery-links.cjs');
 const trailArtwork=require('./trail-artwork.json');
 const guides = [
   {
@@ -183,6 +184,7 @@ function render({ e, link, A, save, shell, titleText }) {
   const name = 'Reading Guides';
   const desc = 'Short lists of essays to read together, organised by subject.';
   const heading = g => titleText(g.title);
+  const related = g => (guideReadings[g.id]||[]).filter(slug=>A[slug]&&!g.stops.some(([s])=>s===slug)&&g.extra[0]!==slug);
   const trailImage = g => {
     const image=trailArtwork[g.id];
     if(!image)throw Error('Missing trail artwork: '+g.id);
@@ -199,7 +201,9 @@ function render({ e, link, A, save, shell, titleText }) {
       const cards = g.stops.map(([slug, why], i) => '<li id="stop-' + (i+1) + '"><div><h3><a href="' + link(slug) + '">' + e(A[slug].title) + '</a></h3><p>' + e(why) + '</p></div></li>').join('');
       const trailTop = '<section class="subject-hero trail-hero topic-' + g.topic + '"><div class="container guided-hero"><div><nav class="subject-breadcrumb" aria-label="Breadcrumb"><a href="/trails/">All Reading Guides</a></nav><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h1>' + e(g.title) + '</h1><p class="subject-deck">' + e(g.intro) + '</p></div>' + trailImage(g) + '</div></section>';
       const extra = '<p><a href="' + link(g.extra[0]) + g.extra[2] + '">' + e(g.extra[1]) + '</a></p>';
-      save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout trail-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Guide</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
+      const more=related(g);
+      const further=more.length?'<details><summary>More Essays on This Subject</summary><ul>'+more.map(slug=>'<li><a href="'+link(slug)+'">'+e(A[slug].title)+'</a></li>').join('')+'</ul></details>':'';
+      save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout trail-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + further + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Guide</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
     }
   }
   function afterParagraph(x, text) {
@@ -220,7 +224,7 @@ function render({ e, link, A, save, shell, titleText }) {
     }).join('');
   }
   const affected = dir => dir === '' || dir === 'essays' || dir === 'map' || dir === 'trails' || dir.startsWith('trails/') || (dir.startsWith('essays/') && (guides.some(g=>g.stops.some(([s])=>s===dir.slice(7))) || ['essays/sita-two-ordeals','essays/syriac-kerala'].includes(dir)));
-  const search = [{title:name,url:'/trails/',description:desc,terms:'start here reading guides'}].concat(guides.map(g => ({title:heading(g),url:url(g.id),description:g.intro,terms:[g.label,...g.stops.map(([s])=>A[s].title)].join(' ')})));
+  const search = [{title:name,url:'/trails/',description:desc,terms:'start here reading guides'}].concat(guides.map(g => ({title:heading(g),url:url(g.id),description:g.intro,terms:[g.label,...g.stops.map(([s])=>A[s].title),...related(g).map(s=>A[s].title)].join(' ')})));
   return { home, savePages, afterParagraph, next, affected, search };
 }
 module.exports = { guides, render };

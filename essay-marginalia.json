@@ -2710,5 +2710,75 @@
       "tone": "distinction",
       "note": "The scene belongs to the Upaniṣad. Later commentators can agree on the scene and argue about its meaning."
     }
+  ],
+  "ajivika-name-in-stone": [
+    {
+      "tone": "evidence",
+      "note": "A ruler records a gift."
+    },
+    {
+      "tone": "distinction",
+      "note": "A dedication records a beneficiary, not what the recipient community taught."
+    }
+  ],
+  "early-sceptics-king": [
+    {
+      "tone": "evidence",
+      "note": "Ajita is credited with rejecting a position."
+    },
+    {
+      "tone": "distinction",
+      "note": "Refusing the offered alternatives is different from denying the existence of another world."
+    }
+  ],
+  "indian-rationalists": [
+    {
+      "tone": "evidence",
+      "note": "Self-Respect Marriage questioned who had to authorise a union."
+    },
+    {
+      "tone": "distinction",
+      "note": "In Lankesh’s interview, what readers wanted to keep was room for arguments they were not hearing elsewhere."
+    }
+  ],
+  "kashmir-shaiva-recognition": [
+    {
+      "tone": "evidence",
+      "note": "Kṣemarāja asks us to imagine a city reflected in a mirror."
+    },
+    {
+      "tone": "distinction",
+      "note": "The ordinary mirror depends on an object outside it. Kṣemarāja changes the analogy at precisely that point."
+    }
+  ],
+  "lingayat-vachanas": [
+    {
+      "tone": "evidence",
+      "note": "A temple requires resources."
+    },
+    {
+      "tone": "distinction",
+      "note": "The poem turns the apparent permanence of a building into a question about what survives."
+    }
+  ],
+  "the-elephant-that-wasnt-there": [
+    {
+      "tone": "evidence",
+      "note": "An elephant is taken to be there."
+    },
+    {
+      "tone": "distinction",
+      "note": "The example needs both an appearance and a mistake about what appears."
+    }
+  ],
+  "when-smoke-is-evidence": [
+    {
+      "tone": "evidence",
+      "note": "The proposed sign must be present where the claim is made."
+    },
+    {
+      "tone": "distinction",
+      "note": "Presence and absence require different observations; both can be part of an inference."
+    }
   ]
 }

@@ -4,6 +4,7 @@ const {questions}=require('./reading-map.cjs');
 // Attach reviewed published essays to these lines. A missing optional essay is
 // not rendered or counted; any other missing route target is a build error.
 const schools=[
+ ['rationalism','Indian Rationalism','Read arguments about public reason through the institutions and people that put them to work.',[],['indian-rationalists']],
  ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya-smoke-hill']],
  ['upanishads','Upaniṣadic Inquiry','Read individual dialogues, then follow their interpreters.',['neti-neti','texts-in-context','vedic-evidence']],
  ['advaita','Advaita and Dvaita Vedānta','Two readings of the relation between Brahman and the self. A shared problem is not a shared conclusion.',['brahman-and-vedanta','neti-neti'],['ramanuja-and-qualified-nonduality']],
@@ -49,6 +50,9 @@ const relationTypes={
  editorial:['Reading comparison','We suggest reading these together; the connection does not imply descent or influence.'],
 };
 const connections=[
+ ['ajivika-records','ajivika-name-in-stone','early-sceptics-king','documented','The same Buddhist discourse attributes distinct answers to Makkhali Gosāla, Ajita Kesakambala and Sañjaya. Its account is not a transcript from their communities.','Sāmaññaphala Sutta, DN 2','https://www.dhammatalks.org/suttas/DN/DN02.html'],
+ ['two-arguments-from-smoke','when-smoke-is-evidence','navya-nyaya-smoke-hill','editorial','Both readings use smoke to ask what connects a sign to a conclusion. This comparison does not claim that Annambhaṭṭa borrowed a particular argument from Dharmakīrti.','Dharmakīrti, Nyāyabindu, chapter 2','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-nyAyabindu.htm'],
+ ['mirror-and-elephant','kashmir-shaiva-recognition','the-elephant-that-wasnt-there','editorial','One image distinguishes a reflected city from its mirror; the other asks what it means for an elephant to appear without being there. Read the texts before treating their accounts of consciousness as equivalent.','Kṣemarāja, Pratyabhijñāhṛdaya 2 and commentary','https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kSemarAja-pratyabhijJAhRdaya.htm'],
  ['nyaya-categories','vaisesika-white-cow','navya-nyaya-smoke-hill','documented','Annambhaṭṭa’s primer treats Vaiśeṣika categories and Nyāya inference within the same work. It is evidence of later joint study, not a claim that the two traditions started together.','Annambhaṭṭa, Tarkasaṃgraha, opening categories and section on inference','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/antarkau.htm'],
  ['vedanta-salt','ramanuja-and-qualified-nonduality','brahman-and-vedanta','documented','Rāmānuja’s Śrībhāṣya argues against reading “you are that” as a declaration that Brahman lacks all real distinctions.','Rāmānuja, Śrībhāṣya on Brahma Sūtra 1.1.1, trans. George Thibaut','https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48031.htm'],
  ['rakhigarhi-evidence','ancestry','pramana','editorial','The genome is evidence about one person. The Nyāya essay offers a vocabulary for asking what an inference from that evidence can support.','Shinde and colleagues, Cell (2019)','https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_1.pdf'],

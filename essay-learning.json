@@ -2911,5 +2911,201 @@
         }
       ]
     }
+  },
+  "ajivika-name-in-stone": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A plaque tells you who donated a library and when. Would you also use it to describe the beliefs of everyone who read there?"
+      ]
+    },
+    "check": {
+      "question": "Which claim is directly supported by the Sudāmā inscription?",
+      "options": [
+        {
+          "label": "The king dedicated a cave to the Ājīvikas.",
+          "correct": true,
+          "feedback": "Yes. The king dedicated a cave to the Ājīvikas."
+        },
+        {
+          "label": "All Ājīvikas held an identical account of fate.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. The king dedicated a cave to the Ājīvikas."
+        },
+        {
+          "label": "The king became an Ājīvika.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. The king dedicated a cave to the Ājīvikas."
+        }
+      ]
+    }
+  },
+  "early-sceptics-king": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "Someone asks whether a promise will be kept. Say no, say you don’t know, then ask what would count as keeping it. Hear how the three replies change the conversation."
+      ]
+    },
+    "check": {
+      "question": "Why should a reader keep Ajita and Sañjaya apart?",
+      "options": [
+        {
+          "label": "Both argue the same case.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. A denial and a refusal to affirm or deny are different answers."
+        },
+        {
+          "label": "A denial and a refusal to affirm or deny are different answers.",
+          "correct": true,
+          "feedback": "Yes. A denial and a refusal to affirm or deny are different answers."
+        },
+        {
+          "label": "The king treats them as authors of the same book.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. A denial and a refusal to affirm or deny are different answers."
+        }
+      ]
+    }
+  },
+  "indian-rationalists": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "If someone says a local custom has always been followed, what would you need to trace that assertion? Whose account might be missing, and who bears the cost of continuing it?"
+      ]
+    },
+    "check": {
+      "question": "What does seeing how a supposed miracle is done establish?",
+      "options": [
+        {
+          "label": "It can give an alternative explanation of that feat; it does not by itself settle every belief.",
+          "correct": true,
+          "feedback": "Yes. It can give an alternative explanation of that feat; it does not by itself settle every belief."
+        },
+        {
+          "label": "It proves that everyone holding a belief is acting in bad faith.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It can give an alternative explanation of that feat; it does not by itself settle every belief."
+        },
+        {
+          "label": "It makes legal protections unnecessary.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It can give an alternative explanation of that feat; it does not by itself settle every belief."
+        }
+      ]
+    }
+  },
+  "kashmir-shaiva-recognition": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "Look into a dark window after sunset. Behind the reflected room you may see the street. Ask which part of Kṣemarāja’s image helps, and where the modern analogy stops."
+      ]
+    },
+    "check": {
+      "question": "What is the mirror image used to suggest?",
+      "options": [
+        {
+          "label": "The world is irrelevant.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. Things that look distinct can be presented on one surface."
+        },
+        {
+          "label": "Things that look distinct can be presented on one surface.",
+          "correct": true,
+          "feedback": "Yes. Things that look distinct can be presented on one surface."
+        },
+        {
+          "label": "All Indian traditions have the same doctrine of consciousness.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. Things that look distinct can be presented on one surface."
+        }
+      ]
+    }
+  },
+  "lingayat-vachanas": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "Read a short poem aloud twice, first quietly and then to another person. Which lines make sense even if the listener has never entered the building the poem describes?"
+      ]
+    },
+    "check": {
+      "question": "What does the poem’s substitution of body for building make visible?",
+      "options": [
+        {
+          "label": "All later institutions abandoned buildings.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. Access to devotion is not made to depend on the wealth needed to build a temple."
+        },
+        {
+          "label": "Its author was an architect.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. Access to devotion is not made to depend on the wealth needed to build a temple."
+        },
+        {
+          "label": "Access to devotion is not made to depend on the wealth needed to build a temple.",
+          "correct": true,
+          "feedback": "Yes. Access to devotion is not made to depend on the wealth needed to build a temple."
+        }
+      ]
+    }
+  },
+  "the-elephant-that-wasnt-there": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "From across the room, a jacket on a chair looks like a person. What was there? What did you take it to be? Why did it appear that way?"
+      ]
+    },
+    "check": {
+      "question": "Why does the elephant example need the piece of wood?",
+      "options": [
+        {
+          "label": "The wood is itself a living elephant.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It gives the example conditions for an appearance without a living elephant."
+        },
+        {
+          "label": "It proves every perception is an error.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It gives the example conditions for an appearance without a living elephant."
+        },
+        {
+          "label": "It gives the example conditions for an appearance without a living elephant.",
+          "correct": true,
+          "feedback": "Yes. It gives the example conditions for an appearance without a living elephant."
+        }
+      ]
+    }
+  },
+  "when-smoke-is-evidence": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A wet pavement could be due to rain or the building caretaker’s hose. What extra observation would allow you to tell which explanation fits this morning?"
+      ]
+    },
+    "check": {
+      "question": "Why might a white cloud above a hill be a bad sign of fire?",
+      "options": [
+        {
+          "label": "It may be mist, without the connection to fire that smoke would support.",
+          "correct": true,
+          "feedback": "Yes. It may be mist, without the connection to fire that smoke would support."
+        },
+        {
+          "label": "Fire and smoke can never be related.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It may be mist, without the connection to fire that smoke would support."
+        },
+        {
+          "label": "An inference requires that you already see the conclusion.",
+          "correct": false,
+          "feedback": "Compare this answer with what the reading establishes. It may be mist, without the connection to fire that smoke would support."
+        }
+      ]
+    }
   }
 }
