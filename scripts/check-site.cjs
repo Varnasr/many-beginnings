@@ -216,3 +216,7 @@ for (const { id, stops } of questions) {
     assert.ok(panel.includes('href="'+source.replaceAll('&','&amp;')+'"'), 'Source markup missing: '+slug);
   }
 }
+
+assert.match(mapPage, /<section class="essay-network" id="essay-network"/, 'Visual map must be visible on arrival');
+assert.ok(mapPage.indexOf('id="essay-network"') < mapPage.indexOf('id="start-with-a-question"'), 'Show the visual map before the question paths');
+assert.equal((mapPage.match(/data-s="/g)||[]).length, essays.length, 'Visual map must retain all essay dots');

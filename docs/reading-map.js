@@ -32,7 +32,7 @@
     const nodes = [...chart.querySelectorAll('.net-nodes a')];
     const lines = [...chart.querySelectorAll('.net-edges line')];
     const legend = [...network.querySelectorAll('.net-legend li')];
-    spotlight.closest('label').hidden = false;
+    network.querySelector('.map-controls').hidden = false;
     spotlight.addEventListener('change', () => {
       const key = spotlight.value;
       const shown = new Set(nodes.filter(point=>!key || point.classList.contains(key)).map(point=>point.dataset.s));
@@ -53,9 +53,36 @@
       chart.dispatchEvent(new Event('relayout-labels'));
     });
   }
-  function openNetworkLink() {
-    if (network && location.hash === '#essay-network') network.open = true;
+  const viewport = network?.querySelector('[data-net]');
+  if (viewport) {
+    const zoomIn = network.querySelector('[data-map-zoom="in"]');
+    const zoomOut = network.querySelector('[data-map-zoom="out"]');
+    const fit = network.querySelector('[data-map-zoom="fit"]');
+    const steps = [1, 1.5, 2.25, 3, 4];
+    let step = 0;
+    function zoom(next) {
+      const chart = viewport.querySelector('.net');
+      const before = chart.getBoundingClientRect();
+      const x = (viewport.scrollLeft + viewport.clientWidth/2) / before.width;
+      const y = (viewport.scrollTop + viewport.clientHeight/2) / before.height;
+      step = Math.max(0, Math.min(next, steps.length-1));
+      viewport.classList.toggle('is-zoomed', step > 0);
+      viewport.style.setProperty('--network-width', steps[step]*100 + '%');
+      const after = chart.getBoundingClientRect();
+      if (step) {
+        viewport.scrollLeft = x*after.width - viewport.clientWidth/2;
+        viewport.scrollTop = y*after.height - viewport.clientHeight/2;
+      } else {
+        viewport.scrollLeft = 0;
+        viewport.scrollTop = 0;
+      }
+      zoomOut.disabled = step === 0;
+      zoomIn.disabled = step === steps.length - 1;
+    }
+    zoomOut.disabled = true;
+    zoomIn.addEventListener('click', () => zoom(step + 1));
+    zoomOut.addEventListener('click', () => zoom(step - 1));
+    fit.addEventListener('click', () => zoom(0));
+    viewport.tabIndex = 0;
   }
-  openNetworkLink();
-  window.addEventListener('hashchange', openNetworkLink);
 })();

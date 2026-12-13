@@ -60,3 +60,16 @@
 .map-page .subject-spotlight .net-nodes a.subject-outside text{display:none}
 .map-page .subject-spotlight .net-edges line.subject-outside{stroke-opacity:.07}
 .map-page .net-legend .subject-outside{opacity:.55}
+
+.map-page .essay-network{margin:0 0 2.05rem}
+.map-page .map-controls:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem .85rem;margin:0 0 .6rem}
+.map-page .network-focus:not([hidden]){margin:0}
+.map-zoom{display:flex;gap:.35rem}
+.map-zoom button{min-width:44px}
+.map-zoom button:disabled{opacity:.5;cursor:default}
+.map-page .essay-network .net-wrap{max-width:100%;overflow:auto}
+.map-page .essay-network .net-wrap.is-zoomed{max-height:min(66vh,40rem)}
+.map-page .essay-network .net{width:var(--network-width,100%);max-width:none}
+.map-page .essay-network .net-wrap:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.map-instructions{margin-top:.65rem;color:var(--muted);font-size:.88rem}
+.map-trails-link{margin-top:1rem}
