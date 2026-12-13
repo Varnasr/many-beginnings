@@ -167,7 +167,7 @@ for (const [,,, , , , source, , slug] of require('../timeline-additions.cjs')) {
   assert.ok(slugs.has(slug), 'Unknown essay linked from timeline: '+slug);
   assert.match(source, /^https:\/\//, 'Timeline source needs a public HTTPS URL');
 }
-assert.ok(timeline.includes('aria-label="Reading Trails">Trails'), 'Reading Trails missing from primary navigation');
+assert.ok(timeline.includes('aria-label="Reading Guides">Guides'), 'Reading Guides missing from primary navigation');
 
 for (const essay of essays.filter(x=>x.depthRevision)) {
   const page = fs.readFileSync(path.join(root,'essays',essay.slug,'index.html'),'utf8');
