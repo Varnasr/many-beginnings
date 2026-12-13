@@ -199,26 +199,35 @@ for(const essay of essays){
 assert.ok(!waHref(feedbackPage),'No floating sharing controls on feedback page');
 for(const term of ['dragon','leviathan','griffin','wheel-of-time','x-chromosome','y-chromosome','zoroastrianism'])assert.ok(lexPage.includes('id="'+term+'"'),'Lexicon lookup missing: '+term);
 
-const { questions } = require('../reading-map.cjs');
-const mapPage = fs.readFileSync(path.join(root,'map','index.html'),'utf8');
-const mapQuestionIds = new Set(questions.map(q=>q.id));
-assert.equal(mapQuestionIds.size, questions.length, 'Reading question anchors must be unique');
-assert.ok(home.includes('href="./map/#start-with-a-question"'), 'The homepage must link to reading questions');
-assert.equal((mapPage.match(/class="compact-essay"/g)||[]).length, essays.length, 'Every essay must remain in the subject browser');
-for (const { id, stops } of questions) {
-  const panel = mapPage.match(new RegExp('<section class="question-thread[^"]+" id="'+id+'"[\\s\\S]*?</section>'))?.[0];
-  assert.ok(panel && mapPage.includes('href="#'+id+'"'), 'Reading question must have a valid deep link: '+id);
-  assert.ok(fs.readFileSync(path.join(root,'search-index.js'),'utf8').includes('/map/#'+id), 'Reading question absent from search: '+id);
-  assert.equal(new Set(stops.map(s=>s[0])).size, 3, 'Expected three distinct essays: '+id);
-  for (const [slug,,comment,label,source] of stops) {
-    assert.ok(slugs.has(slug)&&panel.includes('href="../essays/'+slug+'/"'), 'Invalid question essay: '+slug);
-    assert.ok(comment && label && new URL(source).protocol==='https:', 'Missing editorial source: '+slug);
-    assert.ok(panel.includes('href="'+source.replaceAll('&','&amp;')+'"'), 'Source markup missing: '+slug);
-  }
+const {questions}=require('../reading-map.cjs');
+const mapPage=fs.readFileSync(path.join(root,'map','index.html'),'utf8');
+const searchJs=fs.readFileSync(path.join(root,'search-index.js'),'utf8');
+assert.ok(home.includes('href="./map/#start-with-a-question"'),'Homepage must retain the question entry');
+assert.equal((mapPage.match(/class="atlas" id="essay-network"/g)||[]).length,1,'One visual map with legacy anchor');
+assert.doesNotMatch(mapPage,/class="net-nodes"|Open the Full Essay Network|class="metro-map"/,'Do not publish competing maps');
+assert.match(mapPage,/data-line="school-nyaya" data-view="school"/);
+assert.match(mapPage,/id="reading-routes"/);
+assert.match(mapPage,/href="\.\.\/trails\/"/);
+assert.ok(searchJs.includes('/map/#school-nyaya'),'School lens must appear in site search');
+const directoryIds=[...mapPage.matchAll(/ data-stop-record="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(directoryIds.length,essays.length,'One canonical stop per essay');
+assert.equal(new Set(directoryIds).size,essays.length,'No duplicate canonical stops');
+for(const essay of essays){
+ assert.ok(directoryIds.includes(essay.slug),'Lost essay stop: '+essay.slug);
+ assert.ok(mapPage.includes('href="#stop-'+essay.slug+'"'),'Essay unreachable from the map: '+essay.slug);
+ assert.ok(mapPage.includes('href="../essays/'+essay.slug+'/"'),'Invalid essay link: '+essay.slug);
 }
-
-assert.match(mapPage, /<section class="metro-map" id="metro-map"/, 'Metro map must be visible on arrival');
-assert.equal((mapPage.match(/class="metro-station"/g)||[]).length,12,'Metro map station count');
-assert.equal((mapPage.match(/id="change-[a-z-]+"/g)||[]).length,3,'Metro map interchange count');
-assert.ok(mapPage.indexOf('id="metro-map"') < mapPage.indexOf('id="start-with-a-question"'), 'Show the visual map before the question paths');
-assert.equal((mapPage.match(/data-s="/g)||[]).length, essays.length, 'Visual map must retain all essay dots');
+for(const {id,stops} of questions){
+ assert.ok(mapPage.includes('data-line="'+id+'" data-view="question"'),'Missing question line: '+id);
+ assert.ok(searchJs.includes('/map/#'+id),'Reading question absent from search: '+id);
+ for(const [slug,,comment,label,source] of stops){
+  const stop=mapPage.match(new RegExp('<details id="stop-'+slug+'"[\\s\\S]*?</details>'))?.[0];
+  assert.ok(slugs.has(slug)&&stop&&stop.includes('href="../essays/'+slug+'/"'),'Invalid question essay: '+slug);
+  assert.ok(comment&&label&&new URL(source).protocol==='https:','Missing editorial source: '+slug);
+  assert.ok(stop.includes('href="'+source.replaceAll('&','&amp;')+'"'),'Source markup missing: '+slug);
+ }
+}
+for(const key of ['documented','open','editorial'])assert.ok(mapPage.includes('data-kind="'+key+'"'),'Unreadable connection type: '+key);
+for(const [from,to] of Object.entries(require('../unified-map-data.cjs').model({E:essays,groups:[]}).legacy)){
+ assert.ok(mapPage.includes('id="'+from+'" data-jump-to="connection-'+to+'"')&&mapPage.includes('id="connection-'+to+'"'),'Lost prior interchange link: '+from);
+}

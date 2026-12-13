@@ -1,0 +1,103 @@
+'use strict';
+const {questions}=require('./reading-map.cjs');
+
+// Attach reviewed published essays to these lines. A missing optional essay is
+// not rendered or counted; any other missing route target is a build error.
+const schools=[
+ ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya']],
+ ['upanishads','Upaniṣadic Inquiry','Read individual dialogues, then follow their interpreters.',['neti-neti','texts-in-context','vedic-evidence']],
+ ['advaita','Advaita and Dvaita Vedānta','Two readings of the relation between Brahman and the self. A shared problem is not a shared conclusion.',['brahman-and-vedanta','neti-neti'],['ramanuja-and-visistadvaita']],
+ ['early-buddhist','Early Buddhist Texts','Read specific texts on non-self, liberation and eligibility. This is a reading line, not a claim that one present school owns the early record.',['self','death-and-rebirth','women-and-buddhahood','who-gets-to-leave','what-is-emptiness']],
+ ['madhyamaka','Madhyamaka','Read Nāgārjuna on emptiness and compare the question with other Buddhist arguments.',['nirvana-and-emptiness','what-is-emptiness']],
+ ['lotus','Lotus Sūtra and Nichiren','Cross from the Lotus Sūtra’s account of Buddhahood to Nichiren’s practice of chanting.',['nichiren','women-and-buddhahood']],
+ ['jain','Jain Philosophy','Ways of knowing, non-harm and the different obligations of householders and mendicants.',['jain-many-sidedness','jain-vows','death-and-rebirth','menstruation-and-religion']],
+ ['anti-caste','Anti-Caste Thought','Ambedkar’s writing alongside organised challenges to caste exclusion.',['authority','what-manu-made-sacred','who-got-the-water','brahmins-birth-and-work','langar-and-caste'],['ambedkar-navayana']],
+ ['gurmat','Sikh Thought','Read the Guru Granth Sahib, practices of sharing, and the claims people make on those practices.',['langar-and-caste','what-you-leave-in-the-field','singing-kabir']],
+ ['islamic-reasoning','Islamic Legal and Devotional Thought','A jurist’s analogy, vernacular songs and the life of a shrine are different kinds of evidence.',['islamic-legal-reasoning','islam-dakhani-deccan','listening-at-nizamuddin','mary-in-two-scriptures']],
+ ['confucian','Confucian Ethics','Obligations to family, teachers and public office.',['confucius-family-and-public-life']],
+ ['daoist','Daoist Philosophy','Read the Daodejing and Zhuangzi on action and restraint.',['daoism-and-wu-wei','origins']],
+ ['rabbinic','Rabbinic Reasoning','A dispute about an oven and a separate question about the obligations of landowners.',['rabbinic-disagreement','what-you-leave-in-the-field']],
+ // Hidden until one or more reviewed essays with these slugs are published.
+ ['yoga','Yoga Traditions','Read distinct accounts of practice in their own settings. This line is not a sequence from ancient to modern. ',[],['patanjali-yoga-sutras','gita-paths-of-yoga','the-goddess-in-the-yoga-manuscript','buddhist-roots-of-hatha-yoga','when-yoga-went-on-film','modern-postural-yoga']],
+ ['samkhya','Sāṃkhya','A separate account of consciousness and nature. Read alongside Yoga where the texts warrant it.',[],['samkhya-consciousness-and-nature']],
+ ['materialism','Cārvāka and Lokāyata','What can we recover when many surviving accounts come from opponents?',[],['carvaka-lokayata']],
+ ['mimamsa','Mīmāṃsā','Read accounts of ritual and the authority of language through the texts that make these arguments.',[],['mimamsa-and-interpretation']],
+ ['vaisesika','Vaiśeṣika','How should we sort the kinds of things that exist?',[]],
+ ['navya-nyaya','Navya-Nyāya','Follow later developments in the language of inference and relations.',[]],
+ ['visistadvaita','Viśiṣṭādvaita','Read Rāmānuja on the self, the world and Brahman in his own arguments.',[]],
+ ['ajivika','Ājīvika','Distinguish surviving records from later accounts of what Ājīvikas taught.',[]],
+ ['skeptics','Early Scepticism','Read separately the reports of people who declined to give certain kinds of answer.',[]],
+ ['yogacara','Yogācāra','Read individual Buddhist arguments about experience and its objects.',[]],
+ ['buddhist-logic','Buddhist Logic','Read Dignāga and Dharmakīrti on how a claim is established.',[]],
+ ['kashmir-saiva','Kashmir Śaiva Traditions','Read named traditions and texts in their own settings.',[]],
+ ['lingayat','Vīraśaiva and Liṅgāyat Traditions','Read the points of overlap and disagreement without collapsing the names.',[]],
+ ['navayana','Navayāna','Read Ambedkar’s Buddhist writings with the history of movements against caste.',[]],
+];
+const questionByGroup={
+ customs:['how-are-rules-enforced','How Are Rules Enforced?'],
+ past:['what-can-the-past-leave-behind','What Can the Past Leave Behind?'],
+ epics:['what-changes-in-the-retelling','What Changes in the Retelling?'],
+ thought:['how-do-we-come-to-know','How Do We Come to Know?'],
+ religion:['what-does-it-mean-to-belong','What Does It Mean to Belong?'],
+ liberation:['what-does-liberation-mean','What Does Liberation Mean?'],
+ ritual:['what-does-a-ritual-ask-of-us','What Does a Ritual Ask of Us?'],
+ science:['where-do-science-and-scripture-meet','Where Do Science and Scripture Meet?'],
+};
+const relationTypes={
+ documented:['Documented connection','A cited text, object or record supports this connection.'],
+ open:['Unresolved identification','Evidence can be compared, but does not settle the proposed identification.'],
+ editorial:['Reading comparison','We suggest reading these together; the connection does not imply descent or influence.'],
+};
+const connections=[
+ ['rakhigarhi-evidence','ancestry','pramana','editorial','The genome is evidence about one person. The Nyāya essay offers a vocabulary for asking what an inference from that evidence can support.','Shinde and colleagues, Cell (2019)','https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_1.pdf'],
+ ['vedic-women','vedic-evidence','who-gets-to-leave','editorial','A wedding hymn makes wishes for a marriage. Read it alongside the words given to Sītā and Yaśodharā, asking what these genres can and cannot tell us about women’s lives.','Ṛgveda 10.85','https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_85'],
+ ['gender-caste','menstruation-and-religion','authority','editorial','What does a written rule authorise, and who can refuse it? Different forms of exclusion need not have the same history to raise that question.','Ambedkar, Annihilation of Caste, §20','https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/section_20.html'],
+ ['ramakien','ramayana-around-the-world','ramayana-in-southeast-asia','documented','Thai Ramakien retellings rework an episode about the causeway to Lanka. The Thai text names a mermaid who does not appear in Vālmīki’s account of the causeway. This is a documented retelling, not proof of a single route of transmission.','Introduction to the Ramakien excerpts','https://poets.org/text/introduction-extracts-ramakien'],
+ ['sarasvati','sarasvati-river','harappans-and-indo-aryans','open','River sediments can constrain reconstructions of channels in the north-west. They cannot, on their own, settle the identification of a river named in a particular hymn.','Singh and colleagues, Nature Communications (2017)','https://pmc.ncbi.nlm.nih.gov/articles/PMC5705636/'],
+ ['non-self','self','what-is-emptiness','editorial','Read Hume’s account of perception beside the chariot argument in the Questions of King Milinda. This is a comparison between arguments, not a claim that Hume read the Buddhist text.','Hume, A Treatise of Human Nature, 1.4.6','https://davidhume.org/texts/t/1/4/6'],
+];
+const legacy={
+ 'change-ancestry-evidence':'rakhigarhi-evidence',
+ 'change-evidence-gender':'vedic-women',
+ 'change-gender-caste':'gender-caste',
+};
+const safeId=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+function model({E,groups}) {
+ const articles=new Map(E.map(x=>[x.slug,x]));
+ const known=slug=>{if(!articles.has(slug))throw Error('Map points to an unpublished essay: '+slug);return slug;};
+ const allowedSchools=new Set(schools.map(s=>s[0]));
+ for(const x of E)if(x.schoolMap!==undefined&&(!Array.isArray(x.schoolMap)||x.schoolMap.some(s=>!allowedSchools.has(s))))throw Error('Unknown schoolMap entry: '+x.slug);
+ const routes=[];
+ const annotations=new Map();
+ for(const [id,title,intro,required,optional=[]] of schools){
+   const stops=[...new Set([...required.map(known),...optional.filter(s=>articles.has(s)),...E.filter(x=>x.schoolMap?.includes(id)).map(x=>x.slug)])];
+   if(stops.length)routes.push({id:'school-'+id,view:'school',title,intro,stops});
+ }
+ for(const {id,label,topic,intro,stops} of questions){
+   routes.push({id,view:'question',title:label,topic,intro,stops:stops.map(([s])=>known(s))});
+   for(const [slug,label,note,source,href] of stops){
+     const list=annotations.get(slug)||[];
+     list.push({route:id,label,note,source,href});annotations.set(slug,list);
+   }
+ }
+ const catalogueCovered=new Set();
+ for(const [groupId,title,intro,slugs] of groups){
+   const [id,label]=questionByGroup[groupId]||['subject-'+groupId,title];
+   const stops=[...new Set(slugs.map(known))];stops.forEach(s=>catalogueCovered.add(s));
+   if(stops.length)routes.push({id,view:'question',title:label,topic:title,intro,stops});
+ }
+ const ungrouped=E.map(x=>x.slug).filter(s=>!catalogueCovered.has(s));
+ if(ungrouped.length)routes.push({id:'further-essays',view:'question',title:'Further Essays',intro:'More questions from the notebook.',stops:ungrouped});
+ const connectionIds=new Set();
+ for(const [id,a,b,type,note,source,url] of connections){
+   if(!safeId.test(id)||connectionIds.has(id)||a===b||!relationTypes[type]||!note||!source||!url.startsWith('https://'))throw Error('Invalid map connection: '+id);
+   connectionIds.add(id);known(a);known(b);
+ }
+ const routeIds=new Set();
+ for(const row of routes){
+   if(!safeId.test(row.id)||routeIds.has(row.id))throw Error('Invalid or duplicate map line: '+row.id);
+   routeIds.add(row.id);
+ }
+ return {articles,routes,annotations,connections,relationTypes,legacy};
+}
+module.exports={model,schools};

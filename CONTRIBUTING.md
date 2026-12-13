@@ -23,3 +23,7 @@ Start with a scene the source records, an object a reader can picture, or an eve
 ### Reading Map questions
 
 Question paths live in `reading-map.cjs`. Each stop should link to a published essay and an accessible source for the specific claim. Read the cited passage, check it against the essay, and check that the path distinguishes direct evidence from inference. Where a source prescribes unequal treatment, identify who made the rule, whose account survives and who contested it. A reading path must not imply that proximity on the map proves influence or descent. Keep the subject list usable without the diagram or JavaScript, and run the site tests after changing a path.
+
+### Reading Map
+
+`unified-map-data.cjs` defines school lines and cited connections; `reading-map.cjs` supplies the existing featured question paths. Both lenses use one essay record per public essay, and the question lens uses the existing subject catalogue to keep every essay on a line. To map a new essay to a reviewed school, add a `schoolMap` array to its JSON with an ID from the school table (for example `["yoga"]`). Existing required stops and the IDs in that array are validated at build time. A school with no published essay stays off the public map. Only add a documented connection when the source supports it; comparisons and unresolved identifications have separate labels. Keep older map anchors working. The site search indexes both views.
