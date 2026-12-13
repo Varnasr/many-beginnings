@@ -2820,5 +2820,25 @@
       "tone": "implication",
       "note": "Leibniz thinks different perspectives belong to one world. The example does not itself prove the proposed harmony."
     }
+  ],
+  "nietzsche-on-good-and-evil": [
+    {
+      "tone": "distinction",
+      "note": "In the second essay, one practice may be adapted to quite different purposes."
+    },
+    {
+      "tone": "implication",
+      "note": "Ask what a person stands to gain if others accept their name for the arrangement."
+    }
+  ],
+  "ambedkar-and-periyar-on-conversion": [
+    {
+      "tone": "distinction",
+      "note": "Nagpur was both a religious act and an undertaking through which people could organise and assert rights."
+    },
+    {
+      "tone": "evidence",
+      "note": "A ceremony changed more when it also changed who could set its terms, refuse and make decisions about their life."
+    }
   ]
 }

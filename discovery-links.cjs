@@ -3,14 +3,15 @@
 const guideReadings={
  'women-and-power':['can-everyone-be-wrong','menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
  'ancient-evidence':['ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
- 'duty-and-departure':['kant-on-promises','atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
+ 'duty-and-departure':['nietzsche-on-good-and-evil','kant-on-promises','atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
  'texts-on-the-move':['itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
  'science-and-scripture':['leibniz-why-anything-at-all','carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
- 'ritual-birth-and-rule':['authority','karna-debt','food-boundaries','sanatan-dharma','caste-and-cosmic-body','the-name-hinduism','jain-many-sidedness','langar-and-caste','what-rama-ate','the-hour-before-sunset','when-the-season-changes','what-the-smoke-left-behind','what-did-they-mean-by-bhang','what-was-in-the-soma-cup','what-is-in-the-cup'],
+ 'ritual-birth-and-rule':['ambedkar-and-periyar-on-conversion','authority','karna-debt','food-boundaries','sanatan-dharma','caste-and-cosmic-body','the-name-hinduism','jain-many-sidedness','langar-and-caste','what-rama-ate','the-hour-before-sunset','when-the-season-changes','what-the-smoke-left-behind','what-did-they-mean-by-bhang','what-was-in-the-soma-cup','what-is-in-the-cup'],
  'fields-roads-and-water':['what-you-leave-in-the-field'],
  'religion-across-borders':['sarna-sacred-grove','santal-jaher-than','cochin-copper-plates','naga-baptist-christianity','islamic-legal-reasoning','rabbinic-disagreement','carpenter-from-nazareth','sarna-census-code','sugar-in-the-milk'],
 };
 const termRefs={
+ 'navayana':['ambedkar-and-periyar-on-conversion'],
  'atman':['atma-and-the-soul'],
  'oral-tradition':['vedic-evidence','beyond-the-sanskrit-epics'],
  'renunciation':['who-gets-to-leave'],
@@ -29,6 +30,9 @@ const termRefs={
  'pramana':['early-sceptics-king','when-smoke-is-evidence'],
 };
 const additions=[
+ ['ressentiment','Ressentiment','In Nietzsche’s genealogy, a sustained, reactive resentment in which an enemy is judged evil before the self is called good. Its presence does not by itself show that a grievance is unjustified.','nietzsche-on-good-and-evil'],
+ ['self-respect-movement','Self-Respect Movement','An anti-caste movement associated with Periyar in the Tamil region. Participants challenged inherited authority and changed practices in marriage and other parts of daily life.','ambedkar-and-periyar-on-conversion','indian-rationalists'],
+
  ['categorical-imperative','Categorical Imperative','Kant’s term for a moral requirement that does not apply only if a person wants a particular result. The Groundwork gives several formulations, including universal law and treating humanity as an end.','kant-on-promises'],
  ['sufficient-reason','Principle of Sufficient Reason','A principle associated with Leibniz: there must be a reason a fact is so rather than otherwise, even if we cannot discover it.','leibniz-why-anything-at-all'],
  ['monad','Monad','In Leibniz’s metaphysics, a simple substance without parts. A monad represents the universe from its own point of view; it is not a minute material particle.','leibniz-why-anything-at-all'],

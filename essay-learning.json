@@ -3219,5 +3219,61 @@
         }
       ]
     }
+  },
+  "nietzsche-on-good-and-evil": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "At work, one person calls staying late dedication and another calls it unpaid labour. Find out what the two people can ask of each other, what the time records show, and which label leaves a relevant fact out."
+      ]
+    },
+    "check": {
+      "question": "A moral judgement first became common during a bitter political dispute. What follows about whether the judgement is right now?",
+      "options": [
+        {
+          "label": "It is necessarily false because it began in anger.",
+          "correct": false,
+          "feedback": "Its origin can matter to interpretation, but does not answer whether the reasons for it hold."
+        },
+        {
+          "label": "It needs to be examined on its merits; the origin does not decide the issue.",
+          "correct": true,
+          "feedback": "The history of a judgement and its justification are distinct questions."
+        },
+        {
+          "label": "It is necessarily right because people with grievances supported it.",
+          "correct": false,
+          "feedback": "Knowing who first advanced a judgement does not establish its merits."
+        }
+      ]
+    }
+  },
+  "ambedkar-and-periyar-on-conversion": {
+    "example": {
+      "title": "Everyday Example",
+      "body": [
+        "A neighbourhood declares that nobody has to accept a hereditary assignment. Ask what happens to the first household that refuses and whether neighbours will defend their access to shared facilities."
+      ]
+    },
+    "check": {
+      "question": "How is Periyar’s response to Ambedkar’s Buddhist conversion different from his own choice?",
+      "options": [
+        {
+          "label": "He could support Ambedkar’s departure and value Buddhist thought without converting himself.",
+          "correct": true,
+          "feedback": "He did not make religious membership necessary to join anti-caste work."
+        },
+        {
+          "label": "Since he did not convert, he opposed the freedom of others to convert.",
+          "correct": false,
+          "feedback": "Personal non-conversion is not evidence of opposition to other people’s conversion."
+        },
+        {
+          "label": "He treated all Buddhist practice as identical to the Self-Respect movement.",
+          "correct": false,
+          "feedback": "His admiration for the Buddha was selective; the two forms of organising remained distinct."
+        }
+      ]
+    }
   }
 }
