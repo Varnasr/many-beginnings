@@ -198,6 +198,6 @@
   container-type: inline-size;
 }
 .page-home .notebook-index .notebook-section > header h3 {
-  font-size: clamp(1.35rem, 8.7cqi, 3.4rem) !important;
+  font-size: clamp(1.35rem, min(8.7cqi, calc(1.03rem + 1.5vw)), 3.4rem) !important;
   line-height: 1.1;
 }
