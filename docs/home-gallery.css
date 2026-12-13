@@ -190,3 +190,14 @@
   .page-home main > .home-start img{grid-column:1/-1;margin-bottom:.19rem}
   .page-home main > .home-start li + li{padding-inline-start:1.3rem;border-color:var(--line)}
 }
+
+/* Size catalogue headings to the column, not the viewport. Leave normal
+   wrapping available for enlarged text and accessibility fonts. */
+.page-home .notebook-index .notebook-section > header {
+  min-inline-size: 0;
+  container-type: inline-size;
+}
+.page-home .notebook-index .notebook-section > header h3 {
+  font-size: clamp(1.35rem, 8.7cqi, 3.4rem) !important;
+  line-height: 1.1;
+}
