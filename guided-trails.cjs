@@ -176,7 +176,7 @@ guides.find(g=>g.id==='religion-across-borders').stops.splice(2,0,
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Guides';
-  const desc = 'Reading routes through the notebook. Each puts a few essays in an order that makes them easier to read together.';
+  const desc = 'Short lists of essays to read together, organised by subject.';
   const heading = g => titleText(g.title);
   const trailImage = g => {
     const image=trailArtwork[g.id];
@@ -187,14 +187,14 @@ function render({ e, link, A, save, shell, titleText }) {
   const trailLink = g => '<a href="' + url(g.id) + '">' + e(heading(g)) + '</a>';
   const home = '<section class="container guided-home" aria-labelledby="guided-title"><div class="guided-home-head"><div><h2 id="guided-title">Reading Guides</h2><p>From ancient inscriptions to the stories people kept retelling.</p></div><a class="under" href="/trails/">All Reading Guides</a></div><ol>' + guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '"><span>' + e(g.label) + '</span><strong>' + e(heading(g)) + '</strong><small>' + g.stops.length + ' essays <span aria-hidden="true">→</span></small></a></li>').join('') + '</ol></section>';
   function savePages() {
-    const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '">' + trailImage(g) + '<div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Trail <span aria-hidden="true">→</span></span></div></a></li>').join('');
+    const cards = guides.map(g => '<li class="topic-' + g.topic + '"><a href="' + url(g.id) + '">' + trailImage(g) + '<div><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h2>' + e(g.title) + '</h2><p>' + e(g.intro) + '</p><span class="under">Open Guide <span aria-hidden="true">→</span></span></div></a></li>').join('');
     save('trails', shell(name + ' | Many Beginnings', desc, '<section class="container subject-index"><h1>Reading Guides</h1><p class="subject-deck">' + e(desc) + '</p><ul class="guided-index">' + cards + '</ul></section>', 'trails'));
     for (const g of guides) {
       if (g.stops.some(([slug]) => !A[slug]) || new Set(g.stops.map(([slug]) => slug)).size !== g.stops.length) throw Error('Invalid essays in trail: ' + g.id);
       const cards = g.stops.map(([slug, why], i) => '<li id="stop-' + (i+1) + '"><div><h3><a href="' + link(slug) + '">' + e(A[slug].title) + '</a></h3><p>' + e(why) + '</p></div></li>').join('');
       const trailTop = '<section class="subject-hero trail-hero topic-' + g.topic + '"><div class="container guided-hero"><div><nav class="subject-breadcrumb" aria-label="Breadcrumb"><a href="/trails/">All Reading Guides</a></nav><p class="eyebrow">' + e(g.label) + ' · ' + g.stops.length + ' essays</p><h1>' + e(g.title) + '</h1><p class="subject-deck">' + e(g.intro) + '</p></div>' + trailImage(g) + '</div></section>';
       const extra = '<p><a href="' + link(g.extra[0]) + g.extra[2] + '">' + e(g.extra[1]) + '</a></p>';
-      save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout trail-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Trail</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
+      save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout trail-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Guide</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
     }
   }
   function afterParagraph(x, text) {
@@ -211,7 +211,7 @@ function render({ e, link, A, save, shell, titleText }) {
       const i = g.stops.findIndex(([slug]) => slug === x.slug);
       if (i < 0) return [];
       const n = g.stops[i+1]?.[0], back = url(g.id) + '#stop-' + (i+1);
-      return ['<nav class="source-panel guided-next" aria-label="Continue this reading trail"><h2>Continue the Reading Trail</h2><p><a href="' + back + '">' + e(heading(g)) + '</a> · ' + (i+1) + ' of ' + g.stops.length + '</p>' + (n ? '<p><a href="' + link(n) + '">Next: ' + e(A[n].title) + '</a></p>' : '') + '</nav>'];
+      return ['<nav class="source-panel guided-next" aria-label="Continue this reading guide"><h2>Continue the Reading Guide</h2><p><a href="' + back + '">' + e(heading(g)) + '</a> · ' + (i+1) + ' of ' + g.stops.length + '</p>' + (n ? '<p><a href="' + link(n) + '">Next: ' + e(A[n].title) + '</a></p>' : '') + '</nav>'];
     }).join('');
   }
   const affected = dir => dir === '' || dir === 'essays' || dir === 'map' || dir === 'trails' || dir.startsWith('trails/') || (dir.startsWith('essays/') && (guides.some(g=>g.stops.some(([s])=>s===dir.slice(7))) || ['essays/sita-two-ordeals','essays/syriac-kerala'].includes(dir)));
