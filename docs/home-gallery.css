@@ -1,17 +1,17 @@
 /* Homepage only. Leave the reading experience and its settings alone. */
 .page-home .gallery-entrance {
-  --gallery-ink:#fff9ff;
-  --gallery-soft:#eadfeb;
-  --gallery-accent:#f1c3ff;
-  --gallery-line:#826d85;
-  background:#18121f;
+  --gallery-ink:#fff8eb;
+  --gallery-soft:#e8ddd0;
+  --gallery-accent:#edbe7f;
+  --gallery-line:#827063;
+  background:#1b1713;
   color:var(--gallery-ink);
 }
 .page-home .header{
-  --forest:#18121f;
-  --gold:#f1c3ff;
-  --cream:#fff9ff;
-  border-bottom:1px solid #564459!important;
+  --forest:#1b1713;
+  --gold:#edbe7f;
+  --cream:#fff8eb;
+  border-bottom:1px solid #554638!important;
 }
 .gallery-mast.container,.exhibit.container{
   width:min(1280px,calc(100% - clamp(2rem,8vw,8rem)));
@@ -38,7 +38,7 @@
   gap:0 clamp(1.4rem,4vw,4.2rem);padding-bottom:clamp(1.15rem,2.1vw,2rem)
 }
 .object-picture{
-  grid-area:picture;display:block;background:#211929;
+  grid-area:picture;display:block;background:#241e18;
   height:clamp(17rem,34vw,36rem);min-width:0;
 }
 .object-picture img{display:block;width:100%;height:100%;object-fit:contain}
@@ -51,19 +51,19 @@
 .object-title a{text-decoration:none;color:inherit}
 .object-title a:hover{text-decoration:underline;text-decoration-color:var(--gallery-accent);text-decoration-thickness:.045em}
 .object-deck{font:400 clamp(1.09rem,1.5vw,1.42rem)/1.4 var(--serif);max-width:36ch;color:var(--gallery-soft)}
-.object-read{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;margin-top:.35rem;font-weight:650}
+.object-read{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;margin-top:.35rem;font-family:var(--nav-type,system-ui,sans-serif);font-weight:600}
 .object-controls{display:flex;align-items:center;gap:.65rem;margin-top:clamp(.7rem,2vw,1.8rem)}
 .object-controls button{
   display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--gallery-line);
-  font:400 1.7rem/.85 var(--sans);background:#211929;color:var(--gallery-ink);padding:0 0 .15rem
+  font:400 1.7rem/.85 var(--sans);background:#241e18;color:var(--gallery-ink);padding:0 0 .15rem
 }
-.object-controls button:hover{background:var(--gallery-accent);color:#18121f}
+.object-controls button:hover{background:var(--gallery-accent);color:#1b1713}
 .object-position{font-size:.83rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .filmstrip{
   grid-area:film;display:flex;align-items:center;gap:.55rem;max-width:100%;min-width:0;
-  padding:.8rem 4px .45rem;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ad9bb1 transparent
+  padding:.8rem 4px .45rem;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ac9580 transparent
 }
-.film-frame{flex:0 0 clamp(3.9rem,5.5vw,5.7rem);height:clamp(2.78rem,3.8vw,3.85rem);padding:.18rem;background:#211929;border:1px solid var(--gallery-line);opacity:.8;border-radius:0}
+.film-frame{flex:0 0 clamp(3.9rem,5.5vw,5.7rem);height:clamp(2.78rem,3.8vw,3.85rem);padding:.18rem;background:#241e18;border:1px solid var(--gallery-line);opacity:.8;border-radius:0}
 .film-frame[aria-pressed="true"]{opacity:1;border:2px solid var(--gallery-accent)}
 .film-frame:is(:hover,:focus-visible){opacity:1}
 .film-frame img{display:block;width:100%;height:100%;object-fit:contain}
@@ -76,7 +76,7 @@
 .page-home main > .home-start img{object-fit:contain}
 .page-home main > .home-start small{color:var(--muted)}
 .page-home .home-start .home-start-arrow{color:var(--accent)}
-.page-home main > .home-start a:focus-visible{outline-color:var(--plum)}
+.page-home main > .home-start a:focus-visible{outline-color:light-dark(#925223,#edbe7f)}
 .gallery-about{
   display:flow-root;
   padding:clamp(1.1rem,3vw,2.5rem);background:var(--field);border:1px solid var(--line);margin-block:clamp(2rem,5vw,4rem)
@@ -154,7 +154,7 @@
 
 /* Notebook shortcuts have their own type, separate from primary navigation. */
 .gallery-links nav a{
-  font:580 clamp(.91rem,1.4vw,1.04rem)/1.38 var(--nav-type,system-ui,sans-serif);
+  font:600 clamp(.95rem,1.4vw,1.08rem)/1.38 var(--nav-type,system-ui,sans-serif);
   text-underline-offset:.2em;text-decoration-thickness:.07em;
 }
 .dys .gallery-links nav a{font-family:var(--serif)}
