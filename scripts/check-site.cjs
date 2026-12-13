@@ -10,7 +10,7 @@ const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
 const { guides } = require('../guided-trails.cjs');
-const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
+const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'timeline/comparative', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
   'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', 'feedback', 'feedback/thanks', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
@@ -31,6 +31,16 @@ for (const entry of entries) {
   for (const match of html.matchAll(/href="#((?:ref|cite)-\d+)"/g)) {
     assert.ok(html.includes('id="' + match[1] + '"'), 'Missing citation target ' + match[1] + ' on ' + entry);
   }
+}
+const atlasRoutes=['map','timeline','timeline/comparative'];
+for(const entry of atlasRoutes){
+ const html=fs.readFileSync(path.join(root,entry,'index.html'),'utf8');
+ const nav=html.match(/<nav class="atlas-tabs"[^>]*>(.*?)<\/nav>/)?.[1]||'';
+ const links=[...nav.matchAll(/href="([^"]+)"( aria-current="page")?/g)];
+ assert.deepEqual(links.map(m=>new URL(m[1],'https://manyroots.in/'+entry+'/').pathname),atlasRoutes.map(r=>'/'+r+'/'));
+ assert.equal(links.filter(m=>m[2]).length,1);
+ assert.ok(links[atlasRoutes.indexOf(entry)][2],'Incorrect active atlas tab: '+entry);
+ assert.equal(html.includes('class="knowledge-atlas"'),entry==='timeline/comparative');
 }
 const ui=fs.readFileSync(path.join(root,'ui.js'),'utf8');
 assert.equal(ui.includes('static.cloudflareinsights.com/beacon.min.js'),Boolean(analytics.cloudflareBeaconToken),'Unexpected analytics state');

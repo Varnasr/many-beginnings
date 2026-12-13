@@ -92,6 +92,10 @@
  }
  function followLocation(initial=false){
    const id=locationId();
+   if(id==='how-we-know'){
+     const moved=document.querySelector('.atlas-moved a');
+     if(moved){location.replace(moved.href);return;}
+   }
    if(id.startsWith('stop-')){
      showStop(id.slice(5),false);return;
    }
