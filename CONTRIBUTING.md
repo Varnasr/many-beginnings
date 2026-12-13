@@ -19,3 +19,7 @@ See the [architecture notes](wiki/Architecture.md) for where files belong and th
 ### Opening an Essay
 
 Start with a scene the source records, an object a reader can picture, or an everyday situation clearly presented as an example. Let the reader meet the people and the question before introducing specialist terms. Place a citation near any historical scene and leave out dialogue, motives and sensory details we cannot substantiate. Regenerate the Notes PDF whenever the essay text changes.
+
+### Reading Map questions
+
+Question paths live in `reading-map.cjs`. Each stop should link to a published essay and an accessible source for the specific claim. Read the cited passage, check it against the essay, and check that the path distinguishes direct evidence from inference. Where a source prescribes unequal treatment, identify who made the rule, whose account survives and who contested it. A reading path must not imply that proximity on the map proves influence or descent. Keep the subject list usable without the diagram or JavaScript, and run the site tests after changing a path.

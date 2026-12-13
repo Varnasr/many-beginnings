@@ -22,8 +22,9 @@
   function layout(){
     if(!map.getBoundingClientRect().width)return;
     const placed=[];
-    const dots=points.map(p=>({x:p.x-p.r,y:p.y-p.r,width:p.r*2,height:p.r*2}));
-    const sorted=[...points].sort((a,b)=>b.r-a.r||a.label.textContent.length-b.label.textContent.length);
+    const visible=points.filter(p=>!p.a.classList.contains('subject-outside'));
+    const dots=visible.map(p=>({x:p.x-p.r,y:p.y-p.r,width:p.r*2,height:p.r*2}));
+    const sorted=[...visible].sort((a,b)=>b.r-a.r||a.label.textContent.length-b.label.textContent.length);
     for(const p of sorted){
       const {label,x,y,r}=p;
       p.a.setAttribute('aria-label',p.title);
@@ -68,6 +69,7 @@
     p.a.addEventListener('focus',()=>{focused=p;show()});
     p.a.addEventListener('blur',()=>{focused=null;show()});
   }
+  map.addEventListener('relayout-labels',layout);
   layout();
   if(document.fonts)document.fonts.ready.then(layout);
   if('ResizeObserver' in window)new ResizeObserver(layout).observe(map);

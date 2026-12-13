@@ -198,3 +198,21 @@ for(const essay of essays){
 }
 assert.ok(!waHref(feedbackPage),'No floating sharing controls on feedback page');
 for(const term of ['dragon','leviathan','griffin','wheel-of-time','x-chromosome','y-chromosome','zoroastrianism'])assert.ok(lexPage.includes('id="'+term+'"'),'Lexicon lookup missing: '+term);
+
+const { questions } = require('../reading-map.cjs');
+const mapPage = fs.readFileSync(path.join(root,'map','index.html'),'utf8');
+const mapQuestionIds = new Set(questions.map(q=>q.id));
+assert.equal(mapQuestionIds.size, questions.length, 'Reading question anchors must be unique');
+assert.ok(home.includes('href="./map/#start-with-a-question"'), 'The homepage must link to reading questions');
+assert.equal((mapPage.match(/class="compact-essay"/g)||[]).length, essays.length, 'Every essay must remain in the subject browser');
+for (const { id, stops } of questions) {
+  const panel = mapPage.match(new RegExp('<section class="question-thread[^"]+" id="'+id+'"[\\s\\S]*?</section>'))?.[0];
+  assert.ok(panel && mapPage.includes('href="#'+id+'"'), 'Reading question must have a valid deep link: '+id);
+  assert.ok(fs.readFileSync(path.join(root,'search-index.js'),'utf8').includes('/map/#'+id), 'Reading question absent from search: '+id);
+  assert.equal(new Set(stops.map(s=>s[0])).size, 3, 'Expected three distinct essays: '+id);
+  for (const [slug,,comment,label,source] of stops) {
+    assert.ok(slugs.has(slug)&&panel.includes('href="../essays/'+slug+'/"'), 'Invalid question essay: '+slug);
+    assert.ok(comment && label && new URL(source).protocol==='https:', 'Missing editorial source: '+slug);
+    assert.ok(panel.includes('href="'+source.replaceAll('&','&amp;')+'"'), 'Source markup missing: '+slug);
+  }
+}

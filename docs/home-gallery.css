@@ -159,3 +159,5 @@
 .forthcoming summary span{display:inline-block;margin:.25rem .45rem;font-size:.95rem}
 .forthcoming ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem 2rem;list-style:none;padding:0;margin:0 0 1.2rem}
 .forthcoming li p{margin:.35rem 0 0;font-size:.94rem}
+
+.home-question-route a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
