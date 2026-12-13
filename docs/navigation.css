@@ -118,7 +118,7 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
   .footer-compact .foot-inline a{min-height:2.25rem;font-size:.93rem}
 }
 
-.footer-compact .foot-first{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin-bottom:.22rem}
+.footer-compact .foot-first{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin-bottom:.22rem}
 .footer-compact .foot-credit{margin:.62rem 0 0}
 .footer-compact .foot-credit a{text-decoration:underline;text-underline-offset:.18em}
 .footer-compact .foot-support{
@@ -131,3 +131,5 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
 .footer-compact .foot-related span{display:inline;font:400 .95rem/1.25 var(--sans);letter-spacing:0}
 .footer-compact .foot-related a{text-decoration:underline;text-underline-offset:.18em}
 .footer-compact :is(a,button):focus-visible{outline:2px solid #edbe7f;outline-offset:3px}
+
+@media(max-width:600px){.footer-compact .foot-first{margin-inline-end:-3rem}}
