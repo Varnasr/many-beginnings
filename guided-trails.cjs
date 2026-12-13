@@ -173,6 +173,11 @@ guides.find(g=>g.id==='ritual-birth-and-rule').stops.push(
 guides.find(g=>g.id==='religion-across-borders').stops.splice(2,0,
  ['the-goddess-in-the-yoga-manuscript','Compare manuscript witnesses for an example of practices moving into different settings.'],
  ['when-yoga-went-on-film','Ask what changes when instruction can move through books and film.']);
+guides.find(g=>g.id==='ritual-birth-and-rule').stops.push(
+ ['ramanuja-and-qualified-nonduality','Separate what a commentary says about liberation from what it says about access to study.']);
+guides.find(g=>g.id==='ancient-evidence').stops.push(
+ ['vaisesika-white-cow','Ask what you are claiming when you name a thing and describe one of its qualities.'],
+ ['navya-nyaya-smoke-hill','End with the difference between an absence in a register and an absence in the world.']);
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Guides';

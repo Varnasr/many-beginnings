@@ -2827,5 +2827,89 @@
         }
       ]
     }
+  },
+  "vaisesika-white-cow": {
+    "example": {
+      "title": "Try It",
+      "body": [
+        "Move a red mug from the counter to the table. Its contact with the counter ends. Its colour stays the same. Now look for a mug of another colour and ask what makes both objects mugs."
+      ]
+    },
+    "check": {
+      "question": "Why does being white play a different part in the example than being a cow?",
+      "options": [
+        {
+          "label": "Whiteness is the kind of animal the cow belongs to.",
+          "correct": false,
+          "feedback": "The coat’s colour can vary within the same kind."
+        },
+        {
+          "label": "Whiteness is a quality; being a cow puts the animal in a kind it shares with other cows.",
+          "correct": true,
+          "feedback": "The difference between quality and kind is the reason to compare the two claims."
+        },
+        {
+          "label": "Being a cow describes its motion.",
+          "correct": false,
+          "feedback": "Motion can start and stop while the animal stays a cow."
+        }
+      ]
+    }
+  },
+  "navya-nyaya-smoke-hill": {
+    "example": {
+      "title": "Try It",
+      "body": [
+        "Today’s cleaning rota has no tick. Perhaps nobody cleaned the stairs; perhaps they did the work and forgot to tick the sheet. What could you check to distinguish the two?"
+      ]
+    },
+    "check": {
+      "question": "What would count against the claim that every fire gives off smoke?",
+      "options": [
+        {
+          "label": "A flame that gives off no smoke.",
+          "correct": true,
+          "feedback": "One genuine instance of fire without smoke refutes that universal claim."
+        },
+        {
+          "label": "A kitchen where there is smoke and fire.",
+          "correct": false,
+          "feedback": "Both things can occur together without always occurring together."
+        },
+        {
+          "label": "A lake with neither smoke nor fire.",
+          "correct": false,
+          "feedback": "The claim concerns what happens where there is fire."
+        }
+      ]
+    }
+  },
+  "ramanuja-and-qualified-nonduality": {
+    "example": {
+      "title": "Try It",
+      "body": [
+        "Take the same sentence, “you are that”, and try two accounts of the word “you”: the whole person, or Brahman as that person’s inner self. What changes about the meaning of the sentence?"
+      ]
+    },
+    "check": {
+      "question": "How does Rāmānuja read “you are that”?",
+      "options": [
+        {
+          "label": "The separate self vanishes like dissolved salt.",
+          "correct": false,
+          "feedback": "The analogy does not decide the later philosopher’s interpretation."
+        },
+        {
+          "label": "The sentence refers to two realities that have nothing to do with each other.",
+          "correct": false,
+          "feedback": "Dependence is central to the reading."
+        },
+        {
+          "label": "“That” names Brahman as the world’s source; “you” refers to Brahman as the inner self of a real individual.",
+          "correct": true,
+          "feedback": "These are two ways of referring to Brahman while preserving the reality of the individual."
+        }
+      ]
+    }
   }
 }

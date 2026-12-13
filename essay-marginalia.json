@@ -2680,5 +2680,35 @@
       "tone": "implication",
       "note": "Advice about how to learn cannot on its own establish who had access to a teacher."
     }
+  ],
+  "vaisesika-white-cow": [
+    {
+      "tone": "evidence",
+      "note": "Praśastapāda uses a judgement about an ordinary animal to explain perception."
+    },
+    {
+      "tone": "distinction",
+      "note": "This is a case in a text, not a report of a historical encounter."
+    }
+  ],
+  "navya-nyaya-smoke-hill": [
+    {
+      "tone": "distinction",
+      "note": "Reversing the direction changes the claim you have to defend."
+    },
+    {
+      "tone": "evidence",
+      "note": "A counterexample can matter more to a universal claim than another confirming case."
+    }
+  ],
+  "ramanuja-and-qualified-nonduality": [
+    {
+      "tone": "evidence",
+      "note": "The salt cannot be recovered by sight; its presence is tested by taste."
+    },
+    {
+      "tone": "distinction",
+      "note": "The scene belongs to the Upaniṣad. Later commentators can agree on the scene and argue about its meaning."
+    }
   ]
 }

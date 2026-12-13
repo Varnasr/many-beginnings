@@ -4,9 +4,9 @@ const {questions}=require('./reading-map.cjs');
 // Attach reviewed published essays to these lines. A missing optional essay is
 // not rendered or counted; any other missing route target is a build error.
 const schools=[
- ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya']],
+ ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya-smoke-hill']],
  ['upanishads','Upaniṣadic Inquiry','Read individual dialogues, then follow their interpreters.',['neti-neti','texts-in-context','vedic-evidence']],
- ['advaita','Advaita and Dvaita Vedānta','Two readings of the relation between Brahman and the self. A shared problem is not a shared conclusion.',['brahman-and-vedanta','neti-neti'],['ramanuja-and-visistadvaita']],
+ ['advaita','Advaita and Dvaita Vedānta','Two readings of the relation between Brahman and the self. A shared problem is not a shared conclusion.',['brahman-and-vedanta','neti-neti'],['ramanuja-and-qualified-nonduality']],
  ['early-buddhist','Early Buddhist Texts','Read specific texts on non-self, liberation and eligibility. This is a reading line, not a claim that one present school owns the early record.',['self','death-and-rebirth','women-and-buddhahood','who-gets-to-leave','what-is-emptiness']],
  ['madhyamaka','Madhyamaka','Read Nāgārjuna on emptiness and compare the question with other Buddhist arguments.',['nirvana-and-emptiness','what-is-emptiness']],
  ['lotus','Lotus Sūtra and Nichiren','Cross from the Lotus Sūtra’s account of Buddhahood to Nichiren’s practice of chanting.',['nichiren','women-and-buddhahood']],
@@ -49,6 +49,8 @@ const relationTypes={
  editorial:['Reading comparison','We suggest reading these together; the connection does not imply descent or influence.'],
 };
 const connections=[
+ ['nyaya-categories','vaisesika-white-cow','navya-nyaya-smoke-hill','documented','Annambhaṭṭa’s primer treats Vaiśeṣika categories and Nyāya inference within the same work. It is evidence of later joint study, not a claim that the two traditions started together.','Annambhaṭṭa, Tarkasaṃgraha, opening categories and section on inference','https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/antarkau.htm'],
+ ['vedanta-salt','ramanuja-and-qualified-nonduality','brahman-and-vedanta','documented','Rāmānuja’s Śrībhāṣya argues against reading “you are that” as a declaration that Brahman lacks all real distinctions.','Rāmānuja, Śrībhāṣya on Brahma Sūtra 1.1.1, trans. George Thibaut','https://www.ibiblio.org/sripedia/ebooks/sbe48/sbe48031.htm'],
  ['rakhigarhi-evidence','ancestry','pramana','editorial','The genome is evidence about one person. The Nyāya essay offers a vocabulary for asking what an inference from that evidence can support.','Shinde and colleagues, Cell (2019)','https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_1.pdf'],
  ['vedic-women','vedic-evidence','who-gets-to-leave','editorial','A wedding hymn makes wishes for a marriage. Read it alongside the words given to Sītā and Yaśodharā, asking what these genres can and cannot tell us about women’s lives.','Ṛgveda 10.85','https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_85'],
  ['gender-caste','menstruation-and-religion','authority','editorial','What does a written rule authorise, and who can refuse it? Different forms of exclusion need not have the same history to raise that question.','Ambedkar, Annihilation of Caste, §20','https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/section_20.html'],

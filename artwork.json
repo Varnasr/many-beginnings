@@ -655,6 +655,24 @@
       "An illustration of a large outdoor gathering seen from behind, looking toward a distant stage.",
       900,
       600
+    ],
+    "vaisesika-white-cow": [
+      "art/vaisesika-white-cow.webp",
+      "An illustrated white cow with horns raises a hoof on an earthen path.",
+      900,
+      600
+    ],
+    "navya-nyaya-smoke-hill": [
+      "art/navya-nyaya-smoke-hill.webp",
+      "A thin column of smoke rises from behind a low hill, with no flame in view.",
+      900,
+      600
+    ],
+    "ramanuja-and-qualified-nonduality": [
+      "art/ramanuja-and-qualified-nonduality.webp",
+      "An earthen cup of water sits on a wooden surface beside coarse salt.",
+      900,
+      600
     ]
   }
 }
