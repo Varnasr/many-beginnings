@@ -168,3 +168,25 @@
 .forthcoming li p{margin:.35rem 0 0;font-size:.94rem}
 
 .home-question-route a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
+
+/* Give the recommended essays room to read at a glance. */
+.page-home main > .home-start li > a{
+  grid-template-columns:clamp(5rem,24vw,7.25rem) minmax(0,1fr) auto;
+  gap:.62rem;min-height:7rem;padding:.78rem 0;
+}
+.page-home main > .home-start img{display:block;aspect-ratio:3/2;object-fit:contain}
+.page-home main > .home-start strong{
+  font:600 clamp(1.23rem,4.4vw,1.64rem)/1.12 var(--serif);
+}
+.page-home main > .home-start small{
+  font:400 clamp(.88rem,3.4vw,1rem)/1.32 var(--sans);margin-top:.26rem;
+}
+@media(min-width:900px){
+  .page-home main > .home-start ul{gap:0 1.3rem}
+  .page-home main > .home-start li > a{
+    grid-template-columns:minmax(0,1fr) auto;
+    align-content:start;align-items:baseline;gap:.5rem .6rem;
+  }
+  .page-home main > .home-start img{grid-column:1/-1;margin-bottom:.19rem}
+  .page-home main > .home-start li + li{padding-inline-start:1.3rem;border-color:var(--line)}
+}
