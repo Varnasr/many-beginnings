@@ -138,3 +138,28 @@
  .atlas-filter{flex-basis:9rem}
  .atlas-zoom output{min-width:2.6rem}
 }
+
+/* An optional chronology inside the existing map. The native controls also work without scripts. */
+.atlas .knowledge-atlas{border-block:1px solid var(--atlas-rule);padding-block:clamp(1rem,3vw,2rem);margin-block:1.35rem}
+.atlas .knowledge-atlas header>p:not(.knowledge-kicker){max-inline-size:66ch;margin:.5rem 0 .9rem}
+.atlas .knowledge-kicker,.atlas .knowledge-date,.atlas .knowledge-school,.atlas .knowledge-name,.atlas .knowledge-source{font:600 .9rem/1.4 var(--sans);color:var(--muted)}
+.atlas .knowledge-kicker{color:var(--accent);margin:0 0 .2rem}
+.atlas .knowledge-filters{margin:0 0 .65rem;padding:0;border:0;min-inline-size:0}
+.atlas .knowledge-filters legend{font:650 .9rem var(--sans);padding:0}
+.atlas .knowledge-options{display:flex;flex-wrap:wrap;gap:.28rem}
+.atlas .knowledge-options label{display:inline-flex;align-items:center;gap:.31rem;border:1px solid var(--atlas-rule);padding:.3rem .65rem;min-height:44px;cursor:pointer}
+.atlas .knowledge-options label:has(:checked){border-color:var(--accent);color:var(--accent);background:var(--atlas-wash);font-weight:700}
+.atlas .knowledge-options input{accent-color:var(--accent)}
+.atlas .knowledge-chronology,.atlas .knowledge-connections ul{list-style:none;margin:0;padding:0}
+.atlas .knowledge-chronology li{display:grid;grid-template-columns:minmax(9rem,.45fr) minmax(0,1.55fr);gap:.3rem 1rem;border-top:1px solid var(--atlas-rule);padding:.55rem 0}
+.atlas .knowledge-date{margin:.32rem 0 0}
+.atlas .knowledge-chronology summary,.atlas .knowledge-connections>summary{cursor:pointer;min-height:44px;padding:.28rem 0 .36rem}
+.atlas .knowledge-chronology summary strong{font:650 clamp(1.24rem,2.5vw,1.62rem)/1.15 var(--serif);display:block;margin:.1rem 0}
+.atlas .knowledge-chronology details>div{max-width:64ch;padding-bottom:.35rem}
+.atlas .knowledge-atlas a{color:var(--accent)}
+.atlas .knowledge-connections{border-top:1px solid var(--atlas-rule);padding-top:.4rem}
+.atlas .knowledge-connections li{padding:.6rem 0;border-bottom:1px solid var(--atlas-rule)}
+.atlas .knowledge-atlas:has(input[value="nyaya"]:checked) li[data-knowledge-track]:not([data-knowledge-track="nyaya"]),
+.atlas .knowledge-atlas:has(input[value="buddhist"]:checked) li[data-knowledge-track]:not([data-knowledge-track="buddhist"]),
+.atlas .knowledge-atlas:has(input[value="mimamsa"]:checked) li[data-knowledge-track]:not([data-knowledge-track="mimamsa"]){display:none}
+@media(max-width:560px){.atlas .knowledge-chronology li{grid-template-columns:1fr;row-gap:.04rem}.atlas .knowledge-date{margin-bottom:.1rem}}
