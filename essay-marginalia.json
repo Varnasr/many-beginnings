@@ -2600,5 +2600,85 @@
       "tone": "evidence",
       "note": "Follow the two hoses in the print. Similar objects and a shared game do not show a shared pipe."
     }
+  ],
+  "ambedkar-navayana": [
+    {
+      "tone": "distinction",
+      "note": "The date of a retelling is not evidence for the date of its events."
+    },
+    {
+      "tone": "evidence",
+      "note": "Read the introduction alongside the treatment of suffering elsewhere in the book."
+    }
+  ],
+  "carvaka-lokayata": [
+    {
+      "tone": "evidence",
+      "note": "The two formulations do not make the same case for pleasure."
+    },
+    {
+      "tone": "distinction",
+      "note": "The speaker’s words reach us through a literary transmission, not through his own surviving book."
+    }
+  ],
+  "mimamsa-milking-vessel": [
+    {
+      "tone": "distinction",
+      "note": "The difference bears on how a reader decides what a passage requires."
+    },
+    {
+      "tone": "implication",
+      "note": "The people a text considers eligible are a separate question from the rule’s meaning."
+    }
+  ],
+  "patanjali-eight-limbs": [
+    {
+      "tone": "evidence",
+      "note": "Read the two qualities named in the short description of the seat."
+    },
+    {
+      "tone": "distinction",
+      "note": "The text distinguishes fixing the mind, sustained attention and absorption."
+    }
+  ],
+  "samkhya-dancer": [
+    {
+      "tone": "evidence",
+      "note": "Sāṃkhya uses the relation between an effect and its cause to account for changes in nature."
+    },
+    {
+      "tone": "implication",
+      "note": "The metaphor divides labour between what acts and what witnesses."
+    }
+  ],
+  "the-goddess-in-the-yoga-manuscript": [
+    {
+      "tone": "distinction",
+      "note": "Variants alone do not identify a copyist’s intent."
+    },
+    {
+      "tone": "implication",
+      "note": "A surviving manual is not a register of everyone who had access to instruction."
+    }
+  ],
+  "when-yoga-went-on-film": [
+    {
+      "tone": "evidence",
+      "note": "The camera preserves an arranged demonstration, not a survey of who practised."
+    },
+    {
+      "tone": "implication",
+      "note": "An invitation to practise at home presumes time, space and the ability to get the book."
+    }
+  ],
+  "yoga-in-the-gita": [
+    {
+      "tone": "distinction",
+      "note": "The poem asks how a person’s work relates to the lives and duties of others."
+    },
+    {
+      "tone": "implication",
+      "note": "Advice about how to learn cannot on its own establish who had access to a teacher."
+    }
   ]
 }

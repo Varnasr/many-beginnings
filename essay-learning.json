@@ -2603,5 +2603,229 @@
         }
       ]
     }
+  },
+  "patanjali-eight-limbs": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "A person reading a difficult letter might hear the door and stay with the letter. Use that moment to distinguish a sound reaching the ear from the mind following it. It is an analogy, not a diagnostic test for pratyāhāra."
+      ]
+    },
+    "check": {
+      "question": "What does Yoga Sūtra 2.31 establish?",
+      "options": [
+        {
+          "label": "The restraints are called a great vow not limited by the named exceptions.",
+          "correct": true,
+          "feedback": "Read the description of the vow in 2.31."
+        },
+        {
+          "label": "Everyone in the period could study the text.",
+          "correct": false,
+          "feedback": "The verse tells us about the vow, not who could study it."
+        },
+        {
+          "label": "Warriors are given a general exception.",
+          "correct": false,
+          "feedback": "The commentary’s example of a limited restraint is not the universal vow."
+        }
+      ]
+    }
+  },
+  "yoga-in-the-gita": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "Think of a person doing a difficult job they cannot control the outcome of. Distinguish attending to the work from claiming all its fruits. This does not settle what Arjuna should have done."
+      ]
+    },
+    "check": {
+      "question": "What does the essay distinguish about the Gītā?",
+      "options": [
+        {
+          "label": "Its uses of yoga are four entirely independent schools.",
+          "correct": false,
+          "feedback": "Different passages make these paths overlap."
+        },
+        {
+          "label": "Its arguments connect action, knowledge, meditation and devotion.",
+          "correct": true,
+          "feedback": "The poem connects them across arguments."
+        },
+        {
+          "label": "Its grammar settles all questions of who had access.",
+          "correct": false,
+          "feedback": "Read who is named and who is assigned which work rather than making a general claim about access."
+        }
+      ]
+    }
+  },
+  "the-goddess-in-the-yoga-manuscript": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "If two copies of a recipe disagree about its opening dedication, compare the wording in the rest of the recipe before deciding how one copy relates to the other."
+      ]
+    },
+    "check": {
+      "question": "Why is the opening invocation significant?",
+      "options": [
+        {
+          "label": "It proves all yoga is Buddhist.",
+          "correct": false,
+          "feedback": "The evidence concerns a particular work and the practices it transmits."
+        },
+        {
+          "label": "It establishes the exact date of every Haṭha text.",
+          "correct": false,
+          "feedback": "The oldest witness is not a date for all later writing."
+        },
+        {
+          "label": "Alongside other evidence it helps locate one influential text in a Buddhist milieu.",
+          "correct": true,
+          "feedback": "The conclusion rests on language, transmission and readings considered together."
+        }
+      ]
+    }
+  },
+  "when-yoga-went-on-film": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "Take a video that demonstrates a skill and a survey about who takes lessons. The video tells you how one person shows the skill; the survey tells you a different thing about who reports practising it."
+      ]
+    },
+    "check": {
+      "question": "What can the 1938 film establish directly?",
+      "options": [
+        {
+          "label": "How selected teachers demonstrated postures for the camera.",
+          "correct": true,
+          "feedback": "Read the film as a recorded demonstration."
+        },
+        {
+          "label": "How often all residents of Mysore practised yoga.",
+          "correct": false,
+          "feedback": "A demonstration is not a population survey."
+        },
+        {
+          "label": "That the practices had no earlier history.",
+          "correct": false,
+          "feedback": "A film date does not establish when the postures originated."
+        }
+      ]
+    }
+  },
+  "samkhya-dancer": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "Notice the distinction between a feeling that changes and the claim that someone is aware of it. Then ask what further argument would be needed to make the witness independent of nature."
+      ]
+    },
+    "check": {
+      "question": "What does the dancer illustrate?",
+      "options": [
+        {
+          "label": "Nature’s display comes to an end for the witness once the distinction is known.",
+          "correct": true,
+          "feedback": "Compare the dancer simile with the surrounding verses."
+        },
+        {
+          "label": "The witness manufactures nature.",
+          "correct": false,
+          "feedback": "The work attributes activity to nature."
+        },
+        {
+          "label": "Nature has ceased to exist for everyone.",
+          "correct": false,
+          "feedback": "The argument concerns liberation for the seer, not universal destruction."
+        }
+      ]
+    }
+  },
+  "mimamsa-milking-vessel": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "A library’s address form may be required only for home delivery. A separate membership rule may keep someone from borrowing at all. The conditions address two different questions."
+      ]
+    },
+    "check": {
+      "question": "What problem does the milking vessel illustrate?",
+      "options": [
+        {
+          "label": "Every accessory transfers to any related rite.",
+          "correct": false,
+          "feedback": "A common act does not settle whether its accessories transfer."
+        },
+        {
+          "label": "Some details serve the main act; others are tied to an optional result.",
+          "correct": true,
+          "feedback": "The commentary asks which result the extra detail serves."
+        },
+        {
+          "label": "Every desired result must be immediately visible.",
+          "correct": false,
+          "feedback": "The text allows questions about a result beyond the immediate action."
+        }
+      ]
+    }
+  },
+  "carvaka-lokayata": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "If two people quoting a third person give different versions, distinguish what each version argues from what you can show the third person said."
+      ]
+    },
+    "check": {
+      "question": "Why does the wording of the ghee verse matter?",
+      "options": [
+        {
+          "label": "It proves there was no Cārvāka school.",
+          "correct": false,
+          "feedback": "The difficulty is identifying and interpreting what survives."
+        },
+        {
+          "label": "It settles Jayarāśi’s affiliation.",
+          "correct": false,
+          "feedback": "The question of Jayarāśi’s affiliation needs other evidence."
+        },
+        {
+          "label": "The witnesses do not preserve the same wording or make exactly the same case.",
+          "correct": true,
+          "feedback": "Different wording changes the force of the argument."
+        }
+      ]
+    }
+  },
+  "ambedkar-navayana": {
+    "example": {
+      "title": "Try the Distinction",
+      "body": [
+        "A person can make a public promise in a room full of others. To see how the promise changes ordinary life, you also need to look at what happens after the meeting."
+      ]
+    },
+    "check": {
+      "question": "What can the historical record of the Nagpur ceremony establish?",
+      "options": [
+        {
+          "label": "The content of public vows and the fact of a conversion ceremony.",
+          "correct": true,
+          "feedback": "Read the contemporary and institutional accounts for the public event."
+        },
+        {
+          "label": "What everyone at Nagpur privately believed.",
+          "correct": false,
+          "feedback": "The record does not tell us every person’s thoughts."
+        },
+        {
+          "label": "That the same practices followed in every household.",
+          "correct": false,
+          "feedback": "Practices after conversion require their own evidence."
+        }
+      ]
+    }
   }
 }

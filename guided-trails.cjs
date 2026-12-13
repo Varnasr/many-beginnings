@@ -167,6 +167,12 @@ guides.push(...[{"id": "fields-roads-and-water", "topic": 1, "label": "Land, Lab
 const workTrail=guides.find(g=>g.id==='fields-roads-and-water');
 workTrail.stops.splice(workTrail.stops.findIndex(([s])=>s==='the-salt-road')+1,0,
  ['traditions-of-smoking','Follow tobacco from a courtly gift to a commodity whose production could be paid by the piece at home.']);
+guides.find(g=>g.id==='ritual-birth-and-rule').stops.push(
+ ['mimamsa-milking-vessel','Read the argument over which vessel is required in a ritual and who is eligible to undertake it.'],
+ ['ambedkar-navayana','At Nagpur, a public conversion offered a different answer to inherited authority.']);
+guides.find(g=>g.id==='religion-across-borders').stops.splice(2,0,
+ ['the-goddess-in-the-yoga-manuscript','Compare manuscript witnesses for an example of practices moving into different settings.'],
+ ['when-yoga-went-on-film','Ask what changes when instruction can move through books and film.']);
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Trails';

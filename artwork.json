@@ -607,6 +607,54 @@
       "A dark water-pipe base with inlaid irises rests beside a fragment of a clay pipe.",
       900,
       600
+    ],
+    "patanjali-eight-limbs": [
+      "art/patanjali-eight-limbs.webp",
+      "Bees settling beside flowers on a branch.",
+      900,
+      600
+    ],
+    "yoga-in-the-gita": [
+      "art/yoga-in-the-gita.webp",
+      "A hand lets go of a bow resting across the floor of a chariot.",
+      900,
+      600
+    ],
+    "the-goddess-in-the-yoga-manuscript": [
+      "art/the-goddess-in-the-yoga-manuscript.webp",
+      "A lamp and bowl sit beside a stack of paper folios.",
+      900,
+      600
+    ],
+    "when-yoga-went-on-film": [
+      "art/when-yoga-went-on-film.webp",
+      "A projector lights the floorboards and the hands and feet of a person leaning forward.",
+      900,
+      600
+    ],
+    "samkhya-dancer": [
+      "art/samkhya-dancer.webp",
+      "The silhouette of a dancer moves toward a fabric screen.",
+      900,
+      600
+    ],
+    "mimamsa-milking-vessel": [
+      "art/mimamsa-milking-vessel.webp",
+      "Two earthen vessels stand at the edge of water, with their reflections below.",
+      900,
+      600
+    ],
+    "carvaka-lokayata": [
+      "art/carvaka-lokayata.webp",
+      "A reader beside an open folio, scattered rice grains and a small bowl of ghee.",
+      900,
+      600
+    ],
+    "ambedkar-navayana": [
+      "art/ambedkar-navayana.webp",
+      "An illustration of a large outdoor gathering seen from behind, looking toward a distant stage.",
+      900,
+      600
     ]
   }
 }

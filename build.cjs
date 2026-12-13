@@ -337,6 +337,11 @@ readingThemes.push(
  ]]
 );
 readingThemes.push(['smoking-and-social-life','Smoking and Social Life',essayReadings('traditions-of-smoking',[1,4,5,6,8,9,11])]);
+readingThemes.push(['yoga-and-its-texts','Yoga and Its Texts',[
+ ...essayReadings('patanjali-eight-limbs',[1,2]),...essayReadings('yoga-in-the-gita',[1,2]),...essayReadings('the-goddess-in-the-yoga-manuscript',[1,2,5]),...essayReadings('when-yoga-went-on-film',[1,3,4,6])
+]],['materialism-ritual-and-liberation','Materialism, Ritual and Liberation',[
+ ...essayReadings('carvaka-lokayata',[1,5,6]),...essayReadings('mimamsa-milking-vessel',[1,2,4]),...essayReadings('samkhya-dancer',[1,2]),...essayReadings('ambedkar-navayana',[1,2,3])
+]]);
 const subjectNav='<nav aria-label="Reading subjects"><ul>'+readingThemes.map(([id,title])=>'<li><a href="#'+id+'">'+e(title)+'</a></li>').join('')+'</ul></nav>';
 const readingList=readingThemes.map(([id,title,items])=>'<section class="reading-subject" id="'+id+'"><h2>'+e(title)+'</h2><ul class="bibliography">'+items.map(([author,title,url])=>'<li><a href="'+e(url)+'">'+e(title)+'</a>'+(author?'<span>'+e(author)+'</span>':'')+'</li>').join('')+'</ul></section>').join('');
 save('reading',shell('Reading Room | Many Beginnings','Books, articles and primary texts arranged by subject.', '<section class="container articleLayout"><article class="prose reading-room"><h1>Reading Room</h1><p class="deck">Books, articles and primary texts behind the notebook, arranged by subject.</p><p><a href="/lexicon/">Look Up a Term in the Lexicon</a></p><div class="reading-jump">'+subjectNav+'</div>'+readingList+'</article><aside class="rail"><p class="eyebrow">On this page</p>'+subjectNav+'<p><a href="/map/">Reading map</a></p><p><a href="/timeline/">Historical timeline</a></p></aside></section>','reading'));
