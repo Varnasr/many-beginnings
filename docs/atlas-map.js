@@ -46,7 +46,9 @@
      if(more && terms.length && moreMatches)more.open=true;
      if(!line.hidden)n++;
    }
-   state.textContent=terms.length?n+' matching '+(n===1?'line':'lines') : n+' '+(n===1?'line':'lines');
+   const group=view==='school'?(n===1?'school':'schools'):(n===1?'question':'questions');
+   state.textContent=n+(terms.length?' matching ':' ')+group;
+   root.querySelector('[data-atlas-column]').textContent=view==='school'?'Philosophical Schools':'Questions';
    empty.hidden=n!==0;
  }
  function setView(next){
