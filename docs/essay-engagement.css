@@ -7,13 +7,16 @@
 .essay-related-links .eyebrow{font:650 .88rem/1.3 var(--sans);margin-block:.65rem .18rem}
 .essay-next-jump{display:none}
 @media(min-width:900px){
-  .container.essay-layout{display:block;width:min(1320px,calc(100% - 4rem));max-width:none;margin-inline:auto}
+  .container.essay-layout{display:block;width:min(1120px,calc(100% - clamp(3.5rem,8vw,8rem)));max-width:none;margin-inline:auto}
   .essay-layout .essay-column,.essay-layout [data-essay-reader]{width:100%;max-width:none}
-  .essay-hero .container{position:relative;width:min(1320px,calc(100% - 4rem));padding-inline:0}
+  .essay-hero .container{position:relative;width:min(1120px,calc(100% - clamp(3.5rem,8vw,8rem)));padding-inline:0}
   .essay-hero h1,.essay-hero .deck{max-width:none}
   .essay-hero .deck{max-inline-size:74ch}
   .essay-hero .essay-next-jump{position:absolute;inset-inline-end:0;inset-block-end:.6rem;display:inline-flex;align-items:center;min-height:44px;color:var(--cream);font:600 .95rem/1.2 var(--sans);text-underline-offset:.2em}
-  .essay-layout .essay-lead-art img{width:100%;height:auto;max-height:54vh;object-fit:contain}
+  .essay-layout .essay-lead-art{
+    width:min(100%,49rem,calc(58vh * 1.5));margin-inline:auto;
+  }
+  .essay-layout .essay-lead-art img{width:100%;height:auto}
   .essay-related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.35rem 2rem}
   .essay-related-links section{min-width:0}
 }
@@ -52,3 +55,36 @@
 }
 ::highlight(mb-personal-highlight){background-color:light-dark(#ffdc94,#74511f);color:light-dark(#2c1c0d,#fff3dc)}
 @media print{.essay-sharing,.essay-finish,.essay-next-jump,.selection-highlight{display:none!important}}
+
+/* Editorial spacing. Subheadings inside a box do not restart the page rhythm. */
+.container.essay-layout{padding-block-start:clamp(1.25rem,2.6vw,2.25rem)}
+.essay-layout [data-essay-reader] > p[data-read-aloud]{margin-block-end:.91em}
+.essay-layout [data-essay-reader] > h2[data-read-aloud]{
+  padding-block-start:.72rem;
+  margin:clamp(1.45rem,2.7vw,2.1rem) 0 .53rem!important;
+  font-size:clamp(1.58rem,2.35vw,2.05rem)!important;
+  line-height:1.16!important;
+}
+.essay-layout [data-essay-reader] :is(.everyday-example,.essay-diagram,.self-check,.source-panel){
+  margin-block:clamp(1.2rem,2.5vw,1.8rem);
+  padding:clamp(.92rem,1.85vw,1.35rem);
+}
+.essay-layout [data-essay-reader] :is(.everyday-example,.essay-diagram,.self-check,.source-panel,.refs) > h2{
+  font-size:clamp(1.62rem,2.18vw,1.95rem)!important;
+  line-height:1.14!important;
+  margin:.28rem 0 .56rem!important;
+  padding:0;
+  border:0;
+}
+.essay-layout [data-essay-reader] .everyday-example > .eyebrow{
+  margin:0;
+  font:650 .94rem/1.25 var(--sans);
+  letter-spacing:.03em;
+}
+.essay-layout [data-essay-reader] :is(.everyday-example,.source-panel,.self-check) > p:last-child{margin-bottom:0}
+.essay-layout [data-essay-reader] .everyday-example > p:not(.eyebrow){max-inline-size:75ch}
+.essay-layout [data-essay-reader] .essay-resources{margin-block-end:1.2rem;padding-block:.34rem}
+.essay-layout [data-essay-reader] .essay-reader-tools{margin-block-end:1rem;padding-block:.48rem}
+.essay-layout [data-essay-reader] .cornell-notes{margin-block-end:1rem}
+.essay-layout [data-essay-reader] .refs{margin-top:1.6rem;padding-top:.9rem}
+.essay-layout [data-essay-reader] .essay-finish{margin-block:1.33rem;padding-block:.88rem 1rem}
