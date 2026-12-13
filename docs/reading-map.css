@@ -73,3 +73,51 @@
 .map-page .essay-network .net-wrap:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
 .map-instructions{margin-top:.65rem;color:var(--muted);font-size:.88rem}
 .map-trails-link{margin-top:1rem}
+
+/* Three readable stations across even on a narrow phone. */
+.metro-map{margin:0 0 1.3rem;padding:0;min-width:0}
+.metro-map header{margin-bottom:.8rem}
+.metro-map h2{font:500 clamp(1.4rem,3vw,2.15rem)/1.2 var(--display,var(--serif))}
+.metro-map header p{margin:.35rem 0;color:var(--muted)}
+.metro-board{background:var(--shelf);border:1px solid var(--line);padding:.7rem clamp(.45rem,2vw,1.7rem);border-radius:6px}
+.metro-line{--route:light-dark(#45634d,#afc7a8);position:relative;min-width:0}
+.metro-tone-1{--route:light-dark(#8c4d32,#ebb799)}
+.metro-tone-2{--route:light-dark(#753d63,#efbbdd)}
+.metro-tone-3{--route:light-dark(#365c73,#aecde0)}
+.metro-line h3{font:650 .92rem/1.15 var(--sans);color:var(--route);margin:0}
+.metro-line h3 a{display:inline-flex;align-items:center;min-height:44px}
+.metro-line ol{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none}
+.metro-line ol:before{content:"";position:absolute;inset-inline:16.666%;top:8px;height:4px;background:var(--route);border-radius:4px}
+.metro-line li{min-width:0;text-align:center}
+.metro-station{position:relative;display:flex;align-items:center;flex-direction:column;gap:.27rem;min-height:44px;padding:1px .18rem .31rem;font:640 clamp(.79rem,1.4vw,1.08rem)/1.25 var(--sans);color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.metro-station:hover span:last-child{text-decoration:underline}
+.station-mark,.transfer-mark{display:inline-block;flex:none;width:18px;height:18px;border:3px solid var(--route,var(--ink));background:var(--paper);border-radius:50%}
+.metro-cross{display:flex;position:relative;justify-content:center;align-items:center;min-height:44px;margin-block:.1rem}
+.metro-cross:before{content:"";position:absolute;inset-inline:0;top:50%;border-top:1px dashed var(--muted)}
+.metro-cross a{position:relative;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:0 .5rem;background:var(--shelf);color:var(--ink);font-size:.84rem;font-weight:550}
+.transfer-mark{width:12px;height:12px;border-width:2px;outline:1px solid var(--muted);outline-offset:2px}
+.metro-transfer-guide summary,.map-page .essay-network>summary{min-height:44px;cursor:pointer;padding:.55rem .15rem;font-weight:650}
+.map-page .essay-network{border-block:1px solid var(--line)}
+.metro-transfer-guide li{padding-block:.35rem}
+.metro-transfer-guide li:target{background:var(--field)}
+.metro-transfer-guide li p{color:var(--muted)}
+@media(min-width:801px){.metro-cross-0 a,.metro-cross-2 a{margin-inline-end:34%}.metro-cross-1 a{margin-inline-start:34%}}
+@media(max-width:800px){
+ .map-page.container{width:calc(100% - 2rem)}
+ .map-page.index.inner{padding-top:1.35rem}
+ .map-page .map-intro{margin-bottom:.7rem}
+ .map-shortcuts{gap:0 .8rem}
+}
+
+.metro-line ol{min-height:55px}
+.metro-cross{--junction:33.333%}
+.metro-cross-1{--junction:66.666%}
+.metro-cross:before{inset-inline:var(--junction) auto;top:-48px;bottom:-54px;width:0;border-top:0;border-inline-start:1px dashed var(--muted);pointer-events:none;opacity:.78}
+.metro-cross a{border-radius:4px}
+@media(max-width:800px){
+ .metro-line ol{min-height:71px}
+ .metro-cross:before{top:-65px}
+}
+
+/* Leave room for the floating share and feedback buttons on phones. */
+@media(max-width:600px){.metro-board{padding-inline-end:2.65rem}}

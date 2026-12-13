@@ -24,8 +24,27 @@
     show(id);
     document.getElementById(id + '-heading').focus({preventScroll:true});
   });
+  for (const line of document.querySelectorAll('.metro-line h3 a')) {
+    line.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const id = line.hash.slice(1);
+      if (!known.has(id)) return;
+      show(id);
+      document.getElementById(id + '-heading').focus({preventScroll:true});
+    });
+  }
   if (known.has(location.hash.slice(1))) requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
   const network = document.getElementById('essay-network');
+  const transfers = document.querySelector('.metro-transfer-guide');
+  function openLinkedDetails() {
+    if (network && location.hash === '#essay-network') network.open = true;
+    if (transfers && /^#change-[a-z-]+$/.test(location.hash)) transfers.open = true;
+  }
+  openLinkedDetails();
+  window.addEventListener('hashchange', openLinkedDetails);
+  for (const transfer of document.querySelectorAll('.metro-cross a')) {
+    transfer.addEventListener('click', () => { if (transfers) transfers.open = true; });
+  }
   const spotlight = network?.querySelector('[data-map-focus]');
   if (spotlight) {
     const chart = network.querySelector('.net');

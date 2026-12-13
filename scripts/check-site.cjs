@@ -217,6 +217,8 @@ for (const { id, stops } of questions) {
   }
 }
 
-assert.match(mapPage, /<section class="essay-network" id="essay-network"/, 'Visual map must be visible on arrival');
-assert.ok(mapPage.indexOf('id="essay-network"') < mapPage.indexOf('id="start-with-a-question"'), 'Show the visual map before the question paths');
+assert.match(mapPage, /<section class="metro-map" id="metro-map"/, 'Metro map must be visible on arrival');
+assert.equal((mapPage.match(/class="metro-station"/g)||[]).length,12,'Metro map station count');
+assert.equal((mapPage.match(/id="change-[a-z-]+"/g)||[]).length,3,'Metro map interchange count');
+assert.ok(mapPage.indexOf('id="metro-map"') < mapPage.indexOf('id="start-with-a-question"'), 'Show the visual map before the question paths');
 assert.equal((mapPage.match(/data-s="/g)||[]).length, essays.length, 'Visual map must retain all essay dots');
