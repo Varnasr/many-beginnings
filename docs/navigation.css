@@ -109,7 +109,7 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
 .footer-compact .footer-inner{display:block}
 .footer-compact .foot-inline{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 .95rem;margin:0}
 .footer-compact .foot-inline a{display:inline-flex;min-height:2.05rem;align-items:center;font-family:var(--sans);color:inherit;white-space:nowrap}
-.footer-compact .foot-policy{border-top:1px solid #f7f0dd33;margin-top:.38rem;padding-top:.29rem}
+.footer-compact .foot-policy{justify-content:center;border-top:1px solid #f7f0dd33;margin-top:.38rem;padding-top:.29rem}
 .footer-compact .foot-policy a{text-decoration:underline;text-underline-offset:.18em}
 @media(max-width:600px){
   body > .footer-compact{padding-bottom:1.05rem}
@@ -118,11 +118,11 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
   .footer-compact .foot-inline a{min-height:2.25rem;font-size:.93rem}
 }
 
-.footer-compact .foot-first{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin-bottom:.22rem}
-.footer-compact .foot-credit{margin:.62rem 0 0}
+.footer-compact .foot-first{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:.52rem;margin-bottom:.38rem}
+.footer-compact .foot-credit{grid-column:1;grid-row:1;margin:0;line-height:1.15}
 .footer-compact .foot-credit a{text-decoration:underline;text-underline-offset:.18em}
 .footer-compact .foot-support{
-  display:inline-flex;min-height:2.75rem;align-items:center;justify-content:center;
+  grid-column:2;grid-row:1;justify-self:center;display:inline-flex;min-height:2.75rem;align-items:center;justify-content:center;
   padding:.32rem .94rem;background:#edbe7f;color:#21170f!important;font-weight:700;
   border-radius:.22rem;text-decoration:none;
 }
@@ -132,4 +132,8 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
 .footer-compact .foot-related a{text-decoration:underline;text-underline-offset:.18em}
 .footer-compact :is(a,button):focus-visible{outline:2px solid #edbe7f;outline-offset:3px}
 
-@media(max-width:600px){.footer-compact .foot-first{margin-inline-end:-3rem}}
+@media(max-width:600px){
+  .footer-compact .foot-first{margin-inline-end:-3rem}
+  .footer-compact .foot-credit{font-size:.88rem}
+  .footer-compact .foot-policy{margin-inline-end:-3rem;padding-inline:3rem}
+}
