@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "scripts": {
     "build": "node build.cjs",
-    "test": "node scripts/check-site.cjs && node --test scripts/test-applause.cjs scripts/test-narrate.cjs scripts/test-narration-delivery.cjs"
+    "test": "node scripts/check-site.cjs && node --test scripts/test-applause.cjs scripts/test-narrate.cjs scripts/test-narration-delivery.cjs scripts/test-essay-rating.cjs"
   },
   "dependencies": {
     "@netlify/blobs": "11.1.13"
