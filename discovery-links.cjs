@@ -1,6 +1,7 @@
 'use strict';
 // A second shelf on each short guide. These are optional readings, not extra steps.
 const guideReadings={
+ 'land-work-and-pay':['herders-and-farmers','harappan-city','langar-and-caste','caste-and-cosmic-body'],
  'women-and-power':['can-everyone-be-wrong','menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
  'ancient-evidence':['what-stories-can-tell-us-about-the-past','ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
  'duty-and-departure':['nietzsche-on-good-and-evil','kant-on-promises','atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],

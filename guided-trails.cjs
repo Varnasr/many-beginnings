@@ -179,6 +179,42 @@ guides.find(g=>g.id==='ritual-birth-and-rule').stops.push(
 guides.find(g=>g.id==='ancient-evidence').stops.push(
  ['vaisesika-white-cow','Ask what you are claiming when you name a thing and describe one of its qualities.'],
  ['navya-nyaya-smoke-hill','End with the difference between an absence in a register and an absence in the world.']);
+guides.push({
+  "id": "land-work-and-pay",
+  "topic": 1,
+  "label": "Land, Wages and Rights",
+  "title": "Who Owns the Land and Who Does the Work?",
+  "intro": "A field can belong to one person, be worked by another and support a household whose names appear nowhere in the record. Read the evidence for each of those claims separately.",
+  "stops": [
+    [
+      "who-did-the-work",
+      "Begin with the difference between work and pay. What becomes visible when a source names a wage, and what work still disappears from the account?"
+    ],
+    [
+      "womens-property",
+      "Compare what women could receive with what they could actually sell, give away, inherit or defend. A rule about gifts and a record of a woman’s donation answer different questions."
+    ],
+    [
+      "brahmins-birth-and-work",
+      "Look at why a grant names its recipient. Does that tell you who sowed and harvested, or who could claim a share of the crop?"
+    ],
+    [
+      "who-got-the-water",
+      "Follow a resource no title deed can provide by itself. A household can have access to a field and still depend on who sets the turns at the well or controls the channel."
+    ],
+    [
+      "what-you-leave-in-the-field",
+      "Read prescriptions about what landholders ought to leave for others. Ask what a person could count on receiving and what depended on someone keeping the rule."
+    ]
+  ],
+  "prompt": "Take one record and make four columns: Who did the work? Who got paid? Who could decide what to do with the asset? Who could refuse or challenge the arrangement? Leave a column blank if the source cannot answer it.",
+  "extra": [
+    "who-cleaned-the-streets",
+    "Compare another kind of work that often goes unnamed",
+    "#sources"
+  ]
+});
+
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Guides';
