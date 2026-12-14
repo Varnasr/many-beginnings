@@ -201,3 +201,11 @@
   font-size: clamp(1.35rem, min(8.7cqi, calc(1.03rem + 1.5vw)), 3.4rem) !important;
   line-height: 1.1;
 }
+/* Phones: show the featured essay right after the title, and put the shortcut tabs below the gallery so they don't sit on the picture. */
+@media(max-width:720px){
+  .gallery-entrance{display:flex;flex-direction:column}
+  .gallery-mast{display:contents}
+  .gallery-name{order:1;width:calc(100% - 2rem);margin-inline:auto;padding-block:.8rem .6rem}
+  .gallery-entrance .exhibit{order:2}
+  .gallery-links{order:3;width:calc(100% - 2rem);margin:1.1rem auto 1.2rem}
+}
