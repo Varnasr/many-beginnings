@@ -207,13 +207,16 @@
   .gallery-mast{display:contents}
   .gallery-name{order:1;width:calc(100% - 2rem);margin-inline:auto;padding-block:.8rem .6rem}
   .gallery-entrance .exhibit{order:2}
-  .gallery-links{order:3;width:calc(100% - 2rem);margin:1.1rem auto 1.2rem}
 }
-/* Phones: the tabs sit on the top edge of the light page below them, like folder tabs, under a short label, so they read as the way into the notebook. */
+/* Phones: no Subjects, Traditions and About row. Two of them only jump further down this page and Traditions is linked again below, so on a narrow screen the row looked like tabs that switched nothing. */
 @media(max-width:720px){
-  .page-home .gallery-entrance{padding-bottom:0}
-  .gallery-links{display:block;margin:1.6rem auto 0;padding:0}
-  .gallery-links::before{content:"Browse the notebook";display:block;margin:0 0 .5rem .15rem;font:600 .78rem/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gallery-soft)}
-  .gallery-links nav.paper-tabs{border-block-end:0;padding-bottom:0}
-  .gallery-links nav.paper-tabs>a::before{inset-block-end:-1px;border-block-end:0;background-image:none}
+  .gallery-links{display:none}
+}
+/* Arrows on the subject tabs when the row runs past the edge (home-gallery.js adds them). */
+.tab-scroll{position:relative;inline-size:100%;min-inline-size:0}
+.tab-scroll>.tab-arrow{position:absolute;inset-block:0 1px;z-index:2;display:flex;align-items:center;justify-content:center;inline-size:2.6rem;padding:0;border:0;color:var(--ink);font:600 1.35rem/1 var(--sans);cursor:pointer}
+.tab-scroll>.tab-arrow[hidden]{display:none}
+.tab-scroll>.tab-arrow>span{display:grid;place-items:center;inline-size:1.9rem;block-size:1.9rem;border:1px solid var(--divider-edge,currentColor);border-radius:50%;background:var(--paper);padding-block-end:.12rem}
+.tab-scroll>.tab-next{inset-inline-end:0;background:linear-gradient(to right,transparent,var(--paper) 45%)}
+.tab-scroll>.tab-prev{inset-inline-start:0;background:linear-gradient(to left,transparent,var(--paper) 45%)}
 }
