@@ -209,3 +209,11 @@
   .gallery-entrance .exhibit{order:2}
   .gallery-links{order:3;width:calc(100% - 2rem);margin:1.1rem auto 1.2rem}
 }
+/* Phones: the tabs sit on the top edge of the light page below them, like folder tabs, under a short label, so they read as the way into the notebook. */
+@media(max-width:720px){
+  .page-home .gallery-entrance{padding-bottom:0}
+  .gallery-links{display:block;margin:1.6rem auto 0;padding:0}
+  .gallery-links::before{content:"Browse the notebook";display:block;margin:0 0 .5rem .15rem;font:600 .78rem/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gallery-soft)}
+  .gallery-links nav.paper-tabs{border-block-end:0;padding-bottom:0}
+  .gallery-links nav.paper-tabs>a::before{inset-block-end:-1px;border-block-end:0;background-image:none}
+}
