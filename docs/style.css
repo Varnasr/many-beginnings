@@ -1107,3 +1107,9 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 .trail-layout{padding-block-start:clamp(.75rem,2vw,1.45rem)}
 .trail-layout .subject-copy>section:first-child{margin-block-start:.35rem}
 @media(max-width:640px){.subject-index .guided-index{columns:1}.trail-hero .guided-hero{gap:1rem}}
+/* Highlights: keep every margin-note tone in the yellow family, so key passages read as highlighted on screen. */
+:root{--mm-evidence:#fde68a;--mm-distinction:#fff09a;--mm-implication:#fbe3a0}
+:root[data-theme=dark]{--mm-evidence:#5e4c12;--mm-distinction:#585014;--mm-implication:#5c4818}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--mm-evidence:#5e4c12;--mm-distinction:#585014;--mm-implication:#5c4818}}
+/* Phones: the essay already offers sharing at the top, in the summary and at the end, so the floating WhatsApp button is hidden there to keep it off the text. */
+@media(max-width:600px){body:has(article .prose) .whatsapp-tab{display:none}.feedback-tab{opacity:.82}.feedback-tab:focus-visible,.feedback-tab:hover{opacity:1}}
