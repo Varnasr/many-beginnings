@@ -1,0 +1,51 @@
+A Promise You Never Meant To Keep.
+
+A man needs to borrow money. He knows he cannot pay it back. He also knows nobody will lend to him unless he promises to repay on a particular date. Kant gives us just enough to see the temptation: the money could get him through a real difficulty, while the promise costs him nothing now. The man asks whether it is permissible to get out of trouble this way. Kant makes him try a slightly different question. What would have to be true about the practice of promising for this plan to work?
+
+We could make the case harder by imagining why he needs the money. A child might be ill or an eviction might be imminent. Kant's example does not supply either detail. What it does supply is knowledge that he cannot repay and a deliberate promise made to get someone else's money. That is important. A person who borrows in good faith and later loses her job is not in the position Kant describes. She can break a promise she meant to keep. His borrower proposes to make a promise he never meant to keep at all.
+
+The Rule Behind the Act
+
+In the second section of the *Groundwork of the Metaphysics of Morals*, Kant calls the principle a person acts on a maxim. A maxim is more than the movement we can observe. If two people both sign the same form, one might be accepting an obligation and the other making a show of doing so because it pays. To say what either of them is doing, we need to know what they understand the circumstances to be and what they intend to accomplish. The circumstances and the purpose belong in the description.
+
+The maxim in Kant’s example is roughly this: when I think I need money, I will borrow it by promising repayment even though I know I will not repay. It is important to keep his purpose in view. The point is to obtain money by securing the lender’s trust; the words “I promise” are only the means. The plan assumes that a promise is generally understood as a serious undertaking. It also assumes the borrower can set that understanding aside for himself without giving up its advantages.
+
+Kant asks whether the borrower could will the principle of his action as a universal law.
+
+People sometimes turn this into a test of consequences: imagine a world in which everybody did it, count how much worse things would get, and reject it if the total is too high. On a different moral theory, a prediction about the consequences might matter. Kant is asking whether the borrower could endorse the principle as a rule for everyone and still regard it as a workable principle of the action he proposes. If borrowers acted on that maxim whenever the stated circumstances applied, a promise of repayment would no longer do the work on which the plan depends. At that point the borrower may still be able to take the money by some other means. He cannot get it by having his good faith accepted on the strength of this promise.
+
+Why an Exception Isn't an Answer
+
+Suppose he replies that he is not asking everybody to lie. He wants to lie this one time, to one lender. The difficulty is not that Kant has miscounted the number of liars. The borrower is depending on everyone else continuing to treat an undertaking as binding. His explanation of why he should be free to do otherwise now has to do more than point out that he is the person who stands to gain.
+
+There is a hard question here. Rules can take account of differences between cases. There is no virtue in describing every promise at an absurd level of generality. My duty to honour an undertaking I made freely in the ordinary course of work may not settle what to do with an undertaking extracted by a threat. On the other hand, I can always describe myself so narrowly that nobody else fits: the only borrower in this room, at this hour, wearing these shoes. That is not an answer to why the difference matters. A maxim should say what actually explains the action. Otherwise the universalisation test can be made easy to pass simply by hiding the real reason behind a string of particulars.
+
+Kant gives other cases in the same section. One is a person who proposes never to help other people with their difficulties. A world in which nobody helps anyone else can be imagined; it need not collapse in the same way the opportunist’s practice of promising does. Kant nonetheless thinks the person cannot will it as law while also having purposes for which she might need other people’s help.
+
+Philosophers argue about how far that example succeeds. It is useful because it makes clear that Kant does not mean that every wrongdoing contains the same kind of contradiction. Lying to borrow and refusing to help are separately argued cases.
+
+What the Lender Is Allowed To Decide
+
+Kant offers another formulation of the same basic principle. Treat humanity, in yourself and in other people, always as an end and never merely as a means. The word “merely” does a great deal of work. I routinely rely on someone else to cut my hair, deliver a letter or fix a leak. These people may rely on me to pay them. If we can understand and agree to what we are doing, relying on one another does not automatically reduce either of us to a tool.
+
+Back at the loan, the false promise conceals information the lender would need to decide whether the money should change hands. The lender may have been prepared to give money as a gift, or to lend on different terms, or to refuse. We do not know. The borrower substitutes his own decision while keeping the outward form of agreement. Being given the opportunity to say yes is not the same as being allowed to decide what you are saying yes to. Kant uses the false promise again to make that point. Its wrongness on this formulation has to do with what the borrower does to another person’s capacity to set and pursue their own ends, or goals.
+
+This version makes a feature of the example harder to miss when we think about real lending. The person with the cash is not always the person most at risk. Imagine a lender who gives out a printed repayment schedule but deliberately leaves an important charge off it, relying on a hurried borrower’s signature. The roles are reversed, but the deliberate withholding of information the other person needs in order to decide is still there. The principle makes demands on both. It does not tell us the fair rate of interest, or how much regulation we need. It gives us a reason why the look of a voluntary transaction is insufficient when a party has deliberately interfered with the other’s decision.
+
+Why Call This Freedom?
+
+Kant calls autonomy the will’s capacity to give itself a law. In everyday speech, autonomy often means choosing whatever one wants without being told what to do.
+
+In the *Groundwork* the point is different. Getting to announce a preference first does not make the preference a law. To act autonomously in Kant’s sense is to act on a principle one can accept as a law for a rational will. Its authority does not come from who ordered it, from which action feels pleasant now or from a reward held out for obeying. That is what makes the apparently restrictive demand a claim about freedom.
+
+There is room to disagree with his account. We may ask whether a rule against the lie captures all that matters when a loan is the only way to get a person to hospital. We may think there is a duty to arrange medical access so that a household is not driven to make such a choice in the first place. The *Groundwork* gives a separate case for helping others, but the loan example does not tell us how to design an emergency service or assess a particular credit market. The case is narrow enough to make deliberate deception visible. It is a mistake to let its narrowness set the boundaries of the whole moral inquiry.
+
+It also matters that we do not turn the example into advice to keep every promise whatever happens. Failures to perform, coercion at the point of agreement and a promise constructed to mislead pose different questions. In a context where two people do not have equal power to refuse, we should be especially slow to infer from a signature that both were equally free. The question about means and ends points us back to the actual terms and circumstances of agreement. It cannot be answered by holding up the piece of paper.
+
+Back at the Desk
+
+We can imagine the borrower explaining himself without the euphemism that makes the act easier: I need your money, and I have decided you should not know that I have no intention of giving it back. He would be saying something much more revealing than “I am in a bind.” The person to whom the promise is made has a claim on how the decision is reached. The very possibility that the truth would change her answer shows how much the false assurance is supposed to achieve.
+
+The next time a promise looks like the quickest way to get past an awkward conversation, we can try writing out its maxim without flattering ourselves. What do I hope the other person will do? What do I need them to believe?
+
+Would I accept their refusal if they knew what I know? That exercise does not require agreeing with everything Kant says about morality. It is a way to discover whether the apparent undertaking was ever a promise in the first place.
