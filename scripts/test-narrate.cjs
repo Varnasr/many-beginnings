@@ -11,7 +11,8 @@ test('all essays split on sentence boundaries and exclude markup and references'
 });
 
 test('native-script pronunciations do not alter surrounding English or the printed essay',()=>{
- assert.equal(spoken('Karna’s answer in the Mahābhārata. [1]'),'करना’s answer in the महाभारत.');
+ // Words of three or more syllables end in a long aa for the voice (7c1a0ba), so Mahābhārata is spoken as महाभारता.
+ assert.equal(spoken('Karna’s answer in the Mahābhārata. [1]'),'करना’s answer in the महाभारता.');
  assert.equal(spoken('Kampaṉ and Kollam.'),'கம்பன் and കൊല്ലം.');
  assert.equal(spoken('Karna challenges Arjuna. Kripa asks his name.'),'करना challenges अर्जुना. कृपा asks his name.');
  assert.equal(spoken('An agnificent example.'),'An agnificent example.');
