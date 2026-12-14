@@ -3,7 +3,7 @@ nav:is(.paper-tabs, .atlas-tabs) {
   --divider-ink: var(--ink);
   --divider-edge: color-mix(in srgb, var(--ink) 32%, var(--paper));
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: stretch;
   gap: .32rem 0;
   max-inline-size: 100%;
@@ -33,7 +33,10 @@ nav:is(.paper-tabs, .atlas-tabs) > a {
   text-align: center;
   text-decoration: none;
   line-height: 1.22;
-  overflow-wrap: anywhere;
+  font: 700 clamp(1.2rem, 1.75vw, 1.45rem)/1.12 MarginHand, var(--sans);
+  letter-spacing: 0;
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
 
 nav:is(.paper-tabs, .atlas-tabs) > a:nth-child(3n + 2) { --pigment: light-dark(#71856a, #9dab8e); }
@@ -60,8 +63,10 @@ nav:is(.paper-tabs, .atlas-tabs) > a:is(:hover, :focus-visible) {
   z-index: 2;
   color: var(--divider-ink);
   background: transparent;
-  text-decoration: underline;
-  text-underline-offset: .19em;
+  text-decoration: none;
+}
+nav:is(.paper-tabs, .atlas-tabs) > a:is(:hover, :focus-visible)::before {
+  box-shadow: inset 0 3px 0 var(--pigment);
 }
 
 nav:is(.paper-tabs, .atlas-tabs) > a:focus-visible {
@@ -82,35 +87,34 @@ nav:is(.paper-tabs, .atlas-tabs) > a[aria-current="page"]::before {
 }
 
 .gallery-links nav.paper-tabs { inline-size: max-content; }
-.atlas-index nav:is(.paper-tabs, .atlas-tabs) > a { font-family: var(--sans); font-size: .96rem; }
 
 .notebook-index > header nav.paper-tabs {
+  display: flex;
   justify-content: flex-start;
-  gap: .35rem 0;
+  gap: 0;
+  inline-size: 100%;
+  min-inline-size: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--divider-edge) transparent;
 }
 
 .notebook-index > header nav.paper-tabs > a {
   --pigment: var(--c, var(--accent));
-  font-size: .9rem;
-  padding: .76rem .7rem .43rem;
+  font-size: 1.2rem;
+  min-block-size: 44px;
+  white-space: nowrap;
+  padding: .68rem .43rem .42rem;
 }
 
 .notebook-index > header nav.paper-tabs > a:nth-child(7) { --pigment: var(--c6, var(--accent)); }
 .notebook-index > header nav.paper-tabs > a:nth-child(8) { --pigment: var(--c7, var(--accent)); }
 
-@media (max-width: 720px) {
-  .notebook-index > header nav.paper-tabs {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    inline-size: 100%;
-  }
-}
-
 @media (max-width: 560px) {
   .gallery-links nav.paper-tabs { inline-size: 100%; }
-  nav:is(.paper-tabs, .atlas-tabs) > a {
+  :is(.gallery-links, .atlas-index) nav:is(.paper-tabs, .atlas-tabs) > a {
     flex: 1 1 0;
-    padding-inline: .42rem;
+    padding-inline: .36rem;
   }
 }
 

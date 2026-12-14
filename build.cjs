@@ -104,7 +104,7 @@ function save(dir,html){
  html=pageSEO(dir,html).replace('</body>',whatsappShare(dir)+'</body>');
  if(dir.startsWith('essays/')) html=html.replace('</head>','<link rel="stylesheet" href="/essay-reader.css?v=4"></head>');
  if (['', 'map', 'timeline', 'timeline/comparative'].includes(dir) || dir.startsWith('essays/')) {
-   html=html.replace('</head>','<link rel="stylesheet" href="/notebook-paper.css?v=1"></head>');
+   html=html.replace('</head>','<link rel="stylesheet" href="/notebook-paper.css?v=2"></head>');
  }
  html=html.replace('style.css?v=reader-tools-17','style.css?v=notebook-margins-30-tabs');
  const p=path.join('docs',dir), base=dir ? '../'.repeat(dir.split('/').length) : './';
@@ -164,7 +164,7 @@ const fday=Math.floor((Date.now()+19800000)/864e5)%fdata.length, f0=fdata[fday];
 const featured='<section class="featured container" aria-labelledby="featured-label" data-featured><div class="featured-head"><h2 id="featured-label">Essay of the day</h2><div class="featured-ctl"><button type="button" data-f="-1" aria-label="Previous essay">\u2190</button><button type="button" data-f="1" aria-label="Next essay">\u2192</button></div></div><a class="featured-card" href="'+f0.u+'"><span class="featured-tag">'+e(f0.g)+'</span><strong>'+e(f0.t)+'</strong><span class="featured-deck">'+e(f0.d)+'</span><span class="featured-go">Read the essay \u2192</span></a><script>window.featuredEssays='+JSON.stringify(fdata).replace(/</g,'\\u003c')+';window.featuredStart='+fday+';</script></section>';
 const inlinePlate=artwork.subjects;
 const subjectLink=id=>'/subjects/'+id+'/';
-const index='<section class="notebook-index container" id="notebook"><header><h2>In the Notebook</h2><nav class="paper-tabs" aria-label="Notebook subjects">'+groups.map(([id,title])=>'<a href="'+subjectLink(id)+'">'+e(title)+'</a>').join('')+'</nav></header>'+groups.map(([id,title,note,items])=>{
+const index='<section class="notebook-index container" id="notebook"><header><h2>In the Notebook</h2><nav class="paper-tabs" aria-label="Notebook subjects">'+groups.map(([id,title])=>'<a href="'+subjectLink(id)+'">'+e(title.replace(/\band\b/gi,'&'))+'</a>').join('')+'</nav></header>'+groups.map(([id,title,note,items])=>{
  const plate=inlinePlate[id], url=subjectLink(id);
  return '<section class="notebook-section'+(plate?' has-plate':'')+'" id="'+id+'" aria-labelledby="'+id+'-title"><header><h3 id="'+id+'-title"><a class="subject-title-link" href="'+url+'">'+e(title)+'</a></h3><p>'+e(note)+'</p><a class="subject-more" href="'+url+'" aria-label="See all '+items.length+' essays in '+e(titleText(title))+'">See all '+items.length+' essays</a>'+(plate?'<figure class="notebook-plate" style="--plate-ratio:'+plate[2]+' / '+plate[3]+'">'+plateImg(plate)+'</figure>':'')+'</header><ul>'+items.slice(0,4).map((s,i)=>'<li'+(i>=2?' class="home-extra"':'')+'><a href="'+link(s)+'"><strong>'+e(A[s].title)+'</strong><small>'+e(A[s].deck)+'</small></a></li>').join('')+'</ul></section>';
 }).join('')+'</section>';
