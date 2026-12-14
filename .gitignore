@@ -9,3 +9,6 @@ node_modules/
 /docs/social/
 
 /docs/audio/karna-debt-*.mp3
+
+# Local state written by the Netlify CLI and deploy tool
+.netlify/
