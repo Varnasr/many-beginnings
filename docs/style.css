@@ -1113,3 +1113,5 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 @media(prefers-color-scheme:dark){:root:not([data-theme]){--mm-evidence:#5e4c12;--mm-distinction:#585014;--mm-implication:#5c4818}}
 /* Phones: the essay already offers sharing at the top, in the summary and at the end, so the floating WhatsApp button is hidden there to keep it off the text. */
 @media(max-width:600px){body:has(article .prose) .whatsapp-tab{display:none}.feedback-tab{opacity:.82}.feedback-tab:focus-visible,.feedback-tab:hover{opacity:1}}
+/* Essay header: line the self-check link up with the share row and match the Read Next link. */
+.essay-hero .essay-check-jump{margin-inline-start:0;padding-inline:0;font:600 .95rem/1.2 var(--sans)}
