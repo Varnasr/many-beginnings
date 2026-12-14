@@ -3,7 +3,8 @@
     "advaita",
     "Advaita",
     "Non-duality. In Śaṅkara’s Vedānta, the deepest self is understood as Brahman. Other Vedānta schools read the same texts differently.",
-    "brahman-and-vedanta"
+    "brahman-and-vedanta",
+    "the-name-hinduism"
   ],
   [
     "ahimsa",
@@ -27,7 +28,8 @@
     "arahant",
     "Arahant",
     "In Pāli texts, a person who has attained liberation. Naming a Buddha as an arahant does not erase the distinction between the founder of a path and a disciple who follows it.",
-    "women-and-buddhahood"
+    "women-and-buddhahood",
+    "nirvana-and-emptiness"
   ],
   [
     "archaeological-context",
@@ -71,7 +73,8 @@
     "Bodhisattva",
     "Someone on the path to Buddhahood. In many Mahāyāna accounts this path is undertaken for the sake of other beings. Pāli texts also use the term, in its Pāli form bodhisatta, for the Buddha before his awakening.",
     "women-and-buddhahood",
-    "nichiren"
+    "nichiren",
+    "buddhism-around-the-world"
   ],
   [
     "brahma-deity",
@@ -85,19 +88,24 @@
     "Brahmin",
     "The name of the priestly order in the fourfold varṇa scheme, also used for many communities with different histories. Being born into one of those communities and doing priestly work are distinct. Compare the Vedic hymn’s image of society with the rules and authority claimed in the Manusmṛti.",
     "caste-and-cosmic-body",
-    "what-manu-made-sacred"
+    "what-manu-made-sacred",
+    "beyond-the-sanskrit-epics"
   ],
   [
     "brahman",
     "Brahman",
     "In Vedānta, what the Upaniṣads describe as ultimate reality. Vedānta schools disagree about its relation to individual selves and the world. Brahman is distinct from Brahmā, the deity.",
-    "brahman-and-vedanta"
+    "brahman-and-vedanta",
+    "neti-neti",
+    "ramanuja-and-qualified-nonduality",
+    "the-person-you-forgot-to-count"
   ],
   [
     "brahmana",
     "Brāhmaṇa",
     "A class of Vedic texts that discuss and explain ritual, as in the title Śatapatha Brāhmaṇa. The same Sanskrit word can also name a Brahmin or, in some editions, a numbered section of a text.",
-    "neti-neti"
+    "neti-neti",
+    "what-manu-made-sacred"
   ],
   [
     "brahmavadini",
@@ -109,14 +117,16 @@
     "canon",
     "Canon",
     "A collection of writings recognised as scripture by a particular community. Christian churches differ over which books belong in the Bible. In records of church councils, a canon can instead mean a rule, such as one dealing with bishops or church discipline.",
-    "the-books-ethiopia-kept"
+    "the-books-ethiopia-kept",
+    "women-and-buddhahood"
   ],
   [
     "caste",
     "Caste",
     "An inherited system of social boundaries and unequal status. Its rules and effects vary across time and place, including through restrictions on marriage and access to work or public space. The four-part varṇa scheme does not describe every local caste group or its history.",
     "caste-and-cosmic-body",
-    "what-manu-made-sacred"
+    "what-manu-made-sacred",
+    "langar-and-caste"
   ],
   [
     "census-code",
@@ -166,7 +176,8 @@
     "decipherment",
     "Decipherment",
     "Working out how to read a system of signs whose values are unknown. A proposed reading gains strength if its rules work on inscriptions that did not suggest them. No proposed decipherment of the Indus signs has won general acceptance.",
-    "indus-signs"
+    "indus-signs",
+    "harappans-and-indo-aryans"
   ],
   [
     "dhamma-ashoka",
@@ -186,7 +197,8 @@
     "Digambara",
     "One of the major Jain traditions. The name means ‘sky-clad’ and refers to the ideal of nudity for fully renounced monks. Digambara traditions have orders of clothed nuns; their classical scholars dispute that liberation is possible while living in a female body.",
     "menstruation-and-religion",
-    "death-and-rebirth"
+    "death-and-rebirth",
+    "jain-vows"
   ],
   [
     "dragon",
@@ -198,14 +210,17 @@
     "dvaita",
     "Dvaita",
     "Duality. Madhva’s Vedānta holds that God and individual selves are really distinct. The distinction remains even in liberation.",
-    "brahman-and-vedanta"
+    "brahman-and-vedanta",
+    "a-father-a-son-and-a-missing-word"
   ],
   [
     "edict",
     "Edict",
     "A public order or proclamation issued by an authority. Aśoka’s edicts preserve what the king wanted people to hear. Comparing versions helps us see what he chose to say in a particular place, including what he left out.",
     "ashoka-after-kalinga",
-    "itihasa"
+    "itihasa",
+    "a-night-on-the-road",
+    "what-a-king-owed"
   ],
   [
     "endogamy",
@@ -279,7 +294,8 @@
     "Guru Granth Sahib",
     "The Sikh scripture revered as Guru. It contains compositions of Sikh Gurus alongside works attributed to figures such as Kabir and Namdev. Guru Arjan’s compilation of the Ādi Granth in 1604 was a major stage in its textual history.",
     "singing-kabir",
-    "langar-and-caste"
+    "langar-and-caste",
+    "what-you-leave-in-the-field"
   ],
   [
     "halakha",
@@ -334,7 +350,8 @@
     "jiva",
     "Jīva",
     "A living being or soul. In Jain thought a jīva is conscious and can be bound by karma; discipline and knowledge are part of the work of release.",
-    "jain-vows"
+    "jain-vows",
+    "atma-and-the-soul"
   ],
   [
     "kala",
@@ -347,7 +364,9 @@
     "Karma",
     "Action, and in many traditions the process by which action bears consequences. Jain, Buddhist and Hindu texts give different accounts of what carries those consequences and how the process ends.",
     "death-and-rebirth",
-    "jain-vows"
+    "jain-vows",
+    "atma-and-the-soul",
+    "brahman-and-vedanta"
   ],
   [
     "langar",
@@ -440,7 +459,8 @@
     "nirvana",
     "Nirvāṇa",
     "In Buddhist texts, the extinguishing of greed, hatred and delusion. The image of a fire going out helps explain why the Buddha treats some questions about where an awakened person goes after death as misplaced.",
-    "nirvana-and-emptiness"
+    "nirvana-and-emptiness",
+    "women-and-buddhahood"
   ],
   [
     "oral-tradition",
@@ -482,7 +502,9 @@
     "purana",
     "Purāṇa",
     "A genre of Sanskrit works that can include accounts of creation, dynasties, places of pilgrimage and the deeds of deities. The works took shape over time; the date of one passage cannot tell us the date of an entire Purāṇa.",
-    "texts-in-context"
+    "texts-in-context",
+    "itihasa",
+    "when-verse-became-song"
   ],
   [
     "purushartha",
@@ -524,7 +546,8 @@
     "rebirth",
     "Rebirth",
     "Birth into another life after death. Traditions that teach rebirth disagree about what connects one life to another: a continuing self or soul in some accounts, or a chain of causes without a permanent self in others.",
-    "death-and-rebirth"
+    "death-and-rebirth",
+    "nirvana-and-emptiness"
   ],
   [
     "rebus",
@@ -587,7 +610,9 @@
     "sarna",
     "Sarna",
     "In the Oraon account discussed here, a sacred grove and a place of community worship. Some Adivasi people also use Sarna as a name for their religion. It should not be used as a blanket name for all Adivasi traditions.",
-    "sarna-sacred-grove"
+    "sarna-sacred-grove",
+    "sarna-census-code",
+    "santal-jaher-than"
   ],
   [
     "shabbat",
@@ -630,14 +655,16 @@
     "sura",
     "Surā",
     "A fermented drink discussed in early Sanskrit texts. The Śatapatha Brāhmaṇa distinguishes it from soma even in a ritual where both appear. That distinction does not tell us how either term was used on every later occasion.",
-    "what-was-in-the-soma-cup"
+    "what-was-in-the-soma-cup",
+    "what-rama-ate"
   ],
   [
     "svetambara",
     "Śvetāmbara",
     "One of the major Jain traditions. The name means ‘white-clad’, referring to ascetic clothing. Śvetāmbara scholars have argued that liberation is possible in a female body. That doctrinal position does not settle the rules for women at every shrine or in every community.",
     "menstruation-and-religion",
-    "jain-many-sidedness"
+    "jain-many-sidedness",
+    "jain-vows"
   ],
   [
     "syadvada",
@@ -681,13 +708,17 @@
     "Upaniṣad",
     "One of a group of texts transmitted within and alongside Vedic traditions, often concerned with the self, knowledge and release. Their arguments take different forms, including dialogues, stories and instruction; their teachings do not reduce to a single doctrine.",
     "neti-neti",
-    "brahman-and-vedanta"
+    "brahman-and-vedanta",
+    "death-and-rebirth",
+    "four-aims"
   ],
   [
     "varna",
     "Varṇa",
     "A fourfold classification of social orders in some Sanskrit texts. It is distinct from jāti, the many named groups through which people experience caste in particular places. The Puruṣa hymn is one account of how these orders were imagined.",
-    "caste-and-cosmic-body"
+    "caste-and-cosmic-body",
+    "sanatan-dharma",
+    "what-manu-made-sacred"
   ],
   [
     "varnasamkara",
@@ -699,7 +730,8 @@
     "vedanta",
     "Vedānta",
     "A family of schools that read the Upaniṣads, Bhagavad Gītā and Brahma Sūtras. Advaita and Dvaita disagree on the relation between Brahman and individual selves.",
-    "brahman-and-vedanta"
+    "brahman-and-vedanta",
+    "the-name-hinduism"
   ],
   [
     "vyavaharika",
@@ -730,7 +762,8 @@
     "y-chromosome",
     "Y Chromosome",
     "One of the human sex chromosomes. Most of it passes from father to son with relatively little recombination. That part can trace one paternal line; it cannot describe the rest of a person’s ancestry.",
-    "madurai-haplogroups"
+    "madurai-haplogroups",
+    "ancestry"
   ],
   [
     "zoroastrianism",
@@ -839,7 +872,8 @@
     "Ramlila",
     "Performance of the story of Rama, often across several evenings. The form changes with region, language and the people who put it on.",
     "ramayana-around-the-world",
-    "many-ramayanas"
+    "many-ramayanas",
+    "itihasa"
   ],
   [
     "ramakien",
@@ -939,7 +973,8 @@
     "carvaka",
     "Cārvāka / Lokāyata",
     "Names associated with Indian materialist arguments. Much of the evidence survives in texts written by adversaries.",
-    "carvaka-lokayata"
+    "carvaka-lokayata",
+    "pramana"
   ],
   [
     "purva-mimamsa",
@@ -951,7 +986,8 @@
     "samkhya",
     "Sāṃkhya",
     "A classical system that distinguishes the witnessing consciousness, puruṣa, from changing nature, prakṛti.",
-    "samkhya-dancer"
+    "samkhya-dancer",
+    "yoga-in-the-gita"
   ],
   [
     "karma-yoga",
@@ -963,7 +999,8 @@
     "vaisesika",
     "Vaiśeṣika",
     "A realist tradition that distinguishes kinds of things such as substances, qualities, actions and universals.",
-    "vaisesika-white-cow"
+    "vaisesika-white-cow",
+    "navya-nyaya-smoke-hill"
   ],
   [
     "samavaya",
