@@ -67,5 +67,19 @@ svg.addEventListener('click',ev=>{if(ev.target===svg)clear()})})();
 
 /* Copy summary */
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('.copy-sum');if(!b)return;const t=b.dataset.copy;const done=()=>{const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1600)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,done);else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}});
+
+/* Phones: show the essay's first paragraph before the reading tools, contents, picture and study links. */
+document.addEventListener('DOMContentLoaded',()=>{try{
+  if(!matchMedia('(max-width:600px)').matches)return;
+  const essay=document.querySelector('article.prose[data-essay-reader]');if(!essay)return;
+  const first=[...essay.children].find(el=>el.matches('p[data-highlight-paragraph]'));if(!first)return;
+  const tools=[...essay.children].filter(el=>el!==first&&el.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING);
+  const contents=document.getElementById('on-this-page');
+  essay.prepend(first);
+  let at=first;
+  if(contents){at.after(contents);at=contents}
+  for(const el of tools){at.after(el);at=el}
+  document.documentElement.classList.add('opening-first');
+}catch(e){}});
 /* Generated Cloudflare analytics config */
 (()=>{if(location.hostname!=="manyroots.in")return;const s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon","{\"token\":\"9dedfe3416be4c1b8b722fb6d52f29c7\"}");document.head.append(s);})();
