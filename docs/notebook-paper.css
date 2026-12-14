@@ -1,0 +1,134 @@
+/* Paper dividers for the notebook's existing navigation links. */
+nav:is(.paper-tabs, .atlas-tabs) {
+  --divider-ink: var(--ink);
+  --divider-edge: color-mix(in srgb, var(--ink) 32%, var(--paper));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .32rem 0;
+  max-inline-size: 100%;
+  margin: 0;
+  padding: .18rem .12rem 0;
+  border: 0;
+  border-block-end: 1px solid var(--divider-edge);
+  isolation: isolate;
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a {
+  --pigment: light-dark(#617b90, #93abc0);
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 0;
+  min-block-size: max(44px, 2.85rem);
+  padding: .64rem clamp(.72rem, 1.4vw, 1.15rem) .38rem;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--divider-ink);
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a:nth-child(3n + 2) { --pigment: light-dark(#71856a, #9dab8e); }
+nav:is(.paper-tabs, .atlas-tabs) > a:nth-child(3n) { --pigment: light-dark(#a47a4b, #d4af83); }
+
+/* Tilt the card face alone. The label and rectangular hit area stay level. */
+nav:is(.paper-tabs, .atlas-tabs) > a::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: .22rem -.08rem 0;
+  pointer-events: none;
+  transform: perspective(9rem) rotateX(22deg) scaleY(1.18);
+  transform-origin: center bottom;
+  border: 1px solid var(--divider-edge);
+  border-radius: .45rem .65rem 0 0;
+  background-color: var(--shelf);
+  background-color: color-mix(in srgb, var(--pigment) 25%, var(--paper));
+  background-image: linear-gradient(to top, rgb(0 0 0 / .09), transparent .28rem);
+  box-shadow: inset 0 2px 0 color-mix(in srgb, var(--pigment) 36%, var(--paper));
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a:is(:hover, :focus-visible) {
+  z-index: 2;
+  color: var(--divider-ink);
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .19em;
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a[aria-current="page"] {
+  z-index: 1;
+  font-weight: 700;
+}
+
+nav:is(.paper-tabs, .atlas-tabs) > a[aria-current="page"]::before {
+  inset-block: 0 -1px;
+  background: var(--paper);
+  border-block-end-color: var(--paper);
+  box-shadow: inset 0 3px 0 var(--pigment);
+}
+
+.gallery-links nav.paper-tabs { inline-size: max-content; }
+.atlas-index nav:is(.paper-tabs, .atlas-tabs) > a { font-family: var(--sans); font-size: .96rem; }
+
+.notebook-index > header nav.paper-tabs {
+  justify-content: flex-start;
+  gap: .35rem 0;
+}
+
+.notebook-index > header nav.paper-tabs > a {
+  --pigment: var(--c, var(--accent));
+  font-size: .9rem;
+  padding: .76rem .7rem .43rem;
+}
+
+.notebook-index > header nav.paper-tabs > a:nth-child(7) { --pigment: var(--c6, var(--accent)); }
+.notebook-index > header nav.paper-tabs > a:nth-child(8) { --pigment: var(--c7, var(--accent)); }
+
+@media (max-width: 720px) {
+  .notebook-index > header nav.paper-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    inline-size: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-links nav.paper-tabs { inline-size: 100%; }
+  nav:is(.paper-tabs, .atlas-tabs) > a {
+    flex: 1 1 0;
+    padding-inline: .42rem;
+  }
+}
+
+/* Start a fresh rule at each paragraph so it follows the reader's line height. */
+@media screen and (forced-colors: none) {
+  [data-essay-reader] > p[data-read-aloud] {
+    --ruled-ink: color-mix(in srgb, var(--accent) 15%, transparent);
+    background-image: repeating-linear-gradient(to bottom,
+      transparent 0 calc(1lh - 1px), var(--ruled-ink) calc(1lh - 1px) 1lh);
+  }
+}
+
+@media (prefers-contrast: more) {
+  [data-essay-reader] > p[data-read-aloud] { background-image: none; }
+}
+
+@media (forced-colors: active) {
+  nav:is(.paper-tabs, .atlas-tabs) { border-color: CanvasText; }
+  nav:is(.paper-tabs, .atlas-tabs) > a::before { border-color: ButtonText; }
+  nav:is(.paper-tabs, .atlas-tabs) > a[aria-current="page"] { text-decoration: underline; }
+}
