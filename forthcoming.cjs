@@ -1,4 +1,5 @@
 module.exports=[
+ ['what-stories-can-tell-us-about-the-past','What Can a Story Tell Us About the Past?','What an epic can tell us about the people who told it, what it takes to show an event happened, and how colonial accounts of India came to pass for settled history.'],
  ['worship-before-temples','Worship Before and After Temples','What Harappan sites, Vedic hymns and later temples can tell us about where people worshipped.'],
  ['keeladi-on-the-vaigai','Keeladi on the Vaigai','Bricks, potsherds and what the dates from an excavation can tell us.'],
  ['cooking-pots','What Was in the Pot?','What the shape of a pot and the traces it holds can reveal about cooking.'],
