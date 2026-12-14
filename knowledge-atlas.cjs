@@ -38,6 +38,7 @@ function render({e,link,E}) {
   '<fieldset class="knowledge-filters"><legend>Show</legend><div class="knowledge-options">'+[['all','All Three'],...Object.entries(tracks)].map(([id,name])=>'<label><input type="radio" name="knowledge-track" value="'+id+'"'+(id==='all'?' checked':'')+'> '+e(name)+'</label>').join('')+'</div></fieldset>'+
   '<ol class="knowledge-chronology">'+entries.map(([period,track,name,title,body,refs,essay])=>'<li data-knowledge-track="'+track+'"><p class="knowledge-date">'+e(period)+'</p><details><summary><span class="knowledge-school">'+e(tracks[track])+'</span><strong>'+e(title)+'</strong><span class="knowledge-name">'+e(name)+'</span></summary><div><p>'+e(body)+'</p><p class="knowledge-source">'+sources(refs)+'</p>'+(live.has(essay)?'<p><a href="'+link(essay)+'">Read the related essay <span aria-hidden="true">→</span></a></p>':'')+'</div></details></li>').join('')+'</ol>'+
   '<details class="knowledge-connections"><summary>Compare the Arguments</summary><ul>'+connections.map(([kind,note,a,u,b,v])=>'<li><h2>'+e(kind)+'</h2><p>'+e(note)+'</p><p class="knowledge-source">'+sources([[a,u],[b,v]])+'</p></li>').join('')+'</ul></details>'+
+  (live.has('a-word-for-what-keeps-you-warm')?'<p class="knowledge-source"><a href="'+link('a-word-for-what-keeps-you-warm')+'">Read next: A Word for What Keeps You Warm</a>. On Dignāga, Dharmakīrti and what a word leaves out.</p>':'')+
   '</section>';
 }
 module.exports={render};

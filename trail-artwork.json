@@ -70,5 +70,17 @@
     "A brass measure spills rice beside a ledger, with fields and an irrigation channel in the distance.",
     1050,
     700
+  ],
+  "grants-walls-and-songs": [
+    "art/grants-walls-and-songs.webp",
+    "A spindle, a metal tablet and a bowl next to a weathered wall.",
+    900,
+    600
+  ],
+  "how-we-learn-to-be-fair": [
+    "art/how-we-learn-to-be-fair.webp",
+    "A balance with two empty pans next to an open notebook in window light.",
+    900,
+    600
   ]
 }

@@ -3303,5 +3303,341 @@
         }
       ]
     }
+  },
+  "child-at-the-well": {
+    "example": {
+      "title": "A Place to Sit on the Bus",
+      "body": [
+        "A passenger notices someone struggling. The bus already has a reserved seat, but other passengers insist on judging who looks disabled enough to use it. What does concern make possible? What would a good rule and well-trained staff add?"
+      ]
+    },
+    "check": {
+      "question": "What does the child at the well show for Mencius?",
+      "options": [
+        {
+          "label": "Anyone who feels alarm will rescue the child.",
+          "correct": false,
+          "feedback": "The example is about an immediate response. It does not predict who will act or how well."
+        },
+        {
+          "label": "Alarm for another person can arise before a calculation of reward.",
+          "correct": true,
+          "feedback": "The example is about an immediate response. It does not predict who will act or how well."
+        },
+        {
+          "label": "Learning plays no part in goodness.",
+          "correct": false,
+          "feedback": "The example is about an immediate response. It does not predict who will act or how well."
+        }
+      ]
+    }
+  },
+  "who-covered-the-sun": {
+    "example": {
+      "title": "One Lamp, Two Viewpoints",
+      "body": [
+        "Hold a thumb between one eye and a reading lamp, then switch eyes. What each eye sees depends on its position. This indoor comparison does not require looking at the Sun."
+      ]
+    },
+    "check": {
+      "question": "Why can two places see different solar eclipse stages at the same time?",
+      "options": [
+        {
+          "label": "The Sun actually shuts off over one place.",
+          "correct": false,
+          "feedback": "Only some lines of sight intersect the Moon’s disc, and the overlap can differ. Earth’s shadow is relevant to a lunar eclipse."
+        },
+        {
+          "label": "Their lines of sight past the Moon differ.",
+          "correct": true,
+          "feedback": "Only some lines of sight intersect the Moon’s disc, and the overlap can differ. Earth’s shadow is relevant to a lunar eclipse."
+        },
+        {
+          "label": "The Moon has entered the shadow of Earth.",
+          "correct": false,
+          "feedback": "Only some lines of sight intersect the Moon’s disc, and the overlap can differ. Earth’s shadow is relevant to a lunar eclipse."
+        }
+      ]
+    }
+  },
+  "a-word-for-what-keeps-you-warm": {
+    "example": {
+      "title": "Who Counts as a Worker?",
+      "body": [
+        "A survey asks whether someone worked last week. A street vendor and someone who prepared meals for their household might both say yes. When an analyst decides whom to count, what is the category supposed to help us see, and who might it exclude?"
+      ]
+    },
+    "check": {
+      "question": "Why can twigs and a dry branch both count as fuel in the example?",
+      "options": [
+        {
+          "label": "They must be physically identical.",
+          "correct": false,
+          "feedback": "The relevant similarity is what unlike pieces of wood can do under specified conditions."
+        },
+        {
+          "label": "Both particulars can produce a relevant effect under suitable conditions.",
+          "correct": true,
+          "feedback": "The relevant similarity is what unlike pieces of wood can do under specified conditions."
+        },
+        {
+          "label": "They share an eternal universal called Fuel.",
+          "correct": false,
+          "feedback": "The relevant similarity is what unlike pieces of wood can do under specified conditions."
+        }
+      ]
+    }
+  },
+  "the-person-you-forgot-to-count": {
+    "example": {
+      "title": "Who Was Left Out of the Count?",
+      "body": [
+        "A person writing down the names of everyone who helped at a neighbourhood event leaves out their own name. The list changes after somebody asks who made it. What new information entered the room, and what had been there all along?"
+      ]
+    },
+    "check": {
+      "question": "What happens when the traveller is told he is the tenth person?",
+      "options": [
+        {
+          "label": "A traveller missing from the group arrives.",
+          "correct": false,
+          "feedback": "The stranger helps correct an omission. Knowing the count does not produce a new person."
+        },
+        {
+          "label": "He corrects the way he took the count.",
+          "correct": true,
+          "feedback": "The stranger helps correct an omission. Knowing the count does not produce a new person."
+        },
+        {
+          "label": "He learns there was never a countable group.",
+          "correct": false,
+          "feedback": "The stranger helps correct an omission. Knowing the count does not produce a new person."
+        }
+      ]
+    }
+  },
+  "a-father-a-son-and-a-missing-word": {
+    "example": {
+      "title": "The Reader and the Teacher",
+      "body": [
+        "A teacher helps a child learn to read. We can describe how the child depended on their teacher without treating teacher and child as the same person. Madhva’s account goes further: the soul never becomes independent of Viṣṇu."
+      ]
+    },
+    "check": {
+      "question": "For Madhva, what happens to the soul’s distinction from Viṣṇu in liberation?",
+      "options": [
+        {
+          "label": "It disappears because the soul was never distinct.",
+          "correct": false,
+          "feedback": "Dvaita maintains difference as well as dependence."
+        },
+        {
+          "label": "It remains real.",
+          "correct": true,
+          "feedback": "Dvaita maintains difference as well as dependence."
+        },
+        {
+          "label": "The soul becomes another independent being.",
+          "correct": false,
+          "feedback": "Dvaita maintains difference as well as dependence."
+        }
+      ]
+    }
+  },
+  "what-did-the-king-give": {
+    "example": {
+      "title": "The New Market Collector",
+      "body": [
+        "A municipal order changes who collects a fee. All the stalls open as before the next day. A vendor could still owe someone different. How would you establish whether the amount changed?"
+      ]
+    },
+    "check": {
+      "question": "Which claim would require evidence beyond the Lohaner charter?",
+      "options": [
+        {
+          "label": "It names Goviyanaka.",
+          "correct": false,
+          "feedback": "Knowing the beneficiary cannot supply the before-and-after payments."
+        },
+        {
+          "label": "Cultivators paid higher dues after the grant.",
+          "correct": true,
+          "feedback": "Knowing the beneficiary cannot supply the before-and-after payments."
+        },
+        {
+          "label": "It names Damadikshita as recipient.",
+          "correct": false,
+          "feedback": "Knowing the beneficiary cannot supply the before-and-after payments."
+        }
+      ]
+    }
+  },
+  "udaram-in-the-third-house": {
+    "example": {
+      "title": "Two Columns on a Pay Sheet",
+      "body": [
+        "An institution records payments against family names. A substitute takes over the job in one household. If you have only the pay sheet, how would you establish who actually worked and what the substitute received?"
+      ]
+    },
+    "check": {
+      "question": "What does inscription no. 66 say about succession to an allowance?",
+      "options": [
+        {
+          "label": "The holder of the allowance always had to do the work.",
+          "correct": false,
+          "feedback": "One provision lets a relative retain the allowance if they arrange for a qualified replacement."
+        },
+        {
+          "label": "The qualified worker and the person entitled to the grain could differ.",
+          "correct": true,
+          "feedback": "One provision lets a relative retain the allowance if they arrange for a qualified replacement."
+        },
+        {
+          "label": "The allowance was a right to sell the field.",
+          "correct": false,
+          "feedback": "One provision lets a relative retain the allowance if they arrange for a qualified replacement."
+        }
+      ]
+    }
+  },
+  "the-earthworm-under-london": {
+    "example": {
+      "title": "Explaining a City From Home",
+      "body": [
+        "Think of a place you know explained through the image of an animal, sound or tool a visitor brought from home. Where does the image tell you about the city, and where does it tell you about the visitor?"
+      ]
+    },
+    "check": {
+      "question": "What does Shyam’s picture give us evidence of?",
+      "options": [
+        {
+          "label": "How everyone in Patangarh explains the underworld.",
+          "correct": false,
+          "feedback": "The illustration has a named artist and occasion. It tells us neither how widely the story was shared nor when it began."
+        },
+        {
+          "label": "One artist using a familiar story to describe a city he visited.",
+          "correct": true,
+          "feedback": "The illustration has a named artist and occasion. It tells us neither how widely the story was shared nor when it began."
+        },
+        {
+          "label": "The first date anyone told the earthworm story.",
+          "correct": false,
+          "feedback": "The illustration has a named artist and occasion. It tells us neither how widely the story was shared nor when it began."
+        }
+      ]
+    }
+  },
+  "when-the-witness-is-family": {
+    "example": {
+      "title": "The Missing Half of a True Sentence",
+      "body": [
+        "If you say you saw your neighbour hire someone, but leave out that you heard them agree on a wage, what conclusion might a listener draw? Ask how the person who needs the evidence could tell the fuller story without retaliation."
+      ]
+    },
+    "check": {
+      "question": "Why read Qur’an 4:135 beside 5:8?",
+      "options": [
+        {
+          "label": "Together they provide a complete law of who may testify.",
+          "correct": false,
+          "feedback": "The verses warn about pressures on fairness; they do not provide a complete procedure for a court."
+        },
+        {
+          "label": "They ask how both loyalty and hostility can distort testimony and judgment.",
+          "correct": true,
+          "feedback": "The verses warn about pressures on fairness; they do not provide a complete procedure for a court."
+        },
+        {
+          "label": "They say to side with the poorer person when there is doubt.",
+          "correct": false,
+          "feedback": "The verses warn about pressures on fairness; they do not provide a complete procedure for a court."
+        }
+      ]
+    }
+  },
+  "what-nanak-asked-of-truth": {
+    "example": {
+      "title": "Who can turn down a gift?",
+      "body": [
+        "At an office farewell everyone is asked to contribute to a gift. Those with secure salaries can cheerfully agree or refuse. Staff whose shifts are assigned by the person collecting the money may not feel free to say no. The announcement uses one word for what happens in both cases. What would you need to know before calling every payment voluntary?"
+      ]
+    },
+    "check": {
+      "question": "Why does Nanak liken Babur’s army to a wedding party?",
+      "options": [
+        {
+          "label": "To record an actual wedding ceremony",
+          "feedback": "The wedding is an image in a hymn about violence.",
+          "correct": false
+        },
+        {
+          "label": "To show how something taken by force can be given the name of a gift",
+          "feedback": "The familiar language of a wedding makes the coercion visible rather than hiding it.",
+          "correct": true
+        },
+        {
+          "label": "To argue that weddings themselves are forbidden",
+          "feedback": "The criticism concerns what the invaders do, not a ban on marriage.",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "the-cow-who-asked-for-help": {
+    "example": {
+      "title": "A name in a register",
+      "body": [
+        "A dairy worker reports that an animal cannot bear weight on a foot. The manager praises the report and enters it in the register. The animal still needs a person who can arrange a visit and give the worker time to attend to her. The praise and the visit are different things. Which of them answers the complaint?"
+      ]
+    },
+    "check": {
+      "question": "Why does the cow object after Zarathushtra is named in Yasna 29?",
+      "options": [
+        {
+          "label": "She thinks he cannot sing.",
+          "feedback": "He is presented as willing to give voice to the need.",
+          "correct": false
+        },
+        {
+          "label": "She has already been freed and no longer needs protection.",
+          "feedback": "The second complaint shows her predicament is not resolved.",
+          "correct": false
+        },
+        {
+          "label": "A listener with a good voice still needs help and power to protect her.",
+          "feedback": "The appointment has supplied a voice, but the cow asks when a helping hand will come.",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "what-an-icon-can-show": {
+    "example": {
+      "title": "A photograph is not the person",
+      "body": [
+        "We put a flower beside a photograph to honour the person it shows. The piece of paper has a role in making the gesture possible; nobody needs to pretend that it is identical to the person. An icon is not evidence of a sitter’s exact appearance in the way a photograph can be. The comparison only shows how a gesture made in front of one thing can refer to someone else."
+      ]
+    },
+    "check": {
+      "question": "What distinction did the Second Council of Nicaea make?",
+      "options": [
+        {
+          "label": "Icons show the physical edges of God’s divine nature.",
+          "feedback": "John of Damascus expressly distinguished the one seen in a human life from the invisible divine nature.",
+          "correct": false
+        },
+        {
+          "label": "Honouring an image refers to the person depicted; worship is owed to God.",
+          "feedback": "The council defended the first practice without identifying the board with the divine.",
+          "correct": true
+        },
+        {
+          "label": "No church should display a sacred picture.",
+          "feedback": "The council defended their place in churches and houses.",
+          "correct": false
+        }
+      ]
+    }
   }
 }

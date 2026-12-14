@@ -4,6 +4,9 @@
     "name": "Hindu Traditions",
     "intro": "Read the hymns, epics and commentaries in their different settings. The essays ask what a writer means by duty, where a practice gets its authority and what changes when an old name is used to describe a religion.",
     "essays": [
+      "the-person-you-forgot-to-count",
+      "a-father-a-son-and-a-missing-word",
+      "who-covered-the-sun",
       "vedic-evidence",
       "texts-in-context",
       "sanatan-dharma",
@@ -41,6 +44,7 @@
     "name": "Buddhist Traditions",
     "intro": "A discourse in the Pāli canon, a verse by Nāgārjuna and a letter from Nichiren address different readers and different problems. Read them in their own settings before asking what they have in common.",
     "essays": [
+      "a-word-for-what-keeps-you-warm",
       "nichiren",
       "nirvana-and-emptiness",
       "women-and-buddhahood",
@@ -84,9 +88,10 @@
   },
   {
     "id": "sarna-adivasi",
-    "name": "Sarna and Other Adivasi Traditions",
-    "intro": "Start with a named community and place. The essays keep Sarna and the Santal Jaher distinct and ask who looks after a sacred place, who conducts a rite and how people name their own practice.",
+    "name": "Adivasi Traditions",
+    "intro": "Read separately about an Oraon grove, a Santal festival and the stories Pardhan Gond artists in Patangarh put into books. Sarna’s campaign for a census code raises a different question about how states record religion.",
     "essays": [
+      "the-earthworm-under-london",
       "sarna-sacred-grove",
       "santal-jaher-than",
       "sarna-census-code"
@@ -98,6 +103,7 @@
     "name": "Christian Traditions",
     "intro": "Christian communities in India have followed different liturgies, translated into different languages and built different kinds of institutions. Read a specific local history before drawing conclusions about Christianity as a whole.",
     "essays": [
+      "what-an-icon-can-show",
       "syriac-kerala",
       "naga-baptist-christianity",
       "carpenter-from-nazareth",
@@ -133,12 +139,13 @@
     "name": "Islamic Traditions",
     "intro": "A legal argument and a devotional text ask different things of their readers. Follow the sources jurists use to answer a new question, then see what a vernacular tradition can tell us about its own audience.",
     "essays": [
+      "when-the-witness-is-family",
+      "mary-in-two-scriptures",
       "islamic-legal-reasoning",
       "islam-dakhani-deccan",
       "listening-at-nizamuddin"
     ],
     "related": [
-      "mary-in-two-scriptures",
       "what-you-leave-in-the-field",
       "justice-after-death",
       "historian-frame",
@@ -150,6 +157,7 @@
     "name": "Parsi and Zoroastrian Traditions",
     "intro": "Begin with the Parsi story of settlement at Sanjan. Read a Persian poem alongside the finds from a Gujarat port, then follow the sacred fire to Udvada and into the Zoroastrian liturgy.",
     "essays": [
+      "the-cow-who-asked-for-help",
       "sugar-in-the-milk"
     ],
     "related": [
@@ -163,6 +171,7 @@
     "name": "Sikh Traditions",
     "intro": "Begin with the meal served in a gurdwara. Read a hymn that remembers Mata Khivi, a Sikh code that sets out who may eat in the row, and accounts from worshippers. Then follow Kabir’s verses from the Guru Granth Sahib into a gathering in Dewas.",
     "essays": [
+      "what-nanak-asked-of-truth",
       "langar-and-caste",
       "singing-kabir",
       "what-you-leave-in-the-field"
@@ -177,6 +186,7 @@
     "name": "Confucian Traditions",
     "intro": "Read the Analects and Mencius on what families, teachers and those who govern owe to others.",
     "essays": [
+      "child-at-the-well",
       "confucius-family-and-public-life"
     ],
     "related": [
@@ -211,8 +221,9 @@
   {
     "id": "eastern-orthodox",
     "name": "Eastern Orthodox Christianity",
-    "intro": "Begin in Kazan and read about Orthodox worship and theosis alongside the lives of other religious communities in Russia.",
+    "intro": "Read what an Orthodox Christian icon can show, then see how Orthodox, Muslim and Buddhist communities have lived in Russia.",
     "essays": [
+      "what-an-icon-can-show",
       "religions-of-russia"
     ],
     "related": [

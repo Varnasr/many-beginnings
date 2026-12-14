@@ -2854,5 +2854,173 @@
       "tone": "implication",
       "note": "An archive can leave people out before a historian even opens it."
     }
+  ],
+  "child-at-the-well": [
+    {
+      "tone": "distinction",
+      "note": "The example is about an immediate response. It does not predict who will act or how well."
+    },
+    {
+      "tone": "evidence",
+      "note": "The mountain’s condition at the moment of observation includes the effects of repeated cutting."
+    },
+    {
+      "tone": "implication",
+      "note": "Ritual and practice matter here because appetite gives no rule for dividing a scarce meal."
+    }
+  ],
+  "who-covered-the-sun": [
+    {
+      "tone": "distinction",
+      "note": "Only some lines of sight intersect the Moon’s disc, and the overlap can differ. Earth’s shadow is relevant to a lunar eclipse."
+    },
+    {
+      "tone": "evidence",
+      "note": "Āryabhaṭa distinguishes which body blocks the light in each kind of eclipse."
+    },
+    {
+      "tone": "implication",
+      "note": "A calculation that locates a shadow does not by itself confirm predictions about a ruler’s fortunes."
+    }
+  ],
+  "a-word-for-what-keeps-you-warm": [
+    {
+      "tone": "distinction",
+      "note": "The relevant similarity is what unlike pieces of wood can do under specified conditions."
+    },
+    {
+      "tone": "evidence",
+      "note": "Look for what a particular can do under the conditions in question."
+    },
+    {
+      "tone": "implication",
+      "note": "A definition used in a survey changes whose work becomes visible in the results."
+    }
+  ],
+  "the-person-you-forgot-to-count": [
+    {
+      "tone": "distinction",
+      "note": "The stranger helps correct an omission. Knowing the count does not produce a new person."
+    },
+    {
+      "tone": "evidence",
+      "note": "A workable analogy can explain a claim without proving it."
+    },
+    {
+      "tone": "implication",
+      "note": "Metaphysical equality does not establish equal access to the texts or an education."
+    }
+  ],
+  "a-father-a-son-and-a-missing-word": [
+    {
+      "tone": "distinction",
+      "note": "Dvaita maintains difference as well as dependence."
+    },
+    {
+      "tone": "evidence",
+      "note": "An inability to sort the honey back into its sources amounts to a limit on what we can distinguish."
+    },
+    {
+      "tone": "implication",
+      "note": "A claim about metaphysical difference supplies no basis for inherited social rank."
+    }
+  ],
+  "what-did-the-king-give": [
+    {
+      "tone": "distinction",
+      "note": "Knowing the beneficiary cannot supply the before-and-after payments."
+    },
+    {
+      "tone": "evidence",
+      "note": "These two grants describe different units. Check what the charter grants before comparing their economic value."
+    },
+    {
+      "tone": "implication",
+      "note": "Use an approximate date and identify the editor’s correction, rather than printing an exact year without qualification."
+    }
+  ],
+  "udaram-in-the-third-house": [
+    {
+      "tone": "distinction",
+      "note": "One provision lets a relative retain the allowance if they arrange for a qualified replacement."
+    },
+    {
+      "tone": "evidence",
+      "note": "A single succession clause separates the person paid from the person doing the work."
+    },
+    {
+      "tone": "implication",
+      "note": "A record naming a woman does not necessarily tell us which service she performed."
+    }
+  ],
+  "the-earthworm-under-london": [
+    {
+      "tone": "distinction",
+      "note": "The illustration has a named artist and occasion. It tells us neither how widely the story was shared nor when it began."
+    },
+    {
+      "tone": "evidence",
+      "note": "The label tells us how an institution describes a painting. A contract would answer a different question."
+    },
+    {
+      "tone": "implication",
+      "note": "Count the people allowed to draw water on their own terms, as well as the taps."
+    }
+  ],
+  "when-the-witness-is-family": [
+    {
+      "tone": "distinction",
+      "note": "The verses warn about pressures on fairness; they do not provide a complete procedure for a court."
+    },
+    {
+      "tone": "evidence",
+      "note": "Words supplied in brackets belong to the translator’s reading. Compare how other translators handle the same phrase."
+    },
+    {
+      "tone": "implication",
+      "note": "A witness reports what happened; someone still has to hear both sides and decide the dispute."
+    }
+  ],
+  "what-nanak-asked-of-truth": [
+    {
+      "tone": "evidence",
+      "note": "Read the question put to God before treating hukam as an injunction to accept what a ruler does."
+    },
+    {
+      "tone": "distinction",
+      "note": "To keep company with people ranked lowest involves a choice about where to stand."
+    },
+    {
+      "tone": "implication",
+      "note": "The couplet puts the source of a living alongside what a person does with it."
+    }
+  ],
+  "the-cow-who-asked-for-help": [
+    {
+      "tone": "evidence",
+      "note": "Alternate assignments of the speakers affect how a translator hears the exchange."
+    },
+    {
+      "tone": "distinction",
+      "note": "The hymn lets us put the speaker’s intentions beside what happens to the cow."
+    },
+    {
+      "tone": "implication",
+      "note": "Receiving a complaint and giving someone the power to remedy it are separate acts."
+    }
+  ],
+  "what-an-icon-can-show": [
+    {
+      "tone": "evidence",
+      "note": "The distinction belongs to the council’s definition; its practice and reception have their own history."
+    },
+    {
+      "tone": "implication",
+      "note": "The records of the dispute have to account for who could convene councils and change policy."
+    },
+    {
+      "tone": "distinction",
+      "note": "Gregory asks the buyer what could make ownership of another person legitimate."
+    }
   ]
 }
