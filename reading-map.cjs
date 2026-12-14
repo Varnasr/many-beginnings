@@ -3,6 +3,7 @@ const questions = [
     id: 'what-counts-as-evidence', label: 'What Counts as Evidence?', topic: 'Evidence',
     intro: 'Suppose someone tells you a custom is thousands of years old. What did they see? What did they infer? Whose account are we missing?',
     stops: [
+      ["what-stories-can-tell-us-about-the-past", "Distinguish the story from the event", "A Telugu song preserves a telling. An independent source is needed to establish a particular event in the story.", "Velcheru Narayana Rao on Telugu women’s Rāmāyaṇa songs", "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html#d0e7108"],
       ['pramana', 'Test the claim', 'The Nyāya Sūtra names four means of knowledge: perception, inference, comparison and testimony.', 'Nyāya Sūtra 1.1.3', 'https://www.wisdomlib.org/hinduism/book/nyaya-sutras-of-gautama-with-commentaries/d/doc1907017.html'],
       ['jain-many-sidedness', 'Name the standpoint', 'The Tattvārtha Sūtra names both means of knowledge and particular standpoints. Ask which aspect of a thing a statement describes.', 'Tattvārtha Sūtra 1.6', 'https://jainqq.org/pagetext/Tattvartha_Sutra/006796/187'],
       ['vedic-evidence', 'Read for what is missing', 'A wedding hymn can tell us what someone wished for at a wedding. What else would we need to know how a woman lived after it?', 'Ṛgveda 10.85', 'https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_85'],
@@ -43,6 +44,6 @@ function render({e, link, A}) {
     if (!A[slug]) throw Error('Reading Map links to unknown essay: '+slug);
     return '<li><span class="thread-number" aria-hidden="true">'+(j+1)+'</span><div><h4>'+e(label)+'</h4><p>'+e(why)+'</p><a class="thread-essay" href="'+link(slug)+'">'+e(A[slug].title)+' <span aria-hidden="true">↗</span></a><p class="thread-source">Source: <a href="'+e(url)+'">'+e(source)+'</a></p></div></li>';
   }).join('')+'</ol></section>').join('');
-  return '<section class="question-map" id="start-with-a-question" aria-labelledby="question-map-title"><h2 id="question-map-title">Start With a Question</h2><p>Choose a question to find three essays and the sources that connect them.</p><nav class="question-options" aria-label="Reading questions">'+options+'</nav>'+panels+'</section>';
+  return '<section class="question-map" id="start-with-a-question" aria-labelledby="question-map-title"><h2 id="question-map-title">Start With a Question</h2><p>Choose a question to find essays and the sources that connect them.</p><nav class="question-options" aria-label="Reading questions">'+options+'</nav>'+panels+'</section>';
 }
 module.exports={questions,render};

@@ -79,12 +79,20 @@ function chunks(essay,max=2300,sample=false){
  if(carry)out.push(carry.trim());
  return out;
 }
+function needsTrack(essay,file,installed,hosted,{missing=false,outdated=false}={}){
+ const current=hosted[file];
+ if(missing)return !installed.has(file)&&!current;
+ if(outdated)return Boolean(essay.depthRevision&&(installed.has(file)||current)&&current?.textRevision!==essay.depthRevision);
+ return true;
+}
 async function main(){
  const args=process.argv.slice(2);
  const estimate=args.includes('--estimate');
  const all=args.includes('--all');
  const sample=args.includes('--sample');
  const missing=args.includes('--missing');
+ const outdated=args.includes('--outdated');
+ if(missing&&outdated)throw new Error('Choose --missing or --outdated, not both.');
  const voiceArg=args.find(x=>x.startsWith('--voice='));
  const chosen=voiceArg?[voiceArg.slice(8)]:Object.keys(voices);
  if(chosen.some(key=>!Object.hasOwn(voices,key)))throw new Error('Choose --voice=female or --voice=male.');
@@ -95,12 +103,14 @@ async function main(){
  if(!selected.length)throw new Error('Choose an essay slug or --all. Add --estimate to preview cost.');
  const out=path.resolve(__dirname,sample?'../docs/audio/previews':'../docs/audio');
  const installed=new Set(require('../narration-assets/manifest.json').map(({file})=>file));
+ const hosted=require('../narration-assets/hosted.json');
  const jobs=selected.flatMap(essay=>{
    const parts=chunks(essay,2300,sample);
    return chosen.flatMap(label=>{
      const file=essay.slug+'-'+label+'.mp3';
      const target=path.join(out,file);
-     if(fs.existsSync(target)||(!sample&&missing&&installed.has(file)))return [];
+     if(fs.existsSync(target))return [];
+     if(!sample&&!needsTrack(essay,file,installed,hosted,{missing,outdated}))return [];
      return [{essay,parts,label,target}];
    });
  });
@@ -140,4 +150,4 @@ async function main(){
  }
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
-module.exports={chunks,plain,spoken,voices};
+module.exports={chunks,plain,spoken,voices,needsTrack};

@@ -3275,5 +3275,33 @@
         }
       ]
     }
+  },
+  "what-stories-can-tell-us-about-the-past": {
+    "example": {
+      "title": "The Tree in the Family Story",
+      "body": [
+        "Your aunt says the lane got its name from a neem tree. An old municipal map shows the name already in use in 1932. Your grandmother’s account and the map are both useful. The map helps date the name; it does not establish why the name was chosen. Look for a photograph, minutes from the naming decision, or an account from someone who did not hear the story from the family."
+      ]
+    },
+    "check": {
+      "question": "Two dated manuscripts preserve the same story of a flood. What can the manuscripts establish by themselves?",
+      "options": [
+        {
+          "label": "The flood must have occurred on the date of the older copy.",
+          "correct": false,
+          "feedback": "A manuscript date tells us about the copy, not the date of the event described."
+        },
+        {
+          "label": "The story was recorded by the date of the older copy.",
+          "correct": true,
+          "feedback": "The dated copy attests to the existence of the story by that date. A specific flood claim needs other evidence."
+        },
+        {
+          "label": "Two manuscripts always count as two independent witnesses to a flood.",
+          "correct": false,
+          "feedback": "The copies may derive from the same telling. Neither is necessarily an eyewitness account."
+        }
+      ]
+    }
   }
 }

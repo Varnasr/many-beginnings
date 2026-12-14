@@ -2840,5 +2840,19 @@
       "tone": "evidence",
       "note": "A ceremony changed more when it also changed who could set its terms, refuse and make decisions about their life."
     }
+  ],
+  "what-stories-can-tell-us-about-the-past": [
+    {
+      "tone": "evidence",
+      "note": "A source can establish that a claim was made without confirming what the claim says."
+    },
+    {
+      "tone": "distinction",
+      "note": "Check whether two records are independent before counting them as corroboration."
+    },
+    {
+      "tone": "implication",
+      "note": "An archive can leave people out before a historian even opens it."
+    }
   ]
 }

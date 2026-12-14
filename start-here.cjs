@@ -43,6 +43,10 @@ rounds.splice(1,0,[
  ['women-and-buddhahood','In the grove, Somā answers a challenge to a woman’s capacity for awakening.'],
  ['what-you-leave-in-the-field','The Torah tells a landowner to leave part of the crop for others to gather.']
 ]);
+rounds.splice(1,0,[
+ ['what-stories-can-tell-us-about-the-past', 'A song wakes Sītā and Rāma. What can it tell us about the people who sang it?'],
+ ...rounds[1].slice(1)
+]);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

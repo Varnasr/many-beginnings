@@ -2,7 +2,7 @@
 // A second shelf on each short guide. These are optional readings, not extra steps.
 const guideReadings={
  'women-and-power':['can-everyone-be-wrong','menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
- 'ancient-evidence':['ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
+ 'ancient-evidence':['what-stories-can-tell-us-about-the-past','ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
  'duty-and-departure':['nietzsche-on-good-and-evil','kant-on-promises','atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
  'texts-on-the-move':['itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
  'science-and-scripture':['leibniz-why-anything-at-all','carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
@@ -13,7 +13,7 @@ const guideReadings={
 const termRefs={
  'navayana':['ambedkar-and-periyar-on-conversion'],
  'atman':['atma-and-the-soul'],
- 'oral-tradition':['vedic-evidence','beyond-the-sanskrit-epics'],
+ 'oral-tradition':['what-stories-can-tell-us-about-the-past','vedic-evidence','beyond-the-sanskrit-epics'],
  'renunciation':['who-gets-to-leave'],
  'caste':['authority'],
  'common-ancestor':['harappans-and-indo-aryans','ani-and-asi'],
@@ -30,6 +30,7 @@ const termRefs={
  'pramana':['early-sceptics-king','when-smoke-is-evidence'],
 };
 const additions=[
+ ['corroboration', 'Corroboration', 'Independent evidence that supports a particular claim. Two copies of one text can help establish its wording but do not count as two independent accounts of the event.', 'what-stories-can-tell-us-about-the-past'],
  ['ressentiment','Ressentiment','In Nietzsche’s genealogy, a sustained, reactive resentment in which an enemy is judged evil before the self is called good. Its presence does not by itself show that a grievance is unjustified.','nietzsche-on-good-and-evil'],
  ['self-respect-movement','Self-Respect Movement','An anti-caste movement associated with Periyar in the Tamil region. Participants challenged inherited authority and changed practices in marriage and other parts of daily life.','ambedkar-and-periyar-on-conversion','indian-rationalists'],
 

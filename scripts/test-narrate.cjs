@@ -34,3 +34,16 @@ test('new recordings pause after titles and section headings',()=>{
  const essay={slug:'test',title:'A Short Title',body:['An opening sentence.','## A New Section','Another sentence.']};
  assert.equal(chunks(essay).join(' '),'A Short Title.\n\nAn opening sentence.\n\nA New Section.\n\nAnother sentence.');
 });
+
+test('missing and outdated runs never regenerate a matching hosted track',()=>{
+ const {needsTrack}=require('./narrate.cjs');
+ const e={depthRevision:'current-text'}, installed=new Set(['local.mp3']);
+ const hosted={'current.mp3':{textRevision:'current-text'},'earlier.mp3':{textRevision:'old-text'}};
+ assert.equal(needsTrack(e,'current.mp3',installed,hosted,{missing:true}),false);
+ assert.equal(needsTrack(e,'earlier.mp3',installed,hosted,{missing:true}),false);
+ assert.equal(needsTrack(e,'local.mp3',installed,hosted,{missing:true}),false);
+ assert.equal(needsTrack(e,'missing.mp3',installed,hosted,{missing:true}),true);
+ assert.equal(needsTrack(e,'current.mp3',installed,hosted,{outdated:true}),false);
+ assert.equal(needsTrack(e,'earlier.mp3',installed,hosted,{outdated:true}),true);
+ assert.equal(needsTrack(e,'missing.mp3',installed,hosted,{outdated:true}),false);
+});
