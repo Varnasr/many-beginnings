@@ -52,3 +52,43 @@
   });
   controls.hidden = strip.hidden = false;
 })();
+
+// The subject tabs scroll sideways on a phone. Show an arrow at each end that
+// still has tabs past it, so the row reads as something to swipe.
+(() => {
+  const nav = document.querySelector('.notebook-index > header nav.paper-tabs');
+  if (!nav) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'tab-scroll';
+  nav.before(wrap);
+  wrap.append(nav);
+  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  const arrow = (cls, label, step) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tab-arrow ' + cls;
+    const chip = document.createElement('span');
+    chip.textContent = label;
+    b.append(chip);
+    b.tabIndex = -1;                       // the links themselves are reachable by keyboard
+    b.setAttribute('aria-hidden', 'true');
+    b.addEventListener('click', () => nav.scrollBy({left: step * nav.clientWidth * 0.8, behavior: smooth}));
+    wrap.append(b);
+    return b;
+  };
+  const prev = arrow('tab-prev', '\u2039', -1);
+  const next = arrow('tab-next', '\u203A', 1);
+  const update = () => {
+    const end = nav.scrollWidth - nav.clientWidth;
+    prev.hidden = nav.scrollLeft <= 1;
+    next.hidden = end <= 1 || nav.scrollLeft >= end - 1;
+  };
+  nav.addEventListener('scroll', update, {passive: true});
+  // The row's width settles only once the fonts load, so watch the tabs themselves.
+  if ('ResizeObserver' in window) {
+    const watch = new ResizeObserver(update);
+    [nav, ...nav.children].forEach(el => watch.observe(el));
+  } else addEventListener('resize', update);
+  if (document.fonts) document.fonts.ready.then(update);
+  update();
+})();
