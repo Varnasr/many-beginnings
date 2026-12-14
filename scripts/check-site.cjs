@@ -20,6 +20,9 @@ for (const entry of entries) {
   assert.ok(footer, 'Missing footer: ' + entry);
   const primary=html.match(/<nav aria-label="Primary">([\s\S]*?)<\/nav>/)?.[1]||'';
   assert.ok(primary.includes('lexicon/'), 'Missing Lexicon in primary navigation: '+entry);
+  assert.match(primary, /href="[^"]*map\/">Atlas<\/a>/, 'Missing Atlas in primary navigation: '+entry);
+  assert.doesNotMatch(primary, /href="[^"]*timeline\/">/, 'Timeline repeated in primary navigation: '+entry);
+
 
   assert.doesNotMatch(footer, /github\.com/i, 'Repository link in reader footer: ' + entry);
   for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility']) {
