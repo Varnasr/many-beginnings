@@ -1115,3 +1115,5 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 @media(max-width:600px){body:has(article .prose) .whatsapp-tab{display:none}.feedback-tab{opacity:.82}.feedback-tab:focus-visible,.feedback-tab:hover{opacity:1}}
 /* Essay header: line the self-check link up with the share row and match the Read Next link. */
 .essay-hero .essay-check-jump{margin-inline-start:0;padding-inline:0;font:600 .95rem/1.2 var(--sans)}
+/* Phones: spacing when the essay's first paragraph is moved above its tools (see ui.js). */
+@media(max-width:600px){.opening-first article.prose>p[data-highlight-paragraph]:first-child{margin-top:0}.opening-first article.prose>#on-this-page{margin-block:1rem}}
