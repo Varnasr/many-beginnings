@@ -248,7 +248,9 @@ function render({ e, link, A, save, shell, titleText }) {
       save('trails/' + g.id, shell(heading(g) + ' | Many Beginnings', g.intro, trailTop + '<div class="container subject-layout trail-layout"><article class="prose subject-copy"><section><h2>Read in This Order</h2><ol class="guided-steps">' + cards + '</ol></section><section><h2>Questions to Keep in Mind</h2><p>' + e(g.prompt) + '</p></section><section><h2>One More Reading</h2>' + extra + further + '</section></article><aside class="rail"><h2 class="eyebrow">Another Reading Guide</h2><p>' + trailLink(guides.find(t => t.id !== g.id)) + '</p></aside></div>', 'trails'));
     }
   }
-  function afterParagraph(x, text) {
+  function afterParagraph(x, raw) {
+    // Highlights wrap sentences in <mark>, so match on the words alone.
+    const text = raw.replace(/<\/?mark>/g, '');
     if (x.slug === 'syriac-kerala' && text.startsWith('The copper plates of Kollam')) {
       return '<aside class="source-panel" id="kollam-evidence" aria-labelledby="kollam-evidence-title"><h2 id="kollam-evidence-title">What the Kollam Plates Can Tell Us</h2><dl><dt>The record</dt><dd>A grant dated to 849 CE records land and privileges for a church and names a Christian merchant at Kollam.</dd><dt>The limit</dt><dd>The grant shows that a Christian institution was there by the ninth century. It does not record Thomas’s arrival or give us a date for the first Christian community in Kerala.</dd></dl><p><a href="#ref-4">Read the study and its discussion of the plates</a></p></aside>';
     }
