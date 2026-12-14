@@ -110,6 +110,19 @@ for(const e of essays){
  assert.equal((quiz.match(/name="essay-check"/g)||[]).length,3,'Quiz must have three choices: '+e.slug);
  assert.equal((quiz.match(/quiz-feedback answer-correct/g)||[]).length,1,'Quiz correct option: '+e.slug);
 }
+// All four share buttons must agree, even without JavaScript.
+const {summaryFor,messageFor}=require('../essay-sharing.cjs');
+for (const essay of require('../all-essays.cjs')) {
+ const route='essays/'+essay.slug+'/';
+ const html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
+ const expected=messageFor({essay,url:'https://manyroots.in/'+route});
+ const whatsapps=[...html.matchAll(/href="https:\/\/wa\.me\/\?text=([^"]+)"/g)];
+ assert.equal(whatsapps.length,4,'Four WhatsApp entry points: '+essay.slug);
+ for(const [,payload] of whatsapps)assert.equal(decodeURIComponent(payload),expected,'Wrong WhatsApp copy: '+essay.slug);
+ const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+ assert.ok(html.includes('class="inbrief-text">'+escape(summaryFor(essay))+'</p>'),'Share summary disagrees with In Brief: '+essay.slug);
+ assert.ok(html.includes('data-copy="'+escape(expected)+'"'),'Copy summary disagrees with WhatsApp: '+essay.slug);
+}
 const guideHome=fs.readFileSync(path.join(root,'trails','index.html'),'utf8');
 for (const t of guides) {
  const route='trails/'+t.id;
@@ -206,7 +219,7 @@ for(const essay of essays){
  const share=new URL(waHref(page));
  const message=share.searchParams.get('text');
  assert.equal(share.origin,'https://wa.me');
- assert.ok(message.includes(essay.title)&&message.includes(essay.deck),'WhatsApp message needs an essay-specific hook: '+essay.slug);
+ assert.equal(message,messageFor({essay,url:'https://manyroots.in/essays/'+essay.slug+'/'}),'Floating WhatsApp message differs from the essay summary: '+essay.slug);
  assert.ok(message.endsWith('\n\nhttps://manyroots.in/essays/'+essay.slug+'/'),'WhatsApp message URL does not point to the essay: '+essay.slug);
 }
 assert.ok(!waHref(feedbackPage),'No floating sharing controls on feedback page');

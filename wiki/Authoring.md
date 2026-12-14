@@ -27,6 +27,10 @@ Use Title Case for navigation and headings, with small words such as “a” and
 3. Run the build and check the page. Follow a numbered note to its source list and back, and test the related essay links.
 4. For a substantive published correction, add a short dated note explaining what changed on the affected essay.
 
+## In Brief and WhatsApp
+
+Add a short entry in `essay-share-summaries.json` keyed by the essay slug. Use two or three sentences to name what the essay found or argues, and give the detail or qualification that matters. Write for someone receiving the text without the essay in front of them. The same paragraph appears in In Brief, Copy Summary and all WhatsApp controls. A change to the essay’s conclusion should be reflected there.
+
 ## Diagrams
 
 Use a diagram to show a sequence, a comparison or layers of evidence. Label each part, keep the items short and say in the caption what the diagram does not establish. Do not imply that different traditions, types of evidence or sample sizes are equivalent because they share a row. Check the figure in light and dark modes and at phone width.

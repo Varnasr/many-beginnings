@@ -65,9 +65,6 @@ nodes.forEach(n=>{n.addEventListener('mouseenter',()=>on(n.dataset.s));n.addEven
 n.addEventListener('click',ev=>{if(matchMedia('(hover:none)').matches&&!n.classList.contains('armed')){ev.preventDefault();nodes.forEach(m=>m.classList.remove('armed'));n.classList.add('armed');on(n.dataset.s)}})});
 svg.addEventListener('click',ev=>{if(ev.target===svg)clear()})})();
 
-/* WhatsApp: use the live address of the page */
-document.querySelectorAll('.share-wa').forEach(a=>{const t=a.dataset.wa;if(t)a.href='https://wa.me/?text='+encodeURIComponent(t+' '+location.href.split('#')[0])});
-
 /* Copy summary */
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('.copy-sum');if(!b)return;const t=b.dataset.copy;const done=()=>{const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1600)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,done);else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}});
 /* Generated Cloudflare analytics config */
