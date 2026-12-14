@@ -10,6 +10,11 @@ on:
         description: Render the complete essay rather than a short comparison
         type: boolean
         default: false
+      voice:
+        description: Which voice to render
+        type: choice
+        options: [female, male, both]
+        default: female
       max_inr:
         description: Maximum permitted estimate, before taxes, in INR
         required: true
@@ -35,12 +40,15 @@ jobs:
           FULL_ESSAY: ${{ inputs.full_essay }}
           SARVAM_MAX_INR: ${{ inputs.max_inr }}
           ESSAY: ${{ inputs.essay }}
+          VOICE: ${{ inputs.voice }}
         run: |
           [[ "$ESSAY" =~ ^[a-z0-9-]+$ ]] || exit 1
+          VOICE_ARG=()
+          case "$VOICE" in female|male) VOICE_ARG=("--voice=$VOICE");; both|'') ;; *) exit 1;; esac
           if [[ "$FULL_ESSAY" == "true" ]]; then
-            node scripts/narrate.cjs "$ESSAY"
+            node scripts/narrate.cjs "${VOICE_ARG[@]}" "$ESSAY"
           else
-            node scripts/narrate.cjs --sample "$ESSAY"
+            node scripts/narrate.cjs --sample "${VOICE_ARG[@]}" "$ESSAY"
           fi
       - uses: actions/upload-artifact@v4
         with:

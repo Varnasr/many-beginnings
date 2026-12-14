@@ -5,7 +5,7 @@ const model='bulbul:v4-flash';
 const voices={female:'simran_en_narration',male:'girish_en_documentary'};
 const delivery={female:{pace:0.97,temperature:0.69},male:{pace:1.02,temperature:0.6}};
 const pronunciation=require('../narration-pronunciation.json');
-const normalized=Object.fromEntries(Object.entries(pronunciation).map(([k,v])=>[k.toLowerCase(),v]));
+const normalized=Object.fromEntries(Object.entries(pronunciation).map(([k,v])=>[k.normalize('NFC').toLowerCase(),v]));
 const escapeRegex=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const pronRe=new RegExp('(?<![\\p{L}\\p{M}])('+Object.keys(normalized).sort((a,b)=>b.length-a.length).map(escapeRegex).join('|')+')(?![\\p{L}\\p{M}])','giu');
 function romanValue(text) {
@@ -37,8 +37,8 @@ function spoken(text) { return spokenReferences(plain(text)).replace(pronRe,m=>n
 
 const segmenter=new Intl.Segmenter('en-IN',{granularity:'sentence'});
 function plain(text){
- return text.replace(/<[^>]+>/g,' ').replace(/\[\d+(?:\s*[,–-]\s*\d+)*\]/g,'')
-  .replace(/^##\s+/,'').replace(/&amp;/g,'&').replace(/&nbsp;|&#160;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
+ return text.normalize('NFC').replace(/<[^>]+>/g,' ').replace(/\[\d+(?:\s*[,–-]\s*\d+)*\]/g,'')
+  .replace(/^##\s+/,'').replace(/&amp;/g,'&').replace(/&nbsp;|&#160;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').replace(/ +([,.;:!?…])/g,'$1').trim();
 }
 function karnaChunks(essay,max,sample){
  const parts=[];
