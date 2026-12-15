@@ -105,6 +105,18 @@ rounds.push(
   ['nammalvar-tamil-veda','A silent boy in a tamarind tree is asked a riddle about a small thing in a dead body.']
  ]
 );
+rounds.push(
+ [
+  ['rammohun-roy-and-sati','A scholar answers the priests who defend widow-burning by quoting their own law books.'],
+  ['phule-gulamgiri','A gardener’s son is thrown out of a wedding and opens a school for girls the same year.'],
+  ['pandita-ramabai','A young widow tells a government commission what educated men really think of educating women.']
+ ],
+ [
+  ['narayana-guru-mirror','A teacher from a caste barred from temples walks into a river and comes out with a god.'],
+  ['tagore-and-gandhi','Two friends argue in print over whether an earthquake can be a punishment for sin.'],
+  ['iqbal-reconstruction','The poet who wrote India’s favourite patriotic song asks for a new state in the north-west.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

@@ -4379,5 +4379,179 @@
         }
       ]
     }
+  },
+  "rammohun-roy-and-sati": {
+    "example": {
+      "title": "Arguing From the Rulebook",
+      "body": [
+        "When a club says its constitution forbids a change, the strongest reply is often to read the constitution more closely, and show that it says no such thing.",
+        "Rammohun Roy fought sati that way, from the law books his opponents claimed to follow."
+      ]
+    },
+    "check": {
+      "question": "How did Rammohun Roy mainly argue against sati?",
+      "options": [
+        {
+          "label": "From Hindu scripture, showing the law books did not require it",
+          "correct": true,
+          "feedback": "Right. He cited Manu and other authorities and argued that a life of austerity was the higher path for widows."
+        },
+        {
+          "label": "By appealing only to British law and Christian ethics",
+          "correct": false,
+          "feedback": "He wrote for Hindu readers and argued from their own texts."
+        },
+        {
+          "label": "By organising widows to speak for themselves",
+          "correct": false,
+          "feedback": "Historians note that widows were almost never heard in the debate."
+        }
+      ]
+    }
+  },
+  "phule-gulamgiri": {
+    "example": {
+      "title": "Reading the Story Backwards",
+      "body": [
+        "A family’s proud founding story can sound very different when told by the people its heroes defeated.",
+        "Phule took the story of Aryan arrival that gave Brahmins pride and retold it as the story of a conquest and an enslavement."
+      ]
+    },
+    "check": {
+      "question": "What did Phule mean by calling his book Gulāmgirī, Slavery?",
+      "options": [
+        {
+          "label": "That caste was a system of enslavement imposed by conquerors on the farmers",
+          "correct": true,
+          "feedback": "Right. He dedicated it to Americans who had worked to end slavery and compared the two."
+        },
+        {
+          "label": "That he wanted India freed from British rule first",
+          "correct": false,
+          "feedback": "His main target in the book was Brahmin domination, not British rule."
+        },
+        {
+          "label": "That it was a history of the Atlantic slave trade",
+          "correct": false,
+          "feedback": "The book is about caste in India, though it draws the comparison with American slavery."
+        }
+      ]
+    }
+  },
+  "pandita-ramabai": {
+    "example": {
+      "title": "The Witness Nobody Wanted",
+      "body": [
+        "At an inquiry, the most useful witness is often the one who says what everyone in the room would rather not hear.",
+        "Ramabai was that witness in 1882, and she paid for it in the newspapers for years."
+      ]
+    },
+    "check": {
+      "question": "What did Ramabai tell the Hunter Commission in 1882?",
+      "options": [
+        {
+          "label": "That in ninety-nine cases out of a hundred educated Indian men opposed educating women",
+          "correct": true,
+          "feedback": "Right. She also asked for women teachers and women doctors."
+        },
+        {
+          "label": "That missionary schools should be closed",
+          "correct": false,
+          "feedback": "She later worked with missionaries herself."
+        },
+        {
+          "label": "That girls should be taught only Sanskrit",
+          "correct": false,
+          "feedback": "She argued for wider education, including training women as doctors and teachers."
+        }
+      ]
+    }
+  },
+  "narayana-guru-mirror": {
+    "example": {
+      "title": "Who May Lay the Foundation Stone?",
+      "body": [
+        "At many openings, the honour of laying the first stone goes to the most senior person in the room. Who holds the trowel says who owns the building.",
+        "Nārāyaṇa Guru took the trowel himself. When he consecrated a stone as Śiva, he claimed for his caste the right that priests had kept."
+      ]
+    },
+    "check": {
+      "question": "Why did the consecration at Aruvippuram in 1888 cause such a stir?",
+      "options": [
+        {
+          "label": "An Īḻava, barred from most temples, performed a rite reserved for Brahmins",
+          "correct": true,
+          "feedback": "Right. When challenged he is remembered as saying he had consecrated an Īḻava Śiva."
+        },
+        {
+          "label": "It was the first temple ever built in Kerala",
+          "correct": false,
+          "feedback": "Kerala had many old temples; the question was who could consecrate one."
+        },
+        {
+          "label": "The Guru installed an image of himself",
+          "correct": false,
+          "feedback": "He consecrated a stone as Śiva, and later used a lamp and a mirror."
+        }
+      ]
+    }
+  },
+  "tagore-and-gandhi": {
+    "example": {
+      "title": "A Friend Who Disagrees in Public",
+      "body": [
+        "Two colleagues who respect each other argue in a staff meeting, in front of everyone, and walk out still friends. The meeting is better for it.",
+        "Tagore and Gandhi did this for twenty years, in their own newspapers, and printed each other’s replies."
+      ]
+    },
+    "check": {
+      "question": "Why did Tagore object to Gandhi’s statement about the Bihar earthquake?",
+      "options": [
+        {
+          "label": "Because explaining a natural disaster as divine punishment encouraged the same unreason that sustained untouchability",
+          "correct": true,
+          "feedback": "Right. Tagore supported the campaign against untouchability but rejected the reason Gandhi gave."
+        },
+        {
+          "label": "Because he supported untouchability",
+          "correct": false,
+          "feedback": "He opposed it; his objection was to the argument, not the cause."
+        },
+        {
+          "label": "Because the earthquake happened in Bengal",
+          "correct": false,
+          "feedback": "It struck north Bihar and Nepal."
+        }
+      ]
+    }
+  },
+  "iqbal-reconstruction": {
+    "example": {
+      "title": "One Writer, Two Shelves",
+      "body": [
+        "Some writers end up on two shelves in a bookshop, poetry in one place and politics in another, and many readers only ever visit one.",
+        "Iqbal is shelved that way in two countries: India keeps the song, Pakistan keeps the address, and both leave out the philosophy."
+      ]
+    },
+    "check": {
+      "question": "What did Iqbal mean by calling ijtihād the principle of movement in Islam?",
+      "options": [
+        {
+          "label": "That independent legal reasoning lets Islamic law change with new conditions",
+          "correct": true,
+          "feedback": "Right. He argued it had been frozen for centuries and should be revived, perhaps through an elected assembly."
+        },
+        {
+          "label": "That Muslims should migrate to new lands",
+          "correct": false,
+          "feedback": "His subject was law and its interpretation, not migration."
+        },
+        {
+          "label": "That the Qur’an should be replaced by modern science",
+          "correct": false,
+          "feedback": "He grounded his argument in the Qur’an itself."
+        }
+      ]
+    }
   }
 }

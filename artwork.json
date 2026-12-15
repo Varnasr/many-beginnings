@@ -985,6 +985,42 @@
       "Placeholder plate with the essay title, \"Hymns for the Drowning\". The illustration is still to come.",
       560,
       400
+    ],
+    "rammohun-roy-and-sati": [
+      "art/rammohun-roy-and-sati.webp",
+      "Placeholder plate with the essay title, \"Scripture Against the Pyre\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "phule-gulamgiri": [
+      "art/phule-gulamgiri.webp",
+      "Placeholder plate with the essay title, \"A Book Called Slavery\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "pandita-ramabai": [
+      "art/pandita-ramabai.webp",
+      "Placeholder plate with the essay title, \"The Pandita Who Left\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "narayana-guru-mirror": [
+      "art/narayana-guru-mirror.webp",
+      "Placeholder plate with the essay title, \"A Mirror in the Shrine\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "tagore-and-gandhi": [
+      "art/tagore-and-gandhi.webp",
+      "Placeholder plate with the essay title, \"The Poet, the Mahatma and the Earthquake\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "iqbal-reconstruction": [
+      "art/iqbal-reconstruction.webp",
+      "Placeholder plate with the essay title, \"Iqbal and the Remaking of the Self\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -999,6 +1035,12 @@
     "karaikkal-ammaiyar": "A ripe mango on a brass plate in an empty courtyard, with a small oil lamp at dusk.",
     "andal-worn-garland": "A garland of tulasi leaves and flowers resting on a temple step beside a small bronze mirror.",
     "tukaram-river-and-road": "Bundles of handwritten pages floating on a quiet river at dawn, with a stone ghat on the bank.",
-    "nammalvar-tamil-veda": "An old tamarind tree with a hollow in its trunk beside a south Indian temple tower."
+    "nammalvar-tamil-veda": "An old tamarind tree with a hollow in its trunk beside a south Indian temple tower.",
+    "rammohun-roy-and-sati": "An empty riverside ghat in Bengal at dusk, with an open palm-leaf manuscript resting on a stone step.",
+    "phule-gulamgiri": "A slate and chalk on a swept mud floor beside an open doorway, with a farmer’s plough leaning outside.",
+    "pandita-ramabai": "Rows of simple sleeping mats in a large airy room, with a stack of books on a wooden stool by the window.",
+    "narayana-guru-mirror": "A round mirror set in a plain stone shrine beside a river, with a single oil lamp burning before it.",
+    "tagore-and-gandhi": "A wooden spinning wheel beside a pile of handwritten letters on a veranda, with cracked earth beyond.",
+    "iqbal-reconstruction": "An open book and an oil lamp on a carpet by a window, a crescent moon over distant domes in the night sky."
   }
 }

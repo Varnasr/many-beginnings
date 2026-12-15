@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The twenty-six
+## The thirty-two
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -57,6 +57,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 24 | `andal-worn-garland` | `MAHd0of6ufk` | https://www.canva.com/M/MAHd0of6ufk | `docs/art/andal-worn-garland.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 25 | `tukaram-river-and-road` | `MAHd0nKsNsc` | https://www.canva.com/M/MAHd0nKsNsc | `docs/art/tukaram-river-and-road.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 26 | `nammalvar-tamil-veda` | `MAHd0pNEsm8` | https://www.canva.com/M/MAHd0pNEsm8 | `docs/art/nammalvar-tamil-veda.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 27 | `rammohun-roy-and-sati` | `MAHd0gjjsr8` | https://www.canva.com/M/MAHd0gjjsr8 | `docs/art/rammohun-roy-and-sati.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 28 | `phule-gulamgiri` | `MAHd0izAzy8` | https://www.canva.com/M/MAHd0izAzy8 | `docs/art/phule-gulamgiri.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 29 | `pandita-ramabai` | `MAHd0iQy6zg` | https://www.canva.com/M/MAHd0iQy6zg | `docs/art/pandita-ramabai.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 30 | `narayana-guru-mirror` | `MAHd0t4Mr8A` | https://www.canva.com/M/MAHd0t4Mr8A | `docs/art/narayana-guru-mirror.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 31 | `tagore-and-gandhi` | `MAHd0l5oFhw` | https://www.canva.com/M/MAHd0l5oFhw | `docs/art/tagore-and-gandhi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 32 | `iqbal-reconstruction` | `MAHd0sOibrg` | https://www.canva.com/M/MAHd0sOibrg | `docs/art/iqbal-reconstruction.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -88,3 +94,9 @@ Also stored in `artwork.json` under `pending`.
 - `andal-worn-garland`: A garland of tulasi leaves and flowers resting on a temple step beside a small bronze mirror.
 - `tukaram-river-and-road`: Bundles of handwritten pages floating on a quiet river at dawn, with a stone ghat on the bank.
 - `nammalvar-tamil-veda`: An old tamarind tree with a hollow in its trunk beside a south Indian temple tower.
+- `rammohun-roy-and-sati`: An empty riverside ghat in Bengal at dusk, with an open palm-leaf manuscript resting on a stone step.
+- `phule-gulamgiri`: A slate and chalk on a swept mud floor beside an open doorway, with a farmer’s plough leaning outside.
+- `pandita-ramabai`: Rows of simple sleeping mats in a large airy room, with a stack of books on a wooden stool by the window.
+- `narayana-guru-mirror`: A round mirror set in a plain stone shrine beside a river, with a single oil lamp burning before it.
+- `tagore-and-gandhi`: A wooden spinning wheel beside a pile of handwritten letters on a veranda, with cracked earth beyond.
+- `iqbal-reconstruction`: An open book and an oil lamp on a carpet by a window, a crescent moon over distant domes in the night sky.

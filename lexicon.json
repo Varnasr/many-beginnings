@@ -126,7 +126,9 @@
     "An inherited system of social boundaries and unequal status. Its rules and effects vary across time and place, including through restrictions on marriage and access to work or public space. The four-part varṇa scheme does not describe every local caste group or its history.",
     "caste-and-cosmic-body",
     "what-manu-made-sacred",
-    "langar-and-caste"
+    "langar-and-caste",
+    "phule-gulamgiri",
+    "narayana-guru-mirror"
   ],
   [
     "census-code",
@@ -319,7 +321,8 @@
     "ijtihad",
     "Ijtihād",
     "The disciplined effort to reach a judgment on a question of Islamic law. Al-Shāfiʿī illustrates the work of reasoning from indications with a person trying to find the direction of prayer from afar. Jurists have differed about what methods and authorities it permits.",
-    "islamic-legal-reasoning"
+    "islamic-legal-reasoning",
+    "iqbal-reconstruction"
   ],
   [
     "indus-script",
@@ -1355,5 +1358,49 @@
     "Vārkarī",
     "The devotional tradition of Viṭhobā of Pandharpur, named for the vārī, the pilgrimage on foot that its followers make each year singing the saints’ songs.",
     "tukaram-river-and-road"
+  ],
+  [
+    "sati",
+    "Satī",
+    "The burning of a widow on her husband’s funeral pyre, praised in some texts as the act of a virtuous wife. It was banned in Bengal by Regulation XVII of 1829 after a long debate over what the scriptures required.",
+    "rammohun-roy-and-sati"
+  ],
+  [
+    "brahmo-sabha",
+    "Brahmo Sabhā",
+    "The congregation Rammohun Roy founded in Calcutta in 1828 for worship of one God without images, through the Upaniṣads and Bengali sermons. It grew into the Brahmo Samāj.",
+    "rammohun-roy-and-sati",
+    "pandita-ramabai"
+  ],
+  [
+    "satyashodhak-samaj",
+    "Satyaśodhak Samāj",
+    "The Society of Truth Seekers, founded by Jotirao Phule in Pune in 1873 to free the lower castes from Brahmin priests and teach them their rights.",
+    "phule-gulamgiri"
+  ],
+  [
+    "satyagraha",
+    "Satyāgraha",
+    "Holding to truth: Gandhi’s name for organised non-violent resistance, used at Vaikom in 1924–25 to open temple roads to lower castes.",
+    "narayana-guru-mirror",
+    "tagore-and-gandhi"
+  ],
+  [
+    "swaraj",
+    "Swarāj",
+    "Self-rule. Gandhi promised swarāj within a year in 1921; Tagore doubted that freedom could come so quickly or by obedience to one leader.",
+    "tagore-and-gandhi"
+  ],
+  [
+    "charkha",
+    "Charkhā",
+    "The spinning wheel, which Gandhi made the symbol of self-reliance and asked every Indian to use daily. Tagore called its promotion a cult.",
+    "tagore-and-gandhi"
+  ],
+  [
+    "khudi",
+    "Khudī",
+    "Selfhood. Iqbal’s word for the self that grows stronger through action and creation, set against mysticism that teaches the self to dissolve.",
+    "iqbal-reconstruction"
   ]
 ]

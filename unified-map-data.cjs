@@ -5,7 +5,7 @@ const {questions}=require('./reading-map.cjs');
 // not rendered or counted; any other missing route target is a build error.
 const schools=[
  ['modern-european','Modern European Philosophy','Read particular arguments about explanation and obligation. These authors do not form a single school.',[]],
- ['rationalism','Indian Rationalism','Read arguments about public reason through the institutions and people that put them to work.',[],['indian-rationalists']],
+ ['rationalism','Indian Rationalism','Read arguments about public reason through the institutions and people that put them to work.',[],['indian-rationalists','tagore-and-gandhi']],
  ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya-smoke-hill']],
  ['upanishads','Upaniṣadic Inquiry','Read individual dialogues, then follow their interpreters.',['neti-neti','texts-in-context','vedic-evidence']],
  ['advaita','Advaita Vedānta','Śaṅkara argues that liberation comes from recognising a mistake about the self. Compare his claim with Madhva’s account of real differences.',['brahman-and-vedanta','neti-neti']],
@@ -17,7 +17,7 @@ const schools=[
  ['madhyamaka','Madhyamaka','Read Nāgārjuna on emptiness and compare the question with other Buddhist arguments.',['nirvana-and-emptiness','what-is-emptiness']],
  ['lotus','Lotus Sūtra and Nichiren','Cross from the Lotus Sūtra’s account of Buddhahood to Nichiren’s practice of chanting.',['nichiren','women-and-buddhahood']],
  ['jain','Jain Philosophy','Ways of knowing, non-harm and the different obligations of householders and mendicants.',['jain-many-sidedness','jain-vows','death-and-rebirth','menstruation-and-religion']],
- ['anti-caste','Anti-Caste Thought','Ambedkar’s writing alongside organised challenges to caste exclusion.',['authority','what-manu-made-sacred','who-got-the-water','brahmins-birth-and-work','langar-and-caste'],['ambedkar-navayana']],
+ ['anti-caste','Anti-Caste Thought','Ambedkar’s writing alongside organised challenges to caste exclusion.',['authority','what-manu-made-sacred','who-got-the-water','brahmins-birth-and-work','langar-and-caste'],['ambedkar-navayana','phule-gulamgiri','narayana-guru-mirror']],
  ['gurmat','Sikh Thought','Read the Guru Granth Sahib, practices of sharing, and the claims people make on those practices.',['langar-and-caste','what-you-leave-in-the-field','singing-kabir']],
  ['islamic-reasoning','Islamic Legal and Devotional Thought','A jurist’s analogy, vernacular songs and the life of a shrine are different kinds of evidence.',['islamic-legal-reasoning','islam-dakhani-deccan','listening-at-nizamuddin','mary-in-two-scriptures','akbar-house-of-worship','dara-shikoh-two-seas']],
  ['egypt-africa','Egyptian and African Thought','Read a Middle Kingdom instruction, a disputed Ethiopian treatise and two twentieth-century debates about the person in their own sources.',['ptahhotep-and-maat','zera-yacob-hatata','akan-person-and-community','yoruba-ori']],
@@ -25,6 +25,7 @@ const schools=[
  ['islamic-philosophy','Islamic Philosophy','Read Ibn Sīnā, al-Ghazālī, Ibn Rushd, al-Bīrūnī and Ibn Khaldūn on the self, causes, other religions and the rise of states, each in his own argument.',['ibn-sina-floating-man','ghazali-and-ibn-rushd-on-cause','biruni-kitab-al-hind','ibn-khaldun-muqaddimah']],
  ['classical-tamil','Classical Tamil Poetry and Ethics','Read the Sangam love poems and the Kural in their own forms before reading later devotional poetry back into them.',['sangam-red-earth-and-rain','tirukkural-seven-words']],
  ['bhakti-poets','Bhakti Poets','Read named poets of devotion in Tamil, Marathi, Kannada and Hindi. The legends about them were written later and need to be read separately from their verses.',['karaikkal-ammaiyar','andal-worn-garland','nammalvar-tamil-veda','tukaram-river-and-road','lingayat-vachanas','singing-kabir']],
+ ['modern-reformers','Modern Indian Reformers and Critics','Read reformers and critics of the nineteenth and twentieth centuries who argued about scripture, caste, women, reason and the nation, each on their own terms.',['rammohun-roy-and-sati','phule-gulamgiri','pandita-ramabai','narayana-guru-mirror','tagore-and-gandhi','iqbal-reconstruction']],
  ['confucian','Confucian Ethics','Obligations to family, teachers and public office.',['confucius-family-and-public-life']],
  ['daoist','Daoist Philosophy','Read the Daodejing and Zhuangzi on action and restraint.',['daoism-and-wu-wei','origins']],
  ['rabbinic','Rabbinic Reasoning','A dispute about an oven and a separate question about the obligations of landowners.',['rabbinic-disagreement','what-you-leave-in-the-field']],
@@ -92,6 +93,12 @@ const connections=[
  ['poets-against-priests','tukaram-river-and-road','singing-kabir','editorial','Tukārām and Kabīr both mock ritual and caste pride in songs that crowds still sing. Read their verses separately; the comparison claims no contact.','Tukārām’s critiques of caste','https://en.wikipedia.org/wiki/Tukaram'],
  ['dancing-among-the-dead','karaikkal-ammaiyar','guardians-of-the-dead','editorial','Kāraikkāl Ammaiyār places Śiva’s dance in the cremation ground among ghouls. Compare her with the guardians of the dead in other traditions.','Periya Purāṇam account','https://shaivam.org/devotees/the-history-of-karaikkal-ammaiyar-peyaar'],
  ['three-aims-in-tamil','tirukkural-seven-words','four-aims','editorial','The Kural’s three books, on virtue, wealth and love, follow three of the four aims of life. Its silence on the fourth, liberation, has been read in more than one way.','The Kural’s structure','https://en.wikipedia.org/wiki/Kural'],
+ ['phule-to-ambedkar','phule-gulamgiri','ambedkar-navayana','documented','Ambedkar named Phule as one of his three teachers and dedicated Who Were the Shudras? to his memory.','Phule’s legacy','https://en.wikipedia.org/wiki/Jyotirao_Phule'],
+ ['vaikom-and-periyar','narayana-guru-mirror','ambedkar-and-periyar-on-conversion','documented','Periyār went to Vaikom, was jailed there twice and was later called the hero of Vaikom.','The Vaikom Satyāgraha','https://en.wikipedia.org/wiki/Vaikom_Satyagraha'],
+ ['reading-or-leaving-scripture','rammohun-roy-and-sati','phule-gulamgiri','editorial','Roy argued from the law books against satī; Phule treated the scriptures as tools of domination and left them. Two strategies against the same authorities.','Rammohun Roy’s writings','https://en.wikipedia.org/wiki/Ram_Mohan_Roy'],
+ ['widows-and-reform','rammohun-roy-and-sati','pandita-ramabai','editorial','The satī debate rarely heard widows; Ramabai, herself a widow, built a home and school for them sixty years later.','Pandita Ramabai’s life','https://en.wikipedia.org/wiki/Pandita_Ramabai'],
+ ['calamity-and-cause','tagore-and-gandhi','ghazali-and-ibn-rushd-on-cause','editorial','Tagore’s physical causes against Gandhi’s divine chastisement echo an older argument about whether nature has causes of its own. The comparison claims no influence.','Tagore’s letters of 1934','https://www.themarginalian.org/2013/01/30/tagore-gandhi-letters/'],
+ ['indian-muslims-on-hindu-thought','iqbal-reconstruction','dara-shikoh-two-seas','editorial','Dara Shikoh read the Upaniṣads as a hidden book of one God; Iqbal praised Rama and met a Hindu sage in Javid Nama. Read each in his own century.','Javid Nama in Encyclopaedia Iranica','https://www.iranicaonline.org/articles/javid-nama'],
  ['non-self','self','what-is-emptiness','editorial','Read Hume’s account of perception beside the chariot argument in the Questions of King Milinda. This is a comparison between arguments, not a claim that Hume read the Buddhist text.','Hume, A Treatise of Human Nature, 1.4.6','https://davidhume.org/texts/t/1/4/6'],
 ];
 const legacy={
