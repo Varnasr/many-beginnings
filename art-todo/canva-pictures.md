@@ -1,6 +1,8 @@
 # Canva pictures to add
 
-Fourteen essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
+Status: pictures 1 to 14 were added on Dec 15. Pictures 15 to 20, for the Islamic and Indo-Persian essays, are still to do.
+
+Twenty essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
 ## What the site expects
 
@@ -25,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The fourteen
+## The twenty
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -43,6 +45,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 12 | `heliodorus-pillar` | `MAHd0Tr4ZnU` | https://www.canva.com/M/MAHd0Tr4ZnU | `docs/art/heliodorus-pillar.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 13 | `epictetus-and-the-gita` | `MAHd0Z-QuEA` | https://www.canva.com/M/MAHd0Z-QuEA | `docs/art/epictetus-and-the-gita.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 14 | `socrates-and-the-buddha` | `MAHd0XAQVwc` | https://www.canva.com/M/MAHd0XAQVwc | `docs/art/socrates-and-the-buddha.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 15 | `biruni-kitab-al-hind` | `MAHd0bo_TEk` | https://www.canva.com/M/MAHd0bo_TEk | `docs/art/biruni-kitab-al-hind.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 16 | `dara-shikoh-two-seas` | `MAHd0ZiV9PY` | https://www.canva.com/M/MAHd0ZiV9PY | `docs/art/dara-shikoh-two-seas.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 17 | `ibn-sina-floating-man` | `MAHd0RGYOGQ` | https://www.canva.com/M/MAHd0RGYOGQ | `docs/art/ibn-sina-floating-man.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 18 | `ghazali-and-ibn-rushd-on-cause` | `MAHd0VoJHfM` | https://www.canva.com/M/MAHd0VoJHfM | `docs/art/ghazali-and-ibn-rushd-on-cause.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 19 | `akbar-house-of-worship` | `MAHd0cALH4c` | https://www.canva.com/M/MAHd0cALH4c | `docs/art/akbar-house-of-worship.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 20 | `ibn-khaldun-muqaddimah` | `MAHd0RgbRfA` | https://www.canva.com/M/MAHd0RgbRfA | `docs/art/ibn-khaldun-muqaddimah.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -62,3 +70,9 @@ Also stored in `artwork.json` under `pending`.
 - `heliodorus-pillar`: A lone weathered sandstone pillar stained with red paste in a field, a stūpa on the horizon.
 - `epictetus-and-the-gita`: A broken clay jug on a stone floor beside a wooden walking stick, a window onto the sea.
 - `socrates-and-the-buddha`: A bare stone prison cell with an empty clay cup on a wooden bench and evening light from a high window.
+- `biruni-kitab-al-hind`: An astrolabe and an open palm-leaf manuscript on a low wooden desk beside an Arabic notebook, lit by an oil lamp.
+- `dara-shikoh-two-seas`: Two rivers of different colours meeting below a riverside pavilion, with an open book on the steps.
+- `ibn-sina-floating-man`: A figure floating in an empty pale sky, eyes closed, arms held away from the body.
+- `ghazali-and-ibn-rushd-on-cause`: A tuft of raw cotton beside a small oil flame on a dark wooden table.
+- `akbar-house-of-worship`: An empty octagonal red sandstone hall with a raised central platform and carpets laid on four sides.
+- `ibn-khaldun-muqaddimah`: A rope hanging down the outside of a high stone city wall at dusk, with tents on the plain beyond.

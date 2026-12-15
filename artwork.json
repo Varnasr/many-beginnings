@@ -913,7 +913,50 @@
       "A bare stone prison cell with an empty clay cup on a wooden bench and evening light from a high window.",
       560,
       400
+    ],
+    "biruni-kitab-al-hind": [
+      "art/biruni-kitab-al-hind.webp",
+      "Placeholder plate with the essay title, \"Al-Bīrūnī Reads India\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "dara-shikoh-two-seas": [
+      "art/dara-shikoh-two-seas.webp",
+      "Placeholder plate with the essay title, \"Where the Two Seas Meet\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ibn-sina-floating-man": [
+      "art/ibn-sina-floating-man.webp",
+      "Placeholder plate with the essay title, \"The Man Floating in the Air\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ghazali-and-ibn-rushd-on-cause": [
+      "art/ghazali-and-ibn-rushd-on-cause.webp",
+      "Placeholder plate with the essay title, \"Does Fire Burn Cotton?\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "akbar-house-of-worship": [
+      "art/akbar-house-of-worship.webp",
+      "Placeholder plate with the essay title, \"The Emperor’s House of Argument\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ibn-khaldun-muqaddimah": [
+      "art/ibn-khaldun-muqaddimah.webp",
+      "Placeholder plate with the essay title, \"Why Dynasties Grow Old\". The illustration is still to come.",
+      560,
+      400
     ]
   },
-  "pending": {}
+  "pending": {
+    "biruni-kitab-al-hind": "An astrolabe and an open palm-leaf manuscript on a low wooden desk beside an Arabic notebook, lit by an oil lamp.",
+    "dara-shikoh-two-seas": "Two rivers of different colours meeting below a riverside pavilion, with an open book on the steps.",
+    "ibn-sina-floating-man": "A figure floating in an empty pale sky, eyes closed, arms held away from the body.",
+    "ghazali-and-ibn-rushd-on-cause": "A tuft of raw cotton beside a small oil flame on a dark wooden table.",
+    "akbar-house-of-worship": "An empty octagonal red sandstone hall with a raised central platform and carpets laid on four sides.",
+    "ibn-khaldun-muqaddimah": "A rope hanging down the outside of a high stone city wall at dusk, with tents on the plain beyond."
+  }
 }

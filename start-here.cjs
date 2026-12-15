@@ -81,6 +81,18 @@ rounds.push(
   ['women-and-buddhahood','In the grove, Somā answers a challenge to a woman’s capacity for awakening.']
  ]
 );
+rounds.push(
+ [
+  ['biruni-kitab-al-hind','A scholar at a conqueror’s court learns Sanskrit and promises to report Hindu ideas exactly as they are.'],
+  ['ibn-sina-floating-man','Imagine you were created in midair, blind and touching nothing. Would you know you exist?'],
+  ['ghazali-and-ibn-rushd-on-cause','Has anyone ever seen fire make cotton burn?']
+ ],
+ [
+  ['akbar-house-of-worship','An emperor seats his scholars on four sides of a hall, and they fight over the seating.'],
+  ['dara-shikoh-two-seas','A prince calls the Upanishads the hidden book of the Qurʾān, and is executed for apostasy.'],
+  ['ibn-khaldun-muqaddimah','A historian is lowered over the walls of Damascus to meet the conqueror his theory predicted.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

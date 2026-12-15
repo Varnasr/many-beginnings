@@ -1114,5 +1114,53 @@
       "His method of questioning aimed to expose false confidence, not to build a system.",
       "The Socratic problem and the canons of the Buddha both require comparing portraits written by followers."
     ]
+  },
+  "biruni-kitab-al-hind": {
+    "summary": "In 1030 al-Bīrūnī, a scholar at the court of Maḥmūd of Ghazna, finished an eighty-chapter study of Indian religion and science. He learned Sanskrit, translated Patañjali into Arabic and promised to report Hindu views exactly as they were, while criticising both Hindu scholars and his own patron.",
+    "takeaways": [
+      "Al-Bīrūnī set out rules for studying another religion: read its own texts, state its views fairly, compare them and keep judgement separate from report.",
+      "He translated the Yoga Sūtras into Arabic and measured the earth’s radius from a hill at Nandana.",
+      "His India is mostly Brahmin India, drawn from texts and learned informants, and his scheme of learned monotheists and image-worshipping masses was his own frame."
+    ]
+  },
+  "dara-shikoh-two-seas": {
+    "summary": "The Mughal prince Dārā Shikoh argued in 1655 that Sufism and Vedānta differ only in words, and in 1657 had fifty Upanishads translated into Persian, calling them the hidden book mentioned in the Qurʾān. His brother Aurangzeb had him executed for apostasy in 1659. A Latin version of his translation reached Schopenhauer.",
+    "takeaways": [
+      "Dārā matched Sufi and Vedāntic terms at the level of mystical experience, which made agreement easy and left disagreements out of view.",
+      "His Sirr-i Akbar was probably a collaboration in which pandits explained the Sanskrit and Dārā wrote the Persian.",
+      "Anquetil-Duperron’s Latin translation of 1801–02 carried Dārā’s Upanishads to European philosophy."
+    ]
+  },
+  "ibn-sina-floating-man": {
+    "summary": "Ibn Sīnā asked his readers to imagine a man created in midair, blind and touching nothing, with no memory of a body. Such a man, he argued, would still be aware that he exists, so the self he is aware of is not simply his body. The thought experiment reached Latin Europe and is often compared with Descartes.",
+    "takeaways": [
+      "The floating man is built to remove every route to awareness of the body: sight, touch, memory.",
+      "Read as a strict proof of an immaterial soul, it faces the morning star objection; read as a point about essences or about self-awareness, it is stronger.",
+      "Ibn Sīnā answered his student Bahmanyār that self-awareness cannot be just one more perception, since every perception needs a self that has it."
+    ]
+  },
+  "ghazali-and-ibn-rushd-on-cause": {
+    "summary": "Around 1095 al-Ghazālī argued that we never see fire make cotton burn, only one event followed by another, and that the connection is not necessary, so God can withhold the burning. Around 1180 Ibn Rushd replied that denying real causes makes knowledge of the world impossible. Their argument anticipates Hume and echoes Indian debates about smoke and fire.",
+    "takeaways": [
+      "Al-Ghazālī denied that causal connections are necessary, not that regularities exist; Griffel finds several positions in his text.",
+      "Ibn Rushd held that to know a thing is to know its causes, so without stable natures nothing could be known.",
+      "The popular story that al-Ghazālī ended science in the Islamic world does not fit the evidence."
+    ]
+  },
+  "akbar-house-of-worship": {
+    "summary": "From 1575 Akbar held religious debates at Fatehpur Sikri, first among Muslim scholars, whose quarrels lost his trust, then with Hindus, Jains, a Parsi priest and Jesuits. A decree of 1579 gave him the final word among the jurists. The debates led to sulḥ-i kull, peace with all, a principle of rule that put the emperor above every community.",
+    "takeaways": [
+      "Abūʾl Faẓl and Badāʾūnī saw the same events as wisdom and as apostasy; facts they agree on are safer than their interpretations.",
+      "The so-called Dīn-i Ilāhī was a small circle of disciples bound to the emperor, not a new religion for his subjects.",
+      "Sulḥ-i kull was both a principle of fairness among communities and a way of freeing the throne from any one group of scholars."
+    ]
+  },
+  "ibn-khaldun-muqaddimah": {
+    "summary": "In 1377 Ibn Khaldūn wrote the Muqaddimah, a theory of why ruling houses rise and fall. Groups with strong ʿaṣabiyya, group feeling, conquer settled kingdoms, then grow comfortable and lose it in about three generations. He also tested historical reports against what society makes possible. In 1401 he met Timur outside besieged Damascus.",
+    "takeaways": [
+      "Ibn Khaldūn added a new test for reports: whether they fit the nature of human society.",
+      "ʿAṣabiyya, the solidarity of a group, explains conquest; its loss in comfort explains decline.",
+      "His model fits North African history well and shares some prejudices of his time."
+    ]
   }
 }
