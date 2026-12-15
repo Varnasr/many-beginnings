@@ -832,45 +832,103 @@
     ],
     "ptahhotep-and-maat": [
       "art/ptahhotep-and-maat.webp",
-      "A partly unrolled papyrus scroll in hieratic script beside a scribe’s palette and reed pens.",
+      "Placeholder plate with the essay title, \"The Old Vizier’s Advice\". The illustration is still to come.",
       560,
       400
     ],
     "muziris-and-the-red-sea": [
       "art/muziris-and-the-red-sea.webp",
-      "A large storage jar spilling black peppercorns in a ruined courtyard by the Red Sea.",
+      "Placeholder plate with the essay title, \"Pepper for Gold\". The illustration is still to come.",
       560,
       400
     ],
     "zera-yacob-hatata": [
       "art/zera-yacob-hatata.webp",
-      "A book of Psalms and a clay pot on a stone ledge in a cave above a highland river valley.",
+      "Placeholder plate with the essay title, \"Two Years in a Cave\". The illustration is still to come.",
       560,
       400
     ],
     "akan-person-and-community": [
       "art/akan-person-and-community.webp",
-      "Hand-stamped cloth with a crocodile symbol beside a carved stamp and a bowl of dye.",
+      "Placeholder plate with the essay title, \"Two Crocodiles, One Stomach\". The illustration is still to come.",
       560,
       400
     ],
     "yoruba-ori": [
       "art/yoruba-ori.webp",
-      "A carved wooden divination tray dusted with powder, a divination chain and palm nuts on a mat.",
+      "Placeholder plate with the essay title, \"The Head You Chose Before Birth\". The illustration is still to come.",
       560,
       400
     ],
     "malik-ambar-and-the-siddis": [
       "art/malik-ambar-and-the-siddis.webp",
-      "Sunlight through a carved stone lattice window of intertwined trees in a mosque.",
+      "Placeholder plate with the essay title, \"The Regent from Ethiopia\". The illustration is still to come.",
       560,
       400
     ],
     "guardians-of-the-dead": [
       "art/guardians-of-the-dead.webp",
-      "A dog sitting at the foot of stone steps by a misty river, an empty ferry boat at the bank.",
+      "Placeholder plate with the essay title, \"Who Guards the Dead?\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "gargi-and-women-philosophers": [
+      "art/gargi-and-women-philosophers.webp",
+      "Placeholder plate with the essay title, \"Gārgī’s Two Arrows\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "pyrrho-and-the-naked-sages": [
+      "art/pyrrho-and-the-naked-sages.webp",
+      "Placeholder plate with the essay title, \"The Pig on the Ship\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "megasthenes-indica": [
+      "art/megasthenes-indica.webp",
+      "Placeholder plate with the essay title, \"Seven Kinds of People\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "plato-myth-of-metals": [
+      "art/plato-myth-of-metals.webp",
+      "Placeholder plate with the essay title, \"Gold, Silver and Iron\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "heliodorus-pillar": [
+      "art/heliodorus-pillar.webp",
+      "Placeholder plate with the essay title, \"A Greek Envoy and Vāsudeva\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "epictetus-and-the-gita": [
+      "art/epictetus-and-the-gita.webp",
+      "Placeholder plate with the essay title, \"What Is Up to Us\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "socrates-and-the-buddha": [
+      "art/socrates-and-the-buddha.webp",
+      "Placeholder plate with the essay title, \"The Teacher Who Wrote Nothing\". The illustration is still to come.",
       560,
       400
     ]
+  },
+  "pending": {
+    "ptahhotep-and-maat": "A partly unrolled papyrus scroll in hieratic script beside a scribe’s palette and reed pens.",
+    "muziris-and-the-red-sea": "A large storage jar spilling black peppercorns in a ruined courtyard by the Red Sea.",
+    "zera-yacob-hatata": "A book of Psalms and a clay pot on a stone ledge in a cave above a highland river valley.",
+    "akan-person-and-community": "Hand-stamped cloth with a crocodile symbol beside a carved stamp and a bowl of dye.",
+    "yoruba-ori": "A carved wooden divination tray dusted with powder, a divination chain and palm nuts on a mat.",
+    "malik-ambar-and-the-siddis": "Sunlight through a carved stone lattice window of intertwined trees in a mosque.",
+    "guardians-of-the-dead": "A dog sitting at the foot of stone steps by a misty river, an empty ferry boat at the bank.",
+    "gargi-and-women-philosophers": "An empty assembly ground under a large tree, with a mat, a brass pot and a bow with two arrows on a stone platform.",
+    "pyrrho-and-the-naked-sages": "A small pig eating calmly on the deck of an ancient ship in a storm.",
+    "megasthenes-indica": "A long timber palisade wall and gate tower beside a wide river, with a moat in front.",
+    "plato-myth-of-metals": "Three small ingots of gold, silver and iron on a marble table beside a scroll and a lamp.",
+    "heliodorus-pillar": "A lone weathered sandstone pillar stained with red paste in a field, a stūpa on the horizon.",
+    "epictetus-and-the-gita": "A broken clay jug on a stone floor beside a wooden walking stick, a window onto the sea.",
+    "socrates-and-the-buddha": "A bare stone prison cell with an empty clay cup on a wooden bench and evening light from a high window."
   }
 }

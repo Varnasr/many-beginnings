@@ -7360,5 +7360,215 @@
       "tone": "implication",
       "note": "Dogs live between household and wild, the line death crosses."
     }
+  ],
+  "gargi-and-women-philosophers": [
+    {
+      "tone": "evidence",
+      "note": "She frames her questions as a warrior’s two arrows."
+    },
+    {
+      "tone": "distinction",
+      "note": "The warning can be read as a rule about scripture or as a threat."
+    },
+    {
+      "tone": "evidence",
+      "note": "Her second turn draws out the section’s central teaching."
+    },
+    {
+      "tone": "implication",
+      "note": "Who kept the record shapes what we can say about the thinker."
+    },
+    {
+      "tone": "evidence",
+      "note": "Lal Ded’s verses lived in performance for centuries before print."
+    },
+    {
+      "tone": "evidence",
+      "note": "Our main early account of Hypatia comes from a church historian."
+    },
+    {
+      "tone": "distinction",
+      "note": "The dispute over Ban Zhao concerns meaning, not authorship."
+    }
+  ],
+  "pyrrho-and-the-naked-sages": [
+    {
+      "tone": "implication",
+      "note": "Calm is modelled on an animal that does not judge."
+    },
+    {
+      "tone": "evidence",
+      "note": "The India connection rests on a later biographer’s report."
+    },
+    {
+      "tone": "implication",
+      "note": "The lesson from India is about how to live near power."
+    },
+    {
+      "tone": "evidence",
+      "note": "The aim of suspending judgement is freedom from worry."
+    },
+    {
+      "tone": "distinction",
+      "note": "Parallels are noted; influence remains debated."
+    }
+  ],
+  "megasthenes-indica": [
+    {
+      "tone": "evidence",
+      "note": "Specific measurements can be tested against excavation."
+    },
+    {
+      "tone": "distinction",
+      "note": "We read Megasthenes only through later writers’ notes."
+    },
+    {
+      "tone": "evidence",
+      "note": "Seven classes, not four varṇas."
+    },
+    {
+      "tone": "distinction",
+      "note": "An outsider sorting the work he saw, not copying a theory."
+    },
+    {
+      "tone": "distinction",
+      "note": "Indian sources contradict this claim."
+    },
+    {
+      "tone": "evidence",
+      "note": "Brachmanes and Garmanes match brāhmaṇas and śramaṇas."
+    },
+    {
+      "tone": "evidence",
+      "note": "An early outside report of women studying with ascetics."
+    },
+    {
+      "tone": "implication",
+      "note": "The book also served a king’s diplomacy."
+    },
+    {
+      "tone": "implication",
+      "note": "Translated gods reveal the translator first."
+    }
+  ],
+  "plato-myth-of-metals": [
+    {
+      "tone": "implication",
+      "note": "Socrates admits the story needs persuading."
+    },
+    {
+      "tone": "evidence",
+      "note": "Metals mark the three classes of the city."
+    },
+    {
+      "tone": "implication",
+      "note": "A myth of disaster protects the divisions."
+    },
+    {
+      "tone": "evidence",
+      "note": "The hymn gives each varṇa a part of the cosmic body."
+    },
+    {
+      "tone": "distinction",
+      "note": "Birth, not talent, decides in the law books."
+    },
+    {
+      "tone": "evidence",
+      "note": "Plato’s guardians include women with the same training."
+    },
+    {
+      "tone": "evidence",
+      "note": "Ambedkar’s criticism targets the classification itself."
+    },
+    {
+      "tone": "implication",
+      "note": "The same flaw sinks both schemes."
+    }
+  ],
+  "heliodorus-pillar": [
+    {
+      "tone": "evidence",
+      "note": "The inscriptions were hidden under paste until about 1909."
+    },
+    {
+      "tone": "evidence",
+      "note": "A Greek envoy calls himself a devotee."
+    },
+    {
+      "tone": "implication",
+      "note": "Taking an Indian title needed no explanation."
+    },
+    {
+      "tone": "evidence",
+      "note": "The coin speaks to two audiences at once."
+    },
+    {
+      "tone": "evidence",
+      "note": "The moral teaching matches a Mahābhārata verse."
+    },
+    {
+      "tone": "evidence",
+      "note": "The same word for heedfulness appears in Buddhist texts."
+    },
+    {
+      "tone": "evidence",
+      "note": "The pillar stood before a temple."
+    },
+    {
+      "tone": "implication",
+      "note": "The stone proves dual belonging, not conversion of a people."
+    }
+  ],
+  "epictetus-and-the-gita": [
+    {
+      "tone": "distinction",
+      "note": "The cause of his lameness is uncertain."
+    },
+    {
+      "tone": "evidence",
+      "note": "The handbook’s first line states its whole teaching."
+    },
+    {
+      "tone": "distinction",
+      "note": "Volition is the capacity to choose, not a single choice."
+    },
+    {
+      "tone": "implication",
+      "note": "Suffering is located in judgement, not events."
+    },
+    {
+      "tone": "evidence",
+      "note": "The second arrow is the pain we add."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Gītā separates action from its results."
+    },
+    {
+      "tone": "implication",
+      "note": "Stoic calm comes from agreeing with what happens."
+    }
+  ],
+  "socrates-and-the-buddha": [
+    {
+      "tone": "evidence",
+      "note": "Three charges in one indictment."
+    },
+    {
+      "tone": "distinction",
+      "note": "Each contemporary source shows a different Socrates."
+    },
+    {
+      "tone": "evidence",
+      "note": "The method left people aware of their ignorance."
+    },
+    {
+      "tone": "implication",
+      "note": "A private sign was suspect in a public religion."
+    },
+    {
+      "tone": "implication",
+      "note": "Death as a chance for more conversation."
+    }
   ]
 }

@@ -11,7 +11,8 @@ const indiaDay = now => Math.floor((now + 19800000) / 864e5);
 const dailyPicks = (order, day) => Array.from({length: Math.min(GALLERY_SIZE, order.length)}, (_, k) => order[(day * GALLERY_SIZE + k) % order.length]);
 
 module.exports = Object.assign(function renderGallery({e, A, artwork, link, fgroup, titleText}) {
-  const order = galleryOrder(Object.keys(A).filter(slug => artwork.essays[slug]));
+  const pending = new Set(Object.keys(artwork.pending || {})); // placeholder plates stay out of the gallery until the real picture arrives
+  const order = galleryOrder(Object.keys(A).filter(slug => artwork.essays[slug] && !pending.has(slug)));
   const gallerySlugs = dailyPicks(order, indiaDay(Date.now()));
   const pool = order.map(slug => [slug, A[slug].title, A[slug].deck || '', titleText(fgroup(slug)), artwork.essays[slug]]);
   const items = gallerySlugs.map(slug => {

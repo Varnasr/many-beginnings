@@ -3835,5 +3835,201 @@
         }
       ]
     }
+  },
+  "gargi-and-women-philosophers": {
+    "example": {
+      "title": "Minutes of a Meeting",
+      "body": [
+        "Imagine a meeting where the sharpest question came from a junior colleague, but the only record is the chairman’s minutes. You know she spoke and what she asked, as he chose to write it. You do not know what she said afterwards in the corridor. Most early women thinkers come to us through minutes of that kind."
+      ]
+    },
+    "check": {
+      "question": "What does the essay say about how we know Rābiʿa’s teaching?",
+      "options": [
+        {
+          "label": "It comes mainly from saints’ lives written long after her death, such as Attar’s.",
+          "correct": true,
+          "feedback": "No written work can be securely attributed to her, and the best-known stories were recorded about four centuries later."
+        },
+        {
+          "label": "It comes from her own book of poems.",
+          "correct": false,
+          "feedback": "Much of the poetry attributed to her is of unknown origin."
+        },
+        {
+          "label": "It comes from a church history like Hypatia’s.",
+          "correct": false,
+          "feedback": "Hypatia’s main early account is a church history; Rābiʿa’s are Sufi hagiographies."
+        }
+      ]
+    }
+  },
+  "pyrrho-and-the-naked-sages": {
+    "example": {
+      "title": "A Rumour at Work",
+      "body": [
+        "Someone tells you a colleague is about to be fired. You could panic, defend them or plan your own exit. A Pyrrhonist would say: it seems so, and it may not be; I will act on what I see today and hold off on the verdict. The calm comes from not adding certainty where there is none."
+      ]
+    },
+    "check": {
+      "question": "What does Diogenes Laertius say led Pyrrho to his philosophy?",
+      "options": [
+        {
+          "label": "Travelling with Alexander and meeting the Indian gymnosophists and the Magi.",
+          "correct": true,
+          "feedback": "He links Pyrrho’s agnosticism and suspension of judgement to these meetings."
+        },
+        {
+          "label": "Reading Buddhist texts in Greek translation.",
+          "correct": false,
+          "feedback": "No Greek translations of Buddhist texts from that period are known."
+        },
+        {
+          "label": "Studying with Socrates in Athens.",
+          "correct": false,
+          "feedback": "Pyrrho lived after Socrates; his teacher was Anaxarchus."
+        }
+      ]
+    }
+  },
+  "megasthenes-indica": {
+    "example": {
+      "title": "A Visiting Diplomat’s Memoir",
+      "body": [
+        "Imagine a foreign diplomat’s memoir of Delhi, read only through quotations in later newspaper columns. Some details would be sharp, like the length of a wall he walked. Others would be hearsay or flattering to his own government. You would use it, but you would check every claim."
+      ]
+    },
+    "check": {
+      "question": "Why does the essay doubt Megasthenes’ claim that no Indian was a slave?",
+      "options": [
+        {
+          "label": "The Arthaśāstra contains rules about slaves, so Indian sources contradict him.",
+          "correct": true,
+          "feedback": "Thapar suggests Indian forms of servitude looked different enough from Greek slavery that he did not recognise them."
+        },
+        {
+          "label": "Arrian says Megasthenes never visited India.",
+          "correct": false,
+          "feedback": "Megasthenes was an envoy at the Mauryan court."
+        },
+        {
+          "label": "Archaeologists found slave markets in Pāṭaliputra.",
+          "correct": false,
+          "feedback": "The essay does not cite any such find."
+        }
+      ]
+    }
+  },
+  "plato-myth-of-metals": {
+    "example": {
+      "title": "Streaming in School",
+      "body": [
+        "A school that sorts children into ability streams at age ten claims to follow talent, not family. Critics point out that tests favour some families, that late developers get stuck, and that each child is good at different things. Plato’s myth and Ambedkar’s reply are an ancient version of that argument."
+      ]
+    },
+    "check": {
+      "question": "What was Ambedkar’s main objection to Plato’s Republic?",
+      "options": [
+        {
+          "label": "It lumps individuals into a few sharply marked classes and ignores each person’s uniqueness.",
+          "correct": true,
+          "feedback": "He argued chāturvarṇya fails for the same reason."
+        },
+        {
+          "label": "It gives too much power to women.",
+          "correct": false,
+          "feedback": "Ambedkar’s criticism concerns classification, not women guardians."
+        },
+        {
+          "label": "It was written by a foreigner.",
+          "correct": false,
+          "feedback": "He used Plato precisely because the argument applied to any such scheme."
+        }
+      ]
+    }
+  },
+  "heliodorus-pillar": {
+    "example": {
+      "title": "A Diplomat at a Festival",
+      "body": [
+        "Think of an ambassador who joins a local festival, learns the prayers and pays for a lamp at the temple. You cannot tell from the plaque whether he became a believer or was being gracious. You can tell that such a gesture was possible and public."
+      ]
+    },
+    "check": {
+      "question": "What does the Heliodorus pillar inscription say about Heliodorus?",
+      "options": [
+        {
+          "label": "He was an envoy of the Greek king Antialcidas and a devotee of Vāsudeva.",
+          "correct": true,
+          "feedback": "He calls himself a bhāgavata and records his diplomatic role."
+        },
+        {
+          "label": "He was a Buddhist monk from Bactria.",
+          "correct": false,
+          "feedback": "The inscription names him a devotee of Vāsudeva and a man of Taxila."
+        },
+        {
+          "label": "He founded the city of Vidisha.",
+          "correct": false,
+          "feedback": "He set up a pillar there; the city was older."
+        }
+      ]
+    }
+  },
+  "epictetus-and-the-gita": {
+    "example": {
+      "title": "The Exam Result",
+      "body": [
+        "You study hard and still get a poor mark. Epictetus would say the mark was never in your control, only your effort and your judgement about the mark. The Gītā would say you were entitled to the work, not the result, and should offer both to something larger than yourself."
+      ]
+    },
+    "check": {
+      "question": "What is a key difference between Epictetus and the Gītā on detachment?",
+      "options": [
+        {
+          "label": "Epictetus grounds it in a rational world order; the Gītā ties it to an undying self and devotion.",
+          "correct": true,
+          "feedback": "The advice is similar but the reasons differ."
+        },
+        {
+          "label": "Epictetus rejects detachment entirely.",
+          "correct": false,
+          "feedback": "His whole handbook teaches detachment from externals."
+        },
+        {
+          "label": "The Gītā says the fruits of action are all that matter.",
+          "correct": false,
+          "feedback": "Gītā 2.47 says the opposite."
+        }
+      ]
+    }
+  },
+  "socrates-and-the-buddha": {
+    "example": {
+      "title": "A Teacher’s Students Remember",
+      "body": [
+        "Ask three students about a teacher who has died. One remembers the jokes, one the practical advice, one the big ideas. None is lying, and none gives you the whole teacher. That is how Socrates reaches us."
+      ]
+    },
+    "check": {
+      "question": "What is the ‘Socratic problem’?",
+      "options": [
+        {
+          "label": "The difficulty of recovering the historical Socrates from different portraits by Aristophanes, Xenophon and Plato.",
+          "correct": true,
+          "feedback": "He wrote nothing, and his contemporaries describe him differently."
+        },
+        {
+          "label": "The question of whether Socrates drank the hemlock willingly.",
+          "correct": false,
+          "feedback": "That is not what the term refers to."
+        },
+        {
+          "label": "A puzzle Socrates posed to the jury.",
+          "correct": false,
+          "feedback": "The term is a modern scholars’ label."
+        }
+      ]
+    }
   }
 }

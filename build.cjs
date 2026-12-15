@@ -477,7 +477,7 @@ const essayDownloads=x=>{
  const recordedTitle=x.recordedTitle?'<p><small>The audio opens with the earlier title, <i>'+e(x.recordedTitle)+'</i>.</small></p>':'';
  const revisionNote='This recording follows an earlier version of the essay. We’ll update it to match the text.';
  const audioNote=x.depthRevision&&versions.some(([, , revision])=>revision!==x.depthRevision)?'<details class="audio-edition"><summary data-tip="'+e(revisionNote)+'">Recording Note</summary><p>'+e(revisionNote)+'</p></details>':'';
- const audio=versions.length?'<details class="essay-listen" id="listen" data-recorded-voices><summary>Listen</summary><p>Indian English narration generated with Sarvam.'+(voiceSelect?' Choose a voice below.':' Voice: '+e(versions[0][1])+'.')+'</p>'+recordedTitle+audioNote+voiceSelect+'<audio controls preload="none" src="/'+versions[0][0]+'" aria-label="Essay narration"></audio></details>':narrationPending.has(x.slug)?'<span class="essay-audio-status">Audio coming soon</span>':'';
+ const audio=versions.length?'<details class="essay-listen" id="listen" data-recorded-voices><summary>Listen</summary><p>Indian English narration generated with Sarvam.'+(voiceSelect?' Choose a voice below.':' Voice: '+e(versions[0][1])+'.')+'</p>'+recordedTitle+audioNote+voiceSelect+'<audio controls preload="none" src="/'+versions[0][0]+'" aria-label="Essay narration"></audio></details>':'<span class="essay-audio-status">Audio coming soon</span>'; /* every essay without a recording says so */
  return '<div class="essay-resources" aria-label="Study options"><a class="essay-pdf" href="/'+pdf+'" download>Download Study Notes <span>PDF</span></a>'+audio+'</div>';
 };
 const essayEngagement=require('./essay-engagement.cjs');

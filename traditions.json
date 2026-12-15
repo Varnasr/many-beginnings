@@ -31,7 +31,8 @@
       "navya-nyaya-smoke-hill",
       "ramanuja-and-qualified-nonduality",
       "kashmir-shaiva-recognition",
-      "lingayat-vachanas"
+      "lingayat-vachanas",
+      "gargi-and-women-philosophers"
     ],
     "related": [
       "many-ramayanas",
@@ -67,7 +68,8 @@
       "people-who-worked-iron",
       "what-a-king-owed",
       "brahmins-birth-and-work",
-      "religions-of-russia"
+      "religions-of-russia",
+      "socrates-and-the-buddha"
     ]
   },
   {
@@ -249,6 +251,25 @@
       "syriac-kerala",
       "cochin-copper-plates",
       "justice-after-death"
+    ]
+  },
+  {
+    "id": "greek-roman",
+    "name": "Greek and Roman Thought",
+    "intro": "Read Greek and Roman philosophers where their world met India: a sceptic who marched to the Indus, an envoy at the Mauryan court, a Greek devotee of Vāsudeva, and Plato, Socrates and Epictetus read beside the Upaniṣads, the Gītā and Ambedkar.",
+    "essays": [
+      "pyrrho-and-the-naked-sages",
+      "megasthenes-indica",
+      "heliodorus-pillar",
+      "plato-myth-of-metals",
+      "socrates-and-the-buddha",
+      "epictetus-and-the-gita"
+    ],
+    "related": [
+      "what-is-emptiness",
+      "self",
+      "kant-on-promises",
+      "gargi-and-women-philosophers"
     ]
   }
 ]

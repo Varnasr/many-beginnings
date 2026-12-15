@@ -1058,5 +1058,61 @@
       "Archaeology shows that the coin for Charon was rarer and older than the myth suggests.",
       "Egyptian cats were honoured in death and the great cat protects the sun, but the sources do not make cats guardians of the dead."
     ]
+  },
+  "gargi-and-women-philosophers": {
+    "summary": "In the Bṛhadāraṇyaka Upaniṣad, Gārgī asks Yājñavalkya the hardest questions of a royal debate and draws out the teaching of the imperishable. Women thinkers from the Therīs and Lal Ded to Hypatia, Rābiʿa and Ban Zhao mostly reach us through records kept by others, which shapes what we can know of them.",
+    "takeaways": [
+      "Gārgī speaks twice in Janaka’s debate; her second questions draw out Yājñavalkya’s teaching of the akṣara.",
+      "Most early women thinkers survive through scriptures, church histories, saints’ lives or oral collections made by others.",
+      "Ban Zhao is an exception whose own writing survives; the debate over her Lessons for Women is about meaning, not authorship."
+    ]
+  },
+  "pyrrho-and-the-naked-sages": {
+    "summary": "Pyrrho of Elis went to India with Alexander and, according to Diogenes Laertius, met naked ascetics before teaching that judgement should be suspended and calm would follow. Scholars still debate how much India shaped him; the evidence allows encouragement more easily than borrowing.",
+    "takeaways": [
+      "Diogenes Laertius links Pyrrho’s suspension of judgement to his meeting with the Indian gymnosophists.",
+      "The Aristocles report says things are undifferentiated, unmeasurable and undecidable, and that holding no opinions brings freedom from worry.",
+      "Beckwith’s claim of Buddhist origins is contested; language barriers and Greek precedents make the strong thesis hard to prove."
+    ]
+  },
+  "megasthenes-indica": {
+    "summary": "Megasthenes, a Greek envoy at the Mauryan court around 300 BCE, described Pāṭaliputra, seven hereditary classes, two kinds of philosophers and a land without slaves. His book survives only in later quotations, and historians read it as an outsider’s partly political, partly mistaken, partly valuable report.",
+    "takeaways": [
+      "The Indica is lost; Arrian, Strabo, Diodorus and Pliny preserve parts of it.",
+      "His seven classes look like occupational groups, not the four varṇas of Sanskrit texts.",
+      "His claim that no Indian was a slave conflicts with the Arthaśāstra; his note that women studied with some ascetics is an early outside witness."
+    ]
+  },
+  "plato-myth-of-metals": {
+    "summary": "Plato’s Republic proposes telling citizens that gods mixed gold, silver, iron and brass into their souls, so that rulers, soldiers and producers accept their places. Ambedkar argued in 1936 that chāturvarṇya fails for the same reason as Plato’s city: people cannot be pigeonholed into a few fixed classes.",
+    "takeaways": [
+      "Plato’s myth assigns places by metal, not by parents, and asks rulers to move children up or down.",
+      "The varṇa theory of the law books assigns duty by birth; the Puruṣa hymn supplies the image of the cosmic body.",
+      "Ambedkar used Plato to show that a defence of the four-fold order as merit-based fails on its own terms."
+    ]
+  },
+  "heliodorus-pillar": {
+    "summary": "Around the late second century BCE, Heliodorus of Taxila, envoy of the Indo-Greek king Antialcidas, set up a Garuḍa pillar at Vidisha in honour of Vāsudeva and called himself a bhāgavata. A second inscription names self-restraint, renunciation and heedfulness as steps to heaven, close to a Mahābhārata verse.",
+    "takeaways": [
+      "The pillar is an early dated record of Vāsudeva devotion and of a Greek taking an Indian religious title.",
+      "Excavation found a Vaiṣṇava temple foundation and a line of eight pillars.",
+      "The pillar shows cultural meeting, not mass conversion; its date depends on estimates of the kings’ reigns."
+    ]
+  },
+  "epictetus-and-the-gita": {
+    "summary": "Epictetus, once a slave in Rome, taught that only our judgements and choices are in our control. Kṛṣṇa tells Arjuna that his claim is to action, not its fruit. The advice sounds alike, but rests on different pictures of the world, the self and God.",
+    "takeaways": [
+      "The Encheiridion divides things into those in our control and those not, and locates disturbance in our judgements.",
+      "Gītā 2.47 detaches action from its fruits as part of a teaching about the undying self and devotion.",
+      "Popular readings keep the advice and drop the worldview that gave it its point."
+    ]
+  },
+  "socrates-and-the-buddha": {
+    "summary": "Socrates was tried for impiety and corrupting the young and executed in 399 BCE. He wrote nothing, and Aristophanes, Xenophon and Plato give different portraits of him, a problem like the one readers face with the Buddha of the canons.",
+    "takeaways": [
+      "The charges were impiety, new divinities and corrupting the young; the jury rejected his proposed fine.",
+      "His method of questioning aimed to expose false confidence, not to build a system.",
+      "The Socratic problem and the canons of the Buddha both require comparing portraits written by followers."
+    ]
   }
 }

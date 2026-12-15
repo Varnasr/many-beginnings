@@ -64,6 +64,23 @@ rounds.push(
   ['justice-after-death','What different traditions say happens to a wrongdoer after death.']
  ]
 );
+rounds.push(
+ [
+  ['gargi-and-women-philosophers','Gārgī rises in a king’s assembly with two questions, like a warrior with two arrows.'],
+  ['pyrrho-and-the-naked-sages','In a storm at sea, a philosopher points to a pig that keeps eating.'],
+  ['megasthenes-indica','A Greek envoy counts the gates of Pāṭaliputra and the kinds of people inside.']
+ ],
+ [
+  ['plato-myth-of-metals','Plato’s myth of gold, silver and iron, and Ambedkar’s answer to it.'],
+  ['heliodorus-pillar','A Greek ambassador from Taxila calls himself a devotee of Vāsudeva.'],
+  ['epictetus-and-the-gita','A former slave and Kṛṣṇa on what is, and is not, up to us.']
+ ],
+ [
+  ['socrates-and-the-buddha','A jury in Athens hears a man say the unexamined life is not worth living.'],
+  ['neti-neti','Maitreyī is offered a share of the property. She asks what it can buy.'],
+  ['women-and-buddhahood','In the grove, Somā answers a challenge to a woman’s capacity for awakening.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;
