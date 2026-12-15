@@ -7134,5 +7134,441 @@
       "tone": "distinction",
       "note": "Gregory's attack on ownership was rare and strong, and was not a plan for legal abolition."
     }
+  ],
+  "ptahhotep-and-maat": [
+    {
+      "tone": "evidence",
+      "note": "The copy is old; the text may be older, and its scene older still."
+    },
+    {
+      "tone": "distinction",
+      "note": "A famous name in the frame does not tell us who wrote the words."
+    },
+    {
+      "tone": "implication",
+      "note": "Wisdom is placed among the lowest-paid workers in the household."
+    },
+    {
+      "tone": "evidence",
+      "note": "Maat is tied to the beginning of the ordered world."
+    },
+    {
+      "tone": "implication",
+      "note": "Being heard is treated as part of justice, not a courtesy."
+    },
+    {
+      "tone": "implication",
+      "note": "Listening is how an office survives from father to son."
+    },
+    {
+      "tone": "distinction",
+      "note": "Likeness in ideas is not evidence that two cultures met."
+    }
+  ],
+  "muziris-and-the-red-sea": [
+    {
+      "tone": "evidence",
+      "note": "Names in Indian scripts show who travelled as well as what was traded."
+    },
+    {
+      "tone": "evidence",
+      "note": "The two sides of one sheet record the money and the goods."
+    },
+    {
+      "tone": "distinction",
+      "note": "These totals rest on restoring damaged numbers."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Tamil poem confirms the trade from the Indian side."
+    },
+    {
+      "tone": "evidence",
+      "note": "Pepper does not grow in Egypt, so the jar is direct evidence of import."
+    },
+    {
+      "tone": "implication",
+      "note": "Kerala met the Mediterranean through trade before religion or empire."
+    },
+    {
+      "tone": "evidence",
+      "note": "The guide lists coin first among the goods brought to Muziris."
+    },
+    {
+      "tone": "distinction",
+      "note": "Each source answers a different question, and none gives the whole picture."
+    }
+  ],
+  "zera-yacob-hatata": [
+    {
+      "tone": "evidence",
+      "note": "Hatata means inquiry, and the text dates itself to its author’s old age."
+    },
+    {
+      "tone": "implication",
+      "note": "Reason is presented as God’s gift and so as something God wants used."
+    },
+    {
+      "tone": "evidence",
+      "note": "Equality in marriage is stated outright, not inferred."
+    },
+    {
+      "tone": "implication",
+      "note": "The claim of equality rests on all humans being created with intelligence."
+    },
+    {
+      "tone": "distinction",
+      "note": "The forgery thesis is a scholarly argument, not a settled finding."
+    },
+    {
+      "tone": "evidence",
+      "note": "New archival work dates the first accusation to the 1850s mission."
+    }
+  ],
+  "akan-person-and-community": [
+    {
+      "tone": "implication",
+      "note": "The symbol joins separate heads to a shared interest."
+    },
+    {
+      "tone": "distinction",
+      "note": "Not being a person is a moral judgement, not a biological claim."
+    },
+    {
+      "tone": "implication",
+      "note": "No one enters the world alone; the town is there first."
+    },
+    {
+      "tone": "distinction",
+      "note": "On this view personhood is a status that grows."
+    },
+    {
+      "tone": "distinction",
+      "note": "Wiredu separates basic respect from fuller personhood."
+    },
+    {
+      "tone": "implication",
+      "note": "Gyekye wants rights that no community grants or removes."
+    },
+    {
+      "tone": "evidence",
+      "note": "Wiredu tested inherited concepts by trying to state them in Akan."
+    },
+    {
+      "tone": "distinction",
+      "note": "Philosophy belongs to individuals who argue, not to a whole people."
+    },
+    {
+      "tone": "distinction",
+      "note": "Similar words for the self can hide different questions."
+    }
+  ],
+  "yoruba-ori": [
+    {
+      "tone": "evidence",
+      "note": "The verses are learned by heart, and the corpus keeps growing."
+    },
+    {
+      "tone": "evidence",
+      "note": "The choice of a head is placed before birth."
+    },
+    {
+      "tone": "implication",
+      "note": "Conduct at the moment of choosing shapes the head received."
+    },
+    {
+      "tone": "distinction",
+      "note": "Potential is distinguished from what a person does with it."
+    },
+    {
+      "tone": "distinction",
+      "note": "Knowledge is kept for what one has witnessed oneself."
+    },
+    {
+      "tone": "distinction",
+      "note": "The line falls where Nyāya draws it, but the answer differs."
+    },
+    {
+      "tone": "implication",
+      "note": "Destiny sets terms that a person still has to live out."
+    }
+  ],
+  "malik-ambar-and-the-siddis": [
+    {
+      "tone": "evidence",
+      "note": "The painting records Mughal fear, not an actual death."
+    },
+    {
+      "tone": "evidence",
+      "note": "His origins are reconstructed from later histories and scholarship."
+    },
+    {
+      "tone": "evidence",
+      "note": "For a quarter century the kingdom was his to run."
+    },
+    {
+      "tone": "implication",
+      "note": "The tactics outlived him in the Maratha wars."
+    },
+    {
+      "tone": "evidence",
+      "note": "A former slave’s mosque became a city’s emblem."
+    },
+    {
+      "tone": "distinction",
+      "note": "Census counts and other estimates differ widely."
+    },
+    {
+      "tone": "evidence",
+      "note": "The island fort’s origins are told by local histories."
+    },
+    {
+      "tone": "implication",
+      "note": "Most people moved by the trade left no record of their names."
+    }
+  ],
+  "guardians-of-the-dead": [
+    {
+      "tone": "evidence",
+      "note": "The dogs guard the road the dead must travel."
+    },
+    {
+      "tone": "implication",
+      "note": "Death himself teaches what lies beyond his power."
+    },
+    {
+      "tone": "implication",
+      "note": "The five messengers are reminders the living can still heed."
+    },
+    {
+      "tone": "evidence",
+      "note": "Yama’s name travelled with Buddhism into Chinese and Japanese courts."
+    },
+    {
+      "tone": "evidence",
+      "note": "The weighing scene ties the afterlife to a moral standard."
+    },
+    {
+      "tone": "distinction",
+      "note": "A familiar custom and the myth that explains it can have separate histories."
+    },
+    {
+      "tone": "distinction",
+      "note": "The great cat protects the sun, not the gate of the dead."
+    },
+    {
+      "tone": "implication",
+      "note": "Dogs live between household and wild, the line death crosses."
+    }
+  ],
+  "gargi-and-women-philosophers": [
+    {
+      "tone": "evidence",
+      "note": "She frames her questions as a warrior’s two arrows."
+    },
+    {
+      "tone": "distinction",
+      "note": "The warning can be read as a rule about scripture or as a threat."
+    },
+    {
+      "tone": "evidence",
+      "note": "Her second turn draws out the section’s central teaching."
+    },
+    {
+      "tone": "implication",
+      "note": "Who kept the record shapes what we can say about the thinker."
+    },
+    {
+      "tone": "evidence",
+      "note": "Lal Ded’s verses lived in performance for centuries before print."
+    },
+    {
+      "tone": "evidence",
+      "note": "Our main early account of Hypatia comes from a church historian."
+    },
+    {
+      "tone": "distinction",
+      "note": "The dispute over Ban Zhao concerns meaning, not authorship."
+    }
+  ],
+  "pyrrho-and-the-naked-sages": [
+    {
+      "tone": "implication",
+      "note": "Calm is modelled on an animal that does not judge."
+    },
+    {
+      "tone": "evidence",
+      "note": "The India connection rests on a later biographer’s report."
+    },
+    {
+      "tone": "implication",
+      "note": "The lesson from India is about how to live near power."
+    },
+    {
+      "tone": "evidence",
+      "note": "The aim of suspending judgement is freedom from worry."
+    },
+    {
+      "tone": "distinction",
+      "note": "Parallels are noted; influence remains debated."
+    }
+  ],
+  "megasthenes-indica": [
+    {
+      "tone": "evidence",
+      "note": "Specific measurements can be tested against excavation."
+    },
+    {
+      "tone": "distinction",
+      "note": "We read Megasthenes only through later writers’ notes."
+    },
+    {
+      "tone": "evidence",
+      "note": "Seven classes, not four varṇas."
+    },
+    {
+      "tone": "distinction",
+      "note": "An outsider sorting the work he saw, not copying a theory."
+    },
+    {
+      "tone": "distinction",
+      "note": "Indian sources contradict this claim."
+    },
+    {
+      "tone": "evidence",
+      "note": "Brachmanes and Garmanes match brāhmaṇas and śramaṇas."
+    },
+    {
+      "tone": "evidence",
+      "note": "An early outside report of women studying with ascetics."
+    },
+    {
+      "tone": "implication",
+      "note": "The book also served a king’s diplomacy."
+    },
+    {
+      "tone": "implication",
+      "note": "Translated gods reveal the translator first."
+    }
+  ],
+  "plato-myth-of-metals": [
+    {
+      "tone": "implication",
+      "note": "Socrates admits the story needs persuading."
+    },
+    {
+      "tone": "evidence",
+      "note": "Metals mark the three classes of the city."
+    },
+    {
+      "tone": "implication",
+      "note": "A myth of disaster protects the divisions."
+    },
+    {
+      "tone": "evidence",
+      "note": "The hymn gives each varṇa a part of the cosmic body."
+    },
+    {
+      "tone": "distinction",
+      "note": "Birth, not talent, decides in the law books."
+    },
+    {
+      "tone": "evidence",
+      "note": "Plato’s guardians include women with the same training."
+    },
+    {
+      "tone": "evidence",
+      "note": "Ambedkar’s criticism targets the classification itself."
+    },
+    {
+      "tone": "implication",
+      "note": "The same flaw sinks both schemes."
+    }
+  ],
+  "heliodorus-pillar": [
+    {
+      "tone": "evidence",
+      "note": "The inscriptions were hidden under paste until about 1909."
+    },
+    {
+      "tone": "evidence",
+      "note": "A Greek envoy calls himself a devotee."
+    },
+    {
+      "tone": "implication",
+      "note": "Taking an Indian title needed no explanation."
+    },
+    {
+      "tone": "evidence",
+      "note": "The coin speaks to two audiences at once."
+    },
+    {
+      "tone": "evidence",
+      "note": "The moral teaching matches a Mahābhārata verse."
+    },
+    {
+      "tone": "evidence",
+      "note": "The same word for heedfulness appears in Buddhist texts."
+    },
+    {
+      "tone": "evidence",
+      "note": "The pillar stood before a temple."
+    },
+    {
+      "tone": "implication",
+      "note": "The stone proves dual belonging, not conversion of a people."
+    }
+  ],
+  "epictetus-and-the-gita": [
+    {
+      "tone": "distinction",
+      "note": "The cause of his lameness is uncertain."
+    },
+    {
+      "tone": "evidence",
+      "note": "The handbook’s first line states its whole teaching."
+    },
+    {
+      "tone": "distinction",
+      "note": "Volition is the capacity to choose, not a single choice."
+    },
+    {
+      "tone": "implication",
+      "note": "Suffering is located in judgement, not events."
+    },
+    {
+      "tone": "evidence",
+      "note": "The second arrow is the pain we add."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Gītā separates action from its results."
+    },
+    {
+      "tone": "implication",
+      "note": "Stoic calm comes from agreeing with what happens."
+    }
+  ],
+  "socrates-and-the-buddha": [
+    {
+      "tone": "evidence",
+      "note": "Three charges in one indictment."
+    },
+    {
+      "tone": "distinction",
+      "note": "Each contemporary source shows a different Socrates."
+    },
+    {
+      "tone": "evidence",
+      "note": "The method left people aware of their ignorance."
+    },
+    {
+      "tone": "implication",
+      "note": "A private sign was suspect in a public religion."
+    },
+    {
+      "tone": "implication",
+      "note": "Death as a chance for more conversation."
+    }
   ]
 }

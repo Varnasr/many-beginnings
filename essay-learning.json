@@ -3639,5 +3639,397 @@
         }
       ]
     }
+  },
+  "ptahhotep-and-maat": {
+    "example": {
+      "title": "A Retirement Letter",
+      "body": [
+        "Imagine a senior official who asks to retire and train a successor, then writes down everything he has learned about dealing with bosses, colleagues and the public. The letter would tell you how he thought a good official should behave. It would not tell you how the people at the counter felt about being served. The Teaching of Ptahhotep is that kind of document."
+      ]
+    },
+    "check": {
+      "question": "What does the line about the women at the grindstone claim?",
+      "options": [
+        {
+          "label": "That fine words can be found among people of low status as well as the educated.",
+          "correct": true,
+          "feedback": "The maxim sets greenstone, a precious material, beside the hardest household work to say that good speech is not the property of rank."
+        },
+        {
+          "label": "That women wrote the Teaching of Ptahhotep.",
+          "correct": false,
+          "feedback": "The women appear only as an image. The text is addressed to officials and their sons."
+        },
+        {
+          "label": "That officials should do the grinding themselves.",
+          "correct": false,
+          "feedback": "The maxim is about where wisdom can be found, not about who should do the work."
+        }
+      ]
+    }
+  },
+  "muziris-and-the-red-sea": {
+    "example": {
+      "title": "A Shipping Invoice",
+      "body": [
+        "Imagine finding a single invoice for one container ship today, with half the numbers smudged. You could learn what kinds of goods it carried and roughly what they were worth. You could not tell how many ships made the trip that year, or who unloaded them. The Muziris papyrus is that invoice."
+      ]
+    },
+    "check": {
+      "question": "What does the jar of peppercorns at Berenike show?",
+      "options": [
+        {
+          "label": "That Indian pepper reached Egypt’s Red Sea ports.",
+          "correct": true,
+          "feedback": "Black pepper grows in south India, so its presence in a temple courtyard at Berenike is direct evidence of the trade."
+        },
+        {
+          "label": "That Berenike was the site of Muziris.",
+          "correct": false,
+          "feedback": "Berenike was an Egyptian port on the Red Sea. Muziris was on the Malabar coast."
+        },
+        {
+          "label": "How many tonnes of pepper Egypt imported each year.",
+          "correct": false,
+          "feedback": "A single jar shows that pepper arrived, not the volume of the trade."
+        }
+      ]
+    }
+  },
+  "zera-yacob-hatata": {
+    "example": {
+      "title": "An Unsigned Letter",
+      "body": [
+        "Suppose you find an old letter that argues well but whose signature might be forged. You can still ask whether its argument is sound, and you can separately investigate who wrote it. Mixing the two questions leads people either to dismiss good arguments or to trust a doubtful source because they like what it says."
+      ]
+    },
+    "check": {
+      "question": "What did Lea Cantor and Jonathan Egid show in 2026?",
+      "options": [
+        {
+          "label": "That the accusation of forgery first arose in a Catholic mission dispute in the 1850s.",
+          "correct": true,
+          "feedback": "Their archival work traces the charge against Giusto da Urbino to rivals in the mission and to church efforts to suppress the text."
+        },
+        {
+          "label": "That Zera Yacob definitely wrote the Ḥatäta.",
+          "correct": false,
+          "feedback": "Their evidence concerns the history of the accusation. It does not settle authorship."
+        },
+        {
+          "label": "That Giusto da Urbino confessed to forging it.",
+          "correct": false,
+          "feedback": "Nothing in the sources reports a confession."
+        }
+      ]
+    }
+  },
+  "akan-person-and-community": {
+    "example": {
+      "title": "Earning Your Place",
+      "body": [
+        "Think of a family where everyone is welcome at the table, but only some are trusted to handle the family’s money or speak for it at a wedding. Being welcome is given. Being trusted is earned. The Akan debate is about which of these the word person should name."
+      ]
+    },
+    "check": {
+      "question": "What did Kwame Gyekye mean by ‘one is a person because of what he is, not because of what he acquires’?",
+      "options": [
+        {
+          "label": "That personhood is innate and grounds rights the community cannot take away.",
+          "correct": true,
+          "feedback": "Gyekye argued against the view that personhood is earned, so that every human being has an equal worth."
+        },
+        {
+          "label": "That people become persons by acquiring property.",
+          "correct": false,
+          "feedback": "He was rejecting the idea that personhood is acquired at all."
+        },
+        {
+          "label": "That only elders are full persons.",
+          "correct": false,
+          "feedback": "That is closer to the graded view he criticised."
+        }
+      ]
+    }
+  },
+  "yoruba-ori": {
+    "example": {
+      "title": "The Cards You Are Dealt",
+      "body": [
+        "Card players say you cannot choose your hand, only how you play it. The Yoruba story adds a twist: you did choose the hand, before birth, and then forgot. The philosophical question is how much good play can do with a poor hand, and whether partners at the table change the game."
+      ]
+    },
+    "check": {
+      "question": "In the Ifá story, why did Afúwàpé receive a better head than his friends?",
+      "options": [
+        {
+          "label": "He knelt and took advice before choosing, while they chose hastily.",
+          "correct": true,
+          "feedback": "The verse ties the quality of the head to the humility and care shown in choosing it."
+        },
+        {
+          "label": "Àjàlá the potter favoured him for no reason.",
+          "correct": false,
+          "feedback": "The retelling links the outcome to each friend’s conduct."
+        },
+        {
+          "label": "He made a sacrifice after birth that changed his head.",
+          "correct": false,
+          "feedback": "The difference in the story arises at the moment of choosing, before birth."
+        }
+      ]
+    }
+  },
+  "malik-ambar-and-the-siddis": {
+    "example": {
+      "title": "One Famous Name",
+      "body": [
+        "Think of how a town remembers one hometown boy who became a minister, while hundreds who left for work elsewhere are forgotten. The famous story is true, but it can make the journey look like a ladder. Malik Ambar’s life and the Siddi villages stand in that relation."
+      ]
+    },
+    "check": {
+      "question": "What does Abu’l Hasan’s painting of Jahangir shooting Malik Ambar’s head show?",
+      "options": [
+        {
+          "label": "The emperor’s wish to see Malik Ambar defeated, painted while Ambar was still alive.",
+          "correct": true,
+          "feedback": "The painting dates to about 1616, a decade before Malik Ambar died of old age."
+        },
+        {
+          "label": "How Malik Ambar was killed in battle.",
+          "correct": false,
+          "feedback": "He died in 1626, reportedly aged seventy-seven, not at Jahangir’s hands."
+        },
+        {
+          "label": "A portrait made at Malik Ambar’s own court.",
+          "correct": false,
+          "feedback": "It was made for Jahangir, his enemy."
+        }
+      ]
+    }
+  },
+  "guardians-of-the-dead": {
+    "example": {
+      "title": "Border Officials",
+      "body": [
+        "Every border has officials: someone who checks papers, someone who shows travellers where to go, someone who collects a fee and a dog that sniffs the luggage. Stories about death give the same jobs to gods and animals, because the living imagined the last journey as a crossing."
+      ]
+    },
+    "check": {
+      "question": "What role does the cat play in the Book of the Dead scene in the tomb of Inherkhau?",
+      "options": [
+        {
+          "label": "It is a form of the sun god killing the serpent Apep.",
+          "correct": true,
+          "feedback": "The spell has the cat speak as the one who split the ished tree, protecting the sun’s course."
+        },
+        {
+          "label": "It guards the gate of the underworld like Kerberos.",
+          "correct": false,
+          "feedback": "Nothing in the scene or spell places the cat at the gate of the dead."
+        },
+        {
+          "label": "It weighs the heart of the dead.",
+          "correct": false,
+          "feedback": "In the Papyrus of Ani, Anubis checks the scales and Thoth records the result."
+        }
+      ]
+    }
+  },
+  "gargi-and-women-philosophers": {
+    "example": {
+      "title": "Minutes of a Meeting",
+      "body": [
+        "Imagine a meeting where the sharpest question came from a junior colleague, but the only record is the chairman’s minutes. You know she spoke and what she asked, as he chose to write it. You do not know what she said afterwards in the corridor. Most early women thinkers come to us through minutes of that kind."
+      ]
+    },
+    "check": {
+      "question": "What does the essay say about how we know Rābiʿa’s teaching?",
+      "options": [
+        {
+          "label": "It comes mainly from saints’ lives written long after her death, such as Attar’s.",
+          "correct": true,
+          "feedback": "No written work can be securely attributed to her, and the best-known stories were recorded about four centuries later."
+        },
+        {
+          "label": "It comes from her own book of poems.",
+          "correct": false,
+          "feedback": "Much of the poetry attributed to her is of unknown origin."
+        },
+        {
+          "label": "It comes from a church history like Hypatia’s.",
+          "correct": false,
+          "feedback": "Hypatia’s main early account is a church history; Rābiʿa’s are Sufi hagiographies."
+        }
+      ]
+    }
+  },
+  "pyrrho-and-the-naked-sages": {
+    "example": {
+      "title": "A Rumour at Work",
+      "body": [
+        "Someone tells you a colleague is about to be fired. You could panic, defend them or plan your own exit. A Pyrrhonist would say: it seems so, and it may not be; I will act on what I see today and hold off on the verdict. The calm comes from not adding certainty where there is none."
+      ]
+    },
+    "check": {
+      "question": "What does Diogenes Laertius say led Pyrrho to his philosophy?",
+      "options": [
+        {
+          "label": "Travelling with Alexander and meeting the Indian gymnosophists and the Magi.",
+          "correct": true,
+          "feedback": "He links Pyrrho’s agnosticism and suspension of judgement to these meetings."
+        },
+        {
+          "label": "Reading Buddhist texts in Greek translation.",
+          "correct": false,
+          "feedback": "No Greek translations of Buddhist texts from that period are known."
+        },
+        {
+          "label": "Studying with Socrates in Athens.",
+          "correct": false,
+          "feedback": "Pyrrho lived after Socrates; his teacher was Anaxarchus."
+        }
+      ]
+    }
+  },
+  "megasthenes-indica": {
+    "example": {
+      "title": "A Visiting Diplomat’s Memoir",
+      "body": [
+        "Imagine a foreign diplomat’s memoir of Delhi, read only through quotations in later newspaper columns. Some details would be sharp, like the length of a wall he walked. Others would be hearsay or flattering to his own government. You would use it, but you would check every claim."
+      ]
+    },
+    "check": {
+      "question": "Why does the essay doubt Megasthenes’ claim that no Indian was a slave?",
+      "options": [
+        {
+          "label": "The Arthaśāstra contains rules about slaves, so Indian sources contradict him.",
+          "correct": true,
+          "feedback": "Thapar suggests Indian forms of servitude looked different enough from Greek slavery that he did not recognise them."
+        },
+        {
+          "label": "Arrian says Megasthenes never visited India.",
+          "correct": false,
+          "feedback": "Megasthenes was an envoy at the Mauryan court."
+        },
+        {
+          "label": "Archaeologists found slave markets in Pāṭaliputra.",
+          "correct": false,
+          "feedback": "The essay does not cite any such find."
+        }
+      ]
+    }
+  },
+  "plato-myth-of-metals": {
+    "example": {
+      "title": "Streaming in School",
+      "body": [
+        "A school that sorts children into ability streams at age ten claims to follow talent, not family. Critics point out that tests favour some families, that late developers get stuck, and that each child is good at different things. Plato’s myth and Ambedkar’s reply are an ancient version of that argument."
+      ]
+    },
+    "check": {
+      "question": "What was Ambedkar’s main objection to Plato’s Republic?",
+      "options": [
+        {
+          "label": "It lumps individuals into a few sharply marked classes and ignores each person’s uniqueness.",
+          "correct": true,
+          "feedback": "He argued chāturvarṇya fails for the same reason."
+        },
+        {
+          "label": "It gives too much power to women.",
+          "correct": false,
+          "feedback": "Ambedkar’s criticism concerns classification, not women guardians."
+        },
+        {
+          "label": "It was written by a foreigner.",
+          "correct": false,
+          "feedback": "He used Plato precisely because the argument applied to any such scheme."
+        }
+      ]
+    }
+  },
+  "heliodorus-pillar": {
+    "example": {
+      "title": "A Diplomat at a Festival",
+      "body": [
+        "Think of an ambassador who joins a local festival, learns the prayers and pays for a lamp at the temple. You cannot tell from the plaque whether he became a believer or was being gracious. You can tell that such a gesture was possible and public."
+      ]
+    },
+    "check": {
+      "question": "What does the Heliodorus pillar inscription say about Heliodorus?",
+      "options": [
+        {
+          "label": "He was an envoy of the Greek king Antialcidas and a devotee of Vāsudeva.",
+          "correct": true,
+          "feedback": "He calls himself a bhāgavata and records his diplomatic role."
+        },
+        {
+          "label": "He was a Buddhist monk from Bactria.",
+          "correct": false,
+          "feedback": "The inscription names him a devotee of Vāsudeva and a man of Taxila."
+        },
+        {
+          "label": "He founded the city of Vidisha.",
+          "correct": false,
+          "feedback": "He set up a pillar there; the city was older."
+        }
+      ]
+    }
+  },
+  "epictetus-and-the-gita": {
+    "example": {
+      "title": "The Exam Result",
+      "body": [
+        "You study hard and still get a poor mark. Epictetus would say the mark was never in your control, only your effort and your judgement about the mark. The Gītā would say you were entitled to the work, not the result, and should offer both to something larger than yourself."
+      ]
+    },
+    "check": {
+      "question": "What is a key difference between Epictetus and the Gītā on detachment?",
+      "options": [
+        {
+          "label": "Epictetus grounds it in a rational world order; the Gītā ties it to an undying self and devotion.",
+          "correct": true,
+          "feedback": "The advice is similar but the reasons differ."
+        },
+        {
+          "label": "Epictetus rejects detachment entirely.",
+          "correct": false,
+          "feedback": "His whole handbook teaches detachment from externals."
+        },
+        {
+          "label": "The Gītā says the fruits of action are all that matter.",
+          "correct": false,
+          "feedback": "Gītā 2.47 says the opposite."
+        }
+      ]
+    }
+  },
+  "socrates-and-the-buddha": {
+    "example": {
+      "title": "A Teacher’s Students Remember",
+      "body": [
+        "Ask three students about a teacher who has died. One remembers the jokes, one the practical advice, one the big ideas. None is lying, and none gives you the whole teacher. That is how Socrates reaches us."
+      ]
+    },
+    "check": {
+      "question": "What is the ‘Socratic problem’?",
+      "options": [
+        {
+          "label": "The difficulty of recovering the historical Socrates from different portraits by Aristophanes, Xenophon and Plato.",
+          "correct": true,
+          "feedback": "He wrote nothing, and his contemporaries describe him differently."
+        },
+        {
+          "label": "The question of whether Socrates drank the hemlock willingly.",
+          "correct": false,
+          "feedback": "That is not what the term refers to."
+        },
+        {
+          "label": "A puzzle Socrates posed to the jury.",
+          "correct": false,
+          "feedback": "The term is a modern scholars’ label."
+        }
+      ]
+    }
   }
 }

@@ -2,7 +2,7 @@
 (() => {
   const gallery = document.querySelector('[data-object-gallery]');
   if (!gallery) return;
-  const items = JSON.parse(gallery.querySelector('script[type="application/json"]').textContent);
+  let items = JSON.parse(gallery.querySelector('script[type="application/json"]').textContent);
   const strip = gallery.querySelector('.filmstrip');
   const controls = gallery.querySelector('.object-controls');
   const frames = Array.from(strip.querySelectorAll('button'));
@@ -37,6 +37,30 @@
     const bounds = strip.getBoundingClientRect();
     if (frame.left < bounds.left) strip.scrollLeft += frame.left - bounds.left;
     if (frame.right > bounds.right) strip.scrollLeft += frame.right - bounds.right;
+  }
+  // Today's seven, worked out the same way as home-gallery.cjs, so the gallery
+  // changes at midnight India time without a new deploy and every reader sees
+  // the same seven that day. The static HTML keeps the build day's seven.
+  const poolData = gallery.querySelector('script[data-gallery-pool]');
+  if (poolData) {
+    const pool = JSON.parse(poolData.textContent);
+    const day = Math.floor((Date.now() + 19800000) / 864e5);
+    const n = Math.min(frames.length, pool.length);
+    const today = Array.from({length: n}, (_, k) => pool[(day * frames.length + k) % pool.length])
+      .map(([slug, title, deck, subjectName, art]) => ({url: '/essays/' + slug + '/', title, deck, subject: subjectName, art}));
+    if (today.length === frames.length && today.some((item, i) => item.url !== items[i].url)) {
+      items = today;
+      frames.forEach((button, i) => {
+        const [path, , width, height] = items[i].art;
+        const thumb = button.querySelector('img');
+        thumb.src = local(path);
+        thumb.width = width;
+        thumb.height = height;
+        button.title = items[i].title;
+        button.setAttribute('aria-label', 'Show ' + items[i].title);
+      });
+      select(0);
+    }
   }
   frames.forEach((frame,i) => frame.addEventListener('click', () => select(i)));
   controls.querySelectorAll('[data-step]').forEach(button =>

@@ -1127,5 +1127,136 @@
     "Copper-Plate Charter",
     "A record inscribed on metal. A charter can tell us what somebody claimed or ordered, and leaves open how that claim was enforced.",
     "what-did-the-king-give"
+  ],
+  [
+    "maat",
+    "Maat (Maʿat)",
+    "An Egyptian word for truth, justice and right order, also personified as a goddess with an ostrich feather. Kings were shown offering her to the gods, and in the Book of the Dead a heart is weighed against her feather.",
+    "ptahhotep-and-maat",
+    "guardians-of-the-dead"
+  ],
+  [
+    "sebayt",
+    "Sebayt",
+    "An Egyptian teaching, a genre of advice usually framed as words from a father or an old official to his son. The name attached to a teaching need not be its author.",
+    "ptahhotep-and-maat"
+  ],
+  [
+    "yavana",
+    "Yavana",
+    "A Sanskrit and Tamil word for people from the West, first used for Greeks and later for Romans and others from the Mediterranean world.",
+    "muziris-and-the-red-sea"
+  ],
+  [
+    "hatata",
+    "Ḥatäta",
+    "A Gəʿəz word meaning ‘inquiry’, the title of two Ethiopian treatises attributed to Zär’a Ya‘ǝqob and his pupil Wäldä Ḥəywät. Their authorship is disputed.",
+    "zera-yacob-hatata"
+  ],
+  [
+    "onipa",
+    "Onipa",
+    "An Akan word meaning both ‘human being’ and ‘person’. Saying someone is ‘not a person’ judges conduct; it does not deny that they are human.",
+    "akan-person-and-community"
+  ],
+  [
+    "okra",
+    "Okra",
+    "In Akan thought, the life-giving core of a person, said to come from God and to carry a person’s destiny. Philosophers disagree on whether it grounds equal rights or only basic respect.",
+    "akan-person-and-community",
+    "yoruba-ori"
+  ],
+  [
+    "ethnophilosophy",
+    "Ethnophilosophy",
+    "A label, used critically by Paulin Hountondji, for reconstructing the supposed philosophy of a whole people from its proverbs and customs.",
+    "akan-person-and-community"
+  ],
+  [
+    "ori",
+    "Orí",
+    "Yoruba for ‘head’, and for the inner head that stands for a person’s destiny, chosen before birth in Ifá tradition. How far it fixes a life is debated.",
+    "yoruba-ori"
+  ],
+  [
+    "ifa",
+    "Ifá",
+    "A Yoruba system of divination in which a babalawo casts palm nuts or a chain to reach one of 256 signs and recites verses tied to it.",
+    "yoruba-ori"
+  ],
+  [
+    "habshi",
+    "Habshi",
+    "A name in medieval India for Africans, especially those from Abyssinia, many of whom served as soldiers and officers in the Deccan and Gujarat sultanates.",
+    "malik-ambar-and-the-siddis"
+  ],
+  [
+    "siddi",
+    "Siddi",
+    "A name for communities of African descent in India and Pakistan, found today mainly in Karnataka and Gujarat. Their members are Muslim, Hindu and Christian.",
+    "malik-ambar-and-the-siddis"
+  ],
+  [
+    "psychopomp",
+    "Psychopomp",
+    "A guide of souls to the world of the dead, such as Hermes in Greek tradition. Judges, guides and guards of the dead are different roles.",
+    "guardians-of-the-dead"
+  ],
+  [
+    "yama",
+    "Yama",
+    "In the Ṛgveda, the king who first found the path of the dead; later a teacher in the Kaṭha Upaniṣad and a judge of the dead. In Buddhism he travelled east as Yanluo and Enma.",
+    "guardians-of-the-dead",
+    "justice-after-death"
+  ],
+  [
+    "epoche",
+    "Epochē",
+    "Greek for ‘holding back’: the sceptic’s suspension of judgement. It is not denial; the sceptic reports how things seem and declines to say how they are.",
+    "pyrrho-and-the-naked-sages"
+  ],
+  [
+    "gymnosophist",
+    "Gymnosophist",
+    "‘Naked philosopher’, the Greek name for Indian ascetics met during Alexander’s campaign. The Greek reports do not say which Indian traditions they belonged to.",
+    "pyrrho-and-the-naked-sages",
+    "megasthenes-indica"
+  ],
+  [
+    "garmanes",
+    "Brachmanes and Garmanes",
+    "Megasthenes’ two kinds of Indian philosophers, usually identified with brāhmaṇas and śramaṇas, the ascetics who rejected Vedic authority.",
+    "megasthenes-indica"
+  ],
+  [
+    "noble-lie",
+    "Noble Lie",
+    "Modern name for the story of metals in Plato’s Republic, which assigns citizens to classes as if by divine design.",
+    "plato-myth-of-metals"
+  ],
+  [
+    "bhagavata",
+    "Bhāgavata",
+    "A devotee of Bhagavat, the Lord, used early for worshippers of Vāsudeva. Heliodorus, a Greek envoy, uses the title of himself on his pillar at Vidisha.",
+    "heliodorus-pillar"
+  ],
+  [
+    "prohairesis",
+    "Prohairesis",
+    "Epictetus’s word for the capacity to choose, often translated ‘volition’. For him it is the one thing fully in our control.",
+    "epictetus-and-the-gita"
+  ],
+  [
+    "elenchus",
+    "Elenchus",
+    "The Socratic method of questioning someone’s beliefs until contradictions appear, leaving them aware of what they do not know.",
+    "socrates-and-the-buddha"
+  ],
+  [
+    "akshara",
+    "Akṣara",
+    "‘Imperishable’. In the Bṛhadāraṇyaka Upaniṣad, Yājñavalkya’s answer to Gārgī about what holds the world together.",
+    "gargi-and-women-philosophers",
+    "brahman-and-vedanta"
   ]
 ]

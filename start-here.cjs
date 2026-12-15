@@ -47,6 +47,40 @@ rounds.splice(1,0,[
  ['what-stories-can-tell-us-about-the-past', 'A song wakes Sītā and Rāma. What can it tell us about the people who sang it?'],
  ...rounds[1].slice(1)
 ]);
+rounds.push(
+ [
+  ['ptahhotep-and-maat','An old vizier asks to retire, then tells his son that wisdom can be found among the women at the grindstone.'],
+  ['muziris-and-the-red-sea','A Tamil name scratched high on a wall in the Valley of the Kings.'],
+  ['zera-yacob-hatata','A scholar hides in a cave by a river and asks how to choose between faiths that all claim to be right.']
+ ],
+ [
+  ['akan-person-and-community','Two crocodiles share one stomach. Can a human being fail to be a person?'],
+  ['yoruba-ori','Three friends choose their heads before birth. One kneels first.'],
+  ['malik-ambar-and-the-siddis','A Mughal painting shoots arrows at the head of a general who was still alive.']
+ ],
+ [
+  ['guardians-of-the-dead','Run past the two four-eyed dogs, a Vedic hymn tells the dead.'],
+  ['the-books-ethiopia-kept','An Ethiopian manuscript preserves two books also found in fragments at Qumran.'],
+  ['justice-after-death','What different traditions say happens to a wrongdoer after death.']
+ ]
+);
+rounds.push(
+ [
+  ['gargi-and-women-philosophers','Gārgī rises in a king’s assembly with two questions, like a warrior with two arrows.'],
+  ['pyrrho-and-the-naked-sages','In a storm at sea, a philosopher points to a pig that keeps eating.'],
+  ['megasthenes-indica','A Greek envoy counts the gates of Pāṭaliputra and the kinds of people inside.']
+ ],
+ [
+  ['plato-myth-of-metals','Plato’s myth of gold, silver and iron, and Ambedkar’s answer to it.'],
+  ['heliodorus-pillar','A Greek ambassador from Taxila calls himself a devotee of Vāsudeva.'],
+  ['epictetus-and-the-gita','A former slave and Kṛṣṇa on what is, and is not, up to us.']
+ ],
+ [
+  ['socrates-and-the-buddha','A jury in Athens hears a man say the unexamined life is not worth living.'],
+  ['neti-neti','Maitreyī is offered a share of the property. She asks what it can buy.'],
+  ['women-and-buddhahood','In the grove, Somā answers a challenge to a woman’s capacity for awakening.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;
