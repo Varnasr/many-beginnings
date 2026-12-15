@@ -1,8 +1,8 @@
 # Canva pictures to add
 
-Status: pictures 1 to 14 were added on Dec 15. Pictures 15 to 20, for the Islamic and Indo-Persian essays, are still to do.
+Status: pictures 1 to 14 were added on Dec 15. Pictures 15 to 26, for the Islamic and Indo-Persian and the Tamil and bhakti essays, are still to do.
 
-Twenty essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
+Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
 ## What the site expects
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The twenty
+## The twenty-six
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -51,6 +51,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 18 | `ghazali-and-ibn-rushd-on-cause` | `MAHd0VoJHfM` | https://www.canva.com/M/MAHd0VoJHfM | `docs/art/ghazali-and-ibn-rushd-on-cause.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 19 | `akbar-house-of-worship` | `MAHd0cALH4c` | https://www.canva.com/M/MAHd0cALH4c | `docs/art/akbar-house-of-worship.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 20 | `ibn-khaldun-muqaddimah` | `MAHd0RgbRfA` | https://www.canva.com/M/MAHd0RgbRfA | `docs/art/ibn-khaldun-muqaddimah.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 21 | `sangam-red-earth-and-rain` | `MAHd0pIn77o` | https://www.canva.com/M/MAHd0pIn77o | `docs/art/sangam-red-earth-and-rain.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 22 | `tirukkural-seven-words` | `MAHd0uNO8Fk` | https://www.canva.com/M/MAHd0uNO8Fk | `docs/art/tirukkural-seven-words.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 23 | `karaikkal-ammaiyar` | `MAHd0qIg9Ac` | https://www.canva.com/M/MAHd0qIg9Ac | `docs/art/karaikkal-ammaiyar.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 24 | `andal-worn-garland` | `MAHd0of6ufk` | https://www.canva.com/M/MAHd0of6ufk | `docs/art/andal-worn-garland.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 25 | `tukaram-river-and-road` | `MAHd0nKsNsc` | https://www.canva.com/M/MAHd0nKsNsc | `docs/art/tukaram-river-and-road.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 26 | `nammalvar-tamil-veda` | `MAHd0pNEsm8` | https://www.canva.com/M/MAHd0pNEsm8 | `docs/art/nammalvar-tamil-veda.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -76,3 +82,9 @@ Also stored in `artwork.json` under `pending`.
 - `ghazali-and-ibn-rushd-on-cause`: A tuft of raw cotton beside a small oil flame on a dark wooden table.
 - `akbar-house-of-worship`: An empty octagonal red sandstone hall with a raised central platform and carpets laid on four sides.
 - `ibn-khaldun-muqaddimah`: A rope hanging down the outside of a high stone city wall at dusk, with tents on the plain beyond.
+- `sangam-red-earth-and-rain`: Purple kurinji flowers on a misty hillside of red earth, under low rain clouds.
+- `tirukkural-seven-words`: A bundle of palm-leaf manuscripts tied with cord on a stone ledge beside a plough.
+- `karaikkal-ammaiyar`: A ripe mango on a brass plate in an empty courtyard, with a small oil lamp at dusk.
+- `andal-worn-garland`: A garland of tulasi leaves and flowers resting on a temple step beside a small bronze mirror.
+- `tukaram-river-and-road`: Bundles of handwritten pages floating on a quiet river at dawn, with a stone ghat on the bank.
+- `nammalvar-tamil-veda`: An old tamarind tree with a hollow in its trunk beside a south Indian temple tower.
