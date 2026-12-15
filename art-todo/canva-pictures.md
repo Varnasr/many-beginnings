@@ -1,0 +1,64 @@
+# Canva pictures to add
+
+Fourteen essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
+
+## What the site expects
+
+- Format: WebP, exactly 560 × 400 px, 100 KB or less (scripts/check-site.cjs fails above 100,000 bytes).
+- The Canva images are 3:2. Crop to 7:5 (560 × 400) around the centre, then resize. For example: `python3 -c "from PIL import Image,ImageOps; ImageOps.fit(Image.open('IN.png').convert('RGB'),(560,400),Image.LANCZOS).save('OUT.webp','WEBP',quality=80)"`
+- Overwrite the title card at the path given. The file name stays the same.
+
+## For each picture
+
+1. Save the WebP over the title card at the path in the table.
+2. In `artwork.json`, copy the alt text for that slug from `pending` into `essays[slug][1]`, replacing the placeholder alt.
+3. Delete that slug from `pending`. Once the slug leaves `pending`, the essay joins the rotating home gallery.
+4. When all are done, `pending` should be `{}`.
+
+Then run the full build from netlify.toml and the checks, and push to main:
+
+```
+node build.cjs && python -m pip install -r scripts/social-requirements.txt && python scripts/make-study-notes.py --deepened && python scripts/make-social-images.py && node scripts/check-site.cjs && node scripts/check-discovery.cjs
+git checkout -- docs/notes   # the build regenerates old PDFs; don't commit those
+git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures for the Dec 15 essays" && git push origin main
+```
+
+Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
+
+## The fourteen
+
+| # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
+|---|---|---|---|---|---|
+| 1 | `ptahhotep-and-maat` | `MAHd0AuBbAY` | https://www.canva.com/M/MAHd0AuBbAY | `docs/art/ptahhotep-and-maat.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 2 | `muziris-and-the-red-sea` | `MAHd0aaPbl4` | https://www.canva.com/M/MAHd0aaPbl4 | `docs/art/muziris-and-the-red-sea.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 3 | `zera-yacob-hatata` | `MAHd0TwEdP8` | https://www.canva.com/M/MAHd0TwEdP8 | `docs/art/zera-yacob-hatata.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 4 | `akan-person-and-community` | `MAHd0QSQkD8` | https://www.canva.com/M/MAHd0QSQkD8 | `docs/art/akan-person-and-community.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 5 | `yoruba-ori` | `MAHd0ZERtcQ` | https://www.canva.com/M/MAHd0ZERtcQ | `docs/art/yoruba-ori.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 6 | `malik-ambar-and-the-siddis` | `MAHd0SWZa70` | https://www.canva.com/M/MAHd0SWZa70 | `docs/art/malik-ambar-and-the-siddis.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 7 | `guardians-of-the-dead` | `MAHd0Wvck-k` | https://www.canva.com/M/MAHd0Wvck-k | `docs/art/guardians-of-the-dead.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 8 | `gargi-and-women-philosophers` | `MAHd0XPTIFE` | https://www.canva.com/M/MAHd0XPTIFE | `docs/art/gargi-and-women-philosophers.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 9 | `pyrrho-and-the-naked-sages` | `MAHd0WtUIsA` | https://www.canva.com/M/MAHd0WtUIsA | `docs/art/pyrrho-and-the-naked-sages.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 10 | `megasthenes-indica` | `MAHd0dpY_rE` | https://www.canva.com/M/MAHd0dpY_rE | `docs/art/megasthenes-indica.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 11 | `plato-myth-of-metals` | `MAHd0d4nTDg` | https://www.canva.com/M/MAHd0d4nTDg | `docs/art/plato-myth-of-metals.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 12 | `heliodorus-pillar` | `MAHd0Tr4ZnU` | https://www.canva.com/M/MAHd0Tr4ZnU | `docs/art/heliodorus-pillar.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 13 | `epictetus-and-the-gita` | `MAHd0Z-QuEA` | https://www.canva.com/M/MAHd0Z-QuEA | `docs/art/epictetus-and-the-gita.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 14 | `socrates-and-the-buddha` | `MAHd0XAQVwc` | https://www.canva.com/M/MAHd0XAQVwc | `docs/art/socrates-and-the-buddha.webp` | 560 × 400 WebP, ≤ 100 KB |
+
+## Alt text to use
+
+Also stored in `artwork.json` under `pending`.
+
+- `ptahhotep-and-maat`: A partly unrolled papyrus scroll in hieratic script beside a scribe’s palette and reed pens.
+- `muziris-and-the-red-sea`: A large storage jar spilling black peppercorns in a ruined courtyard by the Red Sea.
+- `zera-yacob-hatata`: A book of Psalms and a clay pot on a stone ledge in a cave above a highland river valley.
+- `akan-person-and-community`: Hand-stamped cloth with a crocodile symbol beside a carved stamp and a bowl of dye.
+- `yoruba-ori`: A carved wooden divination tray dusted with powder, a divination chain and palm nuts on a mat.
+- `malik-ambar-and-the-siddis`: Sunlight through a carved stone lattice window of intertwined trees in a mosque.
+- `guardians-of-the-dead`: A dog sitting at the foot of stone steps by a misty river, an empty ferry boat at the bank.
+- `gargi-and-women-philosophers`: An empty assembly ground under a large tree, with a mat, a brass pot and a bow with two arrows on a stone platform.
+- `pyrrho-and-the-naked-sages`: A small pig eating calmly on the deck of an ancient ship in a storm.
+- `megasthenes-indica`: A long timber palisade wall and gate tower beside a wide river, with a moat in front.
+- `plato-myth-of-metals`: Three small ingots of gold, silver and iron on a marble table beside a scroll and a lamp.
+- `heliodorus-pillar`: A lone weathered sandstone pillar stained with red paste in a field, a stūpa on the horizon.
+- `epictetus-and-the-gita`: A broken clay jug on a stone floor beside a wooden walking stick, a window onto the sea.
+- `socrates-and-the-buddha`: A bare stone prison cell with an empty clay cup on a wooden bench and evening light from a high window.
