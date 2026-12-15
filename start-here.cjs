@@ -93,6 +93,18 @@ rounds.push(
   ['ibn-khaldun-muqaddimah','A historian is lowered over the walls of Damascus to meet the conqueror his theory predicted.']
  ]
 );
+rounds.push(
+ [
+  ['sangam-red-earth-and-rain','Two strangers fall in love. What could my mother be to yours?'],
+  ['tirukkural-seven-words','Tolstoy quotes a Tamil couplet to a Bengali revolutionary, and Gandhi reads the letter.'],
+  ['karaikkal-ammaiyar','A wife whose husband fled from her asks God to make her a ghoul.']
+ ],
+ [
+  ['andal-worn-garland','A girl tries on the god’s garland every morning before her father offers it.'],
+  ['tukaram-river-and-road','A poet is made to sink his notebooks in a river. Thirteen days later they float back up.'],
+  ['nammalvar-tamil-veda','A silent boy in a tamarind tree is asked a riddle about a small thing in a dead body.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

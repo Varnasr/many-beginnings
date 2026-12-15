@@ -7798,5 +7798,173 @@
       "tone": "implication",
       "note": "Timur’s empire split soon after both men died."
     }
+  ],
+  "sangam-red-earth-and-rain": [
+    {
+      "tone": "evidence",
+      "note": "Kuṟuntokai 40, a kuṟiñci poem of union."
+    },
+    {
+      "tone": "distinction",
+      "note": "Types in akam, named people in puṟam."
+    },
+    {
+      "tone": "evidence",
+      "note": "The five landscapes and their moods."
+    },
+    {
+      "tone": "implication",
+      "note": "The landscape says what the poem leaves unsaid."
+    },
+    {
+      "tone": "distinction",
+      "note": "A grammar may describe a practice that came before it."
+    },
+    {
+      "tone": "evidence",
+      "note": "The 1967 translations that brought the poems to English readers."
+    }
+  ],
+  "tirukkural-seven-words": [
+    {
+      "tone": "evidence",
+      "note": "How the Kural reached Gandhi."
+    },
+    {
+      "tone": "evidence",
+      "note": "Three books, unequal in length."
+    },
+    {
+      "tone": "distinction",
+      "note": "Legend fills the gap where facts are missing."
+    },
+    {
+      "tone": "distinction",
+      "note": "An official date and a scholarly date."
+    },
+    {
+      "tone": "implication",
+      "note": "A statecraft that starts with the farmer."
+    },
+    {
+      "tone": "evidence",
+      "note": "The commentary most readers still meet first."
+    },
+    {
+      "tone": "implication",
+      "note": "A large book gives each reader a different Kural."
+    }
+  ],
+  "karaikkal-ammaiyar": [
+    {
+      "tone": "evidence",
+      "note": "The miracle that frightens her husband."
+    },
+    {
+      "tone": "implication",
+      "note": "She chooses ugliness to be free for God."
+    },
+    {
+      "tone": "evidence",
+      "note": "One of three women among the sixty-three."
+    },
+    {
+      "tone": "distinction",
+      "note": "Death moves from the edge of the poem to its centre."
+    },
+    {
+      "tone": "evidence",
+      "note": "Bronze in Tamil Nadu, stone in Cambodia."
+    },
+    {
+      "tone": "distinction",
+      "note": "A feminist reading of the same legend."
+    }
+  ],
+  "andal-worn-garland": [
+    {
+      "tone": "evidence",
+      "note": "The garland that the god preferred."
+    },
+    {
+      "tone": "evidence",
+      "note": "The December vow that frames the poem."
+    },
+    {
+      "tone": "implication",
+      "note": "A woman’s dream sung at human weddings."
+    },
+    {
+      "tone": "distinction",
+      "note": "One book taught widely, the other handled carefully."
+    },
+    {
+      "tone": "distinction",
+      "note": "Refusal read as freedom."
+    },
+    {
+      "tone": "evidence",
+      "note": "A Vijayanagara king’s reason for writing in Telugu."
+    },
+    {
+      "tone": "implication",
+      "note": "A breach of purity turned into a ritual honour."
+    }
+  ],
+  "tukaram-river-and-road": [
+    {
+      "tone": "evidence",
+      "note": "The right to sacred speech was the dispute."
+    },
+    {
+      "tone": "evidence",
+      "note": "Famine behind the turn to devotion."
+    },
+    {
+      "tone": "evidence",
+      "note": "A translation named after his signature line."
+    },
+    {
+      "tone": "distinction",
+      "note": "Holiness, not social rule, is the target."
+    },
+    {
+      "tone": "evidence",
+      "note": "The palanquins that lead the vārī."
+    },
+    {
+      "tone": "distinction",
+      "note": "A printed text that admits editing."
+    },
+    {
+      "tone": "implication",
+      "note": "No single plan, so many Tukārāms."
+    }
+  ],
+  "nammalvar-tamil-veda": [
+    {
+      "tone": "implication",
+      "note": "The soul in the body, as a riddle."
+    },
+    {
+      "tone": "evidence",
+      "note": "The root meaning of āḻvār."
+    },
+    {
+      "tone": "distinction",
+      "note": "Tamil hymns beside Sanskrit Vedas."
+    },
+    {
+      "tone": "evidence",
+      "note": "The tenth-century collection."
+    },
+    {
+      "tone": "implication",
+      "note": "A child speaking with the god’s voice."
+    },
+    {
+      "tone": "implication",
+      "note": "The poet taken over by his subject."
+    }
   ]
 }

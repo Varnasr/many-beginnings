@@ -949,6 +949,42 @@
       "Placeholder plate with the essay title, \"Why Dynasties Grow Old\". The illustration is still to come.",
       560,
       400
+    ],
+    "sangam-red-earth-and-rain": [
+      "art/sangam-red-earth-and-rain.webp",
+      "Placeholder plate with the essay title, \"Red Earth and Pouring Rain\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "tirukkural-seven-words": [
+      "art/tirukkural-seven-words.webp",
+      "Placeholder plate with the essay title, \"Seven Words to a Couplet\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "karaikkal-ammaiyar": [
+      "art/karaikkal-ammaiyar.webp",
+      "Placeholder plate with the essay title, \"The Mother Who Asked to Be a Ghost\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "andal-worn-garland": [
+      "art/andal-worn-garland.webp",
+      "Placeholder plate with the essay title, \"The Girl Who Wore God’s Garland\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "tukaram-river-and-road": [
+      "art/tukaram-river-and-road.webp",
+      "Placeholder plate with the essay title, \"The Notebooks in the River\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "nammalvar-tamil-veda": [
+      "art/nammalvar-tamil-veda.webp",
+      "Placeholder plate with the essay title, \"Hymns for the Drowning\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -957,6 +993,12 @@
     "ibn-sina-floating-man": "A figure floating in an empty pale sky, eyes closed, arms held away from the body.",
     "ghazali-and-ibn-rushd-on-cause": "A tuft of raw cotton beside a small oil flame on a dark wooden table.",
     "akbar-house-of-worship": "An empty octagonal red sandstone hall with a raised central platform and carpets laid on four sides.",
-    "ibn-khaldun-muqaddimah": "A rope hanging down the outside of a high stone city wall at dusk, with tents on the plain beyond."
+    "ibn-khaldun-muqaddimah": "A rope hanging down the outside of a high stone city wall at dusk, with tents on the plain beyond.",
+    "sangam-red-earth-and-rain": "Rain falling on a red-earth hillside with flowering shrubs, clouds low over the hills.",
+    "tirukkural-seven-words": "A bundle of palm-leaf manuscripts tied with cord on a stone ledge beside a plough.",
+    "karaikkal-ammaiyar": "A ripe mango on a brass plate in an empty courtyard, with a small oil lamp at dusk.",
+    "andal-worn-garland": "A garland of tulasi leaves and flowers resting on a temple step beside a small bronze mirror.",
+    "tukaram-river-and-road": "Bundles of handwritten pages floating on a quiet river at dawn, with a stone ghat on the bank.",
+    "nammalvar-tamil-veda": "An old tamarind tree with a hollow in its trunk beside a south Indian temple tower."
   }
 }

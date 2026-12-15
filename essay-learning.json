@@ -4205,5 +4205,179 @@
         }
       ]
     }
+  },
+  "sangam-red-earth-and-rain": {
+    "example": {
+      "title": "A Film Score",
+      "body": [
+        "In a film, rain on a window and a slow cello tell you the hero is heartbroken before anyone speaks. Audiences learn the code without being taught it.",
+        "Sangam poets had a fuller code: a heron on the shore at evening meant a woman waiting in vain, and every listener knew it."
+      ]
+    },
+    "check": {
+      "question": "In the tiṇai system, which landscape goes with separation?",
+      "options": [
+        {
+          "label": "Pālai, the parched wasteland",
+          "correct": true,
+          "feedback": "Right. The Tolkāppiyam even says pālai is not a natural landscape: any land becomes it when love dries up."
+        },
+        {
+          "label": "Kuṟiñci, the mountains",
+          "correct": false,
+          "feedback": "Kuṟiñci is the landscape of union."
+        },
+        {
+          "label": "Neytal, the seashore",
+          "correct": false,
+          "feedback": "Neytal is the landscape of pining."
+        }
+      ]
+    }
+  },
+  "tirukkural-seven-words": {
+    "example": {
+      "title": "Quotes on a Wall",
+      "body": [
+        "Many offices have a wall of short quotations. Each reader stops at different ones, and two people can leave with opposite messages from the same wall.",
+        "The Kural works like a very large, very well-ordered wall of that kind, which is why so many groups have claimed it."
+      ]
+    },
+    "check": {
+      "question": "What does the Tirukkuṟaḷ itself say about its author?",
+      "options": [
+        {
+          "label": "Nothing; the name Valluvar appears in later texts",
+          "correct": true,
+          "feedback": "Right. The name first appears in the Tiruvaḷḷuva Mālai, a later collection of praise verses."
+        },
+        {
+          "label": "That he was a Jain monk from Madurai",
+          "correct": false,
+          "feedback": "Zvelebil thought him probably a learned Jain, but the text names no author."
+        },
+        {
+          "label": "That he wrote it in 31 BCE",
+          "correct": false,
+          "feedback": "That is the date the Tamil Nadu government adopted in 1921."
+        }
+      ]
+    }
+  },
+  "karaikkal-ammaiyar": {
+    "example": {
+      "title": "Leaving the Role",
+      "body": [
+        "Think of someone who walks away from a role everyone expected them to fill and finds their real work elsewhere, to the puzzlement of the people around them.",
+        "Kāraikkāl Ammaiyār’s legend tells that kind of story in the strongest possible terms: she asks for a body no one would want, so that no one can claim her."
+      ]
+    },
+    "check": {
+      "question": "What did Punitavatī ask Śiva for, according to the Periya Purāṇam?",
+      "options": [
+        {
+          "label": "To take her beauty and give her the body of a pēy, a ghoul",
+          "correct": true,
+          "feedback": "Right. She wanted a form in which she could spend her life praising him."
+        },
+        {
+          "label": "To bring her husband back",
+          "correct": false,
+          "feedback": "Her husband had remarried and now worshipped her; she did not ask for him back."
+        },
+        {
+          "label": "Endless mangoes",
+          "correct": false,
+          "feedback": "The mango was the miracle that frightened her husband."
+        }
+      ]
+    }
+  },
+  "andal-worn-garland": {
+    "example": {
+      "title": "Trying It On First",
+      "body": [
+        "A child dresses up in a parent’s wedding clothes to see whether they fit. The adults laugh, or scold.",
+        "In Āṇṭāḷ’s legend the scolding was reversed by the god himself, who wanted the garland only after she had worn it."
+      ]
+    },
+    "check": {
+      "question": "Why is Āṇṭāḷ called the one who wore the garland and then gave it?",
+      "options": [
+        {
+          "label": "She wore the garland meant for Viṣṇu before it was offered, and the god asked for it that way",
+          "correct": true,
+          "feedback": "Right. In the legend Viṣṇu tells her father in a dream that he wants her worn garland."
+        },
+        {
+          "label": "She gave her own wedding garland to a human husband",
+          "correct": false,
+          "feedback": "She refused every human suitor."
+        },
+        {
+          "label": "She made garlands to sell outside the temple",
+          "correct": false,
+          "feedback": "Her father tended the temple garden; the story is about a garland for the god."
+        }
+      ]
+    }
+  },
+  "tukaram-river-and-road": {
+    "example": {
+      "title": "A Song That Belongs to the Crowd",
+      "body": [
+        "A protest song is sung by thousands who never saw it written down. Verses are added, lines change, and nobody can say which version is the original.",
+        "Tukārām’s abhaṅgas live that way on the road to Pandharpur, which is why scholars find it so hard to fix the text."
+      ]
+    },
+    "check": {
+      "question": "What does the story of the notebooks in the Indrāyaṇī river show, read historically?",
+      "options": [
+        {
+          "label": "A tradition defending the authority of songs that had no fixed written text",
+          "correct": true,
+          "feedback": "Right. A legend in which the poems cannot be destroyed guarantees what no manuscript could."
+        },
+        {
+          "label": "That Tukārām wrote on waterproof paper",
+          "correct": false,
+          "feedback": "The story is a miracle legend, not a description of materials."
+        },
+        {
+          "label": "That Brahmins approved of his poems",
+          "correct": false,
+          "feedback": "In the story it was local Brahmins who made him sink them."
+        }
+      ]
+    }
+  },
+  "nammalvar-tamil-veda": {
+    "example": {
+      "title": "A Love Song in Church",
+      "body": [
+        "Some hymns borrow the words of love songs, and some love songs borrow the words of hymns, so that listeners cannot always tell which is which.",
+        "Nammāḻvār made that borrowing his method, using a girl’s longing for a lover to speak of a soul’s longing for God."
+      ]
+    },
+    "check": {
+      "question": "Why is the Tiruvāymoḻi called the Tamil Veda?",
+      "options": [
+        {
+          "label": "It is treated as scripture equal to the Vedas and recited in temples beside them",
+          "correct": true,
+          "feedback": "Right. Śrīvaiṣṇavas speak of a double Vedānta, Sanskrit and Tamil."
+        },
+        {
+          "label": "It is a Tamil translation of the Ṛgveda",
+          "correct": false,
+          "feedback": "It is an original work of devotional poetry."
+        },
+        {
+          "label": "It was written by Vedic priests",
+          "correct": false,
+          "feedback": "Tradition remembers Nammāḻvār as a Vēḷāḷa, not a Brahmin."
+        }
+      ]
+    }
   }
 }
