@@ -7570,5 +7570,233 @@
       "tone": "implication",
       "note": "Death as a chance for more conversation."
     }
+  ],
+  "biruni-kitab-al-hind": [
+    {
+      "tone": "implication",
+      "note": "A promise of fairness made at a conqueror’s court."
+    },
+    {
+      "tone": "evidence",
+      "note": "Court astrologer by job, critic of astrology in print."
+    },
+    {
+      "tone": "distinction",
+      "note": "Hearsay and eye-witness are kept apart from the first line."
+    },
+    {
+      "tone": "implication",
+      "note": "He names the genre he refuses to write."
+    },
+    {
+      "tone": "evidence",
+      "note": "One manuscript, found in 1922, carries this translation."
+    },
+    {
+      "tone": "distinction",
+      "note": "He reports the doctrine fully before rejecting it."
+    },
+    {
+      "tone": "evidence",
+      "note": "A hill, a plain and an instrument, in place of a desert march."
+    },
+    {
+      "tone": "implication",
+      "note": "Harsh on his hosts; the next paragraph is harsh on his patron."
+    },
+    {
+      "tone": "implication",
+      "note": "Written in the year Maḥmūd died."
+    },
+    {
+      "tone": "distinction",
+      "note": "An ideal of eye-witness, a practice built on texts."
+    },
+    {
+      "tone": "implication",
+      "note": "The method outlasted the court that paid for it."
+    }
+  ],
+  "dara-shikoh-two-seas": [
+    {
+      "tone": "evidence",
+      "note": "A political trial with a theological charge."
+    },
+    {
+      "tone": "evidence",
+      "note": "His Sufi teachers came before his reading of Hindu texts."
+    },
+    {
+      "tone": "distinction",
+      "note": "Sameness at the summit, silence about the differences below."
+    },
+    {
+      "tone": "distinction",
+      "note": "A mystic’s project, not a new religion or a state policy."
+    },
+    {
+      "tone": "implication",
+      "note": "Hindu scripture placed inside a Qurʾānic promise."
+    },
+    {
+      "tone": "evidence",
+      "note": "His Sanskrit may have been limited; the pandits did the reading."
+    },
+    {
+      "tone": "implication",
+      "note": "Europe first read the Upanishads through a Mughal prince’s Persian."
+    },
+    {
+      "tone": "distinction",
+      "note": "The tolerant prince of later legend had contemporary critics."
+    },
+    {
+      "tone": "implication",
+      "note": "Two partial readings, each lasting two centuries."
+    }
+  ],
+  "ibn-sina-floating-man": [
+    {
+      "tone": "implication",
+      "note": "The question is put to the reader, not to a character."
+    },
+    {
+      "tone": "distinction",
+      "note": "Awareness of the self versus awareness of the body."
+    },
+    {
+      "tone": "evidence",
+      "note": "The first version, from the book on the soul in the Shifāʾ."
+    },
+    {
+      "tone": "distinction",
+      "note": "The later version speaks of reflection, not proof."
+    },
+    {
+      "tone": "distinction",
+      "note": "Two arguments in one image: existence and self-awareness."
+    },
+    {
+      "tone": "implication",
+      "note": "Self-awareness as the condition of perceiving anything."
+    },
+    {
+      "tone": "evidence",
+      "note": "A route by which Latin readers knew the argument."
+    },
+    {
+      "tone": "implication",
+      "note": "An early model of the controlled thought experiment."
+    },
+    {
+      "tone": "implication",
+      "note": "The test survives disagreement about its result."
+    }
+  ],
+  "ghazali-and-ibn-rushd-on-cause": [
+    {
+      "tone": "distinction",
+      "note": "Seeing a sequence is not seeing a cause."
+    },
+    {
+      "tone": "evidence",
+      "note": "The opening sentence of the seventeenth discussion."
+    },
+    {
+      "tone": "distinction",
+      "note": "Causation is not among his three charges of unbelief."
+    },
+    {
+      "tone": "evidence",
+      "note": "His examples include food, water, fire and death."
+    },
+    {
+      "tone": "implication",
+      "note": "The target is Ibn Sīnā’s necessity, not science itself."
+    },
+    {
+      "tone": "implication",
+      "note": "He states the strongest objection to his own view."
+    },
+    {
+      "tone": "distinction",
+      "note": "Occasionalism is one option he offers, not his only one."
+    },
+    {
+      "tone": "implication",
+      "note": "Without causes, knowledge itself is at risk."
+    },
+    {
+      "tone": "evidence",
+      "note": "Observatories went on being built after him."
+    },
+    {
+      "tone": "distinction",
+      "note": "Same question, different stakes in each city."
+    }
+  ],
+  "akbar-house-of-worship": [
+    {
+      "tone": "implication",
+      "note": "The guest list widened year by year."
+    },
+    {
+      "tone": "evidence",
+      "note": "The quarrels began with seating."
+    },
+    {
+      "tone": "distinction",
+      "note": "Authority to choose among opinions, not to make new law."
+    },
+    {
+      "tone": "evidence",
+      "note": "The debates ended within about seven years."
+    },
+    {
+      "tone": "distinction",
+      "note": "A secret history written against the official one."
+    },
+    {
+      "tone": "distinction",
+      "note": "A discipleship, later named and translated as a faith."
+    },
+    {
+      "tone": "implication",
+      "note": "Conviction turned into a principle of government."
+    },
+    {
+      "tone": "implication",
+      "note": "A family argument that ran from Akbar to Aurangzeb."
+    }
+  ],
+  "ibn-khaldun-muqaddimah": [
+    {
+      "tone": "evidence",
+      "note": "The theorist meets a case study."
+    },
+    {
+      "tone": "evidence",
+      "note": "A refuge from court life produced the book."
+    },
+    {
+      "tone": "distinction",
+      "note": "Testing what is possible, not only who reported it."
+    },
+    {
+      "tone": "implication",
+      "note": "Hard lives on the margins breed solidarity."
+    },
+    {
+      "tone": "implication",
+      "note": "Comfort undoes what hardship built."
+    },
+    {
+      "tone": "evidence",
+      "note": "The 1958 translation made it a standard text."
+    },
+    {
+      "tone": "implication",
+      "note": "Timur’s empire split soon after both men died."
+    }
   ]
 }

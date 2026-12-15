@@ -4031,5 +4031,179 @@
         }
       ]
     }
+  },
+  "biruni-kitab-al-hind": {
+    "example": {
+      "title": "Writing About a Rival",
+      "body": [
+        "Imagine writing a guide to a rival company’s products for your own colleagues. You could quote the rival’s worst advertising and laugh at it. Or you could read their technical manuals, explain how their products work in their own terms, compare them with yours, and only then say where you think they fall short.",
+        "Al-Bīrūnī chose the second way. He also added a paragraph on the damage your own company had done to the rival’s customers, which most guides would leave out."
+      ]
+    },
+    "check": {
+      "question": "What did al-Bīrūnī say he would do in his book on India?",
+      "options": [
+        {
+          "label": "Place the theories of the Hindus before the reader exactly as they are, and compare them with Greek views",
+          "correct": true,
+          "feedback": "Right. He says so in his preface, and promises the book is not polemical."
+        },
+        {
+          "label": "Prove that Hindu beliefs were false so that his patron’s campaigns would look justified",
+          "correct": false,
+          "feedback": "He wrote the opposite: the book is not a polemic, and he criticises Maḥmūd’s campaigns for ruining the country."
+        },
+        {
+          "label": "Collect only what travellers had reported, since he never learned Sanskrit",
+          "correct": false,
+          "feedback": "He learned Sanskrit and translated Patañjali’s Yoga Sūtras into Arabic."
+        }
+      ]
+    }
+  },
+  "dara-shikoh-two-seas": {
+    "example": {
+      "title": "A Glossary Between Two Languages",
+      "body": [
+        "Picture two people who both meditate, one trained in a Christian monastery and one in a Zen temple. They compare notes and find that their words for stillness, emptiness and union seem to match.",
+        "They may be right that the experiences are alike. Their glossary still says nothing about where their traditions disagree, on God, scripture or the afterlife. Dārā’s Confluence of the Two Seas works the same way."
+      ]
+    },
+    "check": {
+      "question": "How did Dārā Shikoh justify a Muslim reading the Upanishads?",
+      "options": [
+        {
+          "label": "He identified them with the “hidden book” the Qurʾān mentions (56:78), the oldest revelation",
+          "correct": true,
+          "feedback": "Yes. In the preface to the Sirr-i Akbar he reads the Qurʾānic phrase as pointing to the Upanishads."
+        },
+        {
+          "label": "He said Islam had been mistaken and the Upanishads should replace it",
+          "correct": false,
+          "feedback": "Schimmel reads his writings as mystically orthodox. He claimed the Upanishads for Islam."
+        },
+        {
+          "label": "He argued that only rulers needed scripture, so any text would do",
+          "correct": false,
+          "feedback": "His argument was theological, based on a verse of the Qurʾān."
+        }
+      ]
+    }
+  },
+  "ibn-sina-floating-man": {
+    "example": {
+      "title": "The Darkened Room",
+      "body": [
+        "Lie down in a dark, silent room and stay very still until you stop feeling where your arms are. Your thoughts go on. You still know you are there.",
+        "Ibn Sīnā wanted his readers to notice that this knowledge does not seem to come from checking the body. Whether it shows that the self is something other than the body is the question his argument raises."
+      ]
+    },
+    "check": {
+      "question": "What is the floating man meant to show, on Ibn Sīnā’s account?",
+      "options": [
+        {
+          "label": "That a person could be aware that they exist while aware of no part of their body",
+          "correct": true,
+          "feedback": "Right. Every detail of the setup removes one route to awareness of the body, and awareness of the self remains."
+        },
+        {
+          "label": "That people who float in the air lose all awareness",
+          "correct": false,
+          "feedback": "The point is the reverse: awareness of the self survives."
+        },
+        {
+          "label": "That the body is the only thing a person can be sure of",
+          "correct": false,
+          "feedback": "The floating man knows nothing of his body, yet still affirms his existence."
+        }
+      ]
+    }
+  },
+  "ghazali-and-ibn-rushd-on-cause": {
+    "example": {
+      "title": "The Light Switch",
+      "body": [
+        "You flick a switch every evening and the light comes on. You have never seen the electricity, only the click and then the light. You are still sure it will work tomorrow.",
+        "Al-Ghazālī would say your confidence is real knowledge, but the connection could fail. Ibn Rushd would say you know it works because you know, or could learn, why it works."
+      ]
+    },
+    "check": {
+      "question": "What did al-Ghazālī deny in the seventeenth discussion?",
+      "options": [
+        {
+          "label": "That the connection between a cause and its effect is necessary",
+          "correct": true,
+          "feedback": "Yes. He denied necessity, while accepting that the regularities are reliable and known."
+        },
+        {
+          "label": "That fire is hot",
+          "correct": false,
+          "feedback": "He did not deny the regularities we observe, only that they hold of necessity."
+        },
+        {
+          "label": "That God could work miracles",
+          "correct": false,
+          "feedback": "He argued the opposite: denying necessary connection leaves room for miracles."
+        }
+      ]
+    }
+  },
+  "akbar-house-of-worship": {
+    "example": {
+      "title": "A Board Meeting",
+      "body": [
+        "A new chair calls in all the department heads to advise her. They spend the first meeting fighting over who sits closest to her. She widens the meeting to outside experts, then announces that on contested questions she will decide.",
+        "Some staff call it open-mindedness; others call it a power grab. Akbar’s court heard both readings of the same events."
+      ]
+    },
+    "check": {
+      "question": "What did the maḥżar of 1579 give Akbar, according to S. M. Ikram?",
+      "options": [
+        {
+          "label": "Authority to choose among the jurists’ opinions on disputed questions, within conditions",
+          "correct": true,
+          "feedback": "Right. Ikram argues it was narrower than the label “infallibility decree” suggests."
+        },
+        {
+          "label": "The title of prophet",
+          "correct": false,
+          "feedback": "It called him a just and wise king, not a prophet."
+        },
+        {
+          "label": "Power to abolish Islamic law entirely",
+          "correct": false,
+          "feedback": "His choices had to agree with some verse of the Qurʾān and serve the public good."
+        }
+      ]
+    }
+  },
+  "ibn-khaldun-muqaddimah": {
+    "example": {
+      "title": "A Start-Up Grows Up",
+      "body": [
+        "A small team works nights in a garage and beats a large company. Twenty years later it is the large company, with layers of managers and comfortable offices, and a new garage team is coming for its customers.",
+        "Ibn Khaldūn described the same pattern in ruling houses, and he thought it took about three generations."
+      ]
+    },
+    "check": {
+      "question": "What does Ibn Khaldūn mean by ʿaṣabiyya?",
+      "options": [
+        {
+          "label": "The solidarity that makes a group act together, strongest among people who depend on each other",
+          "correct": true,
+          "feedback": "Yes. It is often translated group feeling or social cohesion."
+        },
+        {
+          "label": "The luxury of city life",
+          "correct": false,
+          "feedback": "Luxury is what wears ʿaṣabiyya away."
+        },
+        {
+          "label": "A tax on nomads",
+          "correct": false,
+          "feedback": "It is a social bond, not a tax."
+        }
+      ]
+    }
   }
 }

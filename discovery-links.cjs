@@ -3,13 +3,13 @@
 const guideReadings={
  'land-work-and-pay':['herders-and-farmers','harappan-city','langar-and-caste','caste-and-cosmic-body'],
  'women-and-power':['gargi-and-women-philosophers','plato-myth-of-metals','can-everyone-be-wrong','menstruation-and-religion','what-we-wear','mary-in-two-scriptures'],
- 'ancient-evidence':['megasthenes-indica','heliodorus-pillar','ptahhotep-and-maat','what-stories-can-tell-us-about-the-past','ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
+ 'ancient-evidence':['ibn-khaldun-muqaddimah','megasthenes-indica','heliodorus-pillar','ptahhotep-and-maat','what-stories-can-tell-us-about-the-past','ancestry','harappans-and-indo-aryans','madurai-haplogroups','historian-frame','ajivika-name-in-stone'],
  'duty-and-departure':['epictetus-and-the-gita','guardians-of-the-dead','akan-person-and-community','the-person-you-forgot-to-count','a-father-a-son-and-a-missing-word','nietzsche-on-good-and-evil','kant-on-promises','atma-and-the-soul','brahman-and-vedanta','self','what-is-emptiness','nirvana-and-emptiness','justice-after-death','four-aims','jain-vows','patanjali-eight-limbs','samkhya-dancer','yoga-in-the-gita','kashmir-shaiva-recognition'],
- 'texts-on-the-move':['itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
- 'science-and-scripture':['pyrrho-and-the-naked-sages','socrates-and-the-buddha','zera-yacob-hatata','yoruba-ori','a-word-for-what-keeps-you-warm','leibniz-why-anything-at-all','carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
+ 'texts-on-the-move':['biruni-kitab-al-hind','itihasa','texts-in-context','nichiren','singing-kabir','lingayat-vachanas'],
+ 'science-and-scripture':['ghazali-and-ibn-rushd-on-cause','ibn-sina-floating-man','pyrrho-and-the-naked-sages','socrates-and-the-buddha','zera-yacob-hatata','yoruba-ori','a-word-for-what-keeps-you-warm','leibniz-why-anything-at-all','carvaka-lokayata','early-sceptics-king','the-elephant-that-wasnt-there','when-smoke-is-evidence','indian-rationalists'],
  'ritual-birth-and-rule':['ambedkar-and-periyar-on-conversion','authority','karna-debt','food-boundaries','sanatan-dharma','caste-and-cosmic-body','the-name-hinduism','jain-many-sidedness','langar-and-caste','what-rama-ate','the-hour-before-sunset','when-the-season-changes','what-the-smoke-left-behind','what-did-they-mean-by-bhang','what-was-in-the-soma-cup','what-is-in-the-cup'],
  'fields-roads-and-water':['what-you-leave-in-the-field'],
- 'religion-across-borders':['muziris-and-the-red-sea','malik-ambar-and-the-siddis','what-an-icon-can-show','the-cow-who-asked-for-help','the-earthworm-under-london','sarna-sacred-grove','santal-jaher-than','cochin-copper-plates','naga-baptist-christianity','islamic-legal-reasoning','rabbinic-disagreement','carpenter-from-nazareth','sarna-census-code','sugar-in-the-milk'],
+ 'religion-across-borders':['akbar-house-of-worship','dara-shikoh-two-seas','muziris-and-the-red-sea','malik-ambar-and-the-siddis','what-an-icon-can-show','the-cow-who-asked-for-help','the-earthworm-under-london','sarna-sacred-grove','santal-jaher-than','cochin-copper-plates','naga-baptist-christianity','islamic-legal-reasoning','rabbinic-disagreement','carpenter-from-nazareth','sarna-census-code','sugar-in-the-milk'],
 };
 const termRefs={
  'navayana':['ambedkar-and-periyar-on-conversion'],

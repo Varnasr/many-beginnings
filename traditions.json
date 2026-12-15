@@ -139,13 +139,19 @@
   {
     "id": "islamic",
     "name": "Islamic Traditions",
-    "intro": "A legal argument and a devotional text ask different things of their readers. Follow the sources jurists use to answer a new question, then see what a vernacular tradition can tell us about its own audience.",
+    "intro": "A legal argument, a devotional song, a philosopher’s thought experiment and a historian’s theory ask different things of their readers. Follow jurists, Sufis, philosophers and Mughal courts through their own sources.",
     "essays": [
       "when-the-witness-is-family",
       "mary-in-two-scriptures",
       "islamic-legal-reasoning",
       "islam-dakhani-deccan",
-      "listening-at-nizamuddin"
+      "listening-at-nizamuddin",
+      "biruni-kitab-al-hind",
+      "ibn-sina-floating-man",
+      "ghazali-and-ibn-rushd-on-cause",
+      "ibn-khaldun-muqaddimah",
+      "akbar-house-of-worship",
+      "dara-shikoh-two-seas"
     ],
     "related": [
       "what-you-leave-in-the-field",
