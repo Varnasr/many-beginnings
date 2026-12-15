@@ -829,6 +829,48 @@
       "A worn wooden panel stands near bowls of pigment and a small lamp.",
       900,
       600
+    ],
+    "ptahhotep-and-maat": [
+      "art/ptahhotep-and-maat.webp",
+      "A partly unrolled papyrus scroll in hieratic script beside a scribe’s palette and reed pens.",
+      560,
+      400
+    ],
+    "muziris-and-the-red-sea": [
+      "art/muziris-and-the-red-sea.webp",
+      "A large storage jar spilling black peppercorns in a ruined courtyard by the Red Sea.",
+      560,
+      400
+    ],
+    "zera-yacob-hatata": [
+      "art/zera-yacob-hatata.webp",
+      "A book of Psalms and a clay pot on a stone ledge in a cave above a highland river valley.",
+      560,
+      400
+    ],
+    "akan-person-and-community": [
+      "art/akan-person-and-community.webp",
+      "Hand-stamped cloth with a crocodile symbol beside a carved stamp and a bowl of dye.",
+      560,
+      400
+    ],
+    "yoruba-ori": [
+      "art/yoruba-ori.webp",
+      "A carved wooden divination tray dusted with powder, a divination chain and palm nuts on a mat.",
+      560,
+      400
+    ],
+    "malik-ambar-and-the-siddis": [
+      "art/malik-ambar-and-the-siddis.webp",
+      "Sunlight through a carved stone lattice window of intertwined trees in a mosque.",
+      560,
+      400
+    ],
+    "guardians-of-the-dead": [
+      "art/guardians-of-the-dead.webp",
+      "A dog sitting at the foot of stone steps by a misty river, an empty ferry boat at the bank.",
+      560,
+      400
     ]
   }
 }

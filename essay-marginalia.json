@@ -7134,5 +7134,231 @@
       "tone": "distinction",
       "note": "Gregory's attack on ownership was rare and strong, and was not a plan for legal abolition."
     }
+  ],
+  "ptahhotep-and-maat": [
+    {
+      "tone": "evidence",
+      "note": "The copy is old; the text may be older, and its scene older still."
+    },
+    {
+      "tone": "distinction",
+      "note": "A famous name in the frame does not tell us who wrote the words."
+    },
+    {
+      "tone": "implication",
+      "note": "Wisdom is placed among the lowest-paid workers in the household."
+    },
+    {
+      "tone": "evidence",
+      "note": "Maat is tied to the beginning of the ordered world."
+    },
+    {
+      "tone": "implication",
+      "note": "Being heard is treated as part of justice, not a courtesy."
+    },
+    {
+      "tone": "implication",
+      "note": "Listening is how an office survives from father to son."
+    },
+    {
+      "tone": "distinction",
+      "note": "Likeness in ideas is not evidence that two cultures met."
+    }
+  ],
+  "muziris-and-the-red-sea": [
+    {
+      "tone": "evidence",
+      "note": "Names in Indian scripts show who travelled as well as what was traded."
+    },
+    {
+      "tone": "evidence",
+      "note": "The two sides of one sheet record the money and the goods."
+    },
+    {
+      "tone": "distinction",
+      "note": "These totals rest on restoring damaged numbers."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Tamil poem confirms the trade from the Indian side."
+    },
+    {
+      "tone": "evidence",
+      "note": "Pepper does not grow in Egypt, so the jar is direct evidence of import."
+    },
+    {
+      "tone": "implication",
+      "note": "Kerala met the Mediterranean through trade before religion or empire."
+    },
+    {
+      "tone": "evidence",
+      "note": "The guide lists coin first among the goods brought to Muziris."
+    },
+    {
+      "tone": "distinction",
+      "note": "Each source answers a different question, and none gives the whole picture."
+    }
+  ],
+  "zera-yacob-hatata": [
+    {
+      "tone": "evidence",
+      "note": "Hatata means inquiry, and the text dates itself to its author’s old age."
+    },
+    {
+      "tone": "implication",
+      "note": "Reason is presented as God’s gift and so as something God wants used."
+    },
+    {
+      "tone": "evidence",
+      "note": "Equality in marriage is stated outright, not inferred."
+    },
+    {
+      "tone": "implication",
+      "note": "The claim of equality rests on all humans being created with intelligence."
+    },
+    {
+      "tone": "distinction",
+      "note": "The forgery thesis is a scholarly argument, not a settled finding."
+    },
+    {
+      "tone": "evidence",
+      "note": "New archival work dates the first accusation to the 1850s mission."
+    }
+  ],
+  "akan-person-and-community": [
+    {
+      "tone": "implication",
+      "note": "The symbol joins separate heads to a shared interest."
+    },
+    {
+      "tone": "distinction",
+      "note": "Not being a person is a moral judgement, not a biological claim."
+    },
+    {
+      "tone": "implication",
+      "note": "No one enters the world alone; the town is there first."
+    },
+    {
+      "tone": "distinction",
+      "note": "On this view personhood is a status that grows."
+    },
+    {
+      "tone": "distinction",
+      "note": "Wiredu separates basic respect from fuller personhood."
+    },
+    {
+      "tone": "implication",
+      "note": "Gyekye wants rights that no community grants or removes."
+    },
+    {
+      "tone": "evidence",
+      "note": "Wiredu tested inherited concepts by trying to state them in Akan."
+    },
+    {
+      "tone": "distinction",
+      "note": "Philosophy belongs to individuals who argue, not to a whole people."
+    },
+    {
+      "tone": "distinction",
+      "note": "Similar words for the self can hide different questions."
+    }
+  ],
+  "yoruba-ori": [
+    {
+      "tone": "evidence",
+      "note": "The verses are learned by heart, and the corpus keeps growing."
+    },
+    {
+      "tone": "evidence",
+      "note": "The choice of a head is placed before birth."
+    },
+    {
+      "tone": "implication",
+      "note": "Conduct at the moment of choosing shapes the head received."
+    },
+    {
+      "tone": "distinction",
+      "note": "Potential is distinguished from what a person does with it."
+    },
+    {
+      "tone": "distinction",
+      "note": "Knowledge is kept for what one has witnessed oneself."
+    },
+    {
+      "tone": "distinction",
+      "note": "The line falls where Nyāya draws it, but the answer differs."
+    },
+    {
+      "tone": "implication",
+      "note": "Destiny sets terms that a person still has to live out."
+    }
+  ],
+  "malik-ambar-and-the-siddis": [
+    {
+      "tone": "evidence",
+      "note": "The painting records Mughal fear, not an actual death."
+    },
+    {
+      "tone": "evidence",
+      "note": "His origins are reconstructed from later histories and scholarship."
+    },
+    {
+      "tone": "evidence",
+      "note": "For a quarter century the kingdom was his to run."
+    },
+    {
+      "tone": "implication",
+      "note": "The tactics outlived him in the Maratha wars."
+    },
+    {
+      "tone": "evidence",
+      "note": "A former slave’s mosque became a city’s emblem."
+    },
+    {
+      "tone": "distinction",
+      "note": "Census counts and other estimates differ widely."
+    },
+    {
+      "tone": "evidence",
+      "note": "The island fort’s origins are told by local histories."
+    },
+    {
+      "tone": "implication",
+      "note": "Most people moved by the trade left no record of their names."
+    }
+  ],
+  "guardians-of-the-dead": [
+    {
+      "tone": "evidence",
+      "note": "The dogs guard the road the dead must travel."
+    },
+    {
+      "tone": "implication",
+      "note": "Death himself teaches what lies beyond his power."
+    },
+    {
+      "tone": "implication",
+      "note": "The five messengers are reminders the living can still heed."
+    },
+    {
+      "tone": "evidence",
+      "note": "Yama’s name travelled with Buddhism into Chinese and Japanese courts."
+    },
+    {
+      "tone": "evidence",
+      "note": "The weighing scene ties the afterlife to a moral standard."
+    },
+    {
+      "tone": "distinction",
+      "note": "A familiar custom and the myth that explains it can have separate histories."
+    },
+    {
+      "tone": "distinction",
+      "note": "The great cat protects the sun, not the gate of the dead."
+    },
+    {
+      "tone": "implication",
+      "note": "Dogs live between household and wild, the line death crosses."
+    }
   ]
 }

@@ -230,5 +230,25 @@
       "carpenter-from-nazareth",
       "the-books-ethiopia-kept"
     ]
+  },
+  {
+    "id": "african",
+    "name": "Egyptian and African Traditions",
+    "intro": "Read an Egyptian teaching on right order, follow the pepper trade from Kerala to the Nile, and meet Ethiopian, Akan and Yoruba thinkers on reason, personhood and destiny. Then turn to the Africans who shaped the history of the Deccan and Gujarat.",
+    "essays": [
+      "ptahhotep-and-maat",
+      "muziris-and-the-red-sea",
+      "the-books-ethiopia-kept",
+      "zera-yacob-hatata",
+      "akan-person-and-community",
+      "yoruba-ori",
+      "malik-ambar-and-the-siddis",
+      "guardians-of-the-dead"
+    ],
+    "related": [
+      "syriac-kerala",
+      "cochin-copper-plates",
+      "justice-after-death"
+    ]
   }
 ]
