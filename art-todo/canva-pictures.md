@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 59, for the Confucian and Daoist essays, are still to do.
+Status: pictures 1 to 50 are in. Pictures 51 to 64, for the Confucian, Daoist and Shinto essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The fifty-nine
+## The sixty-four
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -90,6 +90,11 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 57 | `laozi-goes-west` | `MAHd4ErqnQo` | https://www.canva.com/M/MAHd4ErqnQo | `docs/art/laozi-goes-west.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 58 | `bogar-and-the-elixir` | `MAHd4J56TLU` | https://www.canva.com/M/MAHd4J56TLU | `docs/art/bogar-and-the-elixir.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 59 | `vastu-and-feng-shui` | `MAHd4JAAw-g` | https://www.canva.com/M/MAHd4JAAw-g | `docs/art/vastu-and-feng-shui.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 60 | `sarasvati-and-benten` | `MAHd4WEZIX8` | https://www.canva.com/M/MAHd4WEZIX8 | `docs/art/sarasvati-and-benten.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 61 | `bodhisena-and-the-great-buddha` | `MAHd4aghNHs` | https://www.canva.com/M/MAHd4aghNHs | `docs/art/bodhisena-and-the-great-buddha.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 62 | `ise-and-puri-renewal` | `MAHd4fedsF8` | https://www.canva.com/M/MAHd4fedsF8 | `docs/art/ise-and-puri-renewal.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 63 | `radhabinod-pal-and-yasukuni` | `MAHd4ZKff4E` | https://www.canva.com/M/MAHd4ZKff4E | `docs/art/radhabinod-pal-and-yasukuni.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 64 | `indian-gods-in-japan` | `MAHd4SC2qnk` | https://www.canva.com/M/MAHd4SC2qnk | `docs/art/indian-gods-in-japan.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -154,3 +159,8 @@ Also stored in `artwork.json` under `pending`.
 - `laozi-goes-west`: An old man riding an ox through a mountain gateway toward the west, watched by a gatekeeper holding a bundle of bamboo slips.
 - `bogar-and-the-elixir`: A South Indian hilltop temple with a carved tower above a long flight of steps at dusk, with an alchemist’s clay vessels and a small furnace in the foreground.
 - `vastu-and-feng-shui`: A house plan drawn as a square grid beside a round compass disc with rings, both laid on a table under a window.
+- `sarasvati-and-benten`: A goddess in flowing robes playing a lute on a rock beside the sea, a red shrine gate standing in the water behind her.
+- `bodhisena-and-the-great-buddha`: A monk on a high wooden scaffold painting the eyes of an enormous bronze Buddha, with a crowd of monks below holding a long cord.
+- `ise-and-puri-renewal`: Two identical thatched wooden shrines side by side, one fresh and pale, one weathered grey, among tall cedar trees.
+- `radhabinod-pal-and-yasukuni`: An elderly Indian judge in a dark suit seated at a long tribunal bench with stacks of papers, in a wood-panelled hall.
+- `indian-gods-in-japan`: A small Japanese temple altar heaped with white daikon radishes and red bean buns, lit by lanterns.
