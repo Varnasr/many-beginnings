@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 75 are in. Pictures 76 to 82 are made in Canva and wait to be downloaded and added; 83 to 98 still need to be generated in Canva.
+Status: pictures 1 to 75 are in. Pictures 76 to 84 are made in Canva and wait to be downloaded and added; 85 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -113,8 +113,8 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 80 | `durga-puja-in-kolkata` | `MAHd5BdE2tg` | https://www.canva.com/M/MAHd5BdE2tg | `docs/art/durga-puja-in-kolkata.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 81 | `arthashastra-rediscovered` | `MAHd5KOKxug` | https://www.canva.com/M/MAHd5KOKxug | `docs/art/arthashastra-rediscovered.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 82 | `sushruta-and-the-nose` | `MAHd5IW1MlY` | https://www.canva.com/M/MAHd5IW1MlY | `docs/art/sushruta-and-the-nose.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 83 | `jai-singh-and-jantar-mantar` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/jai-singh-and-jantar-mantar.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 84 | `kerala-school-infinite-series` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kerala-school-infinite-series.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 83 | `jai-singh-and-jantar-mantar` | `MAHd5IOVkts` | https://www.canva.com/M/MAHd5IOVkts | `docs/art/jai-singh-and-jantar-mantar.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 84 | `kerala-school-infinite-series` | `MAHd5JgIqjQ` | https://www.canva.com/M/MAHd5JgIqjQ | `docs/art/kerala-school-infinite-series.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 85 | `radhanath-sikdar-and-everest` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/radhanath-sikdar-and-everest.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 86 | `todar-mal-measures-the-land` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/todar-mal-measures-the-land.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 87 | `kalhana-rajatarangini` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kalhana-rajatarangini.webp` | 560 × 400 WebP, ≤ 100 KB |
