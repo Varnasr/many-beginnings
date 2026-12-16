@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 38 are in (1 to 14 on Dec 15, 15 to 38 on Dec 16). Pictures 39 to 45, for the Jain, Sikh and Zoroastrian essays, are still to do.
+Status: pictures 1 to 38 are in (1 to 14 on Dec 15, 15 to 38 on Dec 16). Pictures 39 to 50, for the Jain, Sikh, Zoroastrian, Jewish, Adivasi and Mesopotamian essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The forty-five
+## The fifty
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -76,6 +76,11 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 43 | `bhagats-in-the-granth` | `MAHd4LI09iU` | https://www.canva.com/M/MAHd4LI09iU | `docs/art/bhagats-in-the-granth.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 44 | `gurdwara-reform-movement` | `MAHd4IVW5VI` | https://www.canva.com/M/MAHd4IVW5VI | `docs/art/gurdwara-reform-movement.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 45 | `anand-karaj-and-the-law` | `MAHd4JbghHU` | https://www.canva.com/M/MAHd4JbghHU | `docs/art/anand-karaj-and-the-law.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 46 | `bene-israel` | `MAHd4FzZZo8` | https://www.canva.com/M/MAHd4FzZZo8 | `docs/art/bene-israel.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 47 | `birsa-munda-ulgulan` | `MAHd4Od8K2A` | https://www.canva.com/M/MAHd4Od8K2A | `docs/art/birsa-munda-ulgulan.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 48 | `santal-hul-1855` | `MAHd4C7t-Cw` | https://www.canva.com/M/MAHd4C7t-Cw | `docs/art/santal-hul-1855.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 49 | `ludlul-righteous-sufferer` | `MAHd4LTElmc` | https://www.canva.com/M/MAHd4LTElmc | `docs/art/ludlul-righteous-sufferer.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 50 | `ennigaldi-museum` | `MAHd4Krxvkc` | https://www.canva.com/M/MAHd4Krxvkc | `docs/art/ennigaldi-museum.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -126,3 +131,8 @@ Also stored in `artwork.json` under `pending`.
 - `bhagats-in-the-granth`: A large handwritten book open on a cushion under a canopy, with a weaver’s shuttle and a pair of leather sandals nearby.
 - `gurdwara-reform-movement`: A heavy iron key on a ring lying on a marble step beside a pool of water, a gilded dome reflected in it.
 - `anand-karaj-and-the-law`: A long saffron scarf laid on a white sheet before a book open on a low wooden stand.
+- `bene-israel`: A small whitewashed synagogue among coconut palms near a Konkan beach, with an oil press and a wooden boat on the sand.
+- `birsa-munda-ulgulan`: A young man with a bow standing at the edge of a sal forest at dusk, villagers gathered behind him among the trees.
+- `santal-hul-1855`: A leafy sal branch passed from hand to hand along a line of villagers walking across red earth toward low hills.
+- `ludlul-righteous-sufferer`: A sick man lying on a reed mat in a mud-brick room while a priest with a bowl and a dream-like figure stand over him.
+- `ennigaldi-museum`: A row of ancient carved stones and a broken statue on a mud-brick ledge, with a clay drum covered in wedge-shaped writing beside them.

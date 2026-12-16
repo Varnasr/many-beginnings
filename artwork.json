@@ -1099,6 +1099,36 @@
       "Placeholder plate with the essay title, \"Four Rounds and a Statute\". The illustration is still to come.",
       560,
       400
+    ],
+    "bene-israel": [
+      "art/bene-israel.webp",
+      "Placeholder plate with the essay title, \"The Saturday Oil-Pressers\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "birsa-munda-ulgulan": [
+      "art/birsa-munda-ulgulan.webp",
+      "Placeholder plate with the essay title, \"Father of the Earth\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "santal-hul-1855": [
+      "art/santal-hul-1855.webp",
+      "Placeholder plate with the essay title, \"The Sal Branch and the Hul\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ludlul-righteous-sufferer": [
+      "art/ludlul-righteous-sufferer.webp",
+      "Placeholder plate with the essay title, \"I Will Praise the Lord of Wisdom\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ennigaldi-museum": [
+      "art/ennigaldi-museum.webp",
+      "Placeholder plate with the essay title, \"A Museum in an Ancient City\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1108,6 +1138,11 @@
     "who-is-a-parsi": "A white muslin shirt and a woollen cord folded on a table beside an old leather-bound legal volume.",
     "bhagats-in-the-granth": "A large handwritten book open on a cushion under a canopy, with a weaver’s shuttle and a pair of leather sandals nearby.",
     "gurdwara-reform-movement": "A heavy iron key on a ring lying on a marble step beside a pool of water, a gilded dome reflected in it.",
-    "anand-karaj-and-the-law": "A long saffron scarf laid on a white sheet before a book open on a low wooden stand."
+    "anand-karaj-and-the-law": "A long saffron scarf laid on a white sheet before a book open on a low wooden stand.",
+    "bene-israel": "A small whitewashed synagogue among coconut palms near a Konkan beach, with an oil press and a wooden boat on the sand.",
+    "birsa-munda-ulgulan": "A young man with a bow standing at the edge of a sal forest at dusk, villagers gathered behind him among the trees.",
+    "santal-hul-1855": "A leafy sal branch passed from hand to hand along a line of villagers walking across red earth toward low hills.",
+    "ludlul-righteous-sufferer": "A sick man lying on a reed mat in a mud-brick room while a priest with a bowl and a dream-like figure stand over him.",
+    "ennigaldi-museum": "A row of ancient carved stones and a broken statue on a mud-brick ledge, with a clay drum covered in wedge-shaped writing beside them."
   }
 }

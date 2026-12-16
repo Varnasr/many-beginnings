@@ -4930,5 +4930,150 @@
         }
       ]
     }
+  },
+  "bene-israel": {
+    "example": {
+      "title": "A Family That Kept One Recipe",
+      "body": [
+        "Picture a family that lost every cookbook in a flood but kept making one dish every week for generations.",
+        "When a cousin arrives with the old books, the family finds the dish in them and learns the rest. The Bene Israel kept the Sabbath, and David Rahabi brought the books."
+      ]
+    },
+    "check": {
+      "question": "What did David Rahabi of Cochin do for the Bene Israel?",
+      "options": [
+        {
+          "label": "He recognised their customs as Jewish and taught them the practices of rabbinic Judaism",
+          "correct": true,
+          "feedback": "Right. Tradition places him in the Konkan in the eighteenth century."
+        },
+        {
+          "label": "He built the first synagogue in Bombay",
+          "correct": false,
+          "feedback": "That was built by Bene Israel in Bombay in 1796."
+        },
+        {
+          "label": "He led them from India to Israel",
+          "correct": false,
+          "feedback": "The large migration to Israel came after 1948."
+        }
+      ]
+    }
+  },
+  "birsa-munda-ulgulan": {
+    "example": {
+      "title": "A Tenant Who Stops Paying",
+      "body": [
+        "A tenant who believes the land was cleared by their own grandparents may refuse to pay rent to a new owner who arrived later.",
+        "That was the Munda claim. Their families had cleared the forest, and Birsa told them the land was theirs."
+      ]
+    },
+    "check": {
+      "question": "What did the Chotanagpur Tenancy Act of 1908 do?",
+      "options": [
+        {
+          "label": "It barred the transfer of tribal land to non-tribals",
+          "correct": true,
+          "feedback": "Right. It came eight years after Birsa’s death."
+        },
+        {
+          "label": "It made Birsa’s birthday a holiday",
+          "correct": false,
+          "feedback": "That came in 2021."
+        },
+        {
+          "label": "It divided Bengal",
+          "correct": false,
+          "feedback": "That was the partition of 1905, a separate event."
+        }
+      ]
+    }
+  },
+  "santal-hul-1855": {
+    "example": {
+      "title": "Invited, Then Taxed",
+      "body": [
+        "A town that offers free land to settlers who will clear a swamp, then raises the rent once the fields are good, should expect trouble.",
+        "The Company did something like that in the Dāmin-i-koh, and the Santals remembered who had done the clearing."
+      ]
+    },
+    "check": {
+      "question": "Why had the Santals come to the Dāmin-i-koh?",
+      "options": [
+        {
+          "label": "The East India Company invited them to clear and farm the forest",
+          "correct": true,
+          "feedback": "Right. The tract was set aside in 1832."
+        },
+        {
+          "label": "They were driven there by a famine in Bengal",
+          "correct": false,
+          "feedback": "The essay describes an invitation to settle."
+        },
+        {
+          "label": "They were the original inhabitants of the hills",
+          "correct": false,
+          "feedback": "The tract was first set aside for the Paharia people."
+        }
+      ]
+    }
+  },
+  "ludlul-righteous-sufferer": {
+    "example": {
+      "title": "Doing Everything Right",
+      "body": [
+        "A patient who follows every instruction, takes every medicine and still gets worse will begin to doubt the doctors and then the idea that anyone understands the illness.",
+        "The Babylonian sufferer doubted the gods in the same way, and the poem lets his doubt stand for three tablets before it answers."
+      ]
+    },
+    "check": {
+      "question": "How is the sufferer restored in Ludlul?",
+      "options": [
+        {
+          "label": "Marduk sends dreams and an incantation priest who drives out his sickness",
+          "correct": true,
+          "feedback": "Right. The priest is named Urnindinlugga."
+        },
+        {
+          "label": "His friends argue him back to faith",
+          "correct": false,
+          "feedback": "That is closer to the later Babylonian Theodicy, a dialogue."
+        },
+        {
+          "label": "He dies and is judged in the underworld",
+          "correct": false,
+          "feedback": "He recovers and praises Marduk."
+        }
+      ]
+    }
+  },
+  "ennigaldi-museum": {
+    "example": {
+      "title": "A Grandmother’s Cabinet",
+      "body": [
+        "A grandmother who keeps old coins, a broken figurine and a letter she cannot read in a glass cabinet, with a note on each, has made a small museum.",
+        "Ennigaldi-Nanna’s rooms may have been something like that, on a royal scale."
+      ]
+    },
+    "check": {
+      "question": "What made Woolley think the rooms held a collection?",
+      "options": [
+        {
+          "label": "Objects centuries older than the building, found with a clay drum carrying old and later texts",
+          "correct": true,
+          "feedback": "Right. He read the drum as a label."
+        },
+        {
+          "label": "A sign over the door that said museum",
+          "correct": false,
+          "feedback": "No such sign was found."
+        },
+        {
+          "label": "Records of ticket sales",
+          "correct": false,
+          "feedback": "Nothing shows that visitors paid or came."
+        }
+      ]
+    }
   }
 }

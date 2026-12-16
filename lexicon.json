@@ -617,7 +617,8 @@
     "In the Oraon account discussed here, a sacred grove and a place of community worship. Some Adivasi people also use Sarna as a name for their religion. It should not be used as a blanket name for all Adivasi traditions.",
     "sarna-sacred-grove",
     "sarna-census-code",
-    "santal-jaher-than"
+    "santal-jaher-than",
+    "birsa-munda-ulgulan"
   ],
   [
     "shabbat",
@@ -1488,5 +1489,48 @@
     "Mahant",
     "The head or keeper of a shrine or monastery. Before 1925 many Sikh gurdwaras were run by hereditary mahants.",
     "gurdwara-reform-movement"
+  ],
+  [
+    "shanivar-teli",
+    "Shanivār Telī",
+    "Saturday oil-presser: the name Konkan neighbours gave the Bene Israel, who would not press oil on the Sabbath.",
+    "bene-israel"
+  ],
+  [
+    "malida",
+    "Malida",
+    "A Bene Israel thanksgiving rite with a plate of flattened rice, coconut and fruit, offered in the name of the prophet Elijah.",
+    "bene-israel"
+  ],
+  [
+    "bonga",
+    "Bonga",
+    "A spirit or deity in Munda and Santal religion, honoured with offerings at sacred groves and village shrines.",
+    "birsa-munda-ulgulan",
+    "santal-hul-1855"
+  ],
+  [
+    "ulgulan",
+    "Ulgulan",
+    "The great tumult: the Munda name for the rising led by Birsa Munda in 1899 and 1900.",
+    "birsa-munda-ulgulan"
+  ],
+  [
+    "hul",
+    "Hul",
+    "Rebellion in Santali, used above all for the Santal rising of 1855 under Sidhu and Kanhu.",
+    "santal-hul-1855"
+  ],
+  [
+    "kudurru",
+    "Kudurru",
+    "A Babylonian boundary stone, carved with the symbols of gods and a record of a land grant. One was found in Ennigaldi-Nanna’s collection at Ur.",
+    "ennigaldi-museum"
+  ],
+  [
+    "theodicy",
+    "Theodicy",
+    "An attempt to explain how gods or God can be just when innocent people suffer. A Babylonian poem of about 1000 BCE is called the Babylonian Theodicy, and Ludlul asks the same question.",
+    "ludlul-righteous-sufferer"
   ]
 ]

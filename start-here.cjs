@@ -142,6 +142,17 @@ rounds.push(
   ['anand-karaj-and-the-law','A couple walk four times around a book. A law has to say whether they are married.']
  ]
 );
+rounds.push(
+ [
+  ['bene-israel','Villagers on the Konkan coast keep one day of rest for centuries, and a visitor from Cochin tells them why.'],
+  ['birsa-munda-ulgulan','A young Munda preacher tells his people to stop paying rent, and on Christmas Eve they rise.'],
+  ['santal-hul-1855','A sal branch passes from village to village, and ten thousand people gather under two brothers.']
+ ],
+ [
+  ['ludlul-righteous-sufferer','A Babylonian noble keeps every rite and loses everything, and asks who can know the gods.'],
+  ['ennigaldi-museum','A princess in ancient Ur keeps objects that were already a thousand years old.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

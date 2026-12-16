@@ -8540,5 +8540,167 @@
       "tone": "evidence",
       "note": "States slow to frame rules."
     }
+  ],
+  "bene-israel": [
+    {
+      "tone": "evidence",
+      "note": "The founding story the community tells."
+    },
+    {
+      "tone": "evidence",
+      "note": "A name given by neighbours."
+    },
+    {
+      "tone": "implication",
+      "note": "A medieval reading that may describe them."
+    },
+    {
+      "tone": "evidence",
+      "note": "The teacher from Cochin."
+    },
+    {
+      "tone": "evidence",
+      "note": "The move to the city."
+    },
+    {
+      "tone": "evidence",
+      "note": "Two public figures."
+    },
+    {
+      "tone": "evidence",
+      "note": "The peak population in India."
+    },
+    {
+      "tone": "evidence",
+      "note": "The ruling that ended the dispute."
+    },
+    {
+      "tone": "distinction",
+      "note": "Ancestry is a separate question from faith."
+    }
+  ],
+  "birsa-munda-ulgulan": [
+    {
+      "tone": "evidence",
+      "note": "The slogan of the rising."
+    },
+    {
+      "tone": "evidence",
+      "note": "Birth date and place, with the dispute about the year."
+    },
+    {
+      "tone": "evidence",
+      "note": "His schooling."
+    },
+    {
+      "tone": "implication",
+      "note": "A religion that was also a rent strike."
+    },
+    {
+      "tone": "evidence",
+      "note": "The targets of the rising."
+    },
+    {
+      "tone": "evidence",
+      "note": "Capture and death."
+    },
+    {
+      "tone": "evidence",
+      "note": "The law that came afterwards."
+    },
+    {
+      "tone": "evidence",
+      "note": "How the state remembers him."
+    }
+  ],
+  "santal-hul-1855": [
+    {
+      "tone": "evidence",
+      "note": "The size of the gathering, as the sources give it."
+    },
+    {
+      "tone": "evidence",
+      "note": "How the day is marked now."
+    },
+    {
+      "tone": "evidence",
+      "note": "How the Santals came to the hills."
+    },
+    {
+      "tone": "evidence",
+      "note": "How fast the settlement grew."
+    },
+    {
+      "tone": "evidence",
+      "note": "The death toll, in estimates."
+    },
+    {
+      "tone": "evidence",
+      "note": "The district made after the rising."
+    },
+    {
+      "tone": "evidence",
+      "note": "The land law that followed."
+    }
+  ],
+  "ludlul-righteous-sufferer": [
+    {
+      "tone": "evidence",
+      "note": "The sufferer’s isolation, in his words."
+    },
+    {
+      "tone": "evidence",
+      "note": "The title and its other names."
+    },
+    {
+      "tone": "evidence",
+      "note": "Date and length."
+    },
+    {
+      "tone": "implication",
+      "note": "A complaint against the medicine of the day."
+    },
+    {
+      "tone": "evidence",
+      "note": "How he is saved."
+    },
+    {
+      "tone": "distinction",
+      "note": "A thanksgiving, on one reading."
+    },
+    {
+      "tone": "evidence",
+      "note": "The god the poem praises."
+    }
+  ],
+  "ennigaldi-museum": [
+    {
+      "tone": "evidence",
+      "note": "Woolley’s reading of the clay drum."
+    },
+    {
+      "tone": "distinction",
+      "note": "A common claim, worth weighing."
+    },
+    {
+      "tone": "evidence",
+      "note": "The father’s habit of digging."
+    },
+    {
+      "tone": "evidence",
+      "note": "Two objects already ancient when collected."
+    },
+    {
+      "tone": "evidence",
+      "note": "Where the rooms stood."
+    },
+    {
+      "tone": "implication",
+      "note": "Collecting required reading dead scripts."
+    },
+    {
+      "tone": "evidence",
+      "note": "The office the princess held."
+    }
   ]
 }
