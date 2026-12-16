@@ -1381,6 +1381,42 @@
       "Placeholder plate with the essay title, \"A City as Large as Rome\". The illustration is still to come.",
       560,
       400
+    ],
+    "two-zeros": [
+      "art/two-zeros.webp",
+      "Placeholder plate with the essay title, \"Two Zeros, Two Worlds\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "popol-vuh": [
+      "art/popol-vuh.webp",
+      "Placeholder plate with the essay title, \"The People Made of Maize\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "nezahualcoyotl-flower-and-song": [
+      "art/nezahualcoyotl-flower-and-song.webp",
+      "Placeholder plate with the essay title, \"Flower and Song\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "haudenosaunee-great-law": [
+      "art/haudenosaunee-great-law.webp",
+      "Placeholder plate with the essay title, \"A Tree of Peace\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "why-they-were-called-indians": [
+      "art/why-they-were-called-indians.webp",
+      "Placeholder plate with the essay title, \"The Wrong Indies\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "thoreau-and-the-gita": [
+      "art/thoreau-and-the-gita.webp",
+      "Placeholder plate with the essay title, \"Walden Water and the Ganges\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1425,6 +1461,12 @@
     "somnath-many-voices": "A stone temple on a seashore at sunset, its tall spire reflected in wet sand as waves come in.",
     "ibn-battuta-in-delhi": "A traveller in a turban and robe on horseback arriving at a great walled city gate with a tall minaret beyond.",
     "rudramadevi-of-warangal": "A great carved stone gateway standing alone in a green field under a cloudy sky.",
-    "vijayanagara-through-foreign-eyes": "Ruined stone temples and pillared halls among huge granite boulders beside a river, in warm evening light."
+    "vijayanagara-through-foreign-eyes": "Ruined stone temples and pillared halls among huge granite boulders beside a river, in warm evening light.",
+    "two-zeros": "A carved stone Maya stela with bar-and-dot numbers and a shell sign, beside a palm leaf showing a small circle for zero.",
+    "popol-vuh": "Young maize plants in a highland field at dawn, with a ball court of stone in the mist behind them.",
+    "nezahualcoyotl-flower-and-song": "Bright flowers floating on still lake water in front of distant volcanoes, with a drum resting on the bank.",
+    "haudenosaunee-great-law": "A tall white pine on a lakeshore under a clear sky, with a belt of purple and white shell beads laid on a log beneath it.",
+    "why-they-were-called-indians": "Three wooden sailing ships anchored off a white beach with palm trees, seen from the shore at morning.",
+    "thoreau-and-the-gita": "A small wooden cabin beside a frozen pond in winter, with blocks of cut ice stacked on the shore."
   }
 }

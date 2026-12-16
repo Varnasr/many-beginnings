@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 92, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra, science-and-statecraft and after-500-CE essays, are still to do; 67 to 92 still need to be generated in Canva.
+Status: pictures 1 to 50 are in. Pictures 51 to 98, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra, science-and-statecraft, after-500-CE and Americas essays, are still to do; 67 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The ninety-two
+## The ninety-eight
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -123,6 +123,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 90 | `ibn-battuta-in-delhi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ibn-battuta-in-delhi.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 91 | `rudramadevi-of-warangal` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rudramadevi-of-warangal.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 92 | `vijayanagara-through-foreign-eyes` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/vijayanagara-through-foreign-eyes.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 93 | `two-zeros` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/two-zeros.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 94 | `popol-vuh` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/popol-vuh.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 95 | `nezahualcoyotl-flower-and-song` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/nezahualcoyotl-flower-and-song.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 96 | `haudenosaunee-great-law` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/haudenosaunee-great-law.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 97 | `why-they-were-called-indians` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/why-they-were-called-indians.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 98 | `thoreau-and-the-gita` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/thoreau-and-the-gita.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -220,3 +226,9 @@ Also stored in `artwork.json` under `pending`.
 - `ibn-battuta-in-delhi`: A traveller in a turban and robe on horseback arriving at a great walled city gate with a tall minaret beyond.
 - `rudramadevi-of-warangal`: A great carved stone gateway standing alone in a green field under a cloudy sky.
 - `vijayanagara-through-foreign-eyes`: Ruined stone temples and pillared halls among huge granite boulders beside a river, in warm evening light.
+- `two-zeros`: A carved stone Maya stela with bar-and-dot numbers and a shell sign, beside a palm leaf showing a small circle for zero.
+- `popol-vuh`: Young maize plants in a highland field at dawn, with a ball court of stone in the mist behind them.
+- `nezahualcoyotl-flower-and-song`: Bright flowers floating on still lake water in front of distant volcanoes, with a drum resting on the bank.
+- `haudenosaunee-great-law`: A tall white pine on a lakeshore under a clear sky, with a belt of purple and white shell beads laid on a log beneath it.
+- `why-they-were-called-indians`: Three wooden sailing ships anchored off a white beach with palm trees, seen from the shore at morning.
+- `thoreau-and-the-gita`: A small wooden cabin beside a frozen pond in winter, with blocks of cut ice stacked on the shore.

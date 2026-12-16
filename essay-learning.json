@@ -6293,5 +6293,179 @@
         }
       ]
     }
+  },
+  "two-zeros": {
+    "example": {
+      "title": "An Empty Slot",
+      "body": [
+        "A parking lot with numbered bays shows an empty bay with a painted number and no car; the number keeps its place even when nothing is there.",
+        "A placeholder zero does the same job in a number."
+      ]
+    },
+    "check": {
+      "question": "Who gave rules for calculating with zero as a number?",
+      "options": [
+        {
+          "label": "Brahmagupta, in the seventh century",
+          "correct": true,
+          "feedback": "Right. His rule for division by zero was mistaken."
+        },
+        {
+          "label": "Fibonacci",
+          "correct": false,
+          "feedback": "Fibonacci brought the numerals to Europe in 1202."
+        },
+        {
+          "label": "The Babylonians",
+          "correct": false,
+          "feedback": "They used a placeholder but not a number zero."
+        }
+      ]
+    }
+  },
+  "popol-vuh": {
+    "example": {
+      "title": "Saving the Family Album",
+      "body": [
+        "A family forced to leave its home may grab the photo album first, because without it the children will not know who their grandparents were.",
+        "The K’iche’ nobles who wrote down the Popol Vuh were saving their album."
+      ]
+    },
+    "check": {
+      "question": "Of what material do the gods finally make successful humans in the Popol Vuh?",
+      "options": [
+        {
+          "label": "Maize",
+          "correct": true,
+          "feedback": "Right. The earlier people of mud and wood failed."
+        },
+        {
+          "label": "Clay",
+          "correct": false,
+          "feedback": "The mud people crumbled."
+        },
+        {
+          "label": "Wood",
+          "correct": false,
+          "feedback": "The wooden people forgot their makers and were destroyed."
+        }
+      ]
+    }
+  },
+  "nezahualcoyotl-flower-and-song": {
+    "example": {
+      "title": "Songs Under a Famous Name",
+      "body": [
+        "Many devotional songs sung in India carry Kabīr’s name, though scholars think some were written by later singers.",
+        "Poems attributed to Nezahualcóyotl raise the same question."
+      ]
+    },
+    "check": {
+      "question": "Why do scholars doubt that Nezahualcóyotl wrote all the poems attributed to him?",
+      "options": [
+        {
+          "label": "They survive only in collections made after the conquest, and some ideas look European",
+          "correct": true,
+          "feedback": "Right. The main sources date from the 1580s and later."
+        },
+        {
+          "label": "They are written in Spanish",
+          "correct": false,
+          "feedback": "They are in Nahuatl, in the Latin alphabet."
+        },
+        {
+          "label": "He is known to have been illiterate",
+          "correct": false,
+          "feedback": "Nothing in the sources says so."
+        }
+      ]
+    }
+  },
+  "haudenosaunee-great-law": {
+    "example": {
+      "title": "A Housing Society by Agreement",
+      "body": [
+        "A housing society where every wing must agree before anything changes is slow, but no wing is ever outvoted.",
+        "The Haudenosaunee council works on that principle."
+      ]
+    },
+    "check": {
+      "question": "Who chose the chiefs under the Great Law?",
+      "options": [
+        {
+          "label": "Senior women of the clans",
+          "correct": true,
+          "feedback": "Right. They could also remove chiefs who failed."
+        },
+        {
+          "label": "All adult men by vote",
+          "correct": false,
+          "feedback": "Chiefs were chosen within clans by senior women."
+        },
+        {
+          "label": "The British crown",
+          "correct": false,
+          "feedback": "The law is far older than British settlement."
+        }
+      ]
+    }
+  },
+  "why-they-were-called-indians": {
+    "example": {
+      "title": "A Wrong Label That Sticks",
+      "body": [
+        "A street can keep a name taken from a shop that closed decades ago, long after anyone remembers why.",
+        "‘Indians’ for the peoples of the Americas has outlasted the mistake that created it by five centuries."
+      ]
+    },
+    "check": {
+      "question": "Why did Columbus call the people he met ‘Indians’?",
+      "options": [
+        {
+          "label": "He believed he had reached the Indies of Asia",
+          "correct": true,
+          "feedback": "Right. He underestimated the size of the earth."
+        },
+        {
+          "label": "They called themselves Indians",
+          "correct": false,
+          "feedback": "They had their own names, such as Taíno."
+        },
+        {
+          "label": "The name comes from ‘en Dios’",
+          "correct": false,
+          "feedback": "That phrase does not appear in Columbus’s writings."
+        }
+      ]
+    }
+  },
+  "thoreau-and-the-gita": {
+    "example": {
+      "title": "A Book Passed Hand to Hand",
+      "body": [
+        "A book lent by a teacher to a student may reach the student’s friends abroad, and come back years later with notes in the margins.",
+        "The Gītā and Civil Disobedience travelled like that between India and America."
+      ]
+    },
+    "check": {
+      "question": "Where did Gandhi read Civil Disobedience?",
+      "options": [
+        {
+          "label": "In prison in South Africa",
+          "correct": true,
+          "feedback": "Right. He later called its logic unanswerable."
+        },
+        {
+          "label": "At Walden Pond",
+          "correct": false,
+          "feedback": "Gandhi never visited Walden."
+        },
+        {
+          "label": "In Calcutta",
+          "correct": false,
+          "feedback": "He read it during his South African campaigns."
+        }
+      ]
+    }
   }
 }

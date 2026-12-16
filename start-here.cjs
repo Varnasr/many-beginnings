@@ -231,6 +231,16 @@ rounds.push(
   ['vijayanagara-through-foreign-eyes','A Portuguese visitor calls a Deccan city as large as Rome; fifty years later it is a ruin.']
  ]
 );
+rounds.push(
+ [
+  ['two-zeros','A shell carved on a Maya stone and a small circle in Gwalior both mean nothing, in two worlds.'],
+  ['popol-vuh','The gods try to make people from mud and from wood before they get it right with maize.'],
+  ['nezahualcoyotl-flower-and-song','A king of Texcoco asks whether anything lasts on earth, and answers in flower and song.'],
+  ['haudenosaunee-great-law','Five warring nations bury their weapons under a tree and agree to decide by consensus.'],
+  ['why-they-were-called-indians','A captain lands in the Bahamas in 1492, sure he has reached India, and names everyone wrongly.'],
+  ['thoreau-and-the-gita','An American reads the Gītā by a frozen pond, and his essay reaches Gandhi in a South African jail.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

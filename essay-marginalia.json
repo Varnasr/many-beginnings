@@ -10454,5 +10454,241 @@
       "tone": "evidence",
       "note": "World Heritage."
     }
+  ],
+  "two-zeros": [
+    {
+      "tone": "evidence",
+      "note": "The Maya zero."
+    },
+    {
+      "tone": "distinction",
+      "note": "A placeholder only."
+    },
+    {
+      "tone": "evidence",
+      "note": "Ptolemy’s sign."
+    },
+    {
+      "tone": "distinction",
+      "note": "Before the Maya?"
+    },
+    {
+      "tone": "evidence",
+      "note": "Śūnya."
+    },
+    {
+      "tone": "implication",
+      "note": "Zero as a number."
+    },
+    {
+      "tone": "evidence",
+      "note": "The oldest dated zero."
+    },
+    {
+      "tone": "evidence",
+      "note": "Gwalior."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Bakhshali manuscript."
+    },
+    {
+      "tone": "evidence",
+      "note": "Into Arabic."
+    },
+    {
+      "tone": "evidence",
+      "note": "Into Europe."
+    }
+  ],
+  "popol-vuh": [
+    {
+      "tone": "evidence",
+      "note": "Found in Chicago."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the book is."
+    },
+    {
+      "tone": "evidence",
+      "note": "Written down after the conquest."
+    },
+    {
+      "tone": "evidence",
+      "note": "Ximénez’s copy."
+    },
+    {
+      "tone": "evidence",
+      "note": "The name."
+    },
+    {
+      "tone": "evidence",
+      "note": "Three tries at people."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Hero Twins."
+    },
+    {
+      "tone": "evidence",
+      "note": "The 1861 edition."
+    },
+    {
+      "tone": "evidence",
+      "note": "A living reader."
+    },
+    {
+      "tone": "evidence",
+      "note": "National heritage."
+    }
+  ],
+  "nezahualcoyotl-flower-and-song": [
+    {
+      "tone": "evidence",
+      "note": "Birth, death and exile."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Triple Alliance."
+    },
+    {
+      "tone": "evidence",
+      "note": "King of Texcoco."
+    },
+    {
+      "tone": "evidence",
+      "note": "The aqueduct."
+    },
+    {
+      "tone": "evidence",
+      "note": "The poems’ themes."
+    },
+    {
+      "tone": "distinction",
+      "note": "Who wrote them?"
+    },
+    {
+      "tone": "distinction",
+      "note": "The sources and their bias."
+    },
+    {
+      "tone": "evidence",
+      "note": "The sages."
+    }
+  ],
+  "haudenosaunee-great-law": [
+    {
+      "tone": "evidence",
+      "note": "What the law is."
+    },
+    {
+      "tone": "evidence",
+      "note": "Five nations, then six."
+    },
+    {
+      "tone": "distinction",
+      "note": "When it began."
+    },
+    {
+      "tone": "evidence",
+      "note": "How chiefs were chosen."
+    },
+    {
+      "tone": "evidence",
+      "note": "Wampum."
+    },
+    {
+      "tone": "implication",
+      "note": "The influence thesis."
+    },
+    {
+      "tone": "evidence",
+      "note": "Congress’s resolution."
+    },
+    {
+      "tone": "distinction",
+      "note": "The critics."
+    }
+  ],
+  "why-they-were-called-indians": [
+    {
+      "tone": "evidence",
+      "note": "Columbus’s mistake."
+    },
+    {
+      "tone": "evidence",
+      "note": "The West Indies."
+    },
+    {
+      "tone": "evidence",
+      "note": "India on a 1492 globe."
+    },
+    {
+      "tone": "distinction",
+      "note": "A false etymology."
+    },
+    {
+      "tone": "distinction",
+      "note": "Another one."
+    },
+    {
+      "tone": "evidence",
+      "note": "A label that stuck."
+    },
+    {
+      "tone": "evidence",
+      "note": "Objections."
+    },
+    {
+      "tone": "evidence",
+      "note": "Choosing American Indian."
+    },
+    {
+      "tone": "evidence",
+      "note": "A census survey."
+    },
+    {
+      "tone": "evidence",
+      "note": "The census category."
+    },
+    {
+      "tone": "evidence",
+      "note": "Canada’s terms."
+    },
+    {
+      "tone": "evidence",
+      "note": "Abya Yala."
+    }
+  ],
+  "thoreau-and-the-gita": [
+    {
+      "tone": "evidence",
+      "note": "Walden and the Ganges."
+    },
+    {
+      "tone": "evidence",
+      "note": "The ice trade."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Gītā admired."
+    },
+    {
+      "tone": "evidence",
+      "note": "A yogi at rare intervals."
+    },
+    {
+      "tone": "evidence",
+      "note": "Living on rice."
+    },
+    {
+      "tone": "evidence",
+      "note": "Civil Disobedience published."
+    },
+    {
+      "tone": "evidence",
+      "note": "Gandhi reads Thoreau."
+    }
   ]
 }

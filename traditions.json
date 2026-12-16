@@ -352,5 +352,24 @@
       "kant-on-promises",
       "gargi-and-women-philosophers"
     ]
+  },
+  {
+    "id": "americas",
+    "name": "Traditions of the Americas",
+    "intro": "Read a Maya zero beside an Indian one, the K’iche’ book of creation, the poems of a king of Texcoco and the Haudenosaunee law of peace. Then follow the word ‘Indian’ across the Atlantic, and the Gītā to Walden Pond.",
+    "essays": [
+      "two-zeros",
+      "popol-vuh",
+      "nezahualcoyotl-flower-and-song",
+      "haudenosaunee-great-law",
+      "why-they-were-called-indians",
+      "thoreau-and-the-gita"
+    ],
+    "related": [
+      "gilgamesh-and-manus-flood",
+      "the-name-hinduism",
+      "yoga-in-the-gita",
+      "guardians-of-the-dead"
+    ]
   }
 ]

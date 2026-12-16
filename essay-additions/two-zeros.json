@@ -1,0 +1,63 @@
+{
+  "slug": "two-zeros",
+  "tag": "Science and Scripture",
+  "homeSubject": "science",
+  "short": "Two zeros",
+  "title": "Two Zeros, Two Worlds",
+  "deck": "The Maya wrote a zero in their Long Count dates by 36 BCE; Indian mathematicians wrote śūnya and, with Brahmagupta in the seventh century, gave zero rules as a number. Only the Indian zero, carried through Arabic as ṣifr and to Europe by Fibonacci in 1202, reached the rest of the world.",
+  "searchTerms": "zero Maya Long Count shell glyph Chiapa de Corzo Stela 2 36 BCE Olmec base twenty Babylonian placeholder Ptolemy Almagest Pingala shunya Brahmagupta Brahmasphutasiddhanta rules for zero negative numbers Sambor inscription 683 Khmer Gwalior 876 Bakhshali manuscript radiocarbon al-Khwarizmi sifr cipher Fibonacci Liber Abaci 1202 Hindu-Arabic numerals Diego de Landa 1562 independent invention",
+  "body": [
+    "In the rainforest of Chiapas in southern Mexico, at a site called Chiapa de Corzo, archaeologists found a broken stone monument, a stela, carved with a row of bars and dots. It was a date in the Long Count, the calendar that the peoples of Mesoamerica used to count the days since a starting point in the deep past. To write such a date, the carvers needed a way to show that one of the places in the count was empty. They had one, and it was in use on the other side of the world from India, with no contact between the two, centuries before any surviving Indian inscription shows a zero.",
+    "<mark>Zero was part of the Maya number system and of the Long Count calendar, written with a glyph shaped like a shell; the earliest Long Count date known is 36 BCE, on Stela 2 at Chiapa de Corzo.</mark> [1] India’s zero, which travelled through the Arab world to Europe and became the zero we use today, has a separate history. This essay sets the two side by side, to ask what a zero is, why two civilisations needed one, and why only one of them reached the rest of the world.",
+    "## What is a zero?",
+    "The word zero covers two ideas that are easy to confuse. One is a placeholder: a mark that shows an empty place in a number written by position, so that 205 is not confused with 25. The other is a number in its own right, something that can be added, subtracted and multiplied, with rules of its own. Many systems had the first without the second. Only a few treated zero as a number.",
+    "<mark>The Babylonians used a space as a placeholder in their base-sixty system by the middle of the second millennium BCE, and by about 300 BCE they used a punctuation mark for it, but they did not treat it as a number.</mark> [1] <mark>The Greeks had no symbol for zero, though Ptolemy used one around 150 CE in the Almagest for his tables.</mark> [1] A placeholder answers a practical problem of writing. A number zero answers a different question, about what nothing is and how it behaves.",
+    "## The Maya zero",
+    "The choice of twenty is often explained by counting on fingers and toes, as ten is by fingers alone. The Maya and their neighbours wrote numbers in base twenty, with dots for ones, bars for fives and a special sign for zero, stacking the places vertically. Their calendar counted days in units of twenty days, 360 days, 7,200 days and so on, and a date was a string of these counts from a starting day in 3114 BCE. A zero was needed whenever a place in the count was empty, and the Maya wrote it, often as a shell.",
+    "An example makes the system clear. To write twenty, a Maya scribe put a single dot in the upper place, meaning one twenty, and a shell in the lower place, meaning no ones. To write twenty-five, the scribe put a dot above and a bar below. Without the shell, twenty and one would look the same. The logic is exactly that of our own numbers, where the zero in 20 tells us that the 2 stands for twos of ten, though the Maya counted in twenties.",
+    "<mark>Zero may have been invented in the Americas before the Maya, perhaps by the Olmecs, though this is not confirmed.</mark> [1] The Long Count was used across southern Mexico and Central America for more than a thousand years, carved on stelae that recorded the births, accessions and wars of kings. Maya scribes did arithmetic with their numbers in the bark-paper books that the Spanish later burned, and the few surviving books include tables of the movements of Venus and of eclipses computed with great precision. The best known of them, now kept in Dresden, tracks the cycle of Venus over many years and corrects its own small errors, a piece of long-term calculation that needed a reliable way of writing large numbers.",
+    "The Maya zero was a working tool of astronomers and calendar priests, essential for the long calculations of their calendar. Whether they treated it as a number in the full sense, with rules for its arithmetic, is harder to say, since so few of their writings survive. What is certain is that they wrote it and used it in positional numbers, which is more than the Greeks or Romans ever did.",
+    "## The Indian zero",
+    "<mark>The grammarian Piṅgala, around the third or second century BCE, used the Sanskrit word śūnya, empty, for zero, the earliest known explicit reference to it.</mark> [1] Indian mathematics used a decimal place-value system with nine digits and a zero, and by the early centuries CE astronomers were writing large numbers with it. The word śūnya also had a long history in Buddhist philosophy, where śūnyatā, emptiness, was a central idea, and some historians have wondered whether the philosophical idea helped the mathematical one, though the evidence for such a link is slight.",
+    "<mark>In the seventh century Brahmagupta, in his Brāhmasphuṭasiddhānta, gave rules for calculating with zero, among them that zero added to zero is zero; his rule for division by zero was mistaken.</mark> [1] This is the decisive step. Brahmagupta treats zero as a number like any other, with rules for adding, subtracting, multiplying and dividing it, and he gives rules for negative numbers too, which he calls debts, beside positive numbers, which he calls fortunes.",
+    "The earliest firmly dated written zero in the Indian system comes from outside India. <mark>An inscription of 683 at Sambor in Cambodia writes the number 605 with a zero in Khmer numerals, the oldest firmly dated decimal use of zero.</mark> [1] <mark>In India itself, an inscription of 876 at Gwalior shows zero as a small circle.</mark> [1] <mark>The Bakhshali manuscript, found in a field near Peshawar in 1881, uses a dot for zero, and radiocarbon dating places its leaves between about 799 and 1102.</mark> [1]",
+    "## How one zero travelled",
+    "<mark>Al-Khwārizmī explained the Indian numerals, zero included, in a book written around 825, and in 976 a writer named Muḥammad ibn Aḥmad described a small circle called ṣifr used to keep the places in a number.</mark> [1] Ṣifr, the Arabic for empty, is a translation of śūnya, and from it come both the English word cipher and, through Italian, the word zero. Arab and Persian mathematicians developed the Indian system further and used it across the Islamic world.",
+    "<mark>Fibonacci introduced the Hindu-Arabic numerals to European mathematics in 1202.</mark> [1] His Liber Abaci showed merchants how much easier it was to calculate with the new numerals than with Roman ones, and over the following centuries the system replaced Roman numerals in commerce, banking, science and finally everyday use across Europe. The zero that every child learns today is the Indian zero, carried by Arab scholars and Italian merchants.",
+    "## Why only one travelled",
+    "The Maya zero stayed in Mesoamerica. The Americas had no contact with Asia or Europe until 1492, and when the Spanish arrived they saw Maya writing and numbers as works of idolatry. Bishop Diego de Landa burned Maya books in Yucatán in 1562, and only four Maya books are known to survive. Maya communities in the highlands of Guatemala kept parts of the old calendar alive, and daykeepers there still count the 260-day ritual cycle. The knowledge of the Long Count faded, and the zero glyph was forgotten until scholars began to decipher the inscriptions in the nineteenth and twentieth centuries.",
+    "The Indian zero, by contrast, sat at the centre of a network of trade and learning that ran from Southeast Asia to the Mediterranean. It travelled with merchants and astronomers, was translated into Arabic and Latin, and became part of the common stock of Eurasian mathematics. Its success owed as much to the roads it could travel as to its own merits. Had a Maya astronomer and an Indian one ever met, they would have recognised each other’s zeros at once, though they counted in different bases and wrote in different signs.",
+    "## Why it matters",
+    "The story of the two zeros is a story of independent invention. Two civilisations, with no contact, faced the same problem of writing large numbers by position and solved it in the same way, with a sign for nothing. That says something important about the logic of numbers themselves, which leads different peoples to the same place when they work on the same problems.",
+    "It also complicates the pride that both Mexico and India take in their zeros. Neither was the only one, and the Babylonians had a placeholder long before either. What India can claim is the zero as a number, with Brahmagupta’s rules, and the system that became the world’s. What the Maya can claim is a zero of their own, used with skill in a calendar of great precision, and lost through conquest. Both deserve to be remembered."
+  ],
+  "links": [
+    "who-covered-the-sun",
+    "kerala-school-infinite-series",
+    "what-is-emptiness",
+    "biruni-kitab-al-hind",
+    "jai-singh-and-jantar-mantar",
+    "indus-signs"
+  ],
+  "sources": [
+    [
+      "‘0’, Wikipedia, on the history of zero in Mesopotamia, the Americas, India and beyond",
+      "https://en.wikipedia.org/wiki/0"
+    ]
+  ],
+  "diagram": {
+    "kind": "compare",
+    "title": "Two zeros",
+    "caption": "The Maya zero and the Indian zero.",
+    "items": [
+      {
+        "label": "Maya",
+        "text": "Base twenty; a shell glyph in calendar dates by 36 BCE; stayed in Mesoamerica."
+      },
+      {
+        "label": "Indian",
+        "text": "Base ten; śūnya; rules as a number by Brahmagupta; carried to the world as ṣifr."
+      }
+    ]
+  }
+}
