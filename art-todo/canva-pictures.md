@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 68, for the Confucian, Daoist, Shinto and Orthodox essays, are still to do; 67 and 68 still need to be generated in Canva.
+Status: pictures 1 to 50 are in. Pictures 51 to 74, for the Confucian, Daoist, Shinto, Orthodox and Buddhism-abroad essays, are still to do; 67 to 74 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The sixty-eight
+## The seventy-four
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -99,6 +99,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 66 | `jesus-prayer-and-japa` | `MAHd4aSUKi8` | https://www.canva.com/M/MAHd4aSUKi8 | `docs/art/jesus-prayer-and-japa.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 67 | `cosmas-indicopleustes` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 68 | `malankara-church-dispute` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 69 | `samye-debate` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/samye-debate.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 70 | `atisha-goes-to-tibet` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/atisha-goes-to-tibet.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 71 | `rahul-sankrityayan-manuscripts` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 72 | `bodhidharma` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 73 | `nalanda-and-borobudur` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 74 | `dharamsala-1959` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -172,3 +178,9 @@ Also stored in `artwork.json` under `pending`.
 - `jesus-prayer-and-japa`: Two hands passing through prayer beads, one holding a knotted black woollen cord and the other a string of wooden beads, against a plain wall.
 - `cosmas-indicopleustes`: A merchant ship with a square sail approaching a palm-lined coast where pepper vines climb tall trees.
 - `malankara-church-dispute`: A crowd of people holding long ropes tied to a tall stone cross that leans before a whitewashed church.
+- `samye-debate`: Two monks seated facing each other in a courtyard before a Tibetan temple, one in Indian robes and one in Chinese robes, with a king on a raised seat between them.
+- `atisha-goes-to-tibet`: An elderly monk on a pony led by a small party up a stony Himalayan pass, prayer flags on a cairn behind him.
+- `rahul-sankrityayan-manuscripts`: A man in a thick coat copying from a stack of long palm-leaf manuscripts by lamplight in a dim Tibetan monastery library.
+- `bodhidharma`: A bearded monk in a red robe seated cross-legged facing a bare cave wall, seen from behind.
+- `nalanda-and-borobudur`: A copper plate with a seal in the foreground, and behind it a stepped stone temple with bell-shaped stupas rising from green hills.
+- `dharamsala-1959`: Prayer flags and a small temple on a forested Himalayan hillside, with snow peaks behind and a few monks in maroon robes on a path.

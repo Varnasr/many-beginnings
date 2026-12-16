@@ -9330,5 +9330,237 @@
       "tone": "evidence",
       "note": "The 2017 judgment."
     }
+  ],
+  "samye-debate": [
+    {
+      "tone": "evidence",
+      "note": "Who debated and where."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Tibetan verdict."
+    },
+    {
+      "tone": "evidence",
+      "note": "A later story of revenge."
+    },
+    {
+      "tone": "distinction",
+      "note": "Sources that disagree."
+    },
+    {
+      "tone": "distinction",
+      "note": "A misleading modern name."
+    },
+    {
+      "tone": "implication",
+      "note": "Why Tibet tells the story."
+    }
+  ],
+  "atisha-goes-to-tibet": [
+    {
+      "tone": "evidence",
+      "note": "Birth and first name."
+    },
+    {
+      "tone": "evidence",
+      "note": "Twelve years in Sumatra."
+    },
+    {
+      "tone": "evidence",
+      "note": "A promise to the abbot."
+    },
+    {
+      "tone": "evidence",
+      "note": "The royal invitation."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Lamp for the Path."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Kadam school."
+    },
+    {
+      "tone": "evidence",
+      "note": "His death in Tibet."
+    }
+  ],
+  "rahul-sankrityayan-manuscripts": [
+    {
+      "tone": "evidence",
+      "note": "More than eighty works."
+    },
+    {
+      "tone": "evidence",
+      "note": "Birth and first name."
+    },
+    {
+      "tone": "evidence",
+      "note": "Ordination in Sri Lanka."
+    },
+    {
+      "tone": "evidence",
+      "note": "The long walk to Lhasa."
+    },
+    {
+      "tone": "evidence",
+      "note": "Three journeys."
+    },
+    {
+      "tone": "implication",
+      "note": "Buddhism and Marxism."
+    },
+    {
+      "tone": "evidence",
+      "note": "Volga se Gaṅgā."
+    },
+    {
+      "tone": "evidence",
+      "note": "Honours."
+    },
+    {
+      "tone": "evidence",
+      "note": "His death."
+    }
+  ],
+  "bodhidharma": [
+    {
+      "tone": "evidence",
+      "note": "What can be known."
+    },
+    {
+      "tone": "evidence",
+      "note": "The earliest witness."
+    },
+    {
+      "tone": "distinction",
+      "note": "South India in later sources."
+    },
+    {
+      "tone": "distinction",
+      "note": "Two dates for his arrival."
+    },
+    {
+      "tone": "evidence",
+      "note": "The one surviving teaching."
+    },
+    {
+      "tone": "implication",
+      "note": "Legends of devotion."
+    },
+    {
+      "tone": "evidence",
+      "note": "A late invention."
+    },
+    {
+      "tone": "evidence",
+      "note": "Daruma dolls."
+    }
+  ],
+  "nalanda-and-borobudur": [
+    {
+      "tone": "evidence",
+      "note": "What the plate records."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the villages paid for."
+    },
+    {
+      "tone": "evidence",
+      "note": "The king’s family."
+    },
+    {
+      "tone": "evidence",
+      "note": "Borobudur’s builders."
+    },
+    {
+      "tone": "evidence",
+      "note": "The structure."
+    },
+    {
+      "tone": "distinction",
+      "note": "Why it was abandoned."
+    },
+    {
+      "tone": "evidence",
+      "note": "Uncovering and first restoration."
+    },
+    {
+      "tone": "evidence",
+      "note": "The second restoration."
+    },
+    {
+      "tone": "evidence",
+      "note": "The 1985 bombing."
+    },
+    {
+      "tone": "evidence",
+      "note": "Vesak today."
+    }
+  ],
+  "dharamsala-1959": [
+    {
+      "tone": "evidence",
+      "note": "The crossing and arrival."
+    },
+    {
+      "tone": "evidence",
+      "note": "The crowd at the palace."
+    },
+    {
+      "tone": "evidence",
+      "note": "American help."
+    },
+    {
+      "tone": "evidence",
+      "note": "An earlier request refused."
+    },
+    {
+      "tone": "evidence",
+      "note": "A council re-formed."
+    },
+    {
+      "tone": "evidence",
+      "note": "Power handed over."
+    },
+    {
+      "tone": "evidence",
+      "note": "How many in exile."
+    },
+    {
+      "tone": "evidence",
+      "note": "Land in Mysore State."
+    },
+    {
+      "tone": "evidence",
+      "note": "Settlements across India."
+    },
+    {
+      "tone": "evidence",
+      "note": "A village for children."
+    },
+    {
+      "tone": "evidence",
+      "note": "A library of manuscripts."
+    },
+    {
+      "tone": "evidence",
+      "note": "An institute at Sarnath."
+    },
+    {
+      "tone": "implication",
+      "note": "India as teacher."
+    },
+    {
+      "tone": "evidence",
+      "note": "The succession, 2011."
+    },
+    {
+      "tone": "evidence",
+      "note": "The succession, 2025."
+    }
   ]
 }

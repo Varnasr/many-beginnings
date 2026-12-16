@@ -191,6 +191,16 @@ rounds.push(
   ['malankara-church-dispute','A crowd pulls on ropes tied to a cross in Cochin, and the quarrel reaches the Supreme Court.']
  ]
 );
+rounds.push(
+ [
+  ['samye-debate','A Tibetan king listens to an Indian and a Chinese monk argue over whether awakening is sudden.'],
+  ['atisha-goes-to-tibet','A Bengali monk promises to come home in three years and dies in Tibet thirteen years later.'],
+  ['rahul-sankrityayan-manuscripts','A man from Azamgarh walks to Lhasa to find the Sanskrit books India lost.'],
+  ['bodhidharma','A monk faces a wall for nine years, and a Tamil film claims him as a Pallava prince.'],
+  ['nalanda-and-borobudur','A copper plate dug up at Nālandā names a king from Java and five villages.'],
+  ['dharamsala-1959','A young monk crosses the mountains in March 1959 and builds a government in a hill station.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

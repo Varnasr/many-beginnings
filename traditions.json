@@ -53,7 +53,7 @@
   {
     "id": "buddhist",
     "name": "Buddhist Traditions",
-    "intro": "A discourse in the Pāli canon, a verse by Nāgārjuna and a letter from Nichiren address different readers and different problems. Read them in their own settings before asking what they have in common.",
+    "intro": "A discourse in the Pāli canon, a verse by Nāgārjuna and a letter from Nichiren address different readers and different problems. Read them in their own settings, then follow Indian Buddhism to Tibet, China and Java and back to India.",
     "essays": [
       "a-word-for-what-keeps-you-warm",
       "nichiren",
@@ -69,7 +69,13 @@
       "ambedkar-and-periyar-on-conversion",
       "early-sceptics-king",
       "the-elephant-that-wasnt-there",
-      "when-smoke-is-evidence"
+      "when-smoke-is-evidence",
+      "samye-debate",
+      "atisha-goes-to-tibet",
+      "rahul-sankrityayan-manuscripts",
+      "bodhidharma",
+      "nalanda-and-borobudur",
+      "dharamsala-1959"
     ],
     "related": [
       "self",

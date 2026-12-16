@@ -5597,5 +5597,179 @@
         }
       ]
     }
+  },
+  "samye-debate": {
+    "example": {
+      "title": "Cramming or Practice",
+      "body": [
+        "Two coaches argue over a student who wants to play the sitar: one says years of scales, the other says the music must be heard all at once before any scale makes sense.",
+        "Samye’s debate was a quarrel of that shape, about awakening."
+      ]
+    },
+    "check": {
+      "question": "What did Kamalaśīla argue for at Samye?",
+      "options": [
+        {
+          "label": "A gradual path of study, ethics and meditation",
+          "correct": true,
+          "feedback": "Right. Moheyan argued for sudden awakening."
+        },
+        {
+          "label": "Sudden awakening without study",
+          "correct": false,
+          "feedback": "That was Moheyan’s position."
+        },
+        {
+          "label": "The worship of local spirits",
+          "correct": false,
+          "feedback": "The debate was between two Buddhist views."
+        }
+      ]
+    }
+  },
+  "atisha-goes-to-tibet": {
+    "example": {
+      "title": "A Visiting Professor Who Stays",
+      "body": [
+        "A professor who takes leave for a three-year post abroad may find that the new students need her more, and never return to her old department.",
+        "Atiśa’s three years in Tibet became thirteen, and his old monastery lost him for good."
+      ]
+    },
+    "check": {
+      "question": "Why did Atiśa go to Tibet?",
+      "options": [
+        {
+          "label": "The kings of Guge invited him to restore Buddhist teaching",
+          "correct": true,
+          "feedback": "Right. Yeshe-Ö sent envoys, and Nagtso Lotsawa brought him."
+        },
+        {
+          "label": "He was exiled from Vikramaśīla",
+          "correct": false,
+          "feedback": "He left on a promise to return."
+        },
+        {
+          "label": "He went to debate Moheyan at Samye",
+          "correct": false,
+          "feedback": "That debate was about 250 years earlier."
+        }
+      ]
+    }
+  },
+  "rahul-sankrityayan-manuscripts": {
+    "example": {
+      "title": "The Recipe Kept by a Cousin",
+      "body": [
+        "A family may lose its grandmother’s handwritten recipe at home and find a copy in a cousin’s kitchen abroad.",
+        "Sāṅkṛtyāyan went to Tibet for India’s lost recipes."
+      ]
+    },
+    "check": {
+      "question": "What did Sāṅkṛtyāyan find in Tibetan monasteries?",
+      "options": [
+        {
+          "label": "Sanskrit manuscripts of Buddhist works lost in India",
+          "correct": true,
+          "feedback": "Right. Among them was Dharmakīrti’s Pramāṇavārttika."
+        },
+        {
+          "label": "The original Pāli canon",
+          "correct": false,
+          "feedback": "The Pāli canon was kept in Sri Lanka and Southeast Asia."
+        },
+        {
+          "label": "Chinese copies of the Vedas",
+          "correct": false,
+          "feedback": "His finds were Sanskrit Buddhist works."
+        }
+      ]
+    }
+  },
+  "bodhidharma": {
+    "example": {
+      "title": "A Founder’s Story",
+      "body": [
+        "Many old firms tell a story about their founder arriving with nothing and one bold idea, polished over decades by retelling.",
+        "Bodhidharma’s life grew the same way, until each school and country had its own version."
+      ]
+    },
+    "check": {
+      "question": "What does the earliest source, from 547, say about Bodhidharma?",
+      "options": [
+        {
+          "label": "That he was a monk from Persia or Central Asia",
+          "correct": true,
+          "feedback": "Right. Later sources make him south Indian."
+        },
+        {
+          "label": "That he founded Shaolin kung fu",
+          "correct": false,
+          "feedback": "That link is a modern invention."
+        },
+        {
+          "label": "That he was a Pallava prince of Kāñcīpuram",
+          "correct": false,
+          "feedback": "That claim comes much later."
+        }
+      ]
+    }
+  },
+  "nalanda-and-borobudur": {
+    "example": {
+      "title": "A Hostel Paid for from Abroad",
+      "body": [
+        "A university hostel may carry the name of an overseas donor whose endowment still pays for its students’ meals.",
+        "The Nālandā plate records an endowment of that kind, from Java, over eleven centuries ago."
+      ]
+    },
+    "check": {
+      "question": "What did Bālaputradeva ask Devapāla to do?",
+      "options": [
+        {
+          "label": "Grant five villages to support his monastery at Nālandā",
+          "correct": true,
+          "feedback": "Right. The villages’ income paid for the monks and the building."
+        },
+        {
+          "label": "Send monks to build Borobudur",
+          "correct": false,
+          "feedback": "The plate records a gift in the other direction."
+        },
+        {
+          "label": "Close Nālandā to foreign monks",
+          "correct": false,
+          "feedback": "The plate shows foreign patrons welcomed."
+        }
+      ]
+    }
+  },
+  "dharamsala-1959": {
+    "example": {
+      "title": "Moving a Family Business",
+      "body": [
+        "A family forced to leave its home city may restart its shop in another town, keeping the old name while learning new customers and a new language.",
+        "The Tibetan exiles rebuilt their monasteries and government in India in much that way."
+      ]
+    },
+    "check": {
+      "question": "Where did the Dalai Lama first re-establish the Kashag in exile?",
+      "options": [
+        {
+          "label": "Mussoorie, on 29 April 1959",
+          "correct": true,
+          "feedback": "Right. The administration moved to Dharamsala in May 1960."
+        },
+        {
+          "label": "Tezpur",
+          "correct": false,
+          "feedback": "He reached Tezpur on 18 April but did not set up the government there."
+        },
+        {
+          "label": "Bylakuppe",
+          "correct": false,
+          "feedback": "Bylakuppe became an agricultural settlement in 1961."
+        }
+      ]
+    }
   }
 }

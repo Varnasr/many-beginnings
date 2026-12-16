@@ -1237,6 +1237,42 @@
       "Placeholder plate with the essay title, \"The Oath of the Bent Cross\". The illustration is still to come.",
       560,
       400
+    ],
+    "samye-debate": [
+      "art/samye-debate.webp",
+      "Placeholder plate with the essay title, \"Sudden or Gradual\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "atisha-goes-to-tibet": [
+      "art/atisha-goes-to-tibet.webp",
+      "Placeholder plate with the essay title, \"The Monk Who Did Not Come Back\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "rahul-sankrityayan-manuscripts": [
+      "art/rahul-sankrityayan-manuscripts.webp",
+      "Placeholder plate with the essay title, \"The Books That Came Back\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "bodhidharma": [
+      "art/bodhidharma.webp",
+      "Placeholder plate with the essay title, \"The Monk Who Faced the Wall\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "nalanda-and-borobudur": [
+      "art/nalanda-and-borobudur.webp",
+      "Placeholder plate with the essay title, \"Five Villages for a Javanese King\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "dharamsala-1959": [
+      "art/dharamsala-1959.webp",
+      "Placeholder plate with the essay title, \"The Road to Dharamsala\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1257,6 +1293,12 @@
     "afanasy-nikitin": "A weary merchant in a fur cap leading a horse along a dusty Deccan road, with a domed city on the horizon.",
     "jesus-prayer-and-japa": "Two hands passing through prayer beads, one holding a knotted black woollen cord and the other a string of wooden beads, against a plain wall.",
     "cosmas-indicopleustes": "A merchant ship with a square sail approaching a palm-lined coast where pepper vines climb tall trees.",
-    "malankara-church-dispute": "A crowd of people holding long ropes tied to a tall stone cross that leans before a whitewashed church."
+    "malankara-church-dispute": "A crowd of people holding long ropes tied to a tall stone cross that leans before a whitewashed church.",
+    "samye-debate": "Two monks seated facing each other in a courtyard before a Tibetan temple, one in Indian robes and one in Chinese robes, with a king on a raised seat between them.",
+    "atisha-goes-to-tibet": "An elderly monk on a pony led by a small party up a stony Himalayan pass, prayer flags on a cairn behind him.",
+    "rahul-sankrityayan-manuscripts": "A man in a thick coat copying from a stack of long palm-leaf manuscripts by lamplight in a dim Tibetan monastery library.",
+    "bodhidharma": "A bearded monk in a red robe seated cross-legged facing a bare cave wall, seen from behind.",
+    "nalanda-and-borobudur": "A copper plate with a seal in the foreground, and behind it a stepped stone temple with bell-shaped stupas rising from green hills.",
+    "dharamsala-1959": "Prayer flags and a small temple on a forested Himalayan hillside, with snow peaks behind and a few monks in maroon robes on a path."
   }
 }
