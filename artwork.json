@@ -1345,6 +1345,42 @@
       "Placeholder plate with the essay title, \"Measuring the Fields of an Empire\". The illustration is still to come.",
       560,
       400
+    ],
+    "kalhana-rajatarangini": [
+      "art/kalhana-rajatarangini.webp",
+      "Placeholder plate with the essay title, \"The River of Kings\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "rajendra-chola-and-srivijaya": [
+      "art/rajendra-chola-and-srivijaya.webp",
+      "Placeholder plate with the essay title, \"A Fleet Across the Bay of Bengal\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "somnath-many-voices": [
+      "art/somnath-many-voices.webp",
+      "Placeholder plate with the essay title, \"The Many Voices of Somanātha\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ibn-battuta-in-delhi": [
+      "art/ibn-battuta-in-delhi.webp",
+      "Placeholder plate with the essay title, \"A Moroccan Judge at the Court of Delhi\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "rudramadevi-of-warangal": [
+      "art/rudramadevi-of-warangal.webp",
+      "Placeholder plate with the essay title, \"The Queen Who Ruled as a Son\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "vijayanagara-through-foreign-eyes": [
+      "art/vijayanagara-through-foreign-eyes.webp",
+      "Placeholder plate with the essay title, \"A City as Large as Rome\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1383,6 +1419,12 @@
     "jai-singh-and-jantar-mantar": "Giant geometric stone instruments in ochre and white under a blue sky, with the shadow of a tall triangular sundial.",
     "kerala-school-infinite-series": "A palm-leaf manuscript with columns of numerals beside a drawing of a circle divided into many thin slices, on a veranda in the rain.",
     "radhanath-sikdar-and-everest": "A brass theodolite on a tripod on a hill station ridge, with a distant line of snow peaks under a clear sky.",
-    "todar-mal-measures-the-land": "Men stretching a measuring line of bamboo rods joined by iron rings across a green wheat field, with a clerk writing on a board."
+    "todar-mal-measures-the-land": "Men stretching a measuring line of bamboo rods joined by iron rings across a green wheat field, with a clerk writing on a board.",
+    "kalhana-rajatarangini": "An old Kashmiri scholar writing on birch bark by a window overlooking a lake and snowy mountains.",
+    "rajendra-chola-and-srivijaya": "A fleet of wooden sailing ships with square sails crossing a calm sea at dawn, a palm-lined coast far behind.",
+    "somnath-many-voices": "A stone temple on a seashore at sunset, its tall spire reflected in wet sand as waves come in.",
+    "ibn-battuta-in-delhi": "A traveller in a turban and robe on horseback arriving at a great walled city gate with a tall minaret beyond.",
+    "rudramadevi-of-warangal": "A great carved stone gateway standing alone in a green field under a cloudy sky.",
+    "vijayanagara-through-foreign-eyes": "Ruined stone temples and pillared halls among huge granite boulders beside a river, in warm evening light."
   }
 }

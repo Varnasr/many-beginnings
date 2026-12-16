@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 86, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra and science-and-statecraft essays, are still to do; 67 to 86 still need to be generated in Canva.
+Status: pictures 1 to 50 are in. Pictures 51 to 92, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra, science-and-statecraft and after-500-CE essays, are still to do; 67 to 92 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The eighty-six
+## The ninety-two
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -117,6 +117,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 84 | `kerala-school-infinite-series` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kerala-school-infinite-series.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 85 | `radhanath-sikdar-and-everest` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/radhanath-sikdar-and-everest.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 86 | `todar-mal-measures-the-land` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/todar-mal-measures-the-land.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 87 | `kalhana-rajatarangini` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kalhana-rajatarangini.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 88 | `rajendra-chola-and-srivijaya` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rajendra-chola-and-srivijaya.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 89 | `somnath-many-voices` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/somnath-many-voices.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 90 | `ibn-battuta-in-delhi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ibn-battuta-in-delhi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 91 | `rudramadevi-of-warangal` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rudramadevi-of-warangal.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 92 | `vijayanagara-through-foreign-eyes` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/vijayanagara-through-foreign-eyes.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -208,3 +214,9 @@ Also stored in `artwork.json` under `pending`.
 - `kerala-school-infinite-series`: A palm-leaf manuscript with columns of numerals beside a drawing of a circle divided into many thin slices, on a veranda in the rain.
 - `radhanath-sikdar-and-everest`: A brass theodolite on a tripod on a hill station ridge, with a distant line of snow peaks under a clear sky.
 - `todar-mal-measures-the-land`: Men stretching a measuring line of bamboo rods joined by iron rings across a green wheat field, with a clerk writing on a board.
+- `kalhana-rajatarangini`: An old Kashmiri scholar writing on birch bark by a window overlooking a lake and snowy mountains.
+- `rajendra-chola-and-srivijaya`: A fleet of wooden sailing ships with square sails crossing a calm sea at dawn, a palm-lined coast far behind.
+- `somnath-many-voices`: A stone temple on a seashore at sunset, its tall spire reflected in wet sand as waves come in.
+- `ibn-battuta-in-delhi`: A traveller in a turban and robe on horseback arriving at a great walled city gate with a tall minaret beyond.
+- `rudramadevi-of-warangal`: A great carved stone gateway standing alone in a green field under a cloudy sky.
+- `vijayanagara-through-foreign-eyes`: Ruined stone temples and pillared halls among huge granite boulders beside a river, in warm evening light.

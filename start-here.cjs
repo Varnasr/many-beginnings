@@ -221,6 +221,16 @@ rounds.push(
   ['todar-mal-measures-the-land','An emperor’s minister measures every field with bamboo rods and sets the tax in cash.']
  ]
 );
+rounds.push(
+ [
+  ['kalhana-rajatarangini','A Kashmiri poet in 1148 says a historian should be like a judge, and tries to be one.'],
+  ['rajendra-chola-and-srivijaya','A Tamil fleet crosses the Bay of Bengal and brings home a captured Sumatran king.'],
+  ['somnath-many-voices','One raid on a seaside temple in 1026 is told a dozen ways over a thousand years.'],
+  ['ibn-battuta-in-delhi','A Moroccan judge serves the most unpredictable sultan in Delhi and escapes by sea.'],
+  ['rudramadevi-of-warangal','A queen rules for a quarter of a century under a man’s name and dies in battle at eighty.'],
+  ['vijayanagara-through-foreign-eyes','A Portuguese visitor calls a Deccan city as large as Rome; fifty years later it is a ruin.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

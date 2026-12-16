@@ -6119,5 +6119,179 @@
         }
       ]
     }
+  },
+  "kalhana-rajatarangini": {
+    "example": {
+      "title": "A Family History",
+      "body": [
+        "A grandparent telling the family’s story will start with legends about distant ancestors and end with detailed memories of their own life, and the later parts are the most reliable.",
+        "The Rājataraṅgiṇī has the same shape."
+      ]
+    },
+    "check": {
+      "question": "Which books of the Rājataraṅgiṇī match other historical evidence?",
+      "options": [
+        {
+          "label": "From the fourth book onward",
+          "correct": true,
+          "feedback": "Right. The first three books are largely legend."
+        },
+        {
+          "label": "Only the first book",
+          "correct": false,
+          "feedback": "The first books are the least reliable."
+        },
+        {
+          "label": "None; it is entirely myth",
+          "correct": false,
+          "feedback": "Its later books are close to the events and widely used by historians."
+        }
+      ]
+    }
+  },
+  "rajendra-chola-and-srivijaya": {
+    "example": {
+      "title": "Rival Ports",
+      "body": [
+        "Two neighbouring port cities can share customers and partners for years, then fall out over fees and routes.",
+        "The Cholas and Śrīvijaya had that kind of relationship across the Bay of Bengal."
+      ]
+    },
+    "check": {
+      "question": "What did the Cholas do with the cities they attacked in 1025?",
+      "options": [
+        {
+          "label": "They looted them and took the king prisoner, but did not hold them",
+          "correct": true,
+          "feedback": "Right. Śrīvijaya fragmented afterwards."
+        },
+        {
+          "label": "They ruled them for two centuries",
+          "correct": false,
+          "feedback": "There is no evidence of lasting Chola rule."
+        },
+        {
+          "label": "They built Borobudur there",
+          "correct": false,
+          "feedback": "Borobudur is in Java, built by the Śailendras long before."
+        }
+      ]
+    }
+  },
+  "somnath-many-voices": {
+    "example": {
+      "title": "One Accident, Many Reports",
+      "body": [
+        "After a road accident, the driver, the passenger, a passer-by and a newspaper may each tell it differently, each for their own reasons.",
+        "Somanātha’s raid has been told the same way for a thousand years."
+      ]
+    },
+    "check": {
+      "question": "What did Lord Ellenborough do in 1842?",
+      "options": [
+        {
+          "label": "Ordered the ‘gates of Somnath’ brought back from Ghazni",
+          "correct": true,
+          "feedback": "Right. They proved to be deodar wood and not from Gujarat."
+        },
+        {
+          "label": "Rebuilt the Somanātha temple",
+          "correct": false,
+          "feedback": "It was rebuilt in 1951 by a public trust."
+        },
+        {
+          "label": "Excavated the temple site",
+          "correct": false,
+          "feedback": "The excavation was in 1950 and 1951."
+        }
+      ]
+    }
+  },
+  "ibn-battuta-in-delhi": {
+    "example": {
+      "title": "A Foreign Expert",
+      "body": [
+        "A company may hire a foreign expert on a generous contract, only for the expert to find that the boss’s favour can vanish overnight.",
+        "Ibn Baṭṭūṭa lived that life at the court of Delhi."
+      ]
+    },
+    "check": {
+      "question": "What post did Muḥammad bin Tughluq give Ibn Baṭṭūṭa?",
+      "options": [
+        {
+          "label": "Qāḍī, a judge",
+          "correct": true,
+          "feedback": "Right. Later he was sent as envoy to China."
+        },
+        {
+          "label": "Commander of the army",
+          "correct": false,
+          "feedback": "He was a legal scholar, not a soldier."
+        },
+        {
+          "label": "Governor of Daulatābād",
+          "correct": false,
+          "feedback": "He served as a judge in Delhi."
+        }
+      ]
+    }
+  },
+  "rudramadevi-of-warangal": {
+    "example": {
+      "title": "A Daughter Takes Over",
+      "body": [
+        "In some family businesses with no son, the founder names a daughter as successor, and she must prove herself to managers who expected a man.",
+        "Rudramadevī faced that challenge with a kingdom."
+      ]
+    },
+    "check": {
+      "question": "What name did Rudramadevī rule under?",
+      "options": [
+        {
+          "label": "Rudradeva Mahārāja, a man’s name",
+          "correct": true,
+          "feedback": "Right. She also wore men’s clothing."
+        },
+        {
+          "label": "Gaṇapatidevī",
+          "correct": false,
+          "feedback": "Gaṇapatideva was her father."
+        },
+        {
+          "label": "Raziyya",
+          "correct": false,
+          "feedback": "Raziyya ruled the Delhi Sultanate."
+        }
+      ]
+    }
+  },
+  "vijayanagara-through-foreign-eyes": {
+    "example": {
+      "title": "A Tourist’s Snapshot",
+      "body": [
+        "A tourist’s photos of a city show its monuments and festivals, while the city’s own records show its taxes, drains and quarrels.",
+        "Vijayanagara survives in both kinds of record."
+      ]
+    },
+    "check": {
+      "question": "What happened to Vijayanagara after the battle of Talikota in 1565?",
+      "options": [
+        {
+          "label": "It was looted for months and abandoned",
+          "correct": true,
+          "feedback": "Right. The dynasty moved south to other capitals."
+        },
+        {
+          "label": "It became the Mughal capital",
+          "correct": false,
+          "feedback": "The Mughals never ruled from there."
+        },
+        {
+          "label": "It was rebuilt by the Portuguese",
+          "correct": false,
+          "feedback": "The site was left in ruins."
+        }
+      ]
+    }
   }
 }
