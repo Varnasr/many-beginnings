@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 45 are in (1 to 14 on Dec 15, 15 to 45 on Dec 16). Pictures 46 to 54, for the Jewish, Adivasi, Mesopotamian and Confucian essays, are still to do.
+Status: pictures 1 to 50 are in. Pictures 51 to 54, for the Confucian essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
