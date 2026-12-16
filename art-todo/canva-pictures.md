@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 64, for the Confucian, Daoist and Shinto essays, are still to do.
+Status: pictures 1 to 50 are in. Pictures 51 to 68, for the Confucian, Daoist, Shinto and Orthodox essays, are still to do; 67 and 68 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The sixty-four
+## The sixty-eight
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -95,6 +95,10 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 62 | `ise-and-puri-renewal` | `MAHd4fedsF8` | https://www.canva.com/M/MAHd4fedsF8 | `docs/art/ise-and-puri-renewal.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 63 | `radhabinod-pal-and-yasukuni` | `MAHd4ZKff4E` | https://www.canva.com/M/MAHd4ZKff4E | `docs/art/radhabinod-pal-and-yasukuni.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 64 | `indian-gods-in-japan` | `MAHd4SC2qnk` | https://www.canva.com/M/MAHd4SC2qnk | `docs/art/indian-gods-in-japan.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 65 | `afanasy-nikitin` | `MAHd4dbiIQU` | https://www.canva.com/M/MAHd4dbiIQU | `docs/art/afanasy-nikitin.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 66 | `jesus-prayer-and-japa` | `MAHd4aSUKi8` | https://www.canva.com/M/MAHd4aSUKi8 | `docs/art/jesus-prayer-and-japa.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 67 | `cosmas-indicopleustes` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 68 | `malankara-church-dispute` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -164,3 +168,7 @@ Also stored in `artwork.json` under `pending`.
 - `ise-and-puri-renewal`: Two identical thatched wooden shrines side by side, one fresh and pale, one weathered grey, among tall cedar trees.
 - `radhabinod-pal-and-yasukuni`: An elderly Indian judge in a dark suit seated at a long tribunal bench with stacks of papers, in a wood-panelled hall.
 - `indian-gods-in-japan`: A small Japanese temple altar heaped with white daikon radishes and red bean buns, lit by lanterns.
+- `afanasy-nikitin`: A weary merchant in a fur cap leading a horse along a dusty Deccan road, with a domed city on the horizon.
+- `jesus-prayer-and-japa`: Two hands passing through prayer beads, one holding a knotted black woollen cord and the other a string of wooden beads, against a plain wall.
+- `cosmas-indicopleustes`: A merchant ship with a square sail approaching a palm-lined coast where pepper vines climb tall trees.
+- `malankara-church-dispute`: A crowd of people holding long ropes tied to a tall stone cross that leans before a whitewashed church.
