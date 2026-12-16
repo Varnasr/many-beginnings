@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 70 are in. Pictures 71 to 98 are still to do; they still need to be generated in Canva.
+Status: pictures 1 to 70 are in. Pictures 71 to 75 are made in Canva and wait to be downloaded and added; 76 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -97,15 +97,15 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 64 | `indian-gods-in-japan` | `MAHd4SC2qnk` | https://www.canva.com/M/MAHd4SC2qnk | `docs/art/indian-gods-in-japan.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 65 | `afanasy-nikitin` | `MAHd4dbiIQU` | https://www.canva.com/M/MAHd4dbiIQU | `docs/art/afanasy-nikitin.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 66 | `jesus-prayer-and-japa` | `MAHd4aSUKi8` | https://www.canva.com/M/MAHd4aSUKi8 | `docs/art/jesus-prayer-and-japa.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 67 | `cosmas-indicopleustes` | made in Canva, media id `MAHd4rSrQGo` | download from Canva and add | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 68 | `malankara-church-dispute` | made in Canva, media id `MAHd4uReyPE` | download from Canva and add | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 69 | `samye-debate` | made in Canva, media id `MAHd4oGB21E` | download from Canva and add | `docs/art/samye-debate.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 70 | `atisha-goes-to-tibet` | made in Canva, media id `MAHd4v6jj2w` | download from Canva and add | `docs/art/atisha-goes-to-tibet.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 71 | `rahul-sankrityayan-manuscripts` | made in Canva, media id `MAHd4pigBKo` | download from Canva and add | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 72 | `bodhidharma` | made in Canva, media id `MAHd4wDbtDk` | download from Canva and add | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 73 | `nalanda-and-borobudur` | made in Canva, media id `MAHd4-GqDdM` | download from Canva and add | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 74 | `dharamsala-1959` | made in Canva, media id `MAHd43gY96A` | download from Canva and add | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 75 | `devi-mahatmya` | made in Canva, media id `MAHd4_gC__M` | download from Canva and add | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 67 | `cosmas-indicopleustes` | `MAHd4rSrQGo` | https://www.canva.com/M/MAHd4rSrQGo | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 68 | `malankara-church-dispute` | `MAHd4uReyPE` | https://www.canva.com/M/MAHd4uReyPE | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 69 | `samye-debate` | `MAHd4oGB21E` | https://www.canva.com/M/MAHd4oGB21E | `docs/art/samye-debate.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 70 | `atisha-goes-to-tibet` | `MAHd4v6jj2w` | https://www.canva.com/M/MAHd4v6jj2w | `docs/art/atisha-goes-to-tibet.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 71 | `rahul-sankrityayan-manuscripts` | `MAHd4pigBKo` | https://www.canva.com/M/MAHd4pigBKo | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 72 | `bodhidharma` | `MAHd4wDbtDk` | https://www.canva.com/M/MAHd4wDbtDk | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 73 | `nalanda-and-borobudur` | `MAHd4-GqDdM` | https://www.canva.com/M/MAHd4-GqDdM | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 74 | `dharamsala-1959` | `MAHd43gY96A` | https://www.canva.com/M/MAHd43gY96A | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 75 | `devi-mahatmya` | `MAHd4_gC__M` | https://www.canva.com/M/MAHd4_gC__M | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 76 | `kamakhya-and-ambubachi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 77 | `chausath-yogini-temples` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/chausath-yogini-temples.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 78 | `ramprasad-sings-to-kali` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
