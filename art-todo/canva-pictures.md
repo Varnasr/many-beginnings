@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 84 are in. Pictures 85 to 88 are made in Canva and wait to be downloaded and added; 89 to 98 still need to be generated in Canva.
+Status: pictures 1 to 84 are in. Pictures 85 to 90 are made in Canva and wait to be downloaded and added; 91 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -119,8 +119,8 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 86 | `todar-mal-measures-the-land` | `MAHd5W6x8is` | https://www.canva.com/M/MAHd5W6x8is | `docs/art/todar-mal-measures-the-land.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 87 | `kalhana-rajatarangini` | `MAHd5fM9RCY` | https://www.canva.com/M/MAHd5fM9RCY | `docs/art/kalhana-rajatarangini.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 88 | `rajendra-chola-and-srivijaya` | `MAHd5SpEWik` | https://www.canva.com/M/MAHd5SpEWik | `docs/art/rajendra-chola-and-srivijaya.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 89 | `somnath-many-voices` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/somnath-many-voices.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 90 | `ibn-battuta-in-delhi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ibn-battuta-in-delhi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 89 | `somnath-many-voices` | `MAHd5XO3fBo` | https://www.canva.com/M/MAHd5XO3fBo | `docs/art/somnath-many-voices.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 90 | `ibn-battuta-in-delhi` | `MAHd5RbLdxs` | https://www.canva.com/M/MAHd5RbLdxs | `docs/art/ibn-battuta-in-delhi.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 91 | `rudramadevi-of-warangal` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rudramadevi-of-warangal.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 92 | `vijayanagara-through-foreign-eyes` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/vijayanagara-through-foreign-eyes.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 93 | `two-zeros` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/two-zeros.webp` | 560 × 400 WebP, ≤ 100 KB |
