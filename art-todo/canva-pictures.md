@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 54, for the Confucian essays, are still to do.
+Status: pictures 1 to 50 are in. Pictures 51 to 59, for the Confucian and Daoist essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The fifty-four
+## The fifty-nine
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -85,6 +85,11 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 52 | `keju-and-the-ics` | `MAHd4MDXAdI` | https://www.canva.com/M/MAHd4MDXAdI | `docs/art/keju-and-the-ics.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 53 | `tagore-in-china-1924` | `MAHd4CO6dTQ` | https://www.canva.com/M/MAHd4CO6dTQ | `docs/art/tagore-in-china-1924.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 54 | `filial-piety-xiao` | `MAHd4BFDOyE` | https://www.canva.com/M/MAHd4BFDOyE | `docs/art/filial-piety-xiao.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 55 | `daodejing-in-sanskrit` | `MAHd4J3i2EU` | https://www.canva.com/M/MAHd4J3i2EU | `docs/art/daodejing-in-sanskrit.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 56 | `butterfly-dream` | `MAHd4B6GaYU` | https://www.canva.com/M/MAHd4B6GaYU | `docs/art/butterfly-dream.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 57 | `laozi-goes-west` | `MAHd4ErqnQo` | https://www.canva.com/M/MAHd4ErqnQo | `docs/art/laozi-goes-west.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 58 | `bogar-and-the-elixir` | `MAHd4J56TLU` | https://www.canva.com/M/MAHd4J56TLU | `docs/art/bogar-and-the-elixir.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 59 | `vastu-and-feng-shui` | `MAHd4JAAw-g` | https://www.canva.com/M/MAHd4JAAw-g | `docs/art/vastu-and-feng-shui.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -144,3 +149,8 @@ Also stored in `artwork.json` under `pending`.
 - `keju-and-the-ics`: Long rows of narrow open-fronted brick cells in a walled courtyard, each with a wooden board as a desk and a brush resting on it.
 - `tagore-in-china-1924`: An old white-bearded poet in a long robe standing on the deck of a steamer as it approaches a crowded river quay lined with Chinese buildings.
 - `filial-piety-xiao`: A young man helping an elderly woman across a courtyard toward a small household altar with incense and fruit.
+- `daodejing-in-sanskrit`: A monk and two robed scholars at a low table covered with palm leaves and paper scrolls, one pointing at a single written character.
+- `butterfly-dream`: A sleeping man in a loose robe under a tree, with a pale butterfly hovering above his face in soft morning light.
+- `laozi-goes-west`: An old man riding an ox through a mountain gateway toward the west, watched by a gatekeeper holding a bundle of bamboo slips.
+- `bogar-and-the-elixir`: A South Indian hilltop temple with a carved tower above a long flight of steps at dusk, with an alchemist’s clay vessels and a small furnace in the foreground.
+- `vastu-and-feng-shui`: A house plan drawn as a square grid beside a round compass disc with rings, both laid on a table under a window.
