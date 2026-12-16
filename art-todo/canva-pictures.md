@@ -97,7 +97,7 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 64 | `indian-gods-in-japan` | `MAHd4SC2qnk` | https://www.canva.com/M/MAHd4SC2qnk | `docs/art/indian-gods-in-japan.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 65 | `afanasy-nikitin` | `MAHd4dbiIQU` | https://www.canva.com/M/MAHd4dbiIQU | `docs/art/afanasy-nikitin.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 66 | `jesus-prayer-and-japa` | `MAHd4aSUKi8` | https://www.canva.com/M/MAHd4aSUKi8 | `docs/art/jesus-prayer-and-japa.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 67 | `cosmas-indicopleustes` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 67 | `cosmas-indicopleustes` | made in Canva, media id `MAHd4rSrQGo` | download from Canva and add | `docs/art/cosmas-indicopleustes.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 68 | `malankara-church-dispute` | not made yet | Canva was cooling down; generate from the alt text below | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 69 | `samye-debate` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/samye-debate.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 70 | `atisha-goes-to-tibet` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/atisha-goes-to-tibet.webp` | 560 × 400 WebP, ≤ 100 KB |
