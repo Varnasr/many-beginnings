@@ -8326,5 +8326,219 @@
       "tone": "distinction",
       "note": "Late copies, open question."
     }
+  ],
+  "jain-women-and-liberation": [
+    {
+      "tone": "evidence",
+      "note": "The first treatise for women’s liberation."
+    },
+    {
+      "tone": "evidence",
+      "note": "A legend of how the split began."
+    },
+    {
+      "tone": "distinction",
+      "note": "Clothing as possession."
+    },
+    {
+      "tone": "evidence",
+      "note": "Arguments from the body."
+    },
+    {
+      "tone": "implication",
+      "note": "Desire does not belong to one sex."
+    },
+    {
+      "tone": "distinction",
+      "note": "Strength is not the condition."
+    },
+    {
+      "tone": "evidence",
+      "note": "Womanhood as the fruit of karma."
+    },
+    {
+      "tone": "implication",
+      "note": "The order fed by women’s work."
+    }
+  ],
+  "sallekhana-and-the-law": [
+    {
+      "tone": "evidence",
+      "note": "Fifteen centuries of memorials on one hill."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the vow is."
+    },
+    {
+      "tone": "evidence",
+      "note": "The stages of giving up food."
+    },
+    {
+      "tone": "distinction",
+      "note": "No passion, so no suicide."
+    },
+    {
+      "tone": "evidence",
+      "note": "The High Court’s holding."
+    },
+    {
+      "tone": "evidence",
+      "note": "The community’s constitutional argument."
+    },
+    {
+      "tone": "evidence",
+      "note": "The stay that lifted the ban."
+    }
+  ],
+  "towers-of-silence": [
+    {
+      "tone": "implication",
+      "note": "Purity of the elements."
+    },
+    {
+      "tone": "evidence",
+      "note": "The scale of the collapse."
+    },
+    {
+      "tone": "evidence",
+      "note": "How a painkiller killed the birds."
+    },
+    {
+      "tone": "evidence",
+      "note": "The ban came too late for most."
+    },
+    {
+      "tone": "evidence",
+      "note": "Mirrors in place of birds."
+    },
+    {
+      "tone": "evidence",
+      "note": "Iran made the change earlier."
+    },
+    {
+      "tone": "distinction",
+      "note": "Custom, not the Gāthās, sets the rite."
+    }
+  ],
+  "who-is-a-parsi": [
+    {
+      "tone": "evidence",
+      "note": "A convert whose initiation began the case."
+    },
+    {
+      "tone": "evidence",
+      "note": "The two judges."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the court decided."
+    },
+    {
+      "tone": "distinction",
+      "note": "A religion that behaves like a caste."
+    },
+    {
+      "tone": "implication",
+      "note": "Descent through fathers alone."
+    },
+    {
+      "tone": "evidence",
+      "note": "The 2012 merger reasoning."
+    },
+    {
+      "tone": "evidence",
+      "note": "Initiations the orthodox reject."
+    }
+  ],
+  "bhagats-in-the-granth": [
+    {
+      "tone": "evidence",
+      "note": "The book installed in 1604."
+    },
+    {
+      "tone": "evidence",
+      "note": "The fifteen names."
+    },
+    {
+      "tone": "implication",
+      "note": "What joined such different saints."
+    },
+    {
+      "tone": "evidence",
+      "note": "A saint who names his caste."
+    },
+    {
+      "tone": "implication",
+      "note": "The excluded placed at the centre."
+    },
+    {
+      "tone": "distinction",
+      "note": "A conversation inside the scripture."
+    },
+    {
+      "tone": "evidence",
+      "note": "The size of the book."
+    }
+  ],
+  "gurdwara-reform-movement": [
+    {
+      "tone": "evidence",
+      "note": "The massacre that made a movement."
+    },
+    {
+      "tone": "evidence",
+      "note": "The scale of the protests."
+    },
+    {
+      "tone": "evidence",
+      "note": "The committee that still runs the shrines."
+    },
+    {
+      "tone": "evidence",
+      "note": "Gandhi’s telegram."
+    },
+    {
+      "tone": "implication",
+      "note": "Non-violence seen from outside."
+    },
+    {
+      "tone": "evidence",
+      "note": "How Jaito ended."
+    },
+    {
+      "tone": "evidence",
+      "note": "The law that settled it."
+    }
+  ],
+  "anand-karaj-and-the-law": [
+    {
+      "tone": "evidence",
+      "note": "The hymns of the fourth Guru."
+    },
+    {
+      "tone": "implication",
+      "note": "Marriage as the soul’s journey."
+    },
+    {
+      "tone": "evidence",
+      "note": "Who brought the bill."
+    },
+    {
+      "tone": "implication",
+      "note": "Fears of a wall between communities."
+    },
+    {
+      "tone": "evidence",
+      "note": "Passed despite opposition."
+    },
+    {
+      "tone": "evidence",
+      "note": "Registration under a Sikh law."
+    },
+    {
+      "tone": "evidence",
+      "note": "States slow to frame rules."
+    }
   ]
 }

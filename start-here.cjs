@@ -129,6 +129,19 @@ rounds.push(
   ['enheduanna-first-author','A priestess driven from her temple is handed a dagger and told it suits her.']
  ]
 );
+rounds.push(
+ [
+  ['jain-women-and-liberation','Monks argue for a thousand years over whether a woman can be freed from rebirth.'],
+  ['sallekhana-and-the-law','A court calls an old Jain vow suicide. Three weeks later another court stops it.'],
+  ['towers-of-silence','A painkiller given to cattle empties the sky over a Parsi burial ground.'],
+  ['who-is-a-parsi','A Frenchwoman is initiated as a Zoroastrian, and a court asks whether she can be a Parsi.']
+ ],
+ [
+  ['bhagats-in-the-granth','A Guru puts the songs of a cobbler and a Sufi into his scripture.'],
+  ['gurdwara-reform-movement','Reformers walk into a shrine to take it back, and the keeper’s men open fire.'],
+  ['anand-karaj-and-the-law','A couple walk four times around a book. A law has to say whether they are married.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

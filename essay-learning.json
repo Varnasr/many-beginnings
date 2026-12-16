@@ -4727,5 +4727,208 @@
         }
       ]
     }
+  },
+  "jain-women-and-liberation": {
+    "example": {
+      "title": "A Rule About the Uniform",
+      "body": [
+        "A club rule that requires a uniform no one in a group is allowed to wear excludes that group without saying so.",
+        "The Digambara rule of nakedness works that way for women, which is why the argument about clothes became an argument about women."
+      ]
+    },
+    "check": {
+      "question": "Why did Digambara teachers hold that women cannot reach liberation in this life?",
+      "options": [
+        {
+          "label": "Liberation needs complete renunciation including clothing, and women cannot go naked",
+          "correct": true,
+          "feedback": "Right. Kundakunda wrote that one who wears clothes does not attain liberation."
+        },
+        {
+          "label": "Women cannot read the scriptures",
+          "correct": false,
+          "feedback": "The argument was about renunciation and the body, not literacy."
+        },
+        {
+          "label": "The Tīrthaṅkaras forbade women from joining the order",
+          "correct": false,
+          "feedback": "Both traditions have nuns; the dispute is over liberation."
+        }
+      ]
+    }
+  },
+  "sallekhana-and-the-law": {
+    "example": {
+      "title": "Refusing the Ventilator",
+      "body": [
+        "A person who signs a living will asks doctors not to keep them alive by machines when recovery is impossible, and the law now honours that choice.",
+        "Jains ask why a vow to stop eating at the end of life, taken under a religious discipline, should be treated differently."
+      ]
+    },
+    "check": {
+      "question": "What did the Supreme Court do on 31 August 2015?",
+      "options": [
+        {
+          "label": "It stayed the Rajasthan High Court’s judgment, lifting the ban on santhārā",
+          "correct": true,
+          "feedback": "Right. The appeal has not been finally decided."
+        },
+        {
+          "label": "It upheld the ban across India",
+          "correct": false,
+          "feedback": "It stayed the ban."
+        },
+        {
+          "label": "It decriminalised suicide",
+          "correct": false,
+          "feedback": "That change came through the Mental Healthcare Act of 2017."
+        }
+      ]
+    }
+  },
+  "towers-of-silence": {
+    "example": {
+      "title": "When the Rubbish Collectors Stop Coming",
+      "body": [
+        "A town that relies on one service, say rubbish collection, finds out how much it depended on it only when the service stops.",
+        "The Parsi towers depended on vultures in the same way, and a drug given to cattle took the vultures away in a decade."
+      ]
+    },
+    "check": {
+      "question": "Why have the towers of silence stopped working as they used to?",
+      "options": [
+        {
+          "label": "Vultures were poisoned by diclofenac given to cattle",
+          "correct": true,
+          "feedback": "Right. The vulture population fell by more than ninety-seven per cent by 2008."
+        },
+        {
+          "label": "The Parsi Panchayat closed them in 2006",
+          "correct": false,
+          "feedback": "The towers are still in use."
+        },
+        {
+          "label": "The Gāthās forbid exposure of the dead",
+          "correct": false,
+          "feedback": "The Gāthās say nothing about towers of silence."
+        }
+      ]
+    }
+  },
+  "who-is-a-parsi": {
+    "example": {
+      "title": "A Club Membership by Birth",
+      "body": [
+        "Some clubs admit the children of members automatically but turn away everyone else, however keen.",
+        "Parsi trusts work in a similar way, with the difference that only the children of member fathers are admitted."
+      ]
+    },
+    "check": {
+      "question": "What did the Gujarat High Court say in Goolrokh Gupta’s case in 2012?",
+      "options": [
+        {
+          "label": "That a woman who marries under the Special Marriage Act merges into her husband’s religion",
+          "correct": true,
+          "feedback": "Right. The Supreme Court later took the prima facie view that she keeps her identity."
+        },
+        {
+          "label": "That Parsi trusts must admit converts",
+          "correct": false,
+          "feedback": "It ruled against her."
+        },
+        {
+          "label": "That the Parsi Marriage and Divorce Act was unconstitutional",
+          "correct": false,
+          "feedback": "The case did not decide that."
+        }
+      ]
+    }
+  },
+  "bhagats-in-the-granth": {
+    "example": {
+      "title": "An Anthology With Guests",
+      "body": [
+        "An editor who includes in a collection of the house poets a few poems by outsiders makes a statement about who belongs.",
+        "Guru Arjan did this in a scripture, and the outsiders included a Muslim Sufi and a cobbler."
+      ]
+    },
+    "check": {
+      "question": "Who was Farīd, whose verses are in the Guru Granth Sahib?",
+      "options": [
+        {
+          "label": "A Chishti Sufi of Pakpattan who wrote early Punjabi couplets",
+          "correct": true,
+          "feedback": "Right. His shaloks are among the oldest Punjabi verse."
+        },
+        {
+          "label": "The fifth Sikh Guru",
+          "correct": false,
+          "feedback": "The fifth Guru was Arjan, who compiled the Granth."
+        },
+        {
+          "label": "A Brahmin teacher of Kabīr",
+          "correct": false,
+          "feedback": "That is Rāmānand by tradition."
+        }
+      ]
+    }
+  },
+  "gurdwara-reform-movement": {
+    "example": {
+      "title": "Taking Back a Temple Trust",
+      "body": [
+        "When a family that has managed a public temple for generations starts treating it as private property, devotees may go to court or to the streets.",
+        "The Akālīs did both, and the result was a statute and an elected committee."
+      ]
+    },
+    "check": {
+      "question": "What did the Sikh Gurdwaras Act of 1925 do?",
+      "options": [
+        {
+          "label": "It placed the historical shrines under the elected SGPC and set up a tribunal for disputes",
+          "correct": true,
+          "feedback": "Right. It also defined who counts as a Sikh for its elections."
+        },
+        {
+          "label": "It gave the Golden Temple to the British government",
+          "correct": false,
+          "feedback": "It ended government and mahant control."
+        },
+        {
+          "label": "It banned the Akālī Dal",
+          "correct": false,
+          "feedback": "The Akālī Dal grew out of the movement."
+        }
+      ]
+    }
+  },
+  "anand-karaj-and-the-law": {
+    "example": {
+      "title": "A Certificate in Someone Else’s Name",
+      "body": [
+        "Imagine a wedding performed in your own tradition, then recorded on a form headed with another community’s name.",
+        "Sikh couples registering under the Hindu Marriage Act faced exactly that, until the 2012 amendment."
+      ]
+    },
+    "check": {
+      "question": "What did the Anand Marriage (Amendment) Act of 2012 provide?",
+      "options": [
+        {
+          "label": "Compulsory registration of Anand Kāraj marriages under the Sikh Act",
+          "correct": true,
+          "feedback": "Right. Divorce and maintenance still fall under Hindu law."
+        },
+        {
+          "label": "A separate Sikh law of divorce",
+          "correct": false,
+          "feedback": "It did not provide for divorce."
+        },
+        {
+          "label": "That Sikhs are no longer covered by Article 25",
+          "correct": false,
+          "feedback": "The Constitution was not amended."
+        }
+      ]
+    }
   }
 }

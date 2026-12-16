@@ -200,7 +200,8 @@
     "One of the major Jain traditions. The name means ‘sky-clad’ and refers to the ideal of nudity for fully renounced monks. Digambara traditions have orders of clothed nuns; their classical scholars dispute that liberation is possible while living in a female body.",
     "menstruation-and-religion",
     "death-and-rebirth",
-    "jain-vows"
+    "jain-vows",
+    "jain-women-and-liberation"
   ],
   [
     "dragon",
@@ -375,7 +376,8 @@
     "langar",
     "Langar",
     "In a Sikh setting, the community kitchen and the shared meal it serves. Sikh teaching makes the meal open to all and a practice of service across social divisions. Studies of particular gurdwaras show where caste restrictions have persisted despite that teaching.",
-    "langar-and-caste"
+    "langar-and-caste",
+    "gurdwara-reform-movement"
   ],
   [
     "leviathan",
@@ -667,7 +669,8 @@
     "One of the major Jain traditions. The name means ‘white-clad’, referring to ascetic clothing. Śvetāmbara scholars have argued that liberation is possible in a female body. That doctrinal position does not settle the rules for women at every shrine or in every community.",
     "menstruation-and-religion",
     "jain-many-sidedness",
-    "jain-vows"
+    "jain-vows",
+    "jain-women-and-liberation"
   ],
   [
     "syadvada",
@@ -1449,5 +1452,41 @@
     "Talion",
     "The rule of like for like, an eye for an eye, found in Hammurabi’s laws, where it applied only between men of equal rank.",
     "hammurabi-stele"
+  ],
+  [
+    "sallekhana",
+    "Sallekhanā",
+    "The Jain vow to meet death by gradually giving up food and then water, taken when death is near. Śvetāmbaras often call it santhārā.",
+    "sallekhana-and-the-law"
+  ],
+  [
+    "dakhma",
+    "Dakhma",
+    "A tower of silence: a round stone structure where Zoroastrians laid their dead for vultures and the sun, keeping earth and fire pure.",
+    "towers-of-silence"
+  ],
+  [
+    "navjote",
+    "Navjote",
+    "The Zoroastrian initiation, when a child or a convert puts on the sacred shirt and cord and recites the prayers.",
+    "who-is-a-parsi"
+  ],
+  [
+    "bhagat",
+    "Bhagat",
+    "A devotee. In Sikh usage, one of the fifteen saints outside the line of Gurus whose hymns are in the Guru Granth Sahib.",
+    "bhagats-in-the-granth"
+  ],
+  [
+    "lavan",
+    "Lāvāṅ",
+    "The four wedding hymns of Guru Rām Dās, sung as a Sikh couple walk around the Guru Granth Sahib in the Anand Kāraj.",
+    "anand-karaj-and-the-law"
+  ],
+  [
+    "mahant",
+    "Mahant",
+    "The head or keeper of a shrine or monastery. Before 1925 many Sikh gurdwaras were run by hereditary mahants.",
+    "gurdwara-reform-movement"
   ]
 ]
