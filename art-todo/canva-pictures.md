@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 45 are in (1 to 14 on Dec 15, 15 to 45 on Dec 16). Pictures 46 to 50, for the Jewish, Adivasi and Mesopotamian essays, are still to do.
+Status: pictures 1 to 45 are in (1 to 14 on Dec 15, 15 to 45 on Dec 16). Pictures 46 to 54, for the Jewish, Adivasi, Mesopotamian and Confucian essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The fifty
+## The fifty-four
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -81,6 +81,10 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 48 | `santal-hul-1855` | `MAHd4C7t-Cw` | https://www.canva.com/M/MAHd4C7t-Cw | `docs/art/santal-hul-1855.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 49 | `ludlul-righteous-sufferer` | `MAHd4LTElmc` | https://www.canva.com/M/MAHd4LTElmc | `docs/art/ludlul-righteous-sufferer.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 50 | `ennigaldi-museum` | `MAHd4Krxvkc` | https://www.canva.com/M/MAHd4Krxvkc | `docs/art/ennigaldi-museum.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 51 | `xunzi-human-nature` | `MAHd4Oolhro` | https://www.canva.com/M/MAHd4Oolhro | `docs/art/xunzi-human-nature.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 52 | `keju-and-the-ics` | `MAHd4MDXAdI` | https://www.canva.com/M/MAHd4MDXAdI | `docs/art/keju-and-the-ics.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 53 | `tagore-in-china-1924` | `MAHd4CO6dTQ` | https://www.canva.com/M/MAHd4CO6dTQ | `docs/art/tagore-in-china-1924.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 54 | `filial-piety-xiao` | `MAHd4BFDOyE` | https://www.canva.com/M/MAHd4BFDOyE | `docs/art/filial-piety-xiao.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -136,3 +140,7 @@ Also stored in `artwork.json` under `pending`.
 - `santal-hul-1855`: A leafy sal branch passed from hand to hand along a line of villagers walking across red earth toward low hills.
 - `ludlul-righteous-sufferer`: A sick man lying on a reed mat in a mud-brick room while a priest with a bowl and a dream-like figure stand over him.
 - `ennigaldi-museum`: A row of ancient carved stones and a broken statue on a mud-brick ledge, with a clay drum covered in wedge-shaped writing beside them.
+- `xunzi-human-nature`: A craftsman bending a length of warped wood straight against a wooden frame, with scrolls on a low table behind him.
+- `keju-and-the-ics`: Long rows of narrow open-fronted brick cells in a walled courtyard, each with a wooden board as a desk and a brush resting on it.
+- `tagore-in-china-1924`: An old white-bearded poet in a long robe standing on the deck of a steamer as it approaches a crowded river quay lined with Chinese buildings.
+- `filial-piety-xiao`: A young man helping an elderly woman across a courtyard toward a small household altar with incense and fruit.

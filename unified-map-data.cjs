@@ -28,7 +28,7 @@ const schools=[
  ['modern-reformers','Modern Indian Reformers and Critics','Read reformers and critics of the nineteenth and twentieth centuries who argued about scripture, caste, women, reason and the nation, each on their own terms.',['rammohun-roy-and-sati','phule-gulamgiri','pandita-ramabai','narayana-guru-mirror','tagore-and-gandhi','iqbal-reconstruction']],
  ['mesopotamia','Mesopotamian Thought','Read Mesopotamian texts and objects where they touch India: trade with Meluhha, a flood story, a stone of judgements and a priestess poet. Shared themes do not show borrowing.',['meluhha-ships-to-akkad','gilgamesh-and-manus-flood','hammurabi-stele','enheduanna-first-author','ludlul-righteous-sufferer','ennigaldi-museum']],
  ['adivasi','Adivasi Worlds','Read the sacred groves, the census claim and two risings against landholders in eastern India, in the words and records that survive.',['sarna-sacred-grove','santal-jaher-than','sarna-census-code','santal-hul-1855','birsa-munda-ulgulan']],
- ['confucian','Confucian Ethics','Obligations to family, teachers and public office.',['confucius-family-and-public-life']],
+ ['confucian','Confucian Ethics','Obligations to family, teachers and public office.',['confucius-family-and-public-life','xunzi-human-nature','keju-and-the-ics','tagore-in-china-1924','filial-piety-xiao']],
  ['daoist','Daoist Philosophy','Read the Daodejing and Zhuangzi on action and restraint.',['daoism-and-wu-wei','origins']],
  ['rabbinic','Rabbinic Reasoning','A dispute about an oven and a separate question about the obligations of landowners.',['rabbinic-disagreement','what-you-leave-in-the-field']],
  // Hidden until one or more reviewed essays with these slugs are published.
@@ -121,6 +121,10 @@ const connections=[
  ['birsa-and-the-census','birsa-munda-ulgulan','sarna-census-code','editorial','Birsa’s reform of Munda religion is one of the histories behind the demand for a Sarna census code.','Birsa Munda','https://en.wikipedia.org/wiki/Birsa_Munda'],
  ['babylonian-job','ludlul-righteous-sufferer','justice-after-death','editorial','Both ask why the righteous suffer, one answering with recovery in this life, the other with judgement after it.','Ludlul','https://en.wikipedia.org/wiki/Ludlul_b%C4%93l_n%C4%93meqi'],
  ['two-priestesses-of-ur','ennigaldi-museum','enheduanna-first-author','documented','Nabonidus revived the office of high priestess of Nanna that Enheduanna had held, and installed his daughter in it.','Ennigaldi-Nanna’s museum','https://en.wikipedia.org/wiki/Ennigaldi-Nanna%27s_museum'],
+ ['nature-good-or-bad','xunzi-human-nature','child-at-the-well','documented','Xunzi wrote his chapter on human nature as a direct reply to Mencius.','Xunzi','https://en.wikipedia.org/wiki/Xunzi_(philosopher)'],
+ ['tests-for-office','keju-and-the-ics','what-a-king-owed','editorial','China tested officials on texts; Indian treatises tested ministers on loyalty.','Imperial examination','https://en.wikipedia.org/wiki/Imperial_examination'],
+ ['poet-and-pilgrims','tagore-in-china-1924','chinese-travellers-in-india','editorial','Tagore invoked the Buddhist pilgrims who walked between China and India as the precedent for his visit.','Das on Tagore in China','https://ignca.gov.in/?p=31612'],
+ ['family-and-office','filial-piety-xiao','confucius-family-and-public-life','documented','Han rulers recommended men for office as filial, joining family duty to public service.','Filial piety','https://en.wikipedia.org/wiki/Filial_piety'],
  ['non-self','self','what-is-emptiness','editorial','Read Hume’s account of perception beside the chariot argument in the Questions of King Milinda. This is a comparison between arguments, not a claim that Hume read the Buddhist text.','Hume, A Treatise of Human Nature, 1.4.6','https://davidhume.org/texts/t/1/4/6'],
 ];
 const legacy={

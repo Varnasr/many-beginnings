@@ -5075,5 +5075,121 @@
         }
       ]
     }
+  },
+  "xunzi-human-nature": {
+    "example": {
+      "title": "Two Gardeners",
+      "body": [
+        "One gardener thinks the seed already holds the flower and only needs sun and water. Another thinks wild growth must be pruned, staked and trained before anything good comes of it.",
+        "Mencius was the first gardener and Xunzi the second, and both wanted the same garden."
+      ]
+    },
+    "check": {
+      "question": "What did Xunzi mean by wei, often translated artifice?",
+      "options": [
+        {
+          "label": "The deliberate effort and learned practice by which people become good",
+          "correct": true,
+          "feedback": "Right. Goodness, for him, has to be made."
+        },
+        {
+          "label": "A Daoist ideal of doing nothing",
+          "correct": false,
+          "feedback": "That is wu wei, a different word and idea."
+        },
+        {
+          "label": "The original goodness of human nature",
+          "correct": false,
+          "feedback": "That was Mencius’s view, which Xunzi rejected."
+        }
+      ]
+    }
+  },
+  "keju-and-the-ics": {
+    "example": {
+      "title": "A Coaching Centre in Kota",
+      "body": [
+        "A student who spends three years in a coaching centre memorising answers for one examination is following a path that Chinese candidates knew well.",
+        "The eight-legged essay and the entrance test both reward long preparation, and both are fairer than appointment by favour."
+      ]
+    },
+    "check": {
+      "question": "When could Indian candidates first sit the ICS examination in India?",
+      "options": [
+        {
+          "label": "1922, in Delhi",
+          "correct": true,
+          "feedback": "Right. A resolution for simultaneous examinations had passed the Commons in 1893."
+        },
+        {
+          "label": "1855, in Calcutta",
+          "correct": false,
+          "feedback": "The first examination, in 1855, was held in London."
+        },
+        {
+          "label": "1947, at independence",
+          "correct": false,
+          "feedback": "Examinations in Delhi had begun 25 years earlier."
+        }
+      ]
+    }
+  },
+  "tagore-in-china-1924": {
+    "example": {
+      "title": "A Guest at a Family Quarrel",
+      "body": [
+        "A visitor invited by one side of a family that is already quarrelling will be treated as an ally by that side and an enemy by the other, whatever they say.",
+        "Tagore arrived in China in that position, invited by Liang Qichao in the middle of the New Culture Movement."
+      ]
+    },
+    "check": {
+      "question": "Who invited Tagore to China in 1924?",
+      "options": [
+        {
+          "label": "The Beijing Lecture Association, headed by Liang Qichao",
+          "correct": true,
+          "feedback": "Right. It had earlier invited Dewey and Russell."
+        },
+        {
+          "label": "The Chinese Communist Party",
+          "correct": false,
+          "feedback": "Party founders such as Chen Duxiu opposed the visit."
+        },
+        {
+          "label": "Sun Yat-sen’s government in Canton",
+          "correct": false,
+          "feedback": "Sun’s secretary did invite him to Canton, but the tour was arranged from Beijing."
+        }
+      ]
+    }
+  },
+  "filial-piety-xiao": {
+    "example": {
+      "title": "A Tribunal Order",
+      "body": [
+        "A tribunal can order a son to pay his mother a fixed sum each month, and can cancel the gift of a house if he turns her out.",
+        "It cannot order him to sit with her, which is the part of filial duty that Confucius said mattered most."
+      ]
+    },
+    "check": {
+      "question": "What did China’s amended elderly law of 2013 require of adult children?",
+      "options": [
+        {
+          "label": "To visit their elderly parents and attend to their emotional needs",
+          "correct": true,
+          "feedback": "Right. It named no penalty for failing to visit."
+        },
+        {
+          "label": "To pay a fixed monthly sum set by a tribunal",
+          "correct": false,
+          "feedback": "That describes India’s 2007 Act."
+        },
+        {
+          "label": "To live with their parents",
+          "correct": false,
+          "feedback": "The law asked for visits and said nothing about living together."
+        }
+      ]
+    }
   }
 }

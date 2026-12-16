@@ -1129,6 +1129,30 @@
       "Placeholder plate with the essay title, \"A Museum in an Ancient City\". The illustration is still to come.",
       560,
       400
+    ],
+    "xunzi-human-nature": [
+      "art/xunzi-human-nature.webp",
+      "Placeholder plate with the essay title, \"Human Nature Is Bad\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "keju-and-the-ics": [
+      "art/keju-and-the-ics.webp",
+      "Placeholder plate with the essay title, \"The Examination Cells\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "tagore-in-china-1924": [
+      "art/tagore-in-china-1924.webp",
+      "Placeholder plate with the essay title, \"The Controversial Guest\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "filial-piety-xiao": [
+      "art/filial-piety-xiao.webp",
+      "Placeholder plate with the essay title, \"Even Dogs and Horses Are Fed\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1136,6 +1160,10 @@
     "birsa-munda-ulgulan": "A young man with a bow standing at the edge of a sal forest at dusk, villagers gathered behind him among the trees.",
     "santal-hul-1855": "A leafy sal branch passed from hand to hand along a line of villagers walking across red earth toward low hills.",
     "ludlul-righteous-sufferer": "A sick man lying on a reed mat in a mud-brick room while a priest with a bowl and a dream-like figure stand over him.",
-    "ennigaldi-museum": "A row of ancient carved stones and a broken statue on a mud-brick ledge, with a clay drum covered in wedge-shaped writing beside them."
+    "ennigaldi-museum": "A row of ancient carved stones and a broken statue on a mud-brick ledge, with a clay drum covered in wedge-shaped writing beside them.",
+    "xunzi-human-nature": "A craftsman bending a length of warped wood straight against a wooden frame, with scrolls on a low table behind him.",
+    "keju-and-the-ics": "Long rows of narrow open-fronted brick cells in a walled courtyard, each with a wooden board as a desk and a brush resting on it.",
+    "tagore-in-china-1924": "An old white-bearded poet in a long robe standing on the deck of a steamer as it approaches a crowded river quay lined with Chinese buildings.",
+    "filial-piety-xiao": "A young man helping an elderly woman across a courtyard toward a small household altar with incense and fruit."
   }
 }

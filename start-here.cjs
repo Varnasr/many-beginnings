@@ -153,6 +153,14 @@ rounds.push(
   ['ennigaldi-museum','A princess in ancient Ur keeps objects that were already a thousand years old.']
  ]
 );
+rounds.push(
+ [
+  ['xunzi-human-nature','A Confucian teacher says people are born bad, and his students go on to build an empire of punishments.'],
+  ['keju-and-the-ics','Men are locked in brick cells for three days, and the idea ends up deciding who governs India.'],
+  ['tagore-in-china-1924','A Nobel poet lands in Shanghai to talk of friendship, and students hand out leaflets against him.'],
+  ['filial-piety-xiao','A court in China orders a daughter to visit her mother every two months.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

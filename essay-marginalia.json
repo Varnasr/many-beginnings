@@ -8702,5 +8702,145 @@
       "tone": "evidence",
       "note": "The office the princess held."
     }
+  ],
+  "xunzi-human-nature": [
+    {
+      "tone": "evidence",
+      "note": "Born in Zhao, trained at Jixia."
+    },
+    {
+      "tone": "evidence",
+      "note": "The chapter title and its claim."
+    },
+    {
+      "tone": "distinction",
+      "note": "Raw material, not hidden good."
+    },
+    {
+      "tone": "implication",
+      "note": "Ritual as a human answer to scarcity."
+    },
+    {
+      "tone": "evidence",
+      "note": "Rain would have come anyway."
+    },
+    {
+      "tone": "distinction",
+      "note": "Ornament for some, spirits for others."
+    },
+    {
+      "tone": "evidence",
+      "note": "A student’s career that hurt the teacher."
+    },
+    {
+      "tone": "evidence",
+      "note": "How the Four Books pushed him aside."
+    }
+  ],
+  "keju-and-the-ics": [
+    {
+      "tone": "evidence",
+      "note": "Days locked in a cell."
+    },
+    {
+      "tone": "evidence",
+      "note": "The first examinations."
+    },
+    {
+      "tone": "evidence",
+      "note": "How few passed."
+    },
+    {
+      "tone": "evidence",
+      "note": "Measures against cheating."
+    },
+    {
+      "tone": "evidence",
+      "note": "The Company used examinations too."
+    },
+    {
+      "tone": "evidence",
+      "note": "The report that founded the British civil service."
+    },
+    {
+      "tone": "evidence",
+      "note": "Competition in place of patronage."
+    },
+    {
+      "tone": "evidence",
+      "note": "The long wait for an examination in India."
+    },
+    {
+      "tone": "evidence",
+      "note": "The end of the system."
+    }
+  ],
+  "tagore-in-china-1924": [
+    {
+      "tone": "evidence",
+      "note": "The journey and the interpreter."
+    },
+    {
+      "tone": "evidence",
+      "note": "Who invited him."
+    },
+    {
+      "tone": "evidence",
+      "note": "Opposition before arrival."
+    },
+    {
+      "tone": "evidence",
+      "note": "Chen Duxiu’s objection."
+    },
+    {
+      "tone": "evidence",
+      "note": "Tagore’s reply."
+    },
+    {
+      "tone": "evidence",
+      "note": "A book that was revised."
+    },
+    {
+      "tone": "distinction",
+      "note": "Two readings of the hostility."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the visit left behind."
+    }
+  ],
+  "filial-piety-xiao": [
+    {
+      "tone": "evidence",
+      "note": "The first case under the 2013 law."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the character shows."
+    },
+    {
+      "tone": "evidence",
+      "note": "The classic and its first rule."
+    },
+    {
+      "tone": "evidence",
+      "note": "Han punishments."
+    },
+    {
+      "tone": "evidence",
+      "note": "A collection of exemplary stories."
+    },
+    {
+      "tone": "evidence",
+      "note": "India’s maintenance law."
+    },
+    {
+      "tone": "evidence",
+      "note": "Penalties and property."
+    },
+    {
+      "tone": "evidence",
+      "note": "A shrinking number of supporters."
+    }
   ]
 }

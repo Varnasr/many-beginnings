@@ -834,7 +834,8 @@
     "xiao",
     "Xiào",
     "Respect and care within the family, often translated as filial piety. The Analects includes room for respectfully correcting a parent.",
-    "confucius-family-and-public-life"
+    "confucius-family-and-public-life",
+    "filial-piety-xiao"
   ],
   [
     "li-rites",
@@ -1532,5 +1533,23 @@
     "Theodicy",
     "An attempt to explain how gods or God can be just when innocent people suffer. A Babylonian poem of about 1000 BCE is called the Babylonian Theodicy, and Ludlul asks the same question.",
     "ludlul-righteous-sufferer"
+  ],
+  [
+    "xing-e",
+    "Xing e",
+    "Human nature is bad: the title of a chapter of the Xunzi arguing that people become good only through effort, teachers and ritual.",
+    "xunzi-human-nature"
+  ],
+  [
+    "jinshi",
+    "Jinshi",
+    "The highest degree of the Chinese imperial examinations, created under the Sui in 607 and the main route to high office for more than a thousand years.",
+    "keju-and-the-ics"
+  ],
+  [
+    "cheena-bhavana",
+    "Cheena Bhavana",
+    "The centre for Chinese studies at Visva-Bharati, Santiniketan, founded by Tagore with Tan Yun-shan and opened in 1937.",
+    "tagore-in-china-1924"
   ]
 ]
