@@ -5771,5 +5771,179 @@
         }
       ]
     }
+  },
+  "devi-mahatmya": {
+    "example": {
+      "title": "One Story, Two Villages",
+      "body": [
+        "A cricket final can be a triumph in one city and a defeat in another, though everyone watched the same match.",
+        "The killing of Mahiṣāsura is a victory hymn in one village and a story of conquest in another."
+      ]
+    },
+    "check": {
+      "question": "What does the Devī Māhātmya claim about the Goddess?",
+      "options": [
+        {
+          "label": "That she is the supreme power, above Brahmā, Viṣṇu and Śiva",
+          "correct": true,
+          "feedback": "Right. That claim of rank is what makes the text a turning point."
+        },
+        {
+          "label": "That she is the wife of Viṣṇu",
+          "correct": false,
+          "feedback": "She acts on her own, and the gods praise her."
+        },
+        {
+          "label": "That she lived as a queen in Bengal",
+          "correct": false,
+          "feedback": "The text tells of cosmic battles."
+        }
+      ]
+    }
+  },
+  "kamakhya-and-ambubachi": {
+    "example": {
+      "title": "A Holiday for the Fields",
+      "body": [
+        "In parts of eastern India farmers stop ploughing for a few days at the start of the rains, saying the earth needs rest.",
+        "Ambubachi gives the goddess and the earth the same pause."
+      ]
+    },
+    "check": {
+      "question": "Why does the Kāmākhyā temple close for three days in June?",
+      "options": [
+        {
+          "label": "Devotees believe the goddess is menstruating",
+          "correct": true,
+          "feedback": "Right. The temple reopens on the fourth day after she is bathed."
+        },
+        {
+          "label": "To repair damage from the monsoon",
+          "correct": false,
+          "feedback": "The closing is a religious observance."
+        },
+        {
+          "label": "To mark the death of Satī",
+          "correct": false,
+          "feedback": "It marks the goddess’s yearly period."
+        }
+      ]
+    }
+  },
+  "chausath-yogini-temples": {
+    "example": {
+      "title": "A Round Table",
+      "body": [
+        "A meeting at a round table has no head and no foot, and everyone faces everyone else.",
+        "The yoginī temple turned the usual temple, with one deity at the head, into a circle of equals facing a shared centre."
+      ]
+    },
+    "check": {
+      "question": "What is unusual about the plan of a yoginī temple?",
+      "options": [
+        {
+          "label": "It is round and open to the sky",
+          "correct": true,
+          "feedback": "Right. Most Hindu temples have a dark sanctum under a tower."
+        },
+        {
+          "label": "It has sixty-four towers",
+          "correct": false,
+          "feedback": "It has no tower at all."
+        },
+        {
+          "label": "It faces the sea",
+          "correct": false,
+          "feedback": "Its goddesses face inward to the centre."
+        }
+      ]
+    }
+  },
+  "ramprasad-sings-to-kali": {
+    "example": {
+      "title": "Talking Back to Your Mother",
+      "body": [
+        "A child who shouts at his mother and then runs back to her lap shows how safe he feels with her.",
+        "Rāmprasād’s songs speak to Kālī in exactly that way."
+      ]
+    },
+    "check": {
+      "question": "How does Rāmprasād usually address Kālī?",
+      "options": [
+        {
+          "label": "As a mother, whom he loves, scolds and begs",
+          "correct": true,
+          "feedback": "Right. That intimacy made his songs new."
+        },
+        {
+          "label": "As a distant queen to be feared",
+          "correct": false,
+          "feedback": "He knows her fierce side but speaks to her as family."
+        },
+        {
+          "label": "In formal Sanskrit hymns",
+          "correct": false,
+          "feedback": "He wrote in everyday Bengali."
+        }
+      ]
+    }
+  },
+  "arthur-avalon-and-tantra": {
+    "example": {
+      "title": "A Celebrity Foreword",
+      "body": [
+        "A first book by an unknown writer sells better with a famous name on the cover, even if the famous person wrote only the foreword.",
+        "Arthur Avalon’s books carried a judge’s standing, while much of the translation came from Bengali scholars."
+      ]
+    },
+    "check": {
+      "question": "What text did The Serpent Power translate?",
+      "options": [
+        {
+          "label": "Pūrṇānanda’s Ṣaṭcakranirūpaṇa of 1577, on the six centres",
+          "correct": true,
+          "feedback": "Right. It also translated the Pādukāpañcaka."
+        },
+        {
+          "label": "Patañjali’s Yoga Sūtras",
+          "correct": false,
+          "feedback": "Avalon’s book was on the tantric subtle body."
+        },
+        {
+          "label": "The Devī Māhātmya",
+          "correct": false,
+          "feedback": "That is a text of battles and hymns to the Goddess."
+        }
+      ]
+    }
+  },
+  "durga-puja-in-kolkata": {
+    "example": {
+      "title": "A Daughter’s Visit",
+      "body": [
+        "When a married daughter comes home with her children for the holidays, the house fills with cooking and noise, and her leaving brings a quiet sadness.",
+        "Kolkata treats its goddess the same way each October."
+      ]
+    },
+    "check": {
+      "question": "When was the first community Durgā Pūjā organised in Kolkata?",
+      "options": [
+        {
+          "label": "1910, in Bhowanipore",
+          "correct": true,
+          "feedback": "Right. Earlier pujas were held by single families."
+        },
+        {
+          "label": "1757, at Shobhabazar",
+          "correct": false,
+          "feedback": "That was a family puja, held by Nabakrishna Deb."
+        },
+        {
+          "label": "2021",
+          "correct": false,
+          "feedback": "That was the year of the UNESCO listing."
+        }
+      ]
+    }
   }
 }

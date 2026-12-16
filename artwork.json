@@ -1273,6 +1273,42 @@
       "Placeholder plate with the essay title, \"The Road to Dharamsala\". The illustration is still to come.",
       560,
       400
+    ],
+    "devi-mahatmya": [
+      "art/devi-mahatmya.webp",
+      "Placeholder plate with the essay title, \"Seven Hundred Verses for the Goddess\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "kamakhya-and-ambubachi": [
+      "art/kamakhya-and-ambubachi.webp",
+      "Placeholder plate with the essay title, \"The Goddess Who Rests\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "chausath-yogini-temples": [
+      "art/chausath-yogini-temples.webp",
+      "Placeholder plate with the essay title, \"Sixty-Four Goddesses in a Circle\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ramprasad-sings-to-kali": [
+      "art/ramprasad-sings-to-kali.webp",
+      "Placeholder plate with the essay title, \"The Clerk Who Sang to Kālī\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "arthur-avalon-and-tantra": [
+      "art/arthur-avalon-and-tantra.webp",
+      "Placeholder plate with the essay title, \"The Judge Who Wrote as Arthur Avalon\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "durga-puja-in-kolkata": [
+      "art/durga-puja-in-kolkata.webp",
+      "Placeholder plate with the essay title, \"A City Brings Its Goddess Home\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1299,6 +1335,12 @@
     "rahul-sankrityayan-manuscripts": "A man in a thick coat copying from a stack of long palm-leaf manuscripts by lamplight in a dim Tibetan monastery library.",
     "bodhidharma": "A bearded monk in a red robe seated cross-legged facing a bare cave wall, seen from behind.",
     "nalanda-and-borobudur": "A copper plate with a seal in the foreground, and behind it a stepped stone temple with bell-shaped stupas rising from green hills.",
-    "dharamsala-1959": "Prayer flags and a small temple on a forested Himalayan hillside, with snow peaks behind and a few monks in maroon robes on a path."
+    "dharamsala-1959": "Prayer flags and a small temple on a forested Himalayan hillside, with snow peaks behind and a few monks in maroon robes on a path.",
+    "devi-mahatmya": "A ten-armed goddess on a lion striking a buffalo demon, painted in the style of a folk scroll in reds and ochres.",
+    "kamakhya-and-ambubachi": "A beehive-shaped temple dome on a green hill in monsoon rain, with pilgrims under umbrellas on the steps below.",
+    "chausath-yogini-temples": "A small round roofless stone temple seen from above, with dark goddess figures in niches around its inner wall.",
+    "ramprasad-sings-to-kali": "An open account book on a wooden desk, its pages filled with lines of handwritten verse, beside an oil lamp and a hibiscus flower.",
+    "arthur-avalon-and-tantra": "A judge’s wig and an open Sanskrit manuscript with a diagram of lotus centres along a spine, on a desk by a window.",
+    "durga-puja-in-kolkata": "A clay image of a ten-armed goddess being carried down river steps toward the water at dusk, with drummers and a crowd."
   }
 }

@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 74, for the Confucian, Daoist, Shinto, Orthodox and Buddhism-abroad essays, are still to do; 67 to 74 still need to be generated in Canva.
+Status: pictures 1 to 50 are in. Pictures 51 to 80, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad and Goddess-and-Tantra essays, are still to do; 67 to 80 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The seventy-four
+## The eighty
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -105,6 +105,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 72 | `bodhidharma` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 73 | `nalanda-and-borobudur` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 74 | `dharamsala-1959` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 75 | `devi-mahatmya` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 76 | `kamakhya-and-ambubachi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 77 | `chausath-yogini-temples` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/chausath-yogini-temples.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 78 | `ramprasad-sings-to-kali` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 79 | `arthur-avalon-and-tantra` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/arthur-avalon-and-tantra.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 80 | `durga-puja-in-kolkata` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/durga-puja-in-kolkata.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -184,3 +190,9 @@ Also stored in `artwork.json` under `pending`.
 - `bodhidharma`: A bearded monk in a red robe seated cross-legged facing a bare cave wall, seen from behind.
 - `nalanda-and-borobudur`: A copper plate with a seal in the foreground, and behind it a stepped stone temple with bell-shaped stupas rising from green hills.
 - `dharamsala-1959`: Prayer flags and a small temple on a forested Himalayan hillside, with snow peaks behind and a few monks in maroon robes on a path.
+- `devi-mahatmya`: A ten-armed goddess on a lion striking a buffalo demon, painted in the style of a folk scroll in reds and ochres.
+- `kamakhya-and-ambubachi`: A beehive-shaped temple dome on a green hill in monsoon rain, with pilgrims under umbrellas on the steps below.
+- `chausath-yogini-temples`: A small round roofless stone temple seen from above, with dark goddess figures in niches around its inner wall.
+- `ramprasad-sings-to-kali`: An open account book on a wooden desk, its pages filled with lines of handwritten verse, beside an oil lamp and a hibiscus flower.
+- `arthur-avalon-and-tantra`: A judge’s wig and an open Sanskrit manuscript with a diagram of lotus centres along a spine, on a desk by a window.
+- `durga-puja-in-kolkata`: A clay image of a ten-armed goddess being carried down river steps toward the water at dusk, with drummers and a crowd.

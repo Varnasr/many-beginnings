@@ -201,6 +201,16 @@ rounds.push(
   ['dharamsala-1959','A young monk crosses the mountains in March 1959 and builds a government in a hill station.']
  ]
 );
+rounds.push(
+ [
+  ['devi-mahatmya','The gods’ anger takes the form of a goddess, and seven hundred verses tell what she did.'],
+  ['kamakhya-and-ambubachi','A temple in Assam shuts its doors for three days while its goddess has her period.'],
+  ['chausath-yogini-temples','Sixty-four goddesses stand in a circle under the open sky in an Odisha village.'],
+  ['ramprasad-sings-to-kali','A clerk in Calcutta fills his account book with songs to Kālī and keeps his salary.'],
+  ['arthur-avalon-and-tantra','A British judge writes about Tantra under a false name, and the world learns of seven chakras.'],
+  ['durga-puja-in-kolkata','A city builds its goddess out of river clay every autumn and gives her back to the river.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;
