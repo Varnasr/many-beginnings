@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 70 are in. Pictures 71 to 75 are made in Canva and wait to be downloaded and added; 76 to 98 still need to be generated in Canva.
+Status: pictures 1 to 70 are in. Pictures 71 to 78 are made in Canva and wait to be downloaded and added; 79 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -106,9 +106,9 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 73 | `nalanda-and-borobudur` | `MAHd4-GqDdM` | https://www.canva.com/M/MAHd4-GqDdM | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 74 | `dharamsala-1959` | `MAHd43gY96A` | https://www.canva.com/M/MAHd43gY96A | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 75 | `devi-mahatmya` | `MAHd4_gC__M` | https://www.canva.com/M/MAHd4_gC__M | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 76 | `kamakhya-and-ambubachi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 77 | `chausath-yogini-temples` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/chausath-yogini-temples.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 78 | `ramprasad-sings-to-kali` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 76 | `kamakhya-and-ambubachi` | `MAHd4xwCz-4` | https://www.canva.com/M/MAHd4xwCz-4 | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 77 | `chausath-yogini-temples` | `MAHd417y2hA` | https://www.canva.com/M/MAHd417y2hA | `docs/art/chausath-yogini-temples.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 78 | `ramprasad-sings-to-kali` | `MAHd4wORaxU` | https://www.canva.com/M/MAHd4wORaxU | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 79 | `arthur-avalon-and-tantra` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/arthur-avalon-and-tantra.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 80 | `durga-puja-in-kolkata` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/durga-puja-in-kolkata.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 81 | `arthashastra-rediscovered` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/arthashastra-rediscovered.webp` | 560 × 400 WebP, ≤ 100 KB |
