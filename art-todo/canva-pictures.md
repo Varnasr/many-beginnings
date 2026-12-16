@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: all 38 pictures are in (1 to 14 on Dec 15, 15 to 32 and 33 to 38 on Dec 16).
+Status: pictures 1 to 38 are in (1 to 14 on Dec 15, 15 to 38 on Dec 16). Pictures 39 to 45, for the Jain, Sikh and Zoroastrian essays, are still to do.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The thirty-eight
+## The forty-five
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -69,6 +69,13 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 36 | `gilgamesh-and-manus-flood` | `MAHd3uRNzGs` | https://www.canva.com/M/MAHd3uRNzGs | `docs/art/gilgamesh-and-manus-flood.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 37 | `hammurabi-stele` | `MAHd3iCiYzo` | https://www.canva.com/M/MAHd3iCiYzo | `docs/art/hammurabi-stele.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 38 | `enheduanna-first-author` | `MAHd3nfc9Gc` | https://www.canva.com/M/MAHd3nfc9Gc | `docs/art/enheduanna-first-author.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 39 | `jain-women-and-liberation` | `MAHd4MAS1U4` | https://www.canva.com/M/MAHd4MAS1U4 | `docs/art/jain-women-and-liberation.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 40 | `sallekhana-and-the-law` | `MAHd4CzVLAE` | https://www.canva.com/M/MAHd4CzVLAE | `docs/art/sallekhana-and-the-law.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 41 | `towers-of-silence` | `MAHd4PHWVb0` | https://www.canva.com/M/MAHd4PHWVb0 | `docs/art/towers-of-silence.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 42 | `who-is-a-parsi` | `MAHd4CZx5CA` | https://www.canva.com/M/MAHd4CZx5CA | `docs/art/who-is-a-parsi.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 43 | `bhagats-in-the-granth` | `MAHd4LI09iU` | https://www.canva.com/M/MAHd4LI09iU | `docs/art/bhagats-in-the-granth.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 44 | `gurdwara-reform-movement` | `MAHd4IVW5VI` | https://www.canva.com/M/MAHd4IVW5VI | `docs/art/gurdwara-reform-movement.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 45 | `anand-karaj-and-the-law` | `MAHd4JbghHU` | https://www.canva.com/M/MAHd4JbghHU | `docs/art/anand-karaj-and-the-law.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -112,3 +119,10 @@ Also stored in `artwork.json` under `pending`.
 - `gilgamesh-and-manus-flood`: A boat riding grey floodwater towards a mountain peak, with a large fish swimming ahead of it.
 - `hammurabi-stele`: A tall black stone pillar with carved writing standing in an empty courtyard in warm evening light.
 - `enheduanna-first-author`: A round white stone disk with carved figures lying on a reed mat beside clay tablets.
+- `jain-women-and-liberation`: A woman in white robes seated in meditation in a stone temple hall, with a small feather broom beside her.
+- `sallekhana-and-the-law`: A rocky granite hill with carved patterns on its surface under a pale evening sky, with a small shrine at the top.
+- `towers-of-silence`: A low round stone tower among dense trees on a hillside, with a few birds circling high above it.
+- `who-is-a-parsi`: A white muslin shirt and a woollen cord folded on a table beside an old leather-bound legal volume.
+- `bhagats-in-the-granth`: A large handwritten book open on a cushion under a canopy, with a weaver’s shuttle and a pair of leather sandals nearby.
+- `gurdwara-reform-movement`: A heavy iron key on a ring lying on a marble step beside a pool of water, a gilded dome reflected in it.
+- `anand-karaj-and-the-law`: A long saffron scarf laid on a white sheet before a book open on a low wooden stand.
