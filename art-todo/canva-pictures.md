@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 98, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra, science-and-statecraft, after-500-CE and Americas essays, are still to do; 67 to 98 still need to be generated in Canva.
+Status: pictures 1 to 70 are in. Pictures 71 to 98 are still to do; they still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
