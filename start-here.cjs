@@ -117,6 +117,18 @@ rounds.push(
   ['iqbal-reconstruction','The poet who wrote India’s favourite patriotic song asks for a new state in the north-west.']
  ]
 );
+rounds.push(
+ [
+  ['asura-and-ahura','Two pupils look at themselves in a pan of water. One decides that the body is the self.'],
+  ['zarathustra-gathas','A prophet asks his god who holds up the earth and gives the stars their way.'],
+  ['meluhha-ships-to-akkad','A king boasts that ships from a faraway land tie up at his quay. The land was probably India.']
+ ],
+ [
+  ['gilgamesh-and-manus-flood','A fish in a man’s washing water warns him that a flood is coming.'],
+  ['hammurabi-stele','A king promises that the strong shall not harm the weak, then sets a price on a slave’s eye.'],
+  ['enheduanna-first-author','A priestess driven from her temple is handed a dagger and told it suits her.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

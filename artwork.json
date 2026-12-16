@@ -1021,6 +1021,42 @@
       "Placeholder plate with the essay title, \"Iqbal and the Remaking of the Self\". The illustration is still to come.",
       560,
       400
+    ],
+    "asura-and-ahura": [
+      "art/asura-and-ahura.webp",
+      "Placeholder plate with the essay title, \"Lords Who Became Demons\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "zarathustra-gathas": [
+      "art/zarathustra-gathas.webp",
+      "Placeholder plate with the essay title, \"This I Ask You, Lord\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "meluhha-ships-to-akkad": [
+      "art/meluhha-ships-to-akkad.webp",
+      "Placeholder plate with the essay title, \"Ships From Meluhha\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "gilgamesh-and-manus-flood": [
+      "art/gilgamesh-and-manus-flood.webp",
+      "Placeholder plate with the essay title, \"Two Floods: Utnapishtim and Manu\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "hammurabi-stele": [
+      "art/hammurabi-stele.webp",
+      "Placeholder plate with the essay title, \"An Eye for an Eye, for Some\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "enheduanna-first-author": [
+      "art/enheduanna-first-author.webp",
+      "Placeholder plate with the essay title, \"The Priestess Who Signed Her Hymns\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1041,6 +1077,12 @@
     "pandita-ramabai": "Rows of simple sleeping mats in a large airy room, with a stack of books on a wooden stool by the window.",
     "narayana-guru-mirror": "A round mirror set in a plain stone shrine beside a river, with a single oil lamp burning before it.",
     "tagore-and-gandhi": "A wooden spinning wheel beside a pile of handwritten letters on a veranda, with cracked earth beyond.",
-    "iqbal-reconstruction": "An open book and an oil lamp on a carpet by a window, a crescent moon over distant domes in the night sky."
+    "iqbal-reconstruction": "An open book and an oil lamp on a carpet by a window, a crescent moon over distant domes in the night sky.",
+    "asura-and-ahura": "A shallow bronze pan of water reflecting a figure in fine robes, set on a stone floor under a lamp.",
+    "zarathustra-gathas": "A small fire burning in a metal urn on a stone stand, with sandalwood sticks beside it in a dim room.",
+    "meluhha-ships-to-akkad": "Wooden sailing boats moored at a mud-brick quay on a wide river, with baskets of red stone beads on the bank.",
+    "gilgamesh-and-manus-flood": "A boat riding grey floodwater towards a mountain peak, with a large fish swimming ahead of it.",
+    "hammurabi-stele": "A tall black stone pillar with carved writing standing in an empty courtyard in warm evening light.",
+    "enheduanna-first-author": "A round white stone disk with carved figures lying on a reed mat beside clay tablets."
   }
 }

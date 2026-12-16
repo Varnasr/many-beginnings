@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The thirty-two
+## The thirty-eight
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -63,6 +63,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 30 | `narayana-guru-mirror` | `MAHd0t4Mr8A` | https://www.canva.com/M/MAHd0t4Mr8A | `docs/art/narayana-guru-mirror.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 31 | `tagore-and-gandhi` | `MAHd0l5oFhw` | https://www.canva.com/M/MAHd0l5oFhw | `docs/art/tagore-and-gandhi.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 32 | `iqbal-reconstruction` | `MAHd0sOibrg` | https://www.canva.com/M/MAHd0sOibrg | `docs/art/iqbal-reconstruction.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 33 | `asura-and-ahura` | `MAHd3k0P9E8` | https://www.canva.com/M/MAHd3k0P9E8 | `docs/art/asura-and-ahura.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 34 | `zarathustra-gathas` | `MAHd3ixeYmU` | https://www.canva.com/M/MAHd3ixeYmU | `docs/art/zarathustra-gathas.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 35 | `meluhha-ships-to-akkad` | `MAHd3ti7eM8` | https://www.canva.com/M/MAHd3ti7eM8 | `docs/art/meluhha-ships-to-akkad.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 36 | `gilgamesh-and-manus-flood` | `MAHd3uRNzGs` | https://www.canva.com/M/MAHd3uRNzGs | `docs/art/gilgamesh-and-manus-flood.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 37 | `hammurabi-stele` | `MAHd3iCiYzo` | https://www.canva.com/M/MAHd3iCiYzo | `docs/art/hammurabi-stele.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 38 | `enheduanna-first-author` | `MAHd3nfc9Gc` | https://www.canva.com/M/MAHd3nfc9Gc | `docs/art/enheduanna-first-author.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -100,3 +106,9 @@ Also stored in `artwork.json` under `pending`.
 - `narayana-guru-mirror`: A round mirror set in a plain stone shrine beside a river, with a single oil lamp burning before it.
 - `tagore-and-gandhi`: A wooden spinning wheel beside a pile of handwritten letters on a veranda, with cracked earth beyond.
 - `iqbal-reconstruction`: An open book and an oil lamp on a carpet by a window, a crescent moon over distant domes in the night sky.
+- `asura-and-ahura`: A shallow bronze pan of water reflecting a figure in fine robes, set on a stone floor under a lamp.
+- `zarathustra-gathas`: A small fire burning in a metal urn on a stone stand, with sandalwood sticks beside it in a dim room.
+- `meluhha-ships-to-akkad`: Wooden sailing boats moored at a mud-brick quay on a wide river, with baskets of red stone beads on the bank.
+- `gilgamesh-and-manus-flood`: A boat riding grey floodwater towards a mountain peak, with a large fish swimming ahead of it.
+- `hammurabi-stele`: A tall black stone pillar with carved writing standing in an empty courtyard in warm evening light.
+- `enheduanna-first-author`: A round white stone disk with carved figures lying on a reed mat beside clay tablets.
