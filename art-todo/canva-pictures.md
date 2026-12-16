@@ -101,9 +101,9 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 68 | `malankara-church-dispute` | made in Canva, media id `MAHd4uReyPE` | download from Canva and add | `docs/art/malankara-church-dispute.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 69 | `samye-debate` | made in Canva, media id `MAHd4oGB21E` | download from Canva and add | `docs/art/samye-debate.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 70 | `atisha-goes-to-tibet` | made in Canva, media id `MAHd4v6jj2w` | download from Canva and add | `docs/art/atisha-goes-to-tibet.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 71 | `rahul-sankrityayan-manuscripts` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 72 | `bodhidharma` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 73 | `nalanda-and-borobudur` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 71 | `rahul-sankrityayan-manuscripts` | made in Canva, media id `MAHd4pigBKo` | download from Canva and add | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 72 | `bodhidharma` | made in Canva, media id `MAHd4wDbtDk` | download from Canva and add | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 73 | `nalanda-and-borobudur` | made in Canva, media id `MAHd4-GqDdM` | download from Canva and add | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 74 | `dharamsala-1959` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 75 | `devi-mahatmya` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 76 | `kamakhya-and-ambubachi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
