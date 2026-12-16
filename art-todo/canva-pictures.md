@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 84 are in. Pictures 85 to 95 are made in Canva and wait to be downloaded and added; 96 to 98 still need to be generated in Canva.
+Status: pictures 1 to 84 are in. Pictures 85 to 97 are made in Canva and wait to be downloaded and added; 98 to 98 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -126,8 +126,8 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 93 | `two-zeros` | `MAHd5jqIiQU` | https://www.canva.com/M/MAHd5jqIiQU | `docs/art/two-zeros.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 94 | `popol-vuh` | `MAHd5oDD8Cw` | https://www.canva.com/M/MAHd5oDD8Cw | `docs/art/popol-vuh.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 95 | `nezahualcoyotl-flower-and-song` | `MAHd5tG0-kU` | https://www.canva.com/M/MAHd5tG0-kU | `docs/art/nezahualcoyotl-flower-and-song.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 96 | `haudenosaunee-great-law` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/haudenosaunee-great-law.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 97 | `why-they-were-called-indians` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/why-they-were-called-indians.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 96 | `haudenosaunee-great-law` | `MAHd59hrP6s` | https://www.canva.com/M/MAHd59hrP6s | `docs/art/haudenosaunee-great-law.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 97 | `why-they-were-called-indians` | `MAHd59Di89I` | https://www.canva.com/M/MAHd59Di89I | `docs/art/why-they-were-called-indians.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 98 | `thoreau-and-the-gita` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/thoreau-and-the-gita.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
