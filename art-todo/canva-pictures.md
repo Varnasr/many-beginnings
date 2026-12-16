@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 50 are in. Pictures 51 to 80, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad and Goddess-and-Tantra essays, are still to do; 67 to 80 still need to be generated in Canva.
+Status: pictures 1 to 50 are in. Pictures 51 to 86, for the Confucian, Daoist, Shinto, Orthodox, Buddhism-abroad, Goddess-and-Tantra and science-and-statecraft essays, are still to do; 67 to 86 still need to be generated in Canva.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
@@ -27,7 +27,7 @@ git add artwork.json docs/art/*.webp && git commit -m "Add the Canva pictures fo
 
 Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it live.
 
-## The eighty
+## The eighty-six
 
 | # | Essay slug | Canva media ID | Canva link | Image path (overwrite) | Size |
 |---|---|---|---|---|---|
@@ -111,6 +111,12 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 78 | `ramprasad-sings-to-kali` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 79 | `arthur-avalon-and-tantra` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/arthur-avalon-and-tantra.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 80 | `durga-puja-in-kolkata` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/durga-puja-in-kolkata.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 81 | `arthashastra-rediscovered` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/arthashastra-rediscovered.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 82 | `sushruta-and-the-nose` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/sushruta-and-the-nose.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 83 | `jai-singh-and-jantar-mantar` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/jai-singh-and-jantar-mantar.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 84 | `kerala-school-infinite-series` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kerala-school-infinite-series.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 85 | `radhanath-sikdar-and-everest` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/radhanath-sikdar-and-everest.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 86 | `todar-mal-measures-the-land` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/todar-mal-measures-the-land.webp` | 560 × 400 WebP, ≤ 100 KB |
 
 ## Alt text to use
 
@@ -196,3 +202,9 @@ Also stored in `artwork.json` under `pending`.
 - `ramprasad-sings-to-kali`: An open account book on a wooden desk, its pages filled with lines of handwritten verse, beside an oil lamp and a hibiscus flower.
 - `arthur-avalon-and-tantra`: A judge’s wig and an open Sanskrit manuscript with a diagram of lotus centres along a spine, on a desk by a window.
 - `durga-puja-in-kolkata`: A clay image of a ten-armed goddess being carried down river steps toward the water at dusk, with drummers and a crowd.
+- `arthashastra-rediscovered`: A librarian’s hands untying a bundle of palm-leaf manuscripts on a wooden table in a high-ceilinged library.
+- `sushruta-and-the-nose`: A tray of slender old surgical instruments of iron beside a palm leaf and a bowl of herbs.
+- `jai-singh-and-jantar-mantar`: Giant geometric stone instruments in ochre and white under a blue sky, with the shadow of a tall triangular sundial.
+- `kerala-school-infinite-series`: A palm-leaf manuscript with columns of numerals beside a drawing of a circle divided into many thin slices, on a veranda in the rain.
+- `radhanath-sikdar-and-everest`: A brass theodolite on a tripod on a hill station ridge, with a distant line of snow peaks under a clear sky.
+- `todar-mal-measures-the-land`: Men stretching a measuring line of bamboo rods joined by iron rings across a green wheat field, with a clerk writing on a board.

@@ -5945,5 +5945,179 @@
         }
       ]
     }
+  },
+  "arthashastra-rediscovered": {
+    "example": {
+      "title": "An Old Office Manual",
+      "body": [
+        "A government office may keep a manual setting out how files should move, which is a good guide to what officials were supposed to do and a weaker guide to what they did.",
+        "Historians read the Arthaśāstra in the same way."
+      ]
+    },
+    "check": {
+      "question": "Who identified the Arthaśāstra manuscript in 1905?",
+      "options": [
+        {
+          "label": "R. Shamasastry, librarian at the Mysore Oriental Library",
+          "correct": true,
+          "feedback": "Right. He published a Sanskrit edition in 1909."
+        },
+        {
+          "label": "Max Weber",
+          "correct": false,
+          "feedback": "Weber commented on it in 1919."
+        },
+        {
+          "label": "Patrick Olivelle",
+          "correct": false,
+          "feedback": "Olivelle is a modern scholar who dated its final redaction."
+        }
+      ]
+    }
+  },
+  "sushruta-and-the-nose": {
+    "example": {
+      "title": "A Family Recipe That Changes",
+      "body": [
+        "A recipe written down by a grandmother may be cooked for generations by grandchildren who change the spices and never look at the original card.",
+        "The nose operation was kept alive by craftsmen in much that way."
+      ]
+    },
+    "check": {
+      "question": "What does the Suśruta Saṃhitā describe for rebuilding a nose?",
+      "options": [
+        {
+          "label": "A flap of skin from the cheek",
+          "correct": true,
+          "feedback": "Right. The 1794 practitioner used the forehead."
+        },
+        {
+          "label": "A skin graft from the upper arm",
+          "correct": false,
+          "feedback": "That was Tagliacozzi’s Italian method."
+        },
+        {
+          "label": "A carved wooden nose",
+          "correct": false,
+          "feedback": "It describes living skin moved into place."
+        }
+      ]
+    }
+  },
+  "jai-singh-and-jantar-mantar": {
+    "example": {
+      "title": "A Bigger Ruler",
+      "body": [
+        "A carpenter who wants finer measurements may reach for a longer rule with finer marks.",
+        "Jai Singh built rulers for the sky the size of buildings."
+      ]
+    },
+    "check": {
+      "question": "What did Jai Singh’s final tables rely on most?",
+      "options": [
+        {
+          "label": "Existing tables by Ulugh Beg and Philippe de la Hire, corrected",
+          "correct": true,
+          "feedback": "Right. His own observations played a smaller part."
+        },
+        {
+          "label": "Telescope observations from Jaipur",
+          "correct": false,
+          "feedback": "His instruments were for the naked eye."
+        },
+        {
+          "label": "The Arthaśāstra",
+          "correct": false,
+          "feedback": "That is a book on statecraft."
+        }
+      ]
+    }
+  },
+  "kerala-school-infinite-series": {
+    "example": {
+      "title": "Many Small Steps",
+      "body": [
+        "Someone measuring a curved garden path can lay down many short sticks end to end and add up their lengths; the shorter the sticks, the closer the total comes to the true length.",
+        "The Kerala astronomers reached their series by that kind of reasoning."
+      ]
+    },
+    "check": {
+      "question": "Who gave proofs of the Kerala series in Malayalam?",
+      "options": [
+        {
+          "label": "Jyeṣṭhadeva, in the Yuktibhāṣā, around 1530",
+          "correct": true,
+          "feedback": "Right. Most Sanskrit texts stated rules without proofs."
+        },
+        {
+          "label": "Charles Whish",
+          "correct": false,
+          "feedback": "Whish reported the results in 1835."
+        },
+        {
+          "label": "Āryabhaṭa",
+          "correct": false,
+          "feedback": "Āryabhaṭa wrote a thousand years earlier."
+        }
+      ]
+    }
+  },
+  "radhanath-sikdar-and-everest": {
+    "example": {
+      "title": "The Name on the Report",
+      "body": [
+        "In many offices the junior analyst runs the numbers and the manager presents the result, and the report goes out under the manager’s name.",
+        "Peak XV’s height went out under the Surveyor General’s."
+      ]
+    },
+    "check": {
+      "question": "What did Sikdar compute in 1852?",
+      "options": [
+        {
+          "label": "That Peak XV was the highest mountain yet measured",
+          "correct": true,
+          "feedback": "Right. Waugh announced the result in 1856."
+        },
+        {
+          "label": "The length of the Great Arc",
+          "correct": false,
+          "feedback": "That was the survey’s long-running project under Lambton and Everest."
+        },
+        {
+          "label": "The value of π",
+          "correct": false,
+          "feedback": "That was Mādhava’s work, centuries earlier."
+        }
+      ]
+    }
+  },
+  "todar-mal-measures-the-land": {
+    "example": {
+      "title": "A Fixed Monthly Bill",
+      "body": [
+        "A family that pays a fixed electricity bill based on its average use can plan the month, though a hot summer can make the bill feel unfair.",
+        "Todar Mal’s dahsala worked the same way for peasants."
+      ]
+    },
+    "check": {
+      "question": "What was the dahsala system?",
+      "options": [
+        {
+          "label": "Cash tax rates per crop set from ten years of yields and prices",
+          "correct": true,
+          "feedback": "Right. The survey covered 1570 to 1580."
+        },
+        {
+          "label": "A tax on salt",
+          "correct": false,
+          "feedback": "It was a land tax."
+        },
+        {
+          "label": "A ten-year ban on new taxes",
+          "correct": false,
+          "feedback": "Dahsala means ten years, after the period averaged."
+        }
+      ]
+    }
   }
 }

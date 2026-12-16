@@ -211,6 +211,16 @@ rounds.push(
   ['durga-puja-in-kolkata','A city builds its goddess out of river clay every autumn and gives her back to the river.']
  ]
 );
+rounds.push(
+ [
+  ['arthashastra-rediscovered','A librarian in Mysore unwraps palm leaves and finds a manual for running a state.'],
+  ['sushruta-and-the-nose','A London magazine reports a new nose made in India, and English surgeons copy it.'],
+  ['jai-singh-and-jantar-mantar','A king builds a sundial the size of a building and then trusts a French table.'],
+  ['kerala-school-infinite-series','Astronomers in Kerala add up endless fractions and find π two centuries before Leibniz.'],
+  ['radhanath-sikdar-and-everest','A Bengali computer finds the highest mountain, and it is named after his old boss.'],
+  ['todar-mal-measures-the-land','An emperor’s minister measures every field with bamboo rods and sets the tax in cash.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

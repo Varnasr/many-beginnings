@@ -1,0 +1,78 @@
+{
+  "slug": "kerala-school-infinite-series",
+  "tag": "Science and Scripture",
+  "homeSubject": "science",
+  "short": "The Kerala school",
+  "title": "Infinity in Kerala",
+  "deck": "Between the fourteenth and sixteenth centuries, astronomers in Kerala led by Mādhava of Saṅgamagrāma found infinite series for π, sine and cosine that Europe later credited to Gregory, Leibniz and Newton. Jyeṣṭhadeva’s Malayalam Yuktibhāṣā proved them. Whether the ideas reached Europe is still unproven.",
+  "searchTerms": "Kerala school astronomy mathematics Madhava of Sangamagrama Irinjalakuda infinite series pi arctangent Gregory Leibniz sine cosine Nilakantha Somayaji Tantrasangraha 1500 Jyeshthadeva Yuktibhasa Malayalam proofs Narayana Bhattathiri Narayaneeyam Charles Whish 1835 fluxions calculus transmission Jesuits A. K. Bag Tycho Brahe Venvaroha",
+  "body": [
+    "In 1835 a paper by an East India Company civil servant named Charles Whish was published by the Royal Asiatic Society in London. Whish had collected Sanskrit and Malayalam manuscripts in Malabar on astronomy and mathematics, and he reported something that his readers found hard to believe. Astronomers in Kerala, he wrote, had found infinite series for the circle and for trigonometric functions, results that Europe credited to Newton, Leibniz and James Gregory, and they had done it well before them.",
+    "<mark>C. M. Whish introduced the work of the Kerala mathematicians to the West in 1835, writing that it had laid the foundation for a complete system of fluxions, the name Newton gave to his calculus.</mark> [1] His paper attracted little attention for more than a century. This essay looks at what the Kerala school found, how its work survives, and what can and cannot be said about its place in the history of mathematics.",
+    "## Mādhava",
+    "<mark>The school was founded by Mādhava of Saṅgamagrāma, who lived from about 1340 to about 1425, dates that historians estimate from indirect evidence.</mark> [2] <mark>Saṅgamagrāma is generally identified with Irinjalakuda in central Kerala, though the identification is uncertain.</mark> [2] He belonged to a world of Brahmin astronomers attached to temples and to the courts of local rulers, who wrote in Sanskrit verse and taught their students in households. Their astronomy served practical ends: the calendar, the timing of temple festivals and domestic rites, horoscopes, and the seasons of farming in a land of two monsoons. A family of astronomers might advise a local ruler, a temple and its neighbours, and its mathematics grew out of that steady demand for accurate times and positions.",
+    "<mark>Most of Mādhava’s own writings are lost; two survive, the Veṇvāroha, a work on computing the moon’s position, and the Sphuṭacandrāpti.</mark> [2] <mark>Much of what is known of his mathematics comes from later writers, who credit particular results to him.</mark> [2] This is a common pattern in Indian intellectual history. A teacher’s name survives through the respect of students, and his methods through their books.",
+    "## Infinite series",
+    "An infinite series is a sum that goes on forever but approaches a definite value. One half plus one quarter plus one eighth plus one sixteenth, and so on, never quite reaches one, but comes as close as anyone likes. Series like this are one of the main tools of calculus, because they allow complicated quantities to be computed to any desired accuracy by adding up simple terms.",
+    "<mark>Mādhava found the power series for the arctangent, which gives the circumference of a circle as an infinite sum; in Europe it is known as the Gregory series or the Leibniz series for π.</mark> [2] In modern terms it says that π divided by four equals one minus one third plus one fifth minus one seventh, and so on without end. The series converges very slowly, so it is not practical for computing π on its own; thousands of terms give only a few correct digits.",
+    "<mark>Mādhava computed π to eleven decimal places, 3.14159265359, using twenty-one terms of a faster-converging series.</mark> [2] He found ways to correct the error when a series is cut off after a certain number of terms, so that a short sum gave a very accurate answer. That is the sort of practical refinement a working astronomer needed, since the whole point was to compute positions of planets accurately.",
+    "<mark>The school’s mathematicians also gave infinite series for the sine and cosine, which European mathematicians found again in the late seventeenth century.</mark> [1] These results had practical uses. Indian astronomy depended on sines, which it used to compute planetary positions, and better ways to compute them meant better tables. The series grew out of the astronomers’ daily work.",
+    "## The later masters",
+    "How did Mādhava reach such a result without the notation of calculus? The later Kerala texts explain the reasoning. They divide a quarter of a circle into a very large number of tiny arcs, express each little piece in terms of a simple fraction, and add up all the pieces. When the number of pieces grows without limit, the sum becomes an infinite series. The method is very close to what a modern student does when integrating, though it is expressed in words and in verse, with geometrical arguments in place of symbols.",
+    "The knowledge passed down a chain of teachers. Mādhava taught Parameśvara, who is said to have watched and recorded eclipses and planetary positions for more than half a century and revised the astronomical constants in use. Parameśvara’s son Dāmodara taught Nīlakaṇṭha and Jyeṣṭhadeva, and the line continued into the sixteenth century. Each generation added commentaries, examples and proofs, so that the school’s results survive in a web of texts that refer back to one another.",
+    "<mark>Nīlakaṇṭha Somayājī stated the trigonometric series in Sanskrit verse in his Tantrasaṅgraha, written around 1500, without giving proofs.</mark> [1] Nīlakaṇṭha was a remarkable astronomer in his own right. He also revised the model of the planets so that Mercury and Venus, the inner planets, moved around the sun while the sun moved around the earth, a scheme that resembles the one Tycho Brahe proposed in Europe almost a century later.",
+    "<mark>Around 1530 Jyeṣṭhadeva wrote the Yuktibhāṣā in Malayalam, giving proofs of the series for sine, cosine and the inverse tangent.</mark> [1] The Yuktibhāṣā is unusual in two ways. It is written in a regional language, Malayalam, at a time when learned works were almost always in Sanskrit. And it gives demonstrations, explaining why the results are true, where most Sanskrit mathematical texts only state rules.",
+    "<mark>The school’s original discoveries seem to end with Nārāyaṇa Bhaṭṭatiri, who lived from 1559 to 1632.</mark> [1] Nārāyaṇa is better known in Kerala as the author of the Nārāyaṇīyam, a Sanskrit devotional poem to Kṛṣṇa of Guruvayur, still recited at the temple. A single man was a mathematician and a poet of devotion, and the two sides of his work saw no conflict.",
+    "## Was it calculus?",
+    "<mark>The Yukti-dīpikā, possibly written by Śaṅkara Vāriyar, a student of Jyeṣṭhadeva, presents versions of the same series.</mark> [2] Śaṅkara Vāriyar also wrote long commentaries on earlier works, explaining their rules in detail for students. These commentaries are where many of the proofs survive, and they show that the Kerala results were taught, explained and understood across several generations of students.",
+    "<mark>The Kerala series came about two centuries before calculus in Europe, but the Kerala mathematicians did not join the derivative and the integral into one system, as Newton and Leibniz did.</mark> [1] They used methods close to integration, summing many small pieces, and ideas close to the limit. They did not develop a general theory or a notation that could be applied to every kind of problem.",
+    "So the honest answer is that the Kerala school discovered several of the most important results of early calculus, by methods that anticipate calculus in important ways, without producing calculus itself as a general method. That is a large achievement. It shows that mathematics in fifteenth-century Kerala was among the most advanced anywhere, and it complicates any story that makes calculus a purely European invention.",
+    "## Did it travel?",
+    "<mark>In 1979 the historian A. K. Bag suggested that traders and Jesuit missionaries might have carried these ideas from Kerala to Europe, but no direct manuscript evidence of such a transmission has been found.</mark> [1] The suggestion is reasonable. Jesuits were active on the Malabar coast in the sixteenth century, learned local languages and sent books and reports to Europe, and European navigators wanted accurate trigonometric tables.",
+    "Without evidence of a manuscript, a letter or a translation, though, the case remains open. Results can be discovered independently, and the European route to calculus can be followed step by step through European sources. Some writers state the transmission as fact, and others dismiss it out of hand. The evidence so far supports neither confident claim, and the question is a fair one for further research in the archives of the Jesuits and in Kerala’s manuscript collections.",
+    "## Why it matters",
+    "The Kerala school was little known even in India until the twentieth century, when historians of mathematics returned to Whish’s paper and to the manuscripts themselves. Today Mādhava’s name is attached to his result, and the arctangent series for π is now often called the Mādhava–Leibniz series. [2] That change of name is a small but real correction to an old story. Its story shows how much of Indian intellectual history still lies in regional archives, in palm-leaf manuscripts held by families and temples, waiting to be read.",
+    "It also shows that the history of science is less a single road from Greece to modern Europe than a network of traditions, each solving its own problems. Kerala’s astronomers wanted better positions for the planets, and to get them they found results that European mathematicians reached later for reasons of their own. The question of who was first matters less than the question of how different traditions came to see the same truths."
+  ],
+  "links": [
+    "who-covered-the-sun",
+    "jai-singh-and-jantar-mantar",
+    "navya-nyaya-smoke-hill",
+    "biruni-kitab-al-hind",
+    "leibniz-why-anything-at-all",
+    "galileo-moving-earth"
+  ],
+  "sources": [
+    [
+      "‘Kerala school of astronomy and mathematics’, Wikipedia, on the school, its works and the transmission debate",
+      "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
+    ],
+    [
+      "‘Madhava of Sangamagrama’, Wikipedia, on his life, works and series",
+      "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama"
+    ]
+  ],
+  "diagram": {
+    "kind": "sequence",
+    "title": "A school in four generations",
+    "caption": "How the Kerala results were found, written and proved.",
+    "items": [
+      {
+        "label": "c. 1340–1425",
+        "text": "Mādhava finds the series for π, sine and cosine."
+      },
+      {
+        "label": "c. 1500",
+        "text": "Nīlakaṇṭha states them in the Tantrasaṅgraha."
+      },
+      {
+        "label": "c. 1530",
+        "text": "Jyeṣṭhadeva proves them in Malayalam in the Yuktibhāṣā."
+      },
+      {
+        "label": "1835",
+        "text": "Whish reports them to the Royal Asiatic Society."
+      }
+    ]
+  }
+}
