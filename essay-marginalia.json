@@ -8146,5 +8146,185 @@
       "tone": "evidence",
       "note": "A heavenly journey with Rumi."
     }
+  ],
+  "asura-and-ahura": [
+    {
+      "tone": "evidence",
+      "note": "The asura’s answer: the body is the self."
+    },
+    {
+      "tone": "implication",
+      "note": "An insult built on an old word."
+    },
+    {
+      "tone": "evidence",
+      "note": "Asura as praise in the Ṛgveda."
+    },
+    {
+      "tone": "distinction",
+      "note": "Older gods and younger gods."
+    },
+    {
+      "tone": "evidence",
+      "note": "The one Lord of the Gāthās."
+    },
+    {
+      "tone": "evidence",
+      "note": "A king who banned the daivas."
+    },
+    {
+      "tone": "distinction",
+      "note": "Shared word, disputed story."
+    }
+  ],
+  "zarathustra-gathas": [
+    {
+      "tone": "evidence",
+      "note": "Old Avestan, near kin to Vedic."
+    },
+    {
+      "tone": "evidence",
+      "note": "Five groups, seventeen hymns."
+    },
+    {
+      "tone": "implication",
+      "note": "A prophet who asks questions."
+    },
+    {
+      "tone": "distinction",
+      "note": "Truth as a choice, not only a cosmic fact."
+    },
+    {
+      "tone": "distinction",
+      "note": "Two spirits, one God, still debated."
+    },
+    {
+      "tone": "evidence",
+      "note": "The bridge every soul must cross."
+    },
+    {
+      "tone": "implication",
+      "note": "The reverse of India’s devas and asuras."
+    }
+  ],
+  "meluhha-ships-to-akkad": [
+    {
+      "tone": "evidence",
+      "note": "The earliest written mention of the Indus trade."
+    },
+    {
+      "tone": "distinction",
+      "note": "An identification, widely but not universally accepted."
+    },
+    {
+      "tone": "evidence",
+      "note": "What the ships carried."
+    },
+    {
+      "tone": "evidence",
+      "note": "Harappan craft in a Sumerian grave."
+    },
+    {
+      "tone": "implication",
+      "note": "A trade that looks one-sided in the ground."
+    },
+    {
+      "tone": "evidence",
+      "note": "A translator for a lost language."
+    },
+    {
+      "tone": "implication",
+      "note": "Ancient India was never cut off."
+    }
+  ],
+  "gilgamesh-and-manus-flood": [
+    {
+      "tone": "evidence",
+      "note": "The announcement that made Gilgamesh famous."
+    },
+    {
+      "tone": "distinction",
+      "note": "Birds that test for land."
+    },
+    {
+      "tone": "evidence",
+      "note": "A domestic scene before the flood."
+    },
+    {
+      "tone": "evidence",
+      "note": "A fish that bargains for its life."
+    },
+    {
+      "tone": "evidence",
+      "note": "The ship tied to a horn."
+    },
+    {
+      "tone": "evidence",
+      "note": "One survivor."
+    },
+    {
+      "tone": "distinction",
+      "note": "Resemblance is not proof of borrowing."
+    }
+  ],
+  "hammurabi-stele": [
+    {
+      "tone": "evidence",
+      "note": "A monument taken as war booty."
+    },
+    {
+      "tone": "implication",
+      "note": "Justice comes from the gods."
+    },
+    {
+      "tone": "distinction",
+      "note": "Model judgements, not a statute book."
+    },
+    {
+      "tone": "evidence",
+      "note": "Punishment that mirrors the harm."
+    },
+    {
+      "tone": "implication",
+      "note": "A promise to the weak."
+    },
+    {
+      "tone": "evidence",
+      "note": "A stone meant to be read by the wronged."
+    },
+    {
+      "tone": "distinction",
+      "note": "Equality only within a rank."
+    }
+  ],
+  "enheduanna-first-author": [
+    {
+      "tone": "evidence",
+      "note": "Her name and titles on the Ur disk."
+    },
+    {
+      "tone": "evidence",
+      "note": "The three works credited to her."
+    },
+    {
+      "tone": "distinction",
+      "note": "An author, not only a copyist."
+    },
+    {
+      "tone": "implication",
+      "note": "A poet aware of making something new."
+    },
+    {
+      "tone": "evidence",
+      "note": "Exile in her own words."
+    },
+    {
+      "tone": "implication",
+      "note": "The song as a child."
+    },
+    {
+      "tone": "distinction",
+      "note": "Late copies, open question."
+    }
   ]
 }

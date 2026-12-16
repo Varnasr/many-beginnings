@@ -173,12 +173,31 @@
     ]
   },
   {
+    "id": "mesopotamian",
+    "name": "Mesopotamian Thought",
+    "intro": "Read the cities between the Tigris and the Euphrates where they meet India: ships from the Indus at Sargon’s quay, a flood story beside Manu’s, a king’s stone of judgements beside the Dharmaśāstras, and a priestess who signed her hymns.",
+    "essays": [
+      "meluhha-ships-to-akkad",
+      "gilgamesh-and-manus-flood",
+      "hammurabi-stele",
+      "enheduanna-first-author"
+    ],
+    "related": [
+      "harappan-city",
+      "indus-signs",
+      "what-manu-made-sacred",
+      "gargi-and-women-philosophers"
+    ]
+  },
+  {
     "id": "zoroastrian",
     "name": "Parsi and Zoroastrian Traditions",
     "intro": "Begin with the Parsi story of settlement at Sanjan. Read a Persian poem alongside the finds from a Gujarat port, then follow the sacred fire to Udvada and into the Zoroastrian liturgy.",
     "essays": [
       "the-cow-who-asked-for-help",
-      "sugar-in-the-milk"
+      "sugar-in-the-milk",
+      "zarathustra-gathas",
+      "asura-and-ahura"
     ],
     "related": [
       "justice-after-death",

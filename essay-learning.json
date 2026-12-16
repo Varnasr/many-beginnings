@@ -4553,5 +4553,179 @@
         }
       ]
     }
+  },
+  "asura-and-ahura": {
+    "example": {
+      "title": "One Word, Two Meanings",
+      "body": [
+        "Some words drift apart across a border. A word that is a compliment in one country can be an insult a few hundred miles away.",
+        "Asura and ahura drifted that way, until the same word named the highest god in Iran and the gods’ enemies in India."
+      ]
+    },
+    "check": {
+      "question": "What does asura mean in the Ṛgveda?",
+      "options": [
+        {
+          "label": "A title of power given to great gods such as Varuṇa, Indra and Agni",
+          "correct": true,
+          "feedback": "Right. One count finds it applied to Indra in nine hymns and Varuṇa in ten."
+        },
+        {
+          "label": "A demon opposed to the gods",
+          "correct": false,
+          "feedback": "That meaning comes in later Vedic texts."
+        },
+        {
+          "label": "A priest of the fire sacrifice",
+          "correct": false,
+          "feedback": "The priest is the hotṛ; asura is a title of lordship."
+        }
+      ]
+    }
+  },
+  "zarathustra-gathas": {
+    "example": {
+      "title": "A Family Song Kept by Heart",
+      "body": [
+        "Some families keep a song or prayer in a language they no longer speak, word for word, because their grandparents did.",
+        "Parsi priests have kept the Gāthās that way for three thousand years, and the meaning is still argued over by scholars."
+      ]
+    },
+    "check": {
+      "question": "What is the central choice in the Gāthās?",
+      "options": [
+        {
+          "label": "Between aša, truth and right order, and druj, the lie",
+          "correct": true,
+          "feedback": "Right. Each person must choose, and the choice decides their fate."
+        },
+        {
+          "label": "Between the devas and the asuras of the Ṛgveda",
+          "correct": false,
+          "feedback": "The Gāthās reject the daēvas; the choice they stress is moral."
+        },
+        {
+          "label": "Between fire and water worship",
+          "correct": false,
+          "feedback": "Fire is a sign of aša, not the object of the choice."
+        }
+      ]
+    }
+  },
+  "meluhha-ships-to-akkad": {
+    "example": {
+      "title": "Goods Without Letters",
+      "body": [
+        "Archaeologists in a thousand years might find our phones and guess where they were made without reading a word of the factory’s records.",
+        "Meluhha is known that way: from its beads and seals in other people’s cities, and a few lines in other people’s texts."
+      ]
+    },
+    "check": {
+      "question": "What does the seal of Šu-ilišu show?",
+      "options": [
+        {
+          "label": "That a professional interpreter of the Meluhhan language worked in Akkadian Mesopotamia",
+          "correct": true,
+          "feedback": "Right. Enough contact existed for translation to be a job."
+        },
+        {
+          "label": "That the Indus script has been deciphered",
+          "correct": false,
+          "feedback": "The script is still undeciphered."
+        },
+        {
+          "label": "That Sargon conquered Meluhha",
+          "correct": false,
+          "feedback": "Sargon boasted of ships from Meluhha at his quay, not of conquest."
+        }
+      ]
+    }
+  },
+  "gilgamesh-and-manus-flood": {
+    "example": {
+      "title": "The Same Plot, Different Films",
+      "body": [
+        "Two films can share a plot, a stranger arriving in a small town, and mean opposite things, one a comedy and one a warning.",
+        "The flood stories share a plot of warning, boat and survivor, and each culture made it carry what it cared about."
+      ]
+    },
+    "check": {
+      "question": "What happens after the flood in the Śatapatha Brāhmaṇa?",
+      "options": [
+        {
+          "label": "Manu offers a sacrifice and a woman, Iḍā, is born from it",
+          "correct": true,
+          "feedback": "Right. The story explains how sacrifice renews the world."
+        },
+        {
+          "label": "Manu sends out a raven and a dove",
+          "correct": false,
+          "feedback": "That detail belongs to Gilgamesh and Genesis."
+        },
+        {
+          "label": "The gods make Manu immortal",
+          "correct": false,
+          "feedback": "That is Utnapishtim’s reward in Gilgamesh."
+        }
+      ]
+    }
+  },
+  "hammurabi-stele": {
+    "example": {
+      "title": "A Price List for Harm",
+      "body": [
+        "Some insurance tables pay different sums for the same injury depending on who was hurt and what they earned.",
+        "Hammurabi’s laws did something similar openly, by rank, and called it justice."
+      ]
+    },
+    "check": {
+      "question": "What happened under Hammurabi’s laws if a man put out the eye of a slave?",
+      "options": [
+        {
+          "label": "He paid half the slave’s value, to the slave’s owner",
+          "correct": true,
+          "feedback": "Right. Equal retaliation applied only between men of the upper rank."
+        },
+        {
+          "label": "He lost his own eye",
+          "correct": false,
+          "feedback": "That applied when the victim was of his own rank."
+        },
+        {
+          "label": "Nothing, since slaves had no protection",
+          "correct": false,
+          "feedback": "There was a penalty, but it was paid to the owner."
+        }
+      ]
+    }
+  },
+  "enheduanna-first-author": {
+    "example": {
+      "title": "A Signature at the End",
+      "body": [
+        "Most of the songs people sing at festivals have no known author; a few carry a name in their last line.",
+        "Enheduanna’s temple hymns end with a line naming her as compiler, which is why she is called the first known author."
+      ]
+    },
+    "check": {
+      "question": "Why do some scholars doubt that Enheduanna wrote the poems?",
+      "options": [
+        {
+          "label": "The earliest copies were made centuries after her death",
+          "correct": true,
+          "feedback": "Right. Gadotti argues they may be later works credited to her."
+        },
+        {
+          "label": "Her name never appears in the poems",
+          "correct": false,
+          "feedback": "Her name does appear, including as compiler."
+        },
+        {
+          "label": "She lived in Egypt, not Mesopotamia",
+          "correct": false,
+          "feedback": "She was high priestess at Ur in southern Mesopotamia."
+        }
+      ]
+    }
   }
 }
