@@ -254,7 +254,12 @@
     "name": "Daoist Traditions",
     "intro": "Read the Daodejing and Zhuangzi on ways of acting, governing and learning a craft.",
     "essays": [
-      "daoism-and-wu-wei"
+      "daoism-and-wu-wei",
+      "daodejing-in-sanskrit",
+      "butterfly-dream",
+      "laozi-goes-west",
+      "bogar-and-the-elixir",
+      "vastu-and-feng-shui"
     ],
     "related": [
       "confucius-family-and-public-life",

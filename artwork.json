@@ -1153,12 +1153,47 @@
       "Placeholder plate with the essay title, \"Even Dogs and Horses Are Fed\". The illustration is still to come.",
       560,
       400
+    ],
+    "daodejing-in-sanskrit": [
+      "art/daodejing-in-sanskrit.webp",
+      "Placeholder plate with the essay title, \"The Road and the Awakening\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "butterfly-dream": [
+      "art/butterfly-dream.webp",
+      "Placeholder plate with the essay title, \"Zhou or the Butterfly\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "laozi-goes-west": [
+      "art/laozi-goes-west.webp",
+      "Placeholder plate with the essay title, \"The Conversion of the Barbarians\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "bogar-and-the-elixir": [
+      "art/bogar-and-the-elixir.webp",
+      "Placeholder plate with the essay title, \"Mercury and the Undying Body\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "vastu-and-feng-shui": [
+      "art/vastu-and-feng-shui.webp",
+      "Placeholder plate with the essay title, \"Wind, Water and the Cosmic Square\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
     "xunzi-human-nature": "A craftsman bending a length of warped wood straight against a wooden frame, with scrolls on a low table behind him.",
     "keju-and-the-ics": "Long rows of narrow open-fronted brick cells in a walled courtyard, each with a wooden board as a desk and a brush resting on it.",
     "tagore-in-china-1924": "An old white-bearded poet in a long robe standing on the deck of a steamer as it approaches a crowded river quay lined with Chinese buildings.",
-    "filial-piety-xiao": "A young man helping an elderly woman across a courtyard toward a small household altar with incense and fruit."
+    "filial-piety-xiao": "A young man helping an elderly woman across a courtyard toward a small household altar with incense and fruit.",
+    "daodejing-in-sanskrit": "A monk and two robed scholars at a low table covered with palm leaves and paper scrolls, one pointing at a single written character.",
+    "butterfly-dream": "A sleeping man in a loose robe under a tree, with a pale butterfly hovering above his face in soft morning light.",
+    "laozi-goes-west": "An old man riding an ox through a mountain gateway toward the west, watched by a gatekeeper holding a bundle of bamboo slips.",
+    "bogar-and-the-elixir": "A South Indian hilltop temple with a carved tower above a long flight of steps at dusk, with an alchemist’s clay vessels and a small furnace in the foreground.",
+    "vastu-and-feng-shui": "A house plan drawn as a square grid beside a round compass disc with rings, both laid on a table under a window."
   }
 }

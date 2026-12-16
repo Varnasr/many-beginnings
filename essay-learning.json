@@ -5191,5 +5191,150 @@
         }
       ]
     }
+  },
+  "daodejing-in-sanskrit": {
+    "example": {
+      "title": "Translating God",
+      "body": [
+        "A missionary translating the Bible into Hindi has to choose between Īśvara, which makes God familiar, and a new word, which keeps God foreign.",
+        "Xuanzang faced the same choice with dao, and chose the plain word mārga, path, over the loaded word bodhi."
+      ]
+    },
+    "check": {
+      "question": "Which Sanskrit word did Xuanzang choose for dao?",
+      "options": [
+        {
+          "label": "Mārga, a road or path",
+          "correct": true,
+          "feedback": "Right. Cheng Xuanying had wanted bodhi, awakening."
+        },
+        {
+          "label": "Bodhi, awakening",
+          "correct": false,
+          "feedback": "That was the Daoists’ choice, which Xuanzang rejected."
+        },
+        {
+          "label": "Dharma, law",
+          "correct": false,
+          "feedback": "Dharma was not the word in dispute."
+        }
+      ]
+    }
+  },
+  "butterfly-dream": {
+    "example": {
+      "title": "Waking in a Hotel Room",
+      "body": [
+        "Someone who wakes in an unfamiliar room may take a second to remember where and who they are, and then the ordinary self returns.",
+        "Zhuangzi lingered in that second and asked why the self that returns should be the only one that counts."
+      ]
+    },
+    "check": {
+      "question": "What does Zhuangzi call the passage between Zhou and the butterfly?",
+      "options": [
+        {
+          "label": "The transformation of things",
+          "correct": true,
+          "feedback": "Right. He says there must be some distinction between them."
+        },
+        {
+          "label": "The great illusion",
+          "correct": false,
+          "feedback": "That is closer to Gauḍapāda’s conclusion."
+        },
+        {
+          "label": "The awakening of the Buddha",
+          "correct": false,
+          "feedback": "Zhuangzi makes no Buddhist claim."
+        }
+      ]
+    }
+  },
+  "laozi-goes-west": {
+    "example": {
+      "title": "Claiming the Rival Shop",
+      "body": [
+        "A shop that says a popular rival was founded by its own former apprentice is trying to make customers see the rival as a lesser copy.",
+        "The Daoist legend did that to Buddhism, and the Purāṇic avatar story did something similar in India."
+      ]
+    },
+    "check": {
+      "question": "What did the Classic of the Conversion of the Barbarians claim?",
+      "options": [
+        {
+          "label": "That Laozi went west and became, or taught, the Buddha",
+          "correct": true,
+          "feedback": "Right. Buddhists called it a forgery."
+        },
+        {
+          "label": "That the Buddha came to China and taught Laozi",
+          "correct": false,
+          "feedback": "That was the Buddhists’ counterclaim."
+        },
+        {
+          "label": "That Confucius converted the Mongols",
+          "correct": false,
+          "feedback": "The Mongols ordered the book destroyed."
+        }
+      ]
+    }
+  },
+  "bogar-and-the-elixir": {
+    "example": {
+      "title": "A Medicine That Is Also a Poison",
+      "body": [
+        "A drug that cures in one dose and kills in another needs a skilled hand and a careful patient.",
+        "Mercury was that substance for alchemists in both countries, and the line between elixir and poison was often crossed."
+      ]
+    },
+    "check": {
+      "question": "What connects Bogar to China in Tamil tradition?",
+      "options": [
+        {
+          "label": "A legend that he travelled there and lived as a Chinese master, sometimes identified with Laozi",
+          "correct": true,
+          "feedback": "Right. Historians treat it as legend."
+        },
+        {
+          "label": "A Chinese inscription at Palani",
+          "correct": false,
+          "feedback": "No such inscription is known."
+        },
+        {
+          "label": "His translation of the Baopuzi into Tamil",
+          "correct": false,
+          "feedback": "No such translation is known."
+        }
+      ]
+    }
+  },
+  "vastu-and-feng-shui": {
+    "example": {
+      "title": "Two Consultants for One Flat",
+      "body": [
+        "A family buying a flat may hire a Vāstu consultant who moves the kitchen to the southeast and a feng shui consultant who adds a fish tank in the north.",
+        "Neither system checks the other, and the family hopes both are right."
+      ]
+    },
+    "check": {
+      "question": "What does feng shui literally mean?",
+      "options": [
+        {
+          "label": "Wind and water",
+          "correct": true,
+          "feedback": "Right. Qi rides the wind and is held by water."
+        },
+        {
+          "label": "The square of the cosmic person",
+          "correct": false,
+          "feedback": "That describes the Vāstu grid."
+        },
+        {
+          "label": "Heaven and earth",
+          "correct": false,
+          "feedback": "That is tian di, a different phrase."
+        }
+      ]
+    }
   }
 }

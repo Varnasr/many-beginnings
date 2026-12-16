@@ -161,6 +161,17 @@ rounds.push(
   ['filial-piety-xiao','A court in China orders a daughter to visit her mother every two months.']
  ]
 );
+rounds.push(
+ [
+  ['daodejing-in-sanskrit','A king in Assam asks for a Chinese book, and its translators fight over the first word.'],
+  ['butterfly-dream','A philosopher wakes from a dream of being a butterfly and cannot say which he is.'],
+  ['laozi-goes-west','A sage rides out of China, and centuries later his followers say he became the Buddha.']
+ ],
+ [
+  ['bogar-and-the-elixir','A Tamil saint is said to have gone to China, and a Chinese emperor dies after taking an Indian elixir.'],
+  ['vastu-and-feng-shui','A laughing Buddha by the door and a kitchen in the southeast: two sciences of the house in one flat.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;
