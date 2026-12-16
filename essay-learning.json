@@ -5336,5 +5336,150 @@
         }
       ]
     }
+  },
+  "sarasvati-and-benten": {
+    "example": {
+      "title": "A Teacher Who Became a Banker",
+      "body": [
+        "Imagine a village schoolteacher who moves abroad and is remembered there mainly as someone who lends money.",
+        "Sarasvatī’s journey to Japan did something like that to her reputation."
+      ]
+    },
+    "check": {
+      "question": "Through which text did Sarasvatī’s worship mainly reach Japan?",
+      "options": [
+        {
+          "label": "The Golden Light Sutra",
+          "correct": true,
+          "feedback": "Right. It has a section devoted to her."
+        },
+        {
+          "label": "The Ṛgveda",
+          "correct": false,
+          "feedback": "The Ṛgveda praises her as a river but did not travel to Japan."
+        },
+        {
+          "label": "The Lotus Sutra",
+          "correct": false,
+          "feedback": "Her main route was the Golden Light Sutra."
+        }
+      ]
+    }
+  },
+  "bodhisena-and-the-great-buddha": {
+    "example": {
+      "title": "An Honoured Guest at a Foundation",
+      "body": [
+        "A new institution may invite a famous foreign scholar to inaugurate its building, borrowing the visitor’s authority.",
+        "Shōmu’s court invited an Indian monk to give life to its Buddha."
+      ]
+    },
+    "check": {
+      "question": "What did Bodhisena do at Tōdai-ji in 752?",
+      "options": [
+        {
+          "label": "He performed the eye-opening of the Great Buddha",
+          "correct": true,
+          "feedback": "Right. The brush used survives in the Shōsōin."
+        },
+        {
+          "label": "He designed the Great Buddha Hall",
+          "correct": false,
+          "feedback": "He was a monk and teacher, not an architect."
+        },
+        {
+          "label": "He founded the Shingon school",
+          "correct": false,
+          "feedback": "Kūkai founded Shingon in the ninth century."
+        }
+      ]
+    }
+  },
+  "ise-and-puri-renewal": {
+    "example": {
+      "title": "Replacing Every Plank",
+      "body": [
+        "A boat whose planks are all replaced over the years is still, to its owners, the same boat.",
+        "Ise and Puri both answer the old puzzle that way, and add a rite that moves the boat’s spirit from old wood to new."
+      ]
+    },
+    "check": {
+      "question": "How often are the Ise shrine buildings rebuilt?",
+      "options": [
+        {
+          "label": "Every twenty years",
+          "correct": true,
+          "feedback": "Right. The next rebuilding is due in 2033."
+        },
+        {
+          "label": "Every year at New Year",
+          "correct": false,
+          "feedback": "The cycle is twenty years."
+        },
+        {
+          "label": "Only when they are damaged",
+          "correct": false,
+          "feedback": "They are rebuilt on schedule, whatever their condition."
+        }
+      ]
+    }
+  },
+  "radhabinod-pal-and-yasukuni": {
+    "example": {
+      "title": "A Dissent Quoted Out of Context",
+      "body": [
+        "A judge’s dissent that says the evidence did not prove a charge can be quoted later as if it said the accused did nothing wrong.",
+        "Pal’s opinion has often been used that way."
+      ]
+    },
+    "check": {
+      "question": "What did Pal argue in his dissent?",
+      "options": [
+        {
+          "label": "That the law on crimes against peace was applied retroactively and the trial was victors’ justice",
+          "correct": true,
+          "feedback": "Right. He found all defendants not guilty of the charges."
+        },
+        {
+          "label": "That no Japanese forces committed atrocities",
+          "correct": false,
+          "feedback": "He accepted that atrocities occurred."
+        },
+        {
+          "label": "That the emperor should have been tried",
+          "correct": false,
+          "feedback": "That objection came from the French judge Henri Bernard."
+        }
+      ]
+    }
+  },
+  "indian-gods-in-japan": {
+    "example": {
+      "title": "A Family Name Abroad",
+      "body": [
+        "An Indian surname carried abroad for generations may be spelled differently and attached to new habits while keeping a trace of its origin.",
+        "Gaṇeśa and Mahākāla kept their names in Japan in this way while their faces changed."
+      ]
+    },
+    "check": {
+      "question": "Which Indian god became Daikokuten?",
+      "options": [
+        {
+          "label": "Mahākāla",
+          "correct": true,
+          "feedback": "Right. The name means the great black one."
+        },
+        {
+          "label": "Gaṇeśa",
+          "correct": false,
+          "feedback": "Gaṇeśa became Kangiten."
+        },
+        {
+          "label": "Kubera",
+          "correct": false,
+          "feedback": "Kubera’s guardian form, Vaiśravaṇa, became Bishamonten."
+        }
+      ]
+    }
   }
 }

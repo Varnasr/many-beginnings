@@ -1183,6 +1183,36 @@
       "Placeholder plate with the essay title, \"Wind, Water and the Cosmic Square\". The illustration is still to come.",
       560,
       400
+    ],
+    "sarasvati-and-benten": [
+      "art/sarasvati-and-benten.webp",
+      "Placeholder plate with the essay title, \"The Goddess Who Washes Money\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "bodhisena-and-the-great-buddha": [
+      "art/bodhisena-and-the-great-buddha.webp",
+      "Placeholder plate with the essay title, \"The Eyes of the Great Buddha\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "ise-and-puri-renewal": [
+      "art/ise-and-puri-renewal.webp",
+      "Placeholder plate with the essay title, \"New Wood for Old Gods\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "radhabinod-pal-and-yasukuni": [
+      "art/radhabinod-pal-and-yasukuni.webp",
+      "Placeholder plate with the essay title, \"The Dissenting Judge\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "indian-gods-in-japan": [
+      "art/indian-gods-in-japan.webp",
+      "Placeholder plate with the essay title, \"Radishes for Gaṇeśa\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1194,6 +1224,11 @@
     "butterfly-dream": "A sleeping man in a loose robe under a tree, with a pale butterfly hovering above his face in soft morning light.",
     "laozi-goes-west": "An old man riding an ox through a mountain gateway toward the west, watched by a gatekeeper holding a bundle of bamboo slips.",
     "bogar-and-the-elixir": "A South Indian hilltop temple with a carved tower above a long flight of steps at dusk, with an alchemist’s clay vessels and a small furnace in the foreground.",
-    "vastu-and-feng-shui": "A house plan drawn as a square grid beside a round compass disc with rings, both laid on a table under a window."
+    "vastu-and-feng-shui": "A house plan drawn as a square grid beside a round compass disc with rings, both laid on a table under a window.",
+    "sarasvati-and-benten": "A goddess in flowing robes playing a lute on a rock beside the sea, a red shrine gate standing in the water behind her.",
+    "bodhisena-and-the-great-buddha": "A monk on a high wooden scaffold painting the eyes of an enormous bronze Buddha, with a crowd of monks below holding a long cord.",
+    "ise-and-puri-renewal": "Two identical thatched wooden shrines side by side, one fresh and pale, one weathered grey, among tall cedar trees.",
+    "radhabinod-pal-and-yasukuni": "An elderly Indian judge in a dark suit seated at a long tribunal bench with stacks of papers, in a wood-panelled hall.",
+    "indian-gods-in-japan": "A small Japanese temple altar heaped with white daikon radishes and red bean buns, lit by lanterns."
   }
 }

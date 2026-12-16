@@ -172,6 +172,17 @@ rounds.push(
   ['vastu-and-feng-shui','A laughing Buddha by the door and a kitchen in the southeast: two sciences of the house in one flat.']
  ]
 );
+rounds.push(
+ [
+  ['sarasvati-and-benten','In a cave in Kamakura people wash their money in a spring sacred to Sarasvatī.'],
+  ['bodhisena-and-the-great-buddha','A monk from Madurai climbs a scaffold in Nara and paints in the eyes of a giant Buddha.'],
+  ['ise-and-puri-renewal','A shrine is rebuilt every twenty years, and a god gets a new wooden body.']
+ ],
+ [
+  ['radhabinod-pal-and-yasukuni','A Calcutta judge refuses to convict Japan’s wartime leaders, and ends up on a stone at their shrine.'],
+  ['indian-gods-in-japan','Gaṇeśa is hidden behind a curtain in Tokyo and offered radishes.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

@@ -912,7 +912,12 @@
     "kami",
     "Kami",
     "A being or presence revered in Japanese shrine traditions. A kami may be associated with a place, lineage or person. The English word ‘god’ conveys only some of these uses.",
-    "shrines-and-temples-in-japan"
+    "shrines-and-temples-in-japan",
+    "sarasvati-and-benten",
+    "bodhisena-and-the-great-buddha",
+    "ise-and-puri-renewal",
+    "radhabinod-pal-and-yasukuni",
+    "indian-gods-in-japan"
   ],
   [
     "honji-suijaku",
@@ -1588,5 +1593,35 @@
     "Vāstu",
     "A dwelling with its plot of land, and the traditional Indian science of laying out houses, temples and towns on a sacred grid.",
     "vastu-and-feng-shui"
+  ],
+  [
+    "benzaiten",
+    "Benzaiten",
+    "The Japanese form of Sarasvatī: a goddess of music, water and, in Japan, wealth, one of the Seven Lucky Gods.",
+    "sarasvati-and-benten"
+  ],
+  [
+    "nabakalebara",
+    "Nabakalebara",
+    "New embodiment: the replacement of the wooden images of Jagannātha and his siblings at Puri in years with an extra Āṣāḍha month.",
+    "ise-and-puri-renewal"
+  ],
+  [
+    "shikinen-sengu",
+    "Shikinen sengū",
+    "The rebuilding of the Ise shrine buildings every twenty years on an adjacent plot, first recorded in 692.",
+    "ise-and-puri-renewal"
+  ],
+  [
+    "yasukuni",
+    "Yasukuni",
+    "The Tokyo shrine, founded in 1869, where people who died fighting for Japan are enshrined as kami.",
+    "radhabinod-pal-and-yasukuni"
+  ],
+  [
+    "kangiten",
+    "Kangiten",
+    "The Japanese Buddhist form of Gaṇeśa, usually a hidden image of an embracing elephant-headed pair.",
+    "indian-gods-in-japan"
   ]
 ]
