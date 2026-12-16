@@ -5481,5 +5481,121 @@
         }
       ]
     }
+  },
+  "afanasy-nikitin": {
+    "example": {
+      "title": "Diwali Alone",
+      "body": [
+        "Someone who moves abroad for work may find that no one around them marks Diwali, and has to work out the date and keep it alone.",
+        "Nikitin faced that with Easter, without a calendar, and wrote down his uncertainty."
+      ]
+    },
+    "check": {
+      "question": "Where did Nikitin land in India in 1471?",
+      "options": [
+        {
+          "label": "Chaul, on the Konkan coast",
+          "correct": true,
+          "feedback": "Right. An obelisk was raised at nearby Revdanda in 2000."
+        },
+        {
+          "label": "Calicut",
+          "correct": false,
+          "feedback": "That was where Vasco da Gama landed in 1498."
+        },
+        {
+          "label": "Surat",
+          "correct": false,
+          "feedback": "His port was Chaul."
+        }
+      ]
+    }
+  },
+  "jesus-prayer-and-japa": {
+    "example": {
+      "title": "Counting on the Fingers",
+      "body": [
+        "A person saying a prayer a hundred times will lose count without beads, knots or fingers to keep it.",
+        "Orthodox monks, Hindu devotees and Sufis all arrived at counting devices, whether or not they learned from one another."
+      ]
+    },
+    "check": {
+      "question": "What did Gregory Palamas defend?",
+      "options": [
+        {
+          "label": "The hesychasts’ prayer and their claim to see uncreated light",
+          "correct": true,
+          "feedback": "Right. Synods in 1341 and 1351 upheld him."
+        },
+        {
+          "label": "The use of Latin in Orthodox worship",
+          "correct": false,
+          "feedback": "The dispute was about prayer and theology."
+        },
+        {
+          "label": "The Council of Chalcedon against the Syriac church",
+          "correct": false,
+          "feedback": "That was a much older division."
+        }
+      ]
+    }
+  },
+  "cosmas-indicopleustes": {
+    "example": {
+      "title": "A Trade Fair Notebook",
+      "body": [
+        "A businessman back from a trade fair may record what he saw and also what other traders told him, without always marking which is which.",
+        "Cosmas’s reports of India are like that, and historians weigh them accordingly."
+      ]
+    },
+    "check": {
+      "question": "What did Cosmas report at Kalliana?",
+      "options": [
+        {
+          "label": "A bishop appointed from Persia",
+          "correct": true,
+          "feedback": "Right. It is usually identified with Kalyan near Mumbai."
+        },
+        {
+          "label": "A Roman colony",
+          "correct": false,
+          "feedback": "He reported a bishop there."
+        },
+        {
+          "label": "The tomb of Saint Thomas",
+          "correct": false,
+          "feedback": "He does not mention Thomas."
+        }
+      ]
+    }
+  },
+  "malankara-church-dispute": {
+    "example": {
+      "title": "A Housing Society Dispute",
+      "body": [
+        "When a housing society splits into two factions, a court can rule on whose bylaws govern the building, but it cannot make the neighbours friends.",
+        "The Malankara judgments work the same way, on a far older quarrel."
+      ]
+    },
+    "check": {
+      "question": "What did the Supreme Court decide on 3 July 2017?",
+      "options": [
+        {
+          "label": "That the 1934 constitution governs the parishes in dispute with the Jacobite church",
+          "correct": true,
+          "feedback": "Right. It upheld the constitution again in 2018."
+        },
+        {
+          "label": "That the Jacobite church owns all disputed parishes",
+          "correct": false,
+          "feedback": "The judgment went the other way."
+        },
+        {
+          "label": "Which church’s doctrine is correct",
+          "correct": false,
+          "feedback": "Courts decide property and rules, not doctrine."
+        }
+      ]
+    }
   }
 }

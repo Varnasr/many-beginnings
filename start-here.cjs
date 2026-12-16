@@ -183,6 +183,14 @@ rounds.push(
   ['indian-gods-in-japan','Gaṇeśa is hidden behind a curtain in Tokyo and offered radishes.']
  ]
 );
+rounds.push(
+ [
+  ['afanasy-nikitin','A Russian merchant lands in the Deccan with one horse and loses count of the days to Easter.'],
+  ['jesus-prayer-and-japa','A monk on Athos and a widow in Vṛndāvana repeat one sentence thousands of times before dawn.'],
+  ['cosmas-indicopleustes','A merchant who thought the world was flat wrote the first report of Kerala’s Christians.'],
+  ['malankara-church-dispute','A crowd pulls on ropes tied to a cross in Cochin, and the quarrel reaches the Supreme Court.']
+ ]
+);
 // Midnight Monday, 7 December 2026, India Standard Time.
 const epoch=Date.UTC(2026,11,6,18,30);
 const week=7*86400000;

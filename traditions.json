@@ -286,10 +286,14 @@
   {
     "id": "eastern-orthodox",
     "name": "Eastern Orthodox Christianity",
-    "intro": "Read what an Orthodox Christian icon can show, then see how Orthodox, Muslim and Buddhist communities have lived in Russia.",
+    "intro": "Read what an Orthodox Christian icon can show, see how faiths have lived together in Russia, and follow Orthodox merchants, monks and churches to India, including Kerala’s Oriental Orthodox churches.",
     "essays": [
       "what-an-icon-can-show",
-      "religions-of-russia"
+      "religions-of-russia",
+      "afanasy-nikitin",
+      "jesus-prayer-and-japa",
+      "cosmas-indicopleustes",
+      "malankara-church-dispute"
     ],
     "related": [
       "carpenter-from-nazareth",

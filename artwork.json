@@ -1213,6 +1213,30 @@
       "Placeholder plate with the essay title, \"Radishes for Gaṇeśa\". The illustration is still to come.",
       560,
       400
+    ],
+    "afanasy-nikitin": [
+      "art/afanasy-nikitin.webp",
+      "Placeholder plate with the essay title, \"Easter Beyond Three Seas\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "jesus-prayer-and-japa": [
+      "art/jesus-prayer-and-japa.webp",
+      "Placeholder plate with the essay title, \"Pray Without Ceasing\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "cosmas-indicopleustes": [
+      "art/cosmas-indicopleustes.webp",
+      "Placeholder plate with the essay title, \"The Merchant Who Sailed to India\". The illustration is still to come.",
+      560,
+      400
+    ],
+    "malankara-church-dispute": [
+      "art/malankara-church-dispute.webp",
+      "Placeholder plate with the essay title, \"The Oath of the Bent Cross\". The illustration is still to come.",
+      560,
+      400
     ]
   },
   "pending": {
@@ -1229,6 +1253,10 @@
     "bodhisena-and-the-great-buddha": "A monk on a high wooden scaffold painting the eyes of an enormous bronze Buddha, with a crowd of monks below holding a long cord.",
     "ise-and-puri-renewal": "Two identical thatched wooden shrines side by side, one fresh and pale, one weathered grey, among tall cedar trees.",
     "radhabinod-pal-and-yasukuni": "An elderly Indian judge in a dark suit seated at a long tribunal bench with stacks of papers, in a wood-panelled hall.",
-    "indian-gods-in-japan": "A small Japanese temple altar heaped with white daikon radishes and red bean buns, lit by lanterns."
+    "indian-gods-in-japan": "A small Japanese temple altar heaped with white daikon radishes and red bean buns, lit by lanterns.",
+    "afanasy-nikitin": "A weary merchant in a fur cap leading a horse along a dusty Deccan road, with a domed city on the horizon.",
+    "jesus-prayer-and-japa": "Two hands passing through prayer beads, one holding a knotted black woollen cord and the other a string of wooden beads, against a plain wall.",
+    "cosmas-indicopleustes": "A merchant ship with a square sail approaching a palm-lined coast where pepper vines climb tall trees.",
+    "malankara-church-dispute": "A crowd of people holding long ropes tied to a tall stone cross that leans before a whitewashed church."
   }
 }
