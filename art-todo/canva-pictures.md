@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 32 are in (1 to 14 on Dec 15, 15 to 32 on Dec 16). Pictures 33 to 38, for the Mesopotamia and old Persia essays, are still to do.
+Status: all 38 pictures are in (1 to 14 on Dec 15, 15 to 32 and 33 to 38 on Dec 16).
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
