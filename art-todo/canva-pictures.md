@@ -104,8 +104,8 @@ Generated `docs/*.html` is not committed. A Trigger deploy on Netlify makes it l
 | 71 | `rahul-sankrityayan-manuscripts` | made in Canva, media id `MAHd4pigBKo` | download from Canva and add | `docs/art/rahul-sankrityayan-manuscripts.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 72 | `bodhidharma` | made in Canva, media id `MAHd4wDbtDk` | download from Canva and add | `docs/art/bodhidharma.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 73 | `nalanda-and-borobudur` | made in Canva, media id `MAHd4-GqDdM` | download from Canva and add | `docs/art/nalanda-and-borobudur.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 74 | `dharamsala-1959` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
-| 75 | `devi-mahatmya` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 74 | `dharamsala-1959` | made in Canva, media id `MAHd43gY96A` | download from Canva and add | `docs/art/dharamsala-1959.webp` | 560 × 400 WebP, ≤ 100 KB |
+| 75 | `devi-mahatmya` | made in Canva, media id `MAHd4_gC__M` | download from Canva and add | `docs/art/devi-mahatmya.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 76 | `kamakhya-and-ambubachi` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/kamakhya-and-ambubachi.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 77 | `chausath-yogini-temples` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/chausath-yogini-temples.webp` | 560 × 400 WebP, ≤ 100 KB |
 | 78 | `ramprasad-sings-to-kali` | not made yet | waiting for Canva's pause to lift; generate from the alt text below | `docs/art/ramprasad-sings-to-kali.webp` | 560 × 400 WebP, ≤ 100 KB |
