@@ -1,6 +1,6 @@
 # Canva pictures to add
 
-Status: pictures 1 to 84 are in. Pictures 85 to 98 are made in Canva and wait to be downloaded and added. All 98 pictures are now made in Canva.
+Status: pictures 1 to 98 are in.
 
 Twenty-six essays added on Dec 15, 2026 show a typographic title card ("Illustration to come") in place of their picture. The pictures are already made in Canva. Each is a Canva media item (an image asset, not a design), so open it by the link below and download it.
 
