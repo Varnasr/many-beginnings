@@ -11,7 +11,7 @@ const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
 const { guides } = require('../guided-trails.cjs');
 const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'timeline/comparative', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
-  'editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility', 'feedback', 'feedback/thanks', ...essays.map(e => 'essays/' + e.slug)];
+  'editorial', 'corrections', 'support', 'faq', 'terms', 'privacy', 'accessibility', 'feedback', 'feedback/thanks', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
 for (const entry of entries) {
   const file = path.join(root, entry, 'index.html');
@@ -25,7 +25,7 @@ for (const entry of entries) {
 
 
   assert.doesNotMatch(footer, /github\.com/i, 'Repository link in reader footer: ' + entry);
-  for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility']) {
+  for (const route of ['editorial', 'corrections', 'support', 'faq', 'terms', 'privacy', 'accessibility']) {
     const local = path.relative(path.dirname(file), path.join(root, route)).split(path.sep).join('/');
     assert.ok(footer.includes('href="' + (local.startsWith('..') ? '' : './') + local + '/"')
       || footer.includes('href="' + '../'.repeat(entry ? entry.split('/').length : 0) + route + '/"'),
@@ -49,7 +49,7 @@ const ui=fs.readFileSync(path.join(root,'ui.js'),'utf8');
 assert.equal(ui.includes('static.cloudflareinsights.com/beacon.min.js'),Boolean(analytics.cloudflareBeaconToken),'Unexpected analytics state');
 if(analytics.cloudflareBeaconToken)assert.ok(ui.includes('location.hostname!=='+JSON.stringify(analytics.hostname))&&ui.includes('s.type="module"'),'Analytics must be scoped to the configured domain');
 const search = fs.readFileSync(path.join(root, 'search-index.js'), 'utf8');
-for (const route of ['editorial', 'corrections', 'support', 'terms', 'privacy', 'accessibility']) {
+for (const route of ['editorial', 'corrections', 'support', 'faq', 'terms', 'privacy', 'accessibility']) {
   assert.ok(search.includes('"url":"/' + route + '/"'), 'Missing search entry: ' + route);
 }
 assert.match(fs.readFileSync(path.join(root, 'corrections', 'index.html'), 'utf8'), /id="report"/);
