@@ -138,3 +138,18 @@ body > .footer-compact{padding:1.05rem 0 .85rem;font-family:var(--sans);font-siz
   .footer-compact .foot-policy{margin-inline-end:-3rem;padding-inline:3rem}
 }
 
+
+/* Phone footer: one left-aligned column. Credit and Support share the first row,
+   the related sites sit under their label, and the policy links form two even columns. */
+@media(max-width:600px){
+  .footer-compact .footer-inner{padding-inline-end:0}
+  .footer-compact .foot-first{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 .7rem}
+  .footer-compact .foot-credit{font-size:.93rem}
+  .footer-compact .foot-related{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;margin-bottom:.5rem}
+  .footer-compact .foot-related span{grid-column:1/-1;padding-bottom:.1rem}
+  .footer-compact .foot-policy{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;justify-content:stretch;margin:0;padding:.45rem 0 0}
+  .footer-compact .foot-inline a{white-space:normal}
+  .footer-compact .foot-support{order:2;flex:none}
+  body > .footer-compact{padding-bottom:6.6rem}
+  body:has(article.prose) > .footer-compact{padding-bottom:4rem}
+}
