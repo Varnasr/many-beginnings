@@ -82,11 +82,16 @@
   padding:clamp(1.1rem,3vw,2.5rem);background:var(--field);border:1px solid var(--line);margin-block:clamp(2rem,5vw,4rem)
 }
 .gallery-about.container{width:min(1280px,calc(100% - 3rem))}
-.gallery-about-image{float:inline-start;width:55%;margin:0 clamp(1rem,3vw,3rem) .75rem 0}
+.gallery-about-image{margin:0 0 1.25rem}
 .gallery-about img{width:100%;height:auto;display:block}
 .gallery-about-copy{font:400 clamp(1.12rem,1.7vw,1.35rem)/1.55 var(--serif)}
 .gallery-about-copy p{text-wrap:pretty}
 .gallery-about-copy p+p{margin-top:.9em}
+@media (min-width:900px){
+  .gallery-about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(1.5rem,3vw,3rem);align-items:start}
+  .gallery-about h2{grid-column:1/-1}
+  .gallery-about-image{margin:0;position:sticky;top:5.5rem}
+}
 .dys .object-title,.dys .page-home .gallery-name #site-title{
   font-size:clamp(1.8rem,4vw,3.3rem)!important;line-height:1.24!important;letter-spacing:0;overflow-wrap:anywhere;
 }
