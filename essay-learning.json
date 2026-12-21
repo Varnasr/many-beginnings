@@ -6467,5 +6467,92 @@
         }
       ]
     }
+  },
+  "social-contract": {
+    "example": {
+      "title": "Choosing a Class Monitor",
+      "body": [
+        "When a class chooses a monitor, it hands one student the job of keeping order, and the class can complain if the monitor abuses it.",
+        "The social contract stories describe the same bargain on the scale of a kingdom: the people give up some freedom, and the ruler owes them order in return."
+      ]
+    },
+    "check": {
+      "question": "Which text describes the people choosing a ruler to end disorder, long before Hobbes?",
+      "options": [
+        {
+          "label": "The Aggañña Sutta",
+          "correct": true,
+          "feedback": "Right. In it the people choose one of their number to keep order and pay him in rice."
+        },
+        {
+          "label": "Rousseau’s Social Contract",
+          "correct": false,
+          "feedback": "Rousseau wrote in 1762, two thousand years later."
+        },
+        {
+          "label": "The Indian Constitution",
+          "correct": false,
+          "feedback": "The Constitution speaks for the people, but it came in 1949."
+        }
+      ]
+    }
+  },
+  "who-builds-the-temples": {
+    "example": {
+      "title": "An Architect and a Builder",
+      "body": [
+        "When a house is built, an architect draws the plan and is named on it, while the people who lay the bricks are rarely named at all.",
+        "Temple building has long had the same split, and in India the split has followed caste."
+      ]
+    },
+    "check": {
+      "question": "What disease does silica dust from stone carving cause?",
+      "options": [
+        {
+          "label": "Silicosis",
+          "correct": true,
+          "feedback": "Right. It scars the lungs and cannot be cured."
+        },
+        {
+          "label": "Malaria",
+          "correct": false,
+          "feedback": "Malaria is spread by mosquitoes, not dust."
+        },
+        {
+          "label": "Scurvy",
+          "correct": false,
+          "feedback": "Scurvy comes from a lack of vitamin C."
+        }
+      ]
+    }
+  },
+  "muslims-and-nature": {
+    "example": {
+      "title": "Blaming the Nearest Neighbour",
+      "body": [
+        "When a lane is dirty, people often blame the shop whose work is most visible, though the drains of every house run into it.",
+        "Sharma argues that Indian environmental debate often does the same with Muslim trades."
+      ]
+    },
+    "check": {
+      "question": "Who is Bonbibi?",
+      "options": [
+        {
+          "label": "The guardian of the Sundarbans forest, honoured by Hindus and Muslims",
+          "correct": true,
+          "feedback": "Right. People pray to her before they go into the forest."
+        },
+        {
+          "label": "A Mughal court painter",
+          "correct": false,
+          "feedback": "That was Ustad Mansur."
+        },
+        {
+          "label": "An ornithologist from Bombay",
+          "correct": false,
+          "feedback": "That was Salim Ali."
+        }
+      ]
+    }
   }
 }

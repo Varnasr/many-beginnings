@@ -1417,6 +1417,24 @@
       "A small wooden cabin beside a frozen pond in winter, with a square hole cut in the ice and cut blocks stacked on the shore.",
       560,
       400
+    ],
+    "social-contract": [
+      "art/social-contract.webp",
+      "A crowd of ordinary people in an open field raising their hands together to choose one figure standing among them.",
+      560,
+      400
+    ],
+    "who-builds-the-temples": [
+      "art/who-builds-the-temples.webp",
+      "A carver in a dusty open-air workshop shaping a pale stone panel with a power tool, with finished carved pillars stacked behind.",
+      560,
+      400
+    ],
+    "muslims-and-nature": [
+      "art/muslims-and-nature.webp",
+      "A small boat moving through dense mangrove forest at dawn, with roots in the water and a white heron on the bank.",
+      560,
+      400
     ]
   },
   "pending": {}

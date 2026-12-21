@@ -238,7 +238,10 @@ rounds.push(
   ['nezahualcoyotl-flower-and-song','A king of Texcoco asks whether anything lasts on earth, and answers in flower and song.'],
   ['haudenosaunee-great-law','Five warring nations bury their weapons under a tree and agree to decide by consensus.'],
   ['why-they-were-called-indians','A captain lands in the Bahamas in 1492, sure he has reached India, and names everyone wrongly.'],
-  ['thoreau-and-the-gita','An American reads the Gītā by a frozen pond, and his essay reaches Gandhi in a South African jail.']
+  ['thoreau-and-the-gita','An American reads the Gītā by a frozen pond, and his essay reaches Gandhi in a South African jail.'],
+  ['social-contract','A Buddhist sutta and Thomas Hobbes both imagine a people choosing a ruler to end disorder.'],
+  ['who-builds-the-temples','Learned men design the great temples; Dalit and Adivasi workers cut the stone.'],
+  ['muslims-and-nature','A forest goddess, a Mughal bird painter and closed tanneries: Muslims and India’s environment.']
  ]
 );
 // Midnight Monday, 7 December 2026, India Standard Time.
