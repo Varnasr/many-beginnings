@@ -31,3 +31,22 @@ for(const [name,set] of Object.entries(lists)){
  assert.equal(gaps.length,0,name+' missing: '+gaps.join(', '));
 }
 console.log('Checked '+essays.length+' essays across search, guides, map, lexicon, subjects and Start Here.');
+
+// Check the same search implementation loaded in the browser, not just index presence.
+const {prepare,search,oneEdit}=require('../docs/notebook-search.js');
+const searchable=prepare(ctx.window.notebookIndex);
+const atheistEssays=['bhagat-singh-atheism','atheism-in-india','can-we-be-good-without-god','carvaka-lokayata','early-sceptics-king','indian-rationalists','ambedkar-and-periyar-on-conversion'].map(s=>'/essays/'+s+'/');
+for(const query of ['atheism','athiesm','atheist','non-belief']){
+ const result=search(searchable,query);
+ for(const url of atheistEssays)assert.ok(result.hits.some(x=>x.url===url),query+' misses '+url);
+ if(query==='athiesm')assert.equal(result.corrected,'atheism');
+}
+assert.equal(search(searchable,'Why Bhagat Singh Was an Atheist').hits[0]?.url,'/essays/bhagat-singh-atheism/');
+assert.equal(search(searchable,'Cārvāka').hits[0]?.url,'/essays/carvaka-lokayata/');
+assert.ok(search(searchable,'Chaman Lal').hits.some(x=>x.url==='/essays/bhagat-singh-atheism/'),'Source author should be indexed');
+assert.ok(oneEdit('athiesm','atheism')&&oneEdit('bhagt','bhagat')&&!oneEdit('atheism','capitalism'));
+assert.equal(search(searchable,'fjnxkqz').hits.length,0);
+console.log('Checked search relevance, typo correction, diacritics and source-author discovery.');
+assert.ok(search(searchable,'shunyata').hits.some(x=>x.url==='/essays/what-is-emptiness/'),'Lexicon spelling should discover referenced essays');
+assert.ok(search(searchable,'karnna').hits.some(x=>x.url==='/essays/karna-debt/'),'Single typographic error should preserve essay discovery');
+assert.equal(require('../docs/notebook-search.js').normalize('कर्ण'),'कर्ण','Preserve non-Latin writing marks');

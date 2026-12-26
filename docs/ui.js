@@ -2,30 +2,33 @@
 const base=new URL('.',document.currentScript.src);
 const d=document, dialog=d.querySelector('#searchDialog'), input=d.querySelector('#q'), results=d.querySelector('#results');
 let previous, loader;
-const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let preparedIndex, preparedSearch;
 function show(){
- let words=normal(input.value).trim().split(/\s+/).filter(Boolean);
+ const index=window.notebookIndex||[];
+ if(index!==preparedIndex){preparedIndex=index;preparedSearch=window.notebookSearch.prepare(index);}
+ const {hits,corrected}=window.notebookSearch.search(preparedSearch,input.value);
  results.replaceChildren();
- let hits=(window.notebookIndex||[]).filter(x=>words.every(w=>normal(x.title+' '+x.description+' '+x.terms).includes(w)));
- if(words.length>0){
-  const query=words.join(' ');
-  const score=x=>{
-   const title=normal(x.title), desc=normal(x.description||''), alias=normal(x.aliases||'');
-   const aliasWords=alias.split(/[^a-z0-9]+/);
-   return (title.includes(query)?12:0)+words.reduce((n,w)=>n+(title.includes(w)?5:0)+(aliasWords.includes(w)?4:0)+(desc.includes(w)?2:0),0);
-  };
-  hits.sort((a,b)=>score(b)-score(a));
+ if(!hits.length){results.textContent='No entries found. Try a shorter term, alternative spelling, or the name of an author.';return}
+ if(input.value.trim()){
+  const status=d.createElement('p');status.className='search-status';
+  status.textContent=(corrected?'Showing results for “'+corrected+'”. ':'')+hits.length+(hits.length===1?' result':' results');
+  results.append(status);
  }
- if(!hits.length){results.textContent='No entries found.';return}
- const ul=d.createElement('ul');
- for(const x of hits){const li=d.createElement('li'), a=d.createElement('a'), small=d.createElement('small');a.href=new URL(x.url.replace(/^\//,''),base);a.append(x.title);small.textContent=x.description;a.append(small);li.append(a);ul.append(li)}
- results.append(ul)
+ const categories=[['Essays',x=>x.url.startsWith('/essays/')],['Guides',x=>x.url.startsWith('/trails/')],['Atlas and Timelines',x=>/^\/(map|timeline)\//.test(x.url)],['Lexicon',x=>x.url.startsWith('/lexicon/')],['Other Pages',()=>true]];
+ let remaining=hits;
+ for(const [label,belongs] of categories){
+  const items=remaining.filter(belongs);remaining=remaining.filter(x=>!belongs(x));if(!items.length)continue;
+  const heading=d.createElement('h3');heading.className='search-section-title';heading.textContent=label+' ('+items.length+')';results.append(heading);
+  const ul=d.createElement('ul');
+  for(const x of items){const li=d.createElement('li'), a=d.createElement('a'), small=d.createElement('small');a.href=new URL(x.url.replace(/^\//,''),base);a.append(x.title);small.textContent=x.description;a.append(small);li.append(a);ul.append(li)}
+  results.append(ul);
+ }
 }
 function open(){
  if(dialog.open)return;
  previous=d.activeElement===d.body?searchButton:d.activeElement;dialog.showModal();input.focus();
  if(window.notebookIndex){show();return}
- if(!loader){results.textContent='Loading index…';loader=d.createElement('script');loader.src=new URL('search-index.js',base);loader.onload=show;loader.onerror=()=>{results.textContent='Search could not load. Browse the essay index instead.';loader=null};d.head.append(loader)}
+ if(!loader){results.textContent='Loading index…';loader=d.createElement('script');loader.src=new URL('search-index.js?v=search-2',base);loader.onload=show;loader.onerror=()=>{results.textContent='Search could not load. Browse the essay index instead.';loader=null};d.head.append(loader)}
 }
 const searchButton=d.querySelector('.searchOpen');
 const searchLabel=dialog.querySelector('label[for="q"]');

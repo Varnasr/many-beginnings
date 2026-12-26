@@ -1117,3 +1117,5 @@ html.dys .margin-note-copy{font:500 .96rem/1.48 var(--sans)}
 .essay-hero .essay-check-jump{margin-inline-start:0;padding-inline:0;font:600 .95rem/1.2 var(--sans)}
 /* Phones: spacing when the essay's first paragraph is moved above its tools (see ui.js). */
 @media(max-width:600px){.opening-first article.prose>p[data-highlight-paragraph]:first-child{margin-top:0}.opening-first article.prose>#on-this-page{margin-block:1rem}}
+
+#results .search-status{font-size:.86rem;color:var(--muted);margin:.25rem 0 .6rem}#results .search-section-title{font:700 .93rem/1.35 var(--sans);color:var(--muted);margin:1rem 0 .25rem}#results .search-section-title:first-child{margin-top:0}
