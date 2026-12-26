@@ -221,6 +221,46 @@ guides.find(g=>g.id==='science-and-scripture').stops.push(['who-covered-the-sun'
 guides.find(g=>g.id==='early-chinese-thought').stops.push(['child-at-the-well','Read Mencius beside Xunzi: where does a good act begin, and what needs practice?']);
 guides.find(g=>g.id==='land-work-and-pay').stops.splice(3,0,['udaram-in-the-third-house','Notice the succession rule that lets one person receive the grain while another does the work.']);
 
+guides.push({
+  "id": "reason-doubt-and-non-belief",
+  "topic": 4,
+  "label": "Atheism and Secular Ethics",
+  "title": "Reason, Doubt and Non-Belief",
+  "intro": "Read an argument against an afterlife, a prisoner’s account of how he stopped believing in God, and the work of people who tried to live without inherited religious authority. Then ask on what grounds we can hold one another to account.",
+  "stops": [
+    [
+      "carvaka-lokayata",
+      "Read the materialists through the surviving fragments, remembering that many were preserved by their opponents."
+    ],
+    [
+      "early-sceptics-king",
+      "Distinguish rejecting a claim from withholding judgement."
+    ],
+    [
+      "bhagat-singh-atheism",
+      "Read Bhagat Singh in his own words. Why did he find the prospect of divine reward irrelevant to his responsibilities?"
+    ],
+    [
+      "atheism-in-india",
+      "Compare older Indian philosophical positions with organised twentieth-century atheism."
+    ],
+    [
+      "indian-rationalists",
+      "Ask what freedom to test a claim means when social power determines who may speak."
+    ],
+    [
+      "can-we-be-good-without-god",
+      "Consider what makes an ethical obligation defensible, whether or not someone believes in God."
+    ]
+  ],
+  "prompt": "For each essay, separate the kind of claim being made, the evidence for it, and the moral reason for accepting or rejecting it. Who bears the cost when a belief becomes a rule for everyone?",
+  "extra": [
+    "ambedkar-and-periyar-on-conversion",
+    "Compare two responses to inherited religious authority",
+    "#sources"
+  ]
+});
+
 function render({ e, link, A, save, shell, titleText }) {
   const url = id => '/trails/' + id + '/';
   const name = 'Reading Guides';

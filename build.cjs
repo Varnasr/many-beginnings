@@ -213,7 +213,7 @@ for(const [idx,[id,title,note,items]] of groups.entries()){
  save('subjects/'+id,shell(titleText(title)+' | Many Beginnings',note,page,'subjects'));
 }
 const traditionCardList=traditions.map((t,i)=>'<li class="subject-choice topic-'+(i%6)+'"><a href="'+traditionUrl(t.id)+'"><h2>'+e(t.name)+'</h2><p>'+e(t.intro)+'</p></a></li>').join('');
-save('traditions',shell('Read by Tradition | Many Beginnings','Essays arranged by religious tradition and community.','<section class="container subject-index"><h1>Read by Tradition</h1><p class="subject-deck">Start with a text, a practice or a community. Each page separates standalone essays from comparisons and other related reading.</p><ul>'+traditionCardList+'</ul></section>','traditions'));
+save('traditions',shell('Read by Tradition | Many Beginnings','Essays arranged by religious, philosophical and non-religious traditions of thought.','<section class="container subject-index"><h1>Read by Tradition</h1><p class="subject-deck">Start with a text, a practice or a community. Each page separates standalone essays from comparisons and other related reading.</p><ul>'+traditionCardList+'</ul></section>','traditions'));
 const traditionEssayList=slugs=>'<ul class="subject-essay-list">'+slugs.filter(k=>A[k]).map(k=>'<li><a href="'+link(k)+'"><h3>'+e(A[k].title)+'</h3><p>'+e(A[k].deck)+'</p></a></li>').join('')+'</ul>';
 for(const [i,t] of traditions.entries()){
  const more=traditions.filter(y=>y.id!==t.id).map(y=>'<li><a href="'+traditionUrl(y.id)+'">'+e(y.name)+'</a></li>').join('');
@@ -418,6 +418,10 @@ readingThemes.push(['sanskrit-texts-online','Sanskrit Texts Online',[
  ['Göttingen Register of Electronic Texts in Indian Languages','GRETIL','https://gretil.sub.uni-goettingen.de/gretil.html','Sanskrit texts typed from named printed editions, with the edition given for each file. Start here when you need to know which edition you are reading.'],
  ['Wikimedia','Sanskrit Wikisource','https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%AE%E0%A5%8D','Thousands of works in Devanāgarī, edited by volunteers. Many pages do not say which printed edition they follow, and some are unproofread.'],
  ['Roberto de Andrade Martins (compiler)','Sanskrit Wikisource Corpus in IAST, November 2026','https://archive.org/details/sanskrit-wikisource-iast','The whole of Sanskrit Wikisource as of 16 November 2026, converted to IAST in one plain-text file per work, with a catalogue of 2,653 works. Useful for searching a phrase across many texts. It carries Wikisource’s gaps, and some files run a text and its commentaries together. CC BY-SA 4.0. A partial copy is on GitHub at github.com/R-de-A-M/sa_wikimedia.']
+]]);
+readingThemes.push(['atheism-and-secular-ethics','Atheism, Rationalism and Secular Ethics',[
+ ['Many Beginnings','Reason, Doubt and Non-Belief','/trails/reason-doubt-and-non-belief/','A guide to Indian traditions of non-belief and moral reasoning.'],
+ ...['bhagat-singh-atheism','atheism-in-india','can-we-be-good-without-god','carvaka-lokayata','early-sceptics-king','indian-rationalists'].flatMap(id=>[['Many Beginnings',A[id].title,link(id),A[id].deck],...A[id].sources.map(([label,url])=>['',label,url])])
 ]]);
 const subjectNav='<nav aria-label="Reading subjects"><ul>'+readingThemes.map(([id,title])=>'<li><a href="#'+id+'">'+e(title)+'</a></li>').join('')+'</ul></nav>';
 const readingList=readingThemes.map(([id,title,items])=>'<section class="reading-subject" id="'+id+'"><h2>'+e(title)+'</h2><ul class="bibliography">'+items.map(([author,title,url,note])=>'<li><a href="'+e(url)+'">'+e(title)+'</a>'+(author?'<span>'+e(author)+'</span>':'')+(note?'<span>'+e(note)+'</span>':'')+'</li>').join('')+'</ul></section>').join('');

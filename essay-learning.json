@@ -6582,5 +6582,89 @@
         }
       ]
     }
+  },
+  "bhagat-singh-atheism": {
+    "example": {
+      "title": "A Library Card",
+      "body": [
+        "A public library turns a child away because of their surname. One neighbour argues from religious duty and another rejects the idea of God; both say the child should enter. What evidence would tell us about equal access, and what practical action might make it real?"
+      ]
+    },
+    "check": {
+      "question": "What does Bhagat Singh's willingness to accept a difficult conclusion establish by itself?",
+      "options": [
+        {
+          "label": "His explanation must be true because it did not console him.",
+          "correct": false,
+          "feedback": "A belief may be uncomfortable and still mistaken. Examine its grounds."
+        },
+        {
+          "label": "It tells us something about his stated commitments, not whether the conclusion is true.",
+          "correct": true,
+          "feedback": "His account explains why he refused prayer; an argument's premises and evidence need independent assessment."
+        },
+        {
+          "label": "People who believe in God cannot fight discrimination.",
+          "correct": false,
+          "feedback": "Believers and non-believers can oppose unequal treatment for different reasons."
+        }
+      ]
+    }
+  },
+  "atheism-in-india": {
+    "example": {
+      "title": "The Invitation to Dinner",
+      "body": [
+        "Imagine a neighbourhood dinner open to every household. One resident attends despite a relative's objections. Another fears that their employer will retaliate if they attend. Both have the same invitation, but different freedom to accept. What evidence would help you decide whether the gathering changed the restrictions either household faces?"
+      ]
+    },
+    "check": {
+      "question": "Why does a philosophical school that rejects a creator god not necessarily count as materialist?",
+      "options": [
+        {
+          "label": "It may still affirm souls, rebirth or other realities besides matter.",
+          "feedback": "Correct. The creator question is separate from a school's account of what exists, and both are separate from religious practice.",
+          "correct": true
+        },
+        {
+          "label": "Every school rejecting a creator god denies that anything besides matter exists.",
+          "feedback": "Not quite. Jainism and classical Sāṃkhya offer contrasting examples.",
+          "correct": false
+        },
+        {
+          "label": "Rejecting a creator god proves that a person has no moral obligations.",
+          "feedback": "That conclusion is unrelated to the argument. A person's metaphysical conviction does not settle what they owe others.",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "can-we-be-good-without-god": {
+    "example": {
+      "title": "An Honest Answer",
+      "body": [
+        "Two volunteers care for patients at the same clinic: one gives a religious reason for volunteering and the other gives none. What further information would you need to establish whether they offer equally respectful care to patients from different communities? Separate their accounts of their motives, independent observations of practice and your criteria for good care."
+      ]
+    },
+    "check": {
+      "question": "A study finds a correlation of 0.06 between religiosity and directly measured helpful behaviour. What does that tell us?",
+      "options": [
+        {
+          "label": "Religious people are six per cent more moral than atheists.",
+          "correct": false,
+          "feedback": "A correlation coefficient is not a percentage of people or a complete measure of morality."
+        },
+        {
+          "label": "There is a small positive average association under those measures, but this cannot establish a person's morality or that belief causes helpfulness.",
+          "correct": true,
+          "feedback": "An association summarises samples and measures. It does not establish causation or give a verdict about an individual."
+        },
+        {
+          "label": "Religious conviction is necessary for any person to behave well.",
+          "correct": false,
+          "feedback": "The average association does not demonstrate a necessary condition for good conduct."
+        }
+      ]
+    }
   }
 }

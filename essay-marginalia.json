@@ -10918,5 +10918,67 @@
       "tone": "distinction",
       "note": "Dating a retelling is different from dating the event it depicts."
     }
+  ],
+  "bhagat-singh-atheism": [
+    {
+      "tone": "distinction",
+      "note": "His refusal of an almighty creator does not entail complete knowledge."
+    },
+    {
+      "tone": "distinction",
+      "note": "Emotional comfort and evidential strength are separate questions."
+    },
+    {
+      "tone": "distinction",
+      "note": "An objection to one conception of God is not automatically an objection to all concepts of divinity."
+    },
+    {
+      "tone": "implication",
+      "note": "The critical reader keeps even their own scientific conclusions open to correction."
+    },
+    {
+      "tone": "implication",
+      "note": "We can assess how someone treats others without making belief a condition of equal rights."
+    }
+  ],
+  "atheism-in-india": [
+    {
+      "tone": "implication",
+      "note": "A public declaration of non-belief may challenge inherited social relations."
+    },
+    {
+      "tone": "distinction",
+      "note": "Non-theism and materialism answer different philosophical questions."
+    },
+    {
+      "tone": "implication",
+      "note": "Access to a shared meal depends on both formal invitation and the real cost of attendance."
+    },
+    {
+      "tone": "implication",
+      "note": "Freedom of conscience has to include the freedom to change one's mind."
+    }
+  ],
+  "can-we-be-good-without-god": [
+    {
+      "tone": "distinction",
+      "note": "Motive, moral justification and knowledge of rightness are three different inquiries."
+    },
+    {
+      "tone": "distinction",
+      "note": "Agreement about an obligation need not require agreement about what grounds it."
+    },
+    {
+      "tone": "implication",
+      "note": "The sutta supplies an ethical reason that survives uncertainty about another life."
+    },
+    {
+      "tone": "distinction",
+      "note": "Descriptive evidence matters, but cannot silently supply the value judgment."
+    },
+    {
+      "tone": "distinction",
+      "note": "Non-belief alone does not tell us whether moral truths are objective or how moral language works."
+    }
   ]
 }

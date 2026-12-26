@@ -4,6 +4,7 @@ const {questions}=require('./reading-map.cjs');
 // Attach reviewed published essays to these lines. A missing optional essay is
 // not rendered or counted; any other missing route target is a build error.
 const schools=[
+ ['non-belief','Atheism and Non-Belief','Compare materialism, scepticism and modern rationalism without treating them as one continuous school. Ask separately what counts as evidence and what makes a moral judgment defensible.',['carvaka-lokayata','early-sceptics-king','indian-rationalists','bhagat-singh-atheism','atheism-in-india','can-we-be-good-without-god']],
  ['modern-european','Modern European Philosophy','Read particular arguments about explanation and obligation. These authors do not form a single school.',[]],
  ['rationalism','Indian Rationalism','Read arguments about public reason through the institutions and people that put them to work.',[],['indian-rationalists','tagore-and-gandhi']],
  ['nyaya','Nyāya','What allows a person to claim that something is known?',['pramana'],['navya-nyaya-smoke-hill']],
@@ -69,6 +70,9 @@ const relationTypes={
  editorial:['Reading comparison','We suggest reading these together; the connection does not imply descent or influence.'],
 };
 const connections=[
+ ["bhagat-singh-and-gora", "bhagat-singh-atheism", "atheism-in-india", "editorial", "Compare Bhagat Singh’s prison argument about God and social justice with Gora and Saraswathi’s experiments in living without inherited authority. This is a thematic comparison, not an assertion of influence.", "Bhagat Singh, Why I am an Atheist (1931), newspaper facsimile", "https://www.marxists.org/archive/bhagat-singh/1930/10/05-files/why-i-am-an-atheist.pdf"],
+ ["gora-and-rationalists", "atheism-in-india", "indian-rationalists", "editorial", "Read the Atheist Centre alongside Periyar and Dabholkar’s distinctive forms of organising. Their commitments and methods differ.", "Johannes Quack, Disenchanting India (2012)", "https://academic.oup.com/book/12069"],
+ ["morality-without-god", "can-we-be-good-without-god", "can-everyone-be-wrong", "editorial", "An account of what makes a moral judgment defensible does not settle what motivates a particular person. Read these two questions together.", "Stanford Encyclopedia of Philosophy, Metaethics", "https://plato.stanford.edu/entries/metaethics/"],
  ['jaipur-flag-and-history','the-flag-in-ramas-army','what-stories-can-tell-us-about-the-past','editorial','Read the dated Banaras folio beside the Telugu song: both show what a retelling can reveal about its own makers and audiences. Neither independently dates an episode in the epic.','MAP digital exhibition, PTG.02219','https://bookofgold.map-india.org/book-of-gold.html'],
  ["two-vedanta-teachers", "the-person-you-forgot-to-count", "a-father-a-son-and-a-missing-word", "editorial", "Both essays ask what a teacher can show about the self. Their authors disagree about whether the self is ultimately distinct from what sustains it.", "Chāndogya Upaniṣad 6.8.7", "https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239302.html"],
  ["two-buddhist-arguments", "a-word-for-what-keeps-you-warm", "when-smoke-is-evidence", "editorial", "One reading asks what a word leaves out. The other asks why a sign licenses an inference. Compare how Dharmakīrti works with particular things in both arguments.", "Dharmakīrti, Pramāṇavārttikasvavṛtti", "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-pramANavArttisvavRtti.htm"],

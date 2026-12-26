@@ -375,5 +375,25 @@
       "yoga-in-the-gita",
       "guardians-of-the-dead"
     ]
+  },
+  {
+    "id": "non-belief",
+    "name": "Atheism, Rationalism and Humanism",
+    "intro": "Non-belief has a place in the history of thought. Read Indian materialists, sceptics and modern rationalists on their own terms, and compare arguments for ethical life without divine authority. These readings do not constitute a single religion or an unbroken philosophical lineage.",
+    "essays": [
+      "bhagat-singh-atheism",
+      "atheism-in-india",
+      "can-we-be-good-without-god",
+      "carvaka-lokayata",
+      "early-sceptics-king",
+      "indian-rationalists"
+    ],
+    "related": [
+      "ambedkar-and-periyar-on-conversion",
+      "can-everyone-be-wrong",
+      "kant-on-promises",
+      "nietzsche-on-good-and-evil",
+      "samkhya-dancer"
+    ]
   }
 ]
