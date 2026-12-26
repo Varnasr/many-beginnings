@@ -6554,5 +6554,33 @@
         }
       ]
     }
+  },
+  "the-flag-in-ramas-army": {
+    "example": {
+      "title": "A Picture from a School Notebook",
+      "body": [
+        "A child draws Hanuman in the school uniform she wears every day. If the picture survives for two centuries, the uniform might help date the object; the drawing alone cannot establish what people wore in the world of the epic. What other records would help you identify the school or the child?"
+      ]
+    },
+    "check": {
+      "question": "What does a dated folio from 1814 showing the Jaipur State flag most directly demonstrate?",
+      "options": [
+        {
+          "label": "Jaipur soldiers marched in Rama's army.",
+          "correct": false,
+          "feedback": "The flag belongs to the visual retelling, not an eyewitness record of the event."
+        },
+        {
+          "label": "A nineteenth-century painter incorporated a later political emblem in the story of Rama.",
+          "correct": true,
+          "feedback": "The museum identifies the flag and dates the object. Neither establishes when the events depicted happened."
+        },
+        {
+          "label": "The patron explicitly ordered the flag to be painted.",
+          "correct": false,
+          "feedback": "The folio does not establish who chose the detail or why."
+        }
+      ]
+    }
   }
 }

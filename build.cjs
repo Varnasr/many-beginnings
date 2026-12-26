@@ -382,7 +382,8 @@ readingThemes.push(
   ...essayReadings('confucius-family-and-public-life',[1,3,5,6]),...essayReadings('daoism-and-wu-wei',[1,2,3,4])
  ]],
  ['rama-across-languages','The Ramayana Across Languages and Stages',[
-  ...essayReadings('ramayana-around-the-world',[2,4,6,10,11]),...essayReadings('ramayana-in-southeast-asia',[1,4,5,7])
+  ...essayReadings('ramayana-around-the-world',[2,4,6,10,11]),...essayReadings('ramayana-in-southeast-asia',[1,4,5,7]),
+  ...essayReadings('the-flag-in-ramas-army',[1,3,4,5,7,8,9])
  ]],
  ['religion-and-travel','Religious Life Across Borders',[
   ...essayReadings('chinese-travellers-in-india',[1,2,3]),...essayReadings('buddhism-around-the-world',[1,2,3,5,8]),
