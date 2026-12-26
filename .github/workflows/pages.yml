@@ -17,17 +17,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24.24.0'
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.14'
       # check-site.cjs asserts that every trail has its share image, and
       # docs/social is not committed, so make the images as Netlify does.
       - name: Build the site
         run: |
           node build.cjs
           python -m pip install -r scripts/social-requirements.txt
+          python scripts/make-study-notes.py --deepened
           python scripts/make-social-images.py
           node scripts/check-site.cjs
+          node scripts/check-discovery.cjs
           test -s docs/index.html
           test -s docs/search-index.js
           node scripts/build-pages-redirects.cjs

@@ -10,6 +10,7 @@ const subjects = Object.keys(require('../subject-pages.json'));
 const slugs=new Set(essays.map(e=>e.slug));
 const traditions=require('../traditions.json').filter(t=>t.essays.some(k=>slugs.has(k)));
 const { guides } = require('../guided-trails.cjs');
+console.log('Validating build revision: ' + (process.env.COMMIT_REF || process.env.GITHUB_SHA || 'local checkout'));
 const entries = ['trails', ...guides.map(t => 'trails/' + t.id), '', 'about', 'essays', 'map', 'reading', 'lexicon', 'timeline', 'timeline/comparative', 'listening', 'subjects', 'traditions', ...traditions.map(t=>'traditions/'+t.id), ...subjects.map(k => 'subjects/' + k),
   'editorial', 'corrections', 'support', 'faq', 'terms', 'privacy', 'accessibility', 'feedback', 'feedback/thanks', ...essays.map(e => 'essays/' + e.slug)];
 assert.equal(new Set(entries).size, entries.length, 'Duplicate route');
@@ -143,9 +144,12 @@ for (const t of guides) {
    if(next)assert.ok(essay.includes('href="../../essays/'+next+'/">Next:'), 'Missing next stop: '+slug);
  });
  const [extra,,anchor]=t.extra;
- assert.ok(html.includes('href="../../essays/'+extra+'/'+anchor+'"'));
- assert.ok(fs.readFileSync(path.join(root,'essays',extra,'index.html'),'utf8').includes('id="'+anchor.slice(1)+'"'));
+ const href='../../essays/'+extra+'/'+anchor;
+ assert.ok(html.includes('href="'+href+'"'), `Missing guide link ${href} (guide: ${t.id})`);
+ const target=fs.readFileSync(path.join(root,'essays',extra,'index.html'),'utf8');
+ assert.ok(target.includes('id="'+anchor.slice(1)+'"'), `Missing guide anchor ${anchor} in essays/${extra}/index.html (guide: ${t.id})`);
 }
+console.log('Checked ' + guides.length + ' reading guide anchors.');
 console.log('Checked ' + entries.length + ' routes, their footers, citation targets and reader-help search entries.');
 
 // Search crawlers and social scrapers should read useful metadata without JS.
